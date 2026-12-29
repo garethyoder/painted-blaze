@@ -12,6 +12,8 @@ window.ask = (() => {
   const n = (v) => Math.round(v).toLocaleString("en-US"), mi = (v) => String(Math.round(v * 10) / 10), count = (v, one, many = `${one}s`) => `${v} ${v === 1 ? one : many}`;
 
   // ---------- what the map knows about each trail ----------
+  // How popular a trail is, from 1 to 5, or null. One more means twice as many readers: 300 in a year make a 2, and 2,400 a 5.
+  const popularOf = (id) => { const { views } = window.POPULARITY; return id in views ? Math.round(Math.min(5, Math.max(1, 2 + Math.log2(views[id] / 300))) * 10) / 10 : null; };
   let all = null;
   function facts() {
     if (all) return all;
@@ -31,7 +33,7 @@ window.ask = (() => {
       return [t.id, {
         id: t.id, trail: t, inner, loop: t.kind !== "Point to point", miles: inner ? route.miles : parseFloat(t.miles), up, slope: up / route.miles, dry,
         free: free / route.miles, road: t.roads.reduce((sum, [a, b]) => sum + b - a, 0), share: t.roads.reduce((sum, [a, b]) => sum + b - a, 0) / route.miles,
-        level: guide.level ?? "", blaze: guide.blaze, overnight: !t.limited && allow["*"] !== "no",
+        level: guide.level ?? "", popular: popularOf(t.id), blaze: guide.blaze, overnight: !t.limited && allow["*"] !== "no",
         has: (test) => mine.filter(({ p }) => test(p)).length,
         name: t.name.toLowerCase().replace(/[()]/g, ""), text: [t.name, t.where, t.note, ...new Set(land.map(([, , , name]) => names[name] ?? ""))].join(" | ").toLowerCase().replace(/[()]/g, ""),
       }];
@@ -305,5 +307,10 @@ window.ask = (() => {
       rows: rows.map((f) => ({ id: f.id, why: wishes.filter((wish) => wish.why && wish.fits(f, me)).map((wish) => wish.why(f, me)).filter((text, i, list) => text && list.indexOf(text) === i), misses: missed(f).map((wish) => wish.text) })),
     };
   }
-  return { answer, EXAMPLES };
+  // The rest is for the filters, so that they mean the same as the words here.
+  const some = (test) => (f) => Boolean(f.level) && test(f);
+  return {
+    answer, EXAMPLES, facts, townIn, away: from, FLAT, STEEP, DRY, HOUR, kinds: Object.fromEntries(LAYERS.map(([, name, test]) => [name, test])),
+    level: { easy: some(easy), moderate: some((f) => ranks(f).includes(2)), hard: some((f) => ranks(f).includes(3)) },
+  };
 })();

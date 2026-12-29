@@ -1,7 +1,7 @@
 "use strict";
 // Serves the map for the tests, the way CloudFront does: only the address itself has a page that nobody names.
 const http = require("node:http"), fs = require("node:fs"), path = require("node:path");
-const root = path.join(__dirname, ".."), TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png", ".webmanifest": "application/manifest+json" };
+const root = path.join(__dirname, ".."), TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json" };
 let version = "";
 http.createServer((ask, reply) => {
   // The tests publish a "new version" of the app by asking for this.

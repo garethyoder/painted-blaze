@@ -18,7 +18,7 @@ The scripts need Python with a few packages, best in an environment of its own:
 | Maryland, with Delaware | `python scripts/build_neighbor.py MD` | `data/near-md.js` |
 | West Virginia | `python scripts/build_neighbor.py WV` | `data/near-wv.js` |
 | Ohio | `python scripts/build_neighbor.py OH` | `data/near-oh.js` |
-| Where trails of different states meet, and their stars | `python scripts/link_neighbors.py`, after any of the above | `data/near-links.js` |
+| Where trails of different states meet, and how popular they are | `python scripts/link_neighbors.py`, after any of the above | `data/near-links.js` |
 
 1. **Delete `scripts/cache/replies/` and `scripts/cache/extracts/` first**, or you get the old data again. The scripts keep everything
    there, so that one that stopped halfway goes on where it was.
@@ -62,7 +62,7 @@ It leaves out bicycle paths, paths over 16 miles, paths under about 260 feet, an
 | Whose land it is | USGS PAD-US 4.1, the layer `Fee_Managers_PADUS` | It misses some land. Where it knows nothing, the page says so |
 | State borders | US Census Bureau, TIGERweb | Cut trails at the state line |
 | Towns in questions | US Census Bureau gazetteer, in `build_towns.py` | A town in Pennsylvania wins over one with the same name elsewhere |
-| Stars | Wikipedia page views | Over the same 12 months as Pennsylvania's. Run `build_popularity.py` first |
+| Popularity | Wikipedia page views | Over the same 12 months as Pennsylvania's. Run `build_popularity.py` first |
 
 ## The trails
 
@@ -194,4 +194,4 @@ To add one, read the agency's own page, put the rule and the link into `CAMPING`
 - **The stream maps of USGS are often slow or down.** With `nowater` at the end, `build_neighbor.py` leaves the streams out, so that you can
   go on with the rest. Run it again without that before you publish: a test fails if a state has no streams.
 - Wikipedia counts a redirect apart. Use the exact name of the article. *Link Trail* leads to Pennsylvania's Standing Stone Trail, and *North
-  Fork Mountain* and *Devil's Path* are about mountains, so those trails have no stars.
+  Fork Mountain* and *Devil's Path* are about mountains, so the popularity of those trails is not known.

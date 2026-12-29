@@ -45,6 +45,7 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `blaze.js` | The colors of the blazes, on the map and in words |
 | `trail.js`, `measure.js` | A trail's page and chart, and the math of miles and heights |
 | `ask.js` | Understands questions in the search box, with rules and no AI service. No page code, so that `npm test` can check it |
+| `filters.js` | The filters: what they are, which trails pass, and their page. What a trail is like comes from `ask.js`, so that a filter and a question mean the same |
 | `highlights.js` | What the flyover calls out |
 | `fly.js`, `report.js`, `settings.js` | Flyover, problem reports and feature requests, and the settings menu with the QR code |
 | `phone.js` | The tabs and what they show, on phones and computers, and updates |
@@ -111,6 +112,12 @@ cause if it fails again. GPS, compass, camera, battery and installing need a rea
 
 Set `PORT=8124` if another copy of this project runs its tests at the same time. With an address in `MAP`, the tests look
 at a published map: `MAP=https://.../ npx playwright test phone`.
+
+## Let the owner check it
+
+When the owner should look at a change, the copy on their computer comes first. Use `test` only for what cannot be checked there, such as
+signing in, emails, installing, GPS or a real phone. Always give the whole link to click, and say what to look at. Before you give it, make
+sure that this copy has the change.
 
 ## Publish
 

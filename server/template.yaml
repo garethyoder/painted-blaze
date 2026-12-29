@@ -103,6 +103,36 @@ Resources:
           # The free plan allows only AWS's own policies. These are CachingOptimized and SecurityHeadersPolicy.
           CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
           ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03
+        # Only this one address gets to know where the visitor is, and answers by itself. The policies are AWS's CachingDisabled and
+        # AllViewerAndCloudFrontHeaders.
+        CacheBehaviors:
+          - PathPattern: /where
+            TargetOriginId: site
+            ViewerProtocolPolicy: redirect-to-https
+            AllowedMethods: [GET, HEAD]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: 33f36d7e-f396-46d9-90e0-52428a34d9dc
+            ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03
+            FunctionAssociations: [{ EventType: viewer-request, FunctionARN: !GetAtt Where.FunctionARN }]
+
+  # Tells the map roughly where its visitor is: the country, the state, and a point to about 7 miles. AWS works that out from the
+  # internet address, and it can be wrong. Nothing about it is written down. The free plan includes it.
+  Where:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub "${AWS::StackName}-where"
+      AutoPublish: true
+      FunctionConfig: { Comment: Tells the map which state its visitor is in, Runtime: cloudfront-js-2.0 }
+      FunctionCode: |
+        function handler(event) {
+          const said = (name) => { const one = event.request.headers["cloudfront-viewer-" + name]; return one ? one.value : ""; };
+          const at = said("longitude") && said("latitude") ? [said("longitude"), said("latitude")].map((one) => Math.round(Number(one) * 10) / 10) : null;
+          return {
+            statusCode: 200, statusDescription: "OK",
+            headers: { "content-type": { value: "application/json" }, "cache-control": { value: "no-store" } },
+            body: { encoding: "text", data: JSON.stringify({ country: said("country"), region: said("country-region"), at }) },
+          };
+        }
 
   # The free plan needs a firewall. This one stops an address that asks for far more than a visitor does: a first visit takes
   # about 65 requests. It keeps no samples, so that nothing about visitors is stored.

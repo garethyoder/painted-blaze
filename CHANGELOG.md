@@ -9,6 +9,25 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.19.0 - 2026-12-29
+
+### Added
+- The list and the map start with the state that you are in, or with the closest one that has trails. The map does not ask for your
+  location: it goes by where your internet connection comes from, which can be off. A button under the
+  search box says which state it is, and its × shows all states. A search still finds trails everywhere
+- Many more *Filters*: length with a slider, loop or point to point, climbing, the drive from a town, camping, water, road walks,
+  shelters and what else is on the way, vistas and what else there is to see, popularity, difficulty, favorites, and what you have
+  not walked yet. Each says how many trails it leaves, and the map follows at once
+- The list can be sorted by length, climbing, name, or how close a trail is to your town
+- *Reset all* takes off all filters at once, and the × on one takes off only that
+
+### Changed
+- The popularity of a trail is a number of stars such as 4.9 in a box, and no longer five drawn stars, in the list and on its page. Once five hikers have rated a
+  trail, their rating takes its place, as before
+- The line about the stars above the list is gone
+- *Request a feature* is above *Report a problem* in the settings
+- The map has an address of its own: paintedblaze.com
+
 ## 0.18.0 - 2026-12-29
 
 ### Changed

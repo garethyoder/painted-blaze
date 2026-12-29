@@ -29,6 +29,8 @@ window.el.heart = (name, on, set, words = "") => {
   draw();
   return made;
 };
+// A number of stars in a box, with the word on its bottom line. The box is filled if the stars are from hikers.
+window.el.score = (stars, hikers) => window.el("span", { className: hikers ? "score rated" : "score" }, window.el("b", {}, stars), " ", window.el("span", {}, stars === "1.0" ? "Star" : "Stars"));
 // Five stars to choose from, as one group for the keyboard and for screen readers. `now` is how many are chosen, or 0.
 window.el.stars = (question, now, choose) => {
   const { el } = window, name = `stars-${Math.random().toString(36).slice(2)}`;

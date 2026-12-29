@@ -8,9 +8,10 @@ test("a state can be chosen, and the page of a trail there says what is known an
   await expect(rows).toHaveCount(await page.evaluate(() => TRAIL_DATA.trails.length));
   const labels = await page.locator("#state option").allTextContents();
   expect(labels).toEqual(["All states", "Pennsylvania", "New York", "New Jersey", "Delaware", "Maryland", "West Virginia", "Ohio"]);
-  await page.getByText("Filters").click();
+  await page.locator("#filters-open").click();
   await page.locator("#state").selectOption("MD");
-  await expect(page.locator("#filters summary")).toHaveText("Filters (1 on)");
+  await page.locator("#filters-done").click();
+  await expect(page.locator("#filters-on .chip")).toHaveText([/^Maryland/]);
   const names = await page.locator("#list .open b span").allTextContents();
   expect(names).toContain("Catoctin Trail");
   expect(names).not.toContain("Loyalsock Trail");

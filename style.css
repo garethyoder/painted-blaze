@@ -84,21 +84,76 @@ input[type=range] { accent-color: var(--on); width: 100%; }
 #list .open .walked { grid-area: 3 / 2; justify-self: end; }
 #list .open:has(.walked) .where { grid-row-end: span 2; }
 #list .open .why { grid-column: 1 / -1; color: var(--on); }
-#list .rank { color: var(--on); font-weight: 600; }
-#list .stars { font-size: 14px; font-weight: 400; }
-.state { display: flex; align-items: center; gap: 10px; margin: 8px 0 2px; font-size: 14px; }
-.state select { flex: 1; min-width: 0; min-height: 40px; padding: 0 10px; border: 1px solid var(--edge); border-radius: 6px; background: var(--field); color: var(--ink); font: 400 16px var(--text); }
-#sorted { margin: 8px 0 0; color: var(--soft); font-size: 13px; }
-#filters { margin-top: 6px; font-size: 14px; }
-#filters summary { min-height: 32px; line-height: 32px; font-weight: 600; }
-#filters .row { margin-top: 0; }
-#filters-on { color: var(--on); }
+/* Stars: a number in a box, and the word goes through its bottom line. What hikers gave is filled. */
+.score { position: relative; display: inline-block; margin-bottom: 6px; vertical-align: middle; }
+.score b { display: block; min-width: 50px; padding: 2px 6px 7px; border: 1px solid var(--edge); border-radius: 7px; color: var(--ink); font-size: 15px; line-height: 19px; text-align: center; }
+.score span { position: absolute; left: 50%; bottom: -5px; transform: translateX(-50%); padding: 0 4px; border-radius: 3px; background: var(--paper); color: var(--soft); font-size: 11px; line-height: 12px; }
+.rated b { border-color: var(--fill); background: var(--fill); color: var(--fill-ink); }
+#list .rank { margin-top: 3px; }
+#trail-rating { display: flex; align-items: center; gap: 10px; line-height: 1.3; }
+#trail-rating:empty { display: none; }
+#trail-rating .score { flex: none; margin-top: 2px; }
+/* Filters: a button and what is on, and in the place of the list the page to choose from. */
+#filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+#filters-open { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 0 12px; border: 1px solid var(--on); border-radius: 17px; background: var(--field); color: var(--on); font-weight: 600; font-size: 14px; }
+#filters-open[aria-expanded=true] { background: var(--fill); color: var(--fill-ink); }
+#filters-count { min-width: 20px; padding: 0 5px; border-radius: 10px; background: var(--fill); color: var(--fill-ink); font-size: 12.5px; line-height: 20px; }
+#filters-open[aria-expanded=true] #filters-count { background: var(--fill-ink); color: var(--fill); }
+#filters-on { display: contents; }
+#filters-on .link { padding: 0 4px; font-size: 14px; }
+.filtering #filters-on, .filtering #browse :is(#list, footer) { display: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px; border: 1px solid var(--edge); border-radius: 17px; background: var(--field); font-size: 14px; }
+.chip small { color: var(--soft); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.chip small:empty { display: none; }
+.chip[aria-pressed=true] { border-color: var(--fill); background: var(--fill); color: var(--fill-ink); }
+.chip[aria-pressed=true] small { color: inherit; }
+.chip:disabled { border-style: dashed; background: none; color: var(--soft); cursor: default; }
+#filters-on .chip { border-color: var(--on); color: var(--on); white-space: nowrap; }
+.chip i { font-style: normal; font-size: 17px; line-height: 1; }
+@media (hover: hover) { .chip:not(:disabled, [aria-pressed=true]):hover { border-color: var(--on); color: var(--on); } }
+@media (prefers-reduced-motion: no-preference) { .chip { transition: background 0.12s, color 0.12s, border-color 0.12s; } .bars i { transition: height 0.2s ease-out; } }
+#filters { flex: 1; min-height: 0; display: flex; flex-direction: column; font-size: 14px; }
+#filters-body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 12px 16px 16px; }
+#filters fieldset { margin: 16px 0 0; padding: 0; border: 0; }
+#filters legend { padding: 0; font-weight: 700; margin-bottom: 7px; }
+#filters fieldset > small { display: block; margin-top: 6px; color: var(--soft); font-size: 13px; line-height: 1.35; }
+#filters fieldset > small:empty { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.chips .link { min-height: 34px; margin-right: 12px; }
+.picks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pick > span { display: block; margin-bottom: 4px; font-weight: 700; }
+#filters :is(select, input[type=text]) { width: 100%; min-height: 40px; padding: 0 8px; border: 1px solid var(--edge); border-radius: 6px; background: var(--field); color: var(--ink); font: 400 16px var(--text); }
+#filters select:disabled { color: var(--soft); }
+.drive { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.drive .pick { display: flex; align-items: center; gap: 8px; }
+.drive .pick > span { margin: 0; font-weight: 400; white-space: nowrap; }
+#filters .drive .pick select { flex: none; width: auto; }
+.said { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.said output { font-size: 16px; font-weight: 600; color: var(--on); }
+.said small { color: var(--soft); font-size: 13px; }
+/* The bars stand between the places where the round ends of the slider can stop. */
+.bars { display: flex; align-items: flex-end; gap: 2px; height: 46px; margin: 8px 12px 0; }
+.bars i { flex: 1; min-width: 0; border-radius: 4px 4px 0 0; background: var(--line); }
+.bars i.on { background: var(--on); }
+.ends { position: relative; height: 32px; }
+.ends::before, .ends::after { content: ""; position: absolute; top: 4px; left: 12px; right: 12px; height: 4px; border-radius: 2px; background: var(--edge); }
+.ends::after { left: calc(12px + (100% - 24px) * var(--from)); right: calc(12px + (100% - 24px) * (1 - var(--to))); background: var(--on); }
+.ends input { position: absolute; z-index: 1; inset: -6px 0 auto; width: 100%; height: 24px; margin: 0; background: none; appearance: none; -webkit-appearance: none; pointer-events: none; }
+.ends .top { z-index: 2; }
+.ends input::-webkit-slider-runnable-track { height: 24px; background: none; }
+.ends input::-moz-range-track { height: 24px; background: none; }
+.ends input::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 24px; height: 24px; border: 3px solid var(--on); border-radius: 50%; background: var(--field); cursor: grab; box-shadow: 0 1px 3px #0004; }
+.ends input::-moz-range-thumb { box-sizing: border-box; pointer-events: auto; width: 24px; height: 24px; border: 3px solid var(--on); border-radius: 50%; background: var(--field); cursor: grab; box-shadow: 0 1px 3px #0004; }
+#filters .bar { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; border-top: 1px solid var(--line); }
+#filters .bar .link:disabled { color: var(--soft); text-decoration: none; cursor: default; }
+#filters .bar .main { flex: 1; max-width: 220px; min-height: 42px; border: 0; border-radius: 6px; background: var(--fill); color: var(--fill-ink); font-weight: 600; }
 .walked, #list .walked { color: var(--on); font-weight: 600; }
 .heart { display: grid; place-items: center; width: 44px; min-height: 44px; padding: 0; border: 0; background: none; }
 :is(.heart, .link.heart) svg { width: 21px; height: 21px; fill: none; stroke: var(--soft); stroke-width: 1.7; stroke-linejoin: round; }
 :is(.heart, .link.heart)[aria-pressed=true] svg { fill: var(--heart); stroke: var(--heart); }
 .link.heart { display: inline-flex; align-items: center; gap: 4px; width: auto; min-height: 0; padding: 6px 2px; }
 #list .empty { display: block; padding: 20px 16px; color: var(--soft); }
+#list .empty p { margin: 0 0 6px; }
 .pull { display: none; }
 #browse footer { padding: 8px 16px 6px; font-size: 11px; line-height: 1.4; color: var(--soft); border-top: 1px solid var(--line); }
 
@@ -110,8 +165,6 @@ input[type=range] { accent-color: var(--on); width: 100%; }
 .title { display: flex; justify-content: space-between; align-items: start; gap: 6px; }
 .title .heart { margin: -10px -10px -10px 0; }
 #trail-where, #trail-rating, #trail-walked { margin: 4px 0 0; color: var(--soft); font-size: 14px; }
-#trail-rating b { color: var(--ink); }
-#trail-rating .stars { color: var(--on); font-size: inherit; }
 #trail-walked { margin: 0; }
 #trail-walked .link { padding: 4px 0 0; }
 #trail-body { flex: 1; overflow-y: auto; padding: 12px 16px 24px; font-size: 14px; overflow-wrap: anywhere; }
@@ -226,7 +279,7 @@ main { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100dvh; }
 #settings-open[aria-expanded=true] { background: var(--fill); color: var(--fill-ink); }
 #settings { z-index: 6; top: 58px; right: 10px; width: 262px; max-height: calc(100% - 70px); overflow-y: auto; overscroll-behavior: contain; padding: 12px; font-size: 14px; }
 #settings > .check { display: flex; margin-top: 6px; min-height: 36px; }
-#settings > .tell { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+#settings > .tell { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; align-items: start; gap: 2px; }
 #layers button, #send-open, #share-map, #account button:not(.link) { width: 100%; padding: 0 14px; min-height: 40px; border: 1px solid var(--fill); border-radius: 6px; background: var(--fill); color: var(--fill-ink); font-weight: 600; }
 /* The buttons on the map look alike: 3D view, the one for the list, and Settings. */
 #layers #mode[aria-pressed=false] { background: none; color: inherit; border: 0; border-radius: 8px; }
@@ -451,9 +504,19 @@ main { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100dvh; }
   #tabs [aria-current] { color: var(--on); font-weight: 700; }
   .flying #tabs { display: none; }
   #toast { bottom: calc(var(--bar) + 10px); }
+  .filtering[data-tab=trails]:not(.has-trail) #toast { bottom: calc(var(--bar) + 78px); } /* not over the button of the filters */
   .flying #toast { bottom: calc(var(--flight, 94px) + 20px + env(safe-area-inset-bottom)); }
 
   #panel, .has-trail #panel { inset: 40dvh 0 var(--bar); }
+  /* The filters need the height. What is on stays in one line that a finger moves sideways. */
+  .filtering[data-tab=trails]:not(.has-trail) #panel { inset: 6dvh 0 var(--bar); }
+  .filtering #browse :is(h1, .slogan) { display: none; }
+  #filter-row { flex-wrap: nowrap; gap: 8px; }
+  #filters-on { display: flex; gap: 6px; overflow-x: auto; margin-right: -16px; padding-right: 16px; scrollbar-width: none; }
+  #filters-on > * { flex: none; }
+  :is(#filters-open, .chip, .chips .link, #filters-on .link, #filters .bar .link) { min-height: 42px; }
+  :is(#filters-open, .chip) { border-radius: 21px; }
+  #filters :is(select, input[type=text], .bar .main) { min-height: 46px; }
   #list, #trail-body { padding-bottom: 12px; }
   .tab button:not(.link, .place, .grip), .save button:not(.link), .menu button:not(.link), .starts button { min-height: 44px; }
   :is(.tab, .save, .point) .link { min-height: 40px; padding: 0 2px; }
@@ -548,7 +611,7 @@ main { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100dvh; }
 
   /* On its side, a phone has no height to spare: the page goes beside the map. */
   @media (orientation: landscape) {
-    #panel, .has-trail #panel, [data-tab=walk] #panel { inset: 0 auto var(--bar) 0; width: min(400px, 46vw); max-height: none; border-radius: 0; padding-left: env(safe-area-inset-left); }
+    #panel, .has-trail #panel, [data-tab=walk] #panel, .filtering[data-tab=trails]:not(.has-trail) #panel { inset: 0 auto var(--bar) 0; width: min(400px, 46vw); max-height: none; border-radius: 0; padding-left: env(safe-area-inset-left); }
     .walking[data-tab=walk].no-panel #panel { top: auto; border-radius: 0 12px 0 0; }
     body:not(.no-panel) :is(#layers, #walk-top, #status) { left: calc(min(400px, 46vw) + 8px); }
     body:not(.no-panel) .maplibregl-ctrl-bottom-left { left: min(400px, 46vw); }

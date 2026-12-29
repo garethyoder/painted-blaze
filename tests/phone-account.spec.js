@@ -211,12 +211,11 @@ test("a posted rating shows to everyone as a number, and goes when it is taken b
   if (await second.locator("#tabs").isVisible()) await second.locator("#tabs [data-tab=trails]").click();
   const row = second.locator("#list li").filter({ hasText: "Old Loggers" }).locator(".rank"), rating = second.locator("#trail-rating");
   await expect.poll(() => second.evaluate(() => reviews.of("old-loggers")?.average)).toBe("4.0");
-  await expect(row).toHaveText(/^★+☆*$/); // one opinion is not enough for a number
-  await expect(second.locator("#sorted")).toContainText("until 5 hikers have rated a trail");
+  await expect(row).toHaveText(/^\d\.\d Stars$/); // one opinion is not enough for a rating
   await second.evaluate(() => app.select("old-loggers"));
-  await expect(rating).toHaveText(/^Popularity: ★+☆* \(readers on Wikipedia\)$/);
-  // The number comes with the fifth person.
-  for (const [n, sum, list, page, title] of [[4, 17, /^★+☆*$/, /^Popularity/, "Ratings and comments (4 ratings)"], [5, 21, "Rated 4.2", "Rated 4.2 by hikers, from 5 ratings", "Ratings and comments (4.2 from 5 ratings)"]]) {
+  await expect(rating).toHaveText(/^\d\.\d Stars for how many people read about it on Wikipedia$/);
+  // The rating comes with the fifth person.
+  for (const [n, sum, list, page, title] of [[4, 17, /^\d\.\d Stars$/, /^\d\.\d Stars for/, "Ratings and comments (4 ratings)"], [5, 21, "4.2 Stars", "4.2 Stars by hikers, from 5 ratings", "Ratings and comments (4.2 from 5 ratings)"]]) {
     await second.route("**/v1/ratings", (route) => route.fulfill({ json: { trails: { "old-loggers": [n, sum] } }, headers: { "Access-Control-Allow-Origin": "*" } }));
     await second.evaluate(() => reviews.load());
     await expect(row).toHaveText(list);
@@ -242,7 +241,7 @@ test("a posted rating shows to everyone as a number, and goes when it is taken b
   await expect(plan.getByLabel("Comments")).toHaveValue("Good water.\n<b>Mud</b>");
   await second.evaluate(() => reviews.load());
   await expect(second.getByText(/Ratings and comments/).first()).toBeHidden();
-  await expect(rating).toHaveText(/^Popularity/);
+  await expect(rating).toHaveText(/^\d\.\d Stars for/);
   expect([errors, wrong]).toEqual([[], []]);
   await other.close();
 });

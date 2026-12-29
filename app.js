@@ -9,6 +9,9 @@
   const $ = (id) => document.getElementById(id);
   const phone = matchMedia("(max-width: 900px), (pointer: coarse)");
   const HOME = [[-84.6, 38.1], [-71.8, 44.5]]; // Pennsylvania and the states around it
+  const isIn = (t, id) => (t.states ?? ["PA"]).includes(id);
+  // The state that this device was in the last time, so that the map can start there at once, also without service.
+  const lately = [window.store.read("where", "")].find((id) => trails.some((t) => isIn(t, id))) ?? "";
   // On the map of the whole state every trail has a color of its own. Half of them are blazed orange, so in their real
   // colors they could not be told apart there. Once a trail is chosen, or close up, they all wear their blazes.
   const COLORS = ["#c2185b", "#d84315", "#6a1b9a", "#1565c0", "#a3480b", "#00695c", "#ad1f1f", "#4527a0"];
@@ -128,7 +131,7 @@
   const whenReady = (what) => { if (ready) what(); else map.once("style.load", what); };
   try {
     map = new maplibregl.Map({
-      container: "map", bounds: HOME, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: 4,
+      container: "map", bounds: lately ? boundsOf(trails.filter((t) => isIn(t, lately)).flatMap((t) => t.lines)) : HOME, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: 4,
       attributionControl: { compact: true },
       style: {
         version: 8,
@@ -446,6 +449,7 @@
     const spots = lines.flat(), xs = spots.map((p) => p[0]), ys = spots.map((p) => p[1]);
     return [[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]];
   }
+  const around = (some) => (some.length ? boundsOf([some.flatMap((t) => t.bounds)]) : null); // some trails, or none
 
   // Room for the layer box beside the trail, or for the sheet that covers the lower part of a phone's screen.
   // hooks.cover() says how much of each edge is covered.
@@ -478,7 +482,7 @@
   function set3d(on) {
     flight.end();
     showTerrain(on);
-    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : $("state").value ? boundsOf(listed().flatMap((t) => t.lines)) : HOME);
+    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : (choice.state && around(listed())) || HOME);
   }
   function showTerrain(on) {
     state.is3d = on;
@@ -582,22 +586,18 @@
   // ---------- trail list and trail page ----------
   // The most popular trail comes first. A trail without a number goes last: data/popularity.js.
   const { views } = window.POPULARITY, ranked = [...trails].sort((a, b) => (views[b.id] ?? -1) - (views[a.id] ?? -1));
-  // One star more means twice as many readers: 300 in a year for the second star, and 2,400 for the fifth.
-  const starsOf = (id) => 1 + [300, 600, 1200, 2400].filter((least) => views[id] >= least).length;
-  function popularity({ id }) {
-    const stars = id in views && starsOf(id), row = window.el("small", { className: stars ? "rank stars" : "rank", role: "img" }, stars ? "★".repeat(stars) + "☆".repeat(5 - stars) : "no data");
-    row.title = stars ? `Popularity: ${stars} of 5 stars` : "Popularity: not known";
-    row.setAttribute("aria-label", row.title);
-    return row;
-  }
-  // What hikers gave a trail, as a number, once enough of them have rated it. Until then, how popular it is, in stars.
+  const popularity = ({ id }) => window.ask.facts().get(id).popular?.toFixed(1) ?? null;
+  // What hikers gave a trail, once enough of them have rated it. Until then, how popular it is, if that is known. Both are stars in a
+  // box, which is filled if they are from hikers.
   function rating(trail) {
-    const one = window.reviews.of(trail.id);
-    return one?.enough ? window.el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, `Rated ${one.average}`) : popularity(trail);
+    const { el } = window, one = window.reviews.of(trail.id), popular = popularity(trail);
+    if (one?.enough) return el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, el.score(one.average, true));
+    return popular ? el("small", { className: "rank", title: `${popular} of 5, from how many people read about it on Wikipedia` }, el.score(popular)) : "";
   }
-  const isIn = (t, id) => (t.states ?? ["PA"]).includes(id);
-  $("state").append(new Option("All states", ""), ...Object.entries(window.STATES).filter(([id]) => trails.some((t) => isIn(t, id))).map(([id, name]) => new Option(name, id)));
-  const listed = () => ranked.filter((t) => (!$("state").value || isIn(t, $("state").value)) && !($("hide-limited").checked && t.limited) && !($("favorites").checked && !trips.likesTrail(t.id)));
+  // What someone has chosen in the filters: filters.js. `home` is the state that the map starts with, and that a reset goes back to.
+  let choice = window.filters.fresh(), home = "", guessed = false; // guessed: the map has chosen the state, and nobody has changed it
+  const mine = () => ({ walked: new Set(trips.completed().map((trip) => trip.trail)), favorites: new Set(trips.favorites().trails), rated: (id) => { const one = window.reviews.of(id); return one?.enough ? Number(one.average) : null; } });
+  const listed = (place = choice.state) => { const me = mine(), asked = { ...choice, state: place }; return ranked.filter((t) => window.filters.passes(asked, t.id, me)); };
   // Trails that leave the list leave the map as well, and those that come back to it show again.
   let sifted = new Set(trails);
   function sift() {
@@ -608,7 +608,17 @@
   const heart = ({ id, name }) => window.el.heart(name, () => trips.likesTrail(id), (yes) => trips.likeTrail(id, yes));
   // The search box takes questions too: ask.js. While there is one, the map shows only the trails that answer it. `unticked` has
   // what someone had taken off the map before that.
-  const answers = () => window.ask.answer($("search").value, listed().map((t) => t.id), { walked: new Set(trips.completed().map((trip) => trip.trail)), favorites: new Set(trips.favorites().trails) });
+  function answers() {
+    const from = (place) => {
+      const found = window.ask.answer($("search").value, listed(place).map((t) => t.id), mine());
+      if (!choice.sort) return found;
+      const order = window.filters.sort(choice, found.rows.map(({ id }) => id));
+      return { ...found, rows: [...found.rows].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)) };
+    };
+    const here = from();
+    // A state that nobody asked for must not hide the trail that someone is looking for.
+    return guessed && $("search").value.trim() && (here.close || !here.rows.length) ? from("") : here;
+  }
   let unticked = null, answered = "";
   function search() {
     const { asked, rows } = answers(), before = [...state.shown].sort().join(), now = asked ? rows.map(({ id }) => id).join() : "";
@@ -649,8 +659,8 @@
   }
   function drawList() {
     const walked = new Set(trips.completed().map((trip) => trip.trail)), found = answers(), rows = found.rows.map(({ id }) => byId.get(id)), told = new Map(found.rows.map((row) => [row.id, row]));
-    $("sorted-first").hidden = found.asked; // the best answer to a question comes first instead
     drawAnswer(found);
+    drawFilters(rows.length);
     swatches.clear();
     window.el.put($("list"), rows.map((t) => {
       const li = document.createElement("li");
@@ -669,7 +679,9 @@
       li.querySelector(".mi").textContent = `${t.miles.match(/^[\d.]+\+?( to \d+)?/)[0]} mi`;
       li.querySelector(".where").textContent = t.where;
       li.querySelector(".where").after(rating(t));
-      const { why, misses } = told.get(t.id);
+      const { why, misses } = told.get(t.id), { inner, miles } = window.ask.facts().get(t.id);
+      // The list has the miles of all its paths, and the filter goes by the loop.
+      if (inner && !why.length && (choice.low || choice.high < window.filters.STOPS.length - 1)) why.push(`The loop on the map is ${Math.round(miles * 10) / 10} miles`);
       if (why.length) li.querySelector(".open").append(window.el("small", { className: "why" }, why.join(" · ")));
       if (misses.length) li.querySelector(".open").append(window.el("small", { className: "why" }, `Misses: ${misses.join(", ")}`));
       if (walked.has(t.id)) li.querySelector(".open").append(window.el("small", { className: "walked" }, "✓ Walked"));
@@ -677,13 +689,15 @@
       li.append(heart(t));
       return li;
     }));
-    const none = $("favorites").checked && !trips.favorites().trails.length;
-    if (!rows.length) $("list").replaceChildren(window.el("li", { className: "empty" }, none ? "You have no favorites yet. The heart beside a trail makes it one." : found.asked ? "No trail has all of that. Try it with one wish less." : "No trail matches that search."));
+    if (rows.length) return;
+    const none = choice.on.has("own:heart") && !trips.favorites().trails.length, plain = !$("search").value.trim();
+    $("list").replaceChildren(window.el("li", { className: "empty" },
+      window.el("p", {}, none ? "You have no favorites yet. The heart beside a trail makes it one." : plain ? "No trail passes all of these filters." : found.asked ? "No trail has all of that. Try it with one wish less." : "No trail matches that search."),
+      changed() && window.el.button("Reset all filters", reset, "link")));
   }
-  window.reviews.watch(() => drawList());
-  $("sorted-until").hidden = !window.reviews.able; // without accounts nobody can rate a trail for others
+  window.reviews.watch(() => { if (choice.on.size) { sift(); redraw(); } drawList(); });
   let boxHeart = null; // the heart in the box about a place
-  trips.watch((typing) => { if (typing) return; boxHeart?.draw(); if ($("favorites").checked) { sift(); redraw(); } search(); });
+  trips.watch((typing) => { if (typing) return; boxHeart?.draw(); if (choice.on.size) { sift(); redraw(); } search(); });
 
   const page = window.trailPage({
     points, sides, kinds: POINTS, levels: LEVELS, levelOf,
@@ -869,21 +883,80 @@
   });
   for (const event of ["mousedown", "touchstart", "wheel"]) map.on(event, stopOrbit);
   let typing = 0; // the map waits until someone pauses, and the list does not
-  $("search").addEventListener("input", () => { drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
+  $("search").addEventListener("input", () => { openFilters(false, false); drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
   $("search").addEventListener("keydown", (e) => { if (e.key === "Enter") { clearTimeout(typing); search(); if (phone.matches) e.target.blur(); } });
   showExamples();
-  for (const id of ["hide-limited", "favorites"]) $(id).addEventListener("change", () => { sift(); search(); redraw(); countFilters(); });
-  // Closed, the filters still say that some are on. A browser can bring back the ticks of the last visit.
-  function countFilters() { const on = ["hide-limited", "favorites"].filter((id) => $(id).checked).length + ($("state").value ? 1 : 0); $("filters-on").textContent = on ? `(${on} on)` : ""; }
-  countFilters();
-  $("state").addEventListener("change", () => {
+
+  // ---------- filters ----------
+  // They are in the place of the list while they are open, and the map shows at once what they leave. Closed, a button for each one
+  // says that it is on, so that nobody wonders where the other trails are, and takes it off.
+  const changed = () => window.filters.active(choice).some(({ off }) => !("state" in off)) || choice.state !== home;
+  function change(what, move = true, guess = false) {
+    const place = choice.state;
+    choice = { ...choice, ...what };
+    if ("state" in what) guessed = guess;
     if (state.selected) select(null);
-    sift(); search(); redraw(); countFilters();
-    const some = listed();
-    if (some.length) moveTo(boundsOf(some.flatMap((t) => t.lines)));
+    sift(); search(); redraw();
+    if (move && choice.state !== place) moveTo((choice.state && around(listed())) || HOME);
+  }
+  const reset = () => change(window.filters.fresh(home), true, true);
+  const sheet = window.filters.box($("filters-body"), {
+    now: () => ({ choice, ids: ranked.map(({ id }) => id), me: mine(), plain: !$("search").value.trim() }), change,
+    ticks(all) { state.shown = new Set(all ? answers().rows.map(({ id }) => id) : []); drawList(); redraw(); },
   });
-  $("all").addEventListener("click", () => { const { asked, rows } = answers(); state.shown = new Set((asked ? rows : listed()).map(({ id }) => id)); drawList(); redraw(); });
-  $("none").addEventListener("click", () => { state.shown.clear(); select(null); });
+  function drawFilters(many) {
+    const on = window.filters.active(choice), { el } = window;
+    $("filters-count").textContent = on.length || "";
+    $("filters-count").hidden = !on.length;
+    el.put($("filters-on"), on.map(({ text, off }) => { const one = el.button([text, el("i", { ariaHidden: "true" }, "×")], () => change(off), "chip"); one.setAttribute("aria-label", `Remove filter: ${text}`); return one; }), on.length && changed() && el.button("Reset all", reset, "link"));
+    $("reset").disabled = !changed();
+    $("filters-done").textContent = many ? `Show ${count(many, "trail")}` : "No trail passes";
+    if (!$("filters").hidden) sheet.draw();
+  }
+  let opened = ""; // the trails that passed when the filters were opened
+  function openFilters(open, move = true) {
+    const as = () => answers().rows.map(({ id }) => id).sort().join(), was = !$("filters").hidden;
+    if (open === was) return;
+    $("filters").hidden = !open;
+    $("filters-open").setAttribute("aria-expanded", open);
+    document.body.classList.toggle("filtering", open);
+    if (open) { opened = as(); sheet.draw(); $("filters-body").scrollTop = 0; } else if (move && opened !== as() && !state.selected) {
+      const some = around(answers().rows.map(({ id }) => byId.get(id)));
+      if (some) moveTo(some);
+    }
+  }
+  $("filters-open").addEventListener("click", () => openFilters($("filters").hidden));
+  $("filters-done").addEventListener("click", () => { openFilters(false); $("filters-open").focus({ preventScroll: true }); });
+  // Safari does not focus a button that is clicked, so the key can come from anywhere on the page.
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && $("filters").getClientRects().length && e.target !== $("search") && $("settings").hidden && !document.querySelector("dialog[open]")) { openFilters(false); $("filters-open").focus({ preventScroll: true }); } });
+  $("reset").addEventListener("click", reset);
+
+  // ---------- the state that someone is in ----------
+  // The list and the map start with it. CloudFront knows roughly where a connection comes from, and tells it to nobody but the one
+  // who asks: `Where` in server/template.yaml. So nobody has to be asked for their location. Without a trail there, the state with
+  // the closest one counts, but not for someone who is far away from all of them.
+  const FAR = 500 * 1609;
+  function stateNear({ country, region, at }) {
+    if (country === "US" && trails.some((t) => isIn(t, region))) return region;
+    let best = "", least = FAR;
+    if (Array.isArray(at) && at.length === 2 && at.every(Number.isFinite)) for (const t of trails) for (const line of t.lines) for (let i = 0; i < line.length; i += 20) {
+      const metres = window.measure.metresBetween(line[i], at);
+      if (metres < least) { least = metres; best = (t.states ?? ["PA"])[0]; }
+    }
+    return best;
+  }
+  function startIn(id, move) { home = id; change({ state: id }, move, true); }
+  startIn(lately, false);
+  let busy = false; // once someone does something, nothing moves away under their hands
+  for (const what of ["pointerdown", "keydown", "wheel"]) addEventListener(what, () => { busy = true; }, { capture: true, once: true, passive: true });
+  if (location.protocol.startsWith("http")) fetch("where", { cache: "no-store" }).then((reply) => (reply.ok ? reply.json() : null)).then(async (told) => {
+    if (!told) return;
+    // The answer can be faster than the rest of the page.
+    if (document.readyState === "loading") await new Promise((done) => document.addEventListener("DOMContentLoaded", done, { once: true }));
+    const id = stateNear(told);
+    window.store.write("where", id);
+    if (!busy && !state.selected && id !== choice.state) startIn(id);
+  }).catch(() => { /* no service: it stays with the last one */ });
   $("toggle-panel").addEventListener("click", () => setPanel(!listOpen));
 
   const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false });
@@ -1010,5 +1083,5 @@
 
   setPanel(!phone.matches);
   drawList();
-  window.app = { popularity, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
+  window.app = { openFilters, popularity, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
 }

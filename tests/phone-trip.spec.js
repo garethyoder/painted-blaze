@@ -178,7 +178,7 @@ test("a completed trip gets stars, and then comments", async ({ page }) => {
   await page.waitForFunction(() => window.app?.walker);
   await page.evaluate(() => app.select("old-loggers"));
   await expect(page.locator("#trail-walked")).toContainText("Your rating: 4.0");
-  await expect(page.locator("#trail-rating")).toHaveText(/^Popularity/); // no accounts here, so no ratings of others
+  await expect(page.locator("#trail-rating")).toHaveText(/^\d\.\d Stars for how many people read about it/); // no accounts here, so no ratings of others
   await tab(page, "plan");
   await plan.locator(".trips").last().getByRole("button", { name: /Your rating: 4\.0/ }).click();
   await expect(plan.getByLabel("Comments")).toHaveValue("Good water.\nMud <b>");
@@ -216,13 +216,12 @@ test("a heart makes a trail or a place a favorite", async ({ page }) => {
   const errors = await open(page, { id: null }), rows = page.locator("#list li .open");
   await tab(page, "trails");
   await page.getByRole("button", { name: "Favorite: Loyalsock Trail" }).click();
-  await expect(page.getByLabel("Favorites only")).toBeHidden();
-  await page.getByText("Filters").click();
-  await page.getByLabel("Favorites only").check();
-  await expect(page.locator("#filters summary")).toHaveText("Filters (1 on)");
+  await page.locator("#filters-open").click();
+  await page.locator("#filters").getByRole("button", { name: "Favorites 1" }).click();
+  await page.getByRole("button", { name: "Show 1 trail" }).click();
   await expect(rows).toHaveText([/Loyalsock Trail/]);
   expect(await page.evaluate(() => [...app.state.shown])).toEqual(["loyalsock"]);
-  await page.getByLabel("Favorites only").uncheck();
+  await page.getByRole("button", { name: "Remove filter: Favorites" }).click();
   await expect(rows).toHaveCount(await page.evaluate(() => TRAIL_DATA.trails.length));
   expect(await page.evaluate(() => app.state.shown.size)).toBe(await page.evaluate(() => TRAIL_DATA.trails.length));
   await rows.filter({ hasText: "Loyalsock Trail" }).click();

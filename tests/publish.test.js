@@ -58,3 +58,10 @@ test("the sign-in page has the logo and the icon of the map", () => {
   const sent = [...read("server/template.yaml").matchAll(/Extension: SVG, Bytes: (\S+) \}/g)].map((m) => Buffer.from(m[1], "base64").toString().trim());
   assert.deepEqual(sent, ["server/logo.svg", "icons/icon.svg"].map((name) => read(name).replaceAll("\r\n", "\n").trim()));
 });
+
+test("the map learns roughly where its visitor is, and nothing more", () => {
+  const code = read("server/template.yaml").replaceAll("\r\n", "\n").match(/FunctionCode: \|\n((?: {8}.*\n)+)/)[1], ask = new Function(`${code}; return handler;`)();
+  const from = (headers) => { const { statusCode, body } = ask({ request: { headers: Object.fromEntries(Object.entries(headers).map(([k, value]) => [k, { value }])) } }); assert.equal(statusCode, 200); return JSON.parse(body.data); };
+  assert.deepEqual(from({ "cloudfront-viewer-country": "US", "cloudfront-viewer-country-region": "PA", "cloudfront-viewer-latitude": "40.94321", "cloudfront-viewer-longitude": "-77.21987", "cloudfront-viewer-city": "Somewhere" }), { country: "US", region: "PA", at: [-77.2, 40.9] });
+  assert.deepEqual(from({}), { country: "", region: "", at: null });
+});

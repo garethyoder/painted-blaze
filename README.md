@@ -25,10 +25,15 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   understands miles, days, loops, difficulty, climbing, water, camping, road walks, sights, towns and parts of the state,
   and it works without service. It is a set of rules, not an AI service, and your questions stay on your device.
 - **The most popular trail is first in the list.** Nobody counts the hikers, so this goes by how often people read about a
-  trail on Wikipedia. Up to five stars show it. They do not say how good the trail is.
-- **Ratings** from hikers, such as 4.3 of 5, take the place of those stars once five people have rated a trail. Their comments are
+  trail on Wikipedia. The *Stars* in the box, from 1 to 5, show it. They do not say how good the trail is.
+- **Ratings** from hikers, in a filled box, take the place of these stars once five people have rated a trail. Their comments are
   on the trail's page from the first one on. They need the accounts, so a copy of the map without those has no ratings.
-- **Filters**, under the search box, opens to show only one state, only overnight trails or only your favorites, and to show or hide all trails.
+- **It starts with your state,** or the closest one that has trails. It does not ask for your location, but goes by where your
+  internet connection comes from, so it can be off. A button under the search box says which state it is, and its × shows all states. A search finds trails in the others too.
+- **Filters**, under the search box, sort the list and leave out what you do not want: by state, length, shape, climbing, the drive from
+  a town, camping, water, road walks, what is on the way and to see, popularity, difficulty, your favorites and what you have not walked.
+  Each button says how many trails it leaves, and the map follows at once. What is on stands under the search box, to take off one by one
+  or with *Reset all*.
 - **Every trail has a direction**: the way most people walk it, or the one its club or a guidebook
   describes. *Reverse* turns the trail around, and then its miles, climb, chart and markers all count from
   the other end.
@@ -51,7 +56,7 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   trip with the same goals.
 - **Rate the trail** with one to five stars once a trip is completed, and write some comments. They are saved with the trip.
   With an account, *Post for other hikers* shows them to everyone, without your name. *Stop showing it* takes them back.
-- **A heart** makes a trail or a place a favorite. *Favorites only*, in the *Filters*, leaves the other trails off the map.
+- **A heart** makes a trail or a place a favorite. *Favorites*, in the *Filters*, leaves the other trails off the map.
 - **Settings**, in the upper right, has the map layers, points of interest, and dark mode. On a computer it also has *Send
   to phone*, which shows a QR code to scan. On a phone it has *Share* instead, which sends the map's link to someone.
 - **Dark mode** follows your device until you switch it on or off in the settings.
@@ -61,7 +66,7 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
 - **Report a problem** is in the settings, on every trail's page and on every place you click. It opens a
   GitHub issue with the trail, mile and position already filled in. Without a GitHub account you can copy the
   text and send it another way.
-- **Request a feature** is beside it in the settings. It opens a GitHub issue in the same way, with your idea filled in.
+- **Request a feature** is above it in the settings. It opens a GitHub issue in the same way, with your idea filled in.
 
 ## Open it
 
@@ -73,7 +78,7 @@ internet connection is needed for map tiles.
 ## On a phone
 
 On a computer, choose *Settings*, then *Send to phone*, and scan the code. Or open
-**https://d3gvwlv945bvuv.cloudfront.net/** on the phone. Then put it on your home screen. It is free, and
+**https://paintedblaze.com/** on the phone. Then put it on your home screen. It is free, and
 it is not in any app store.
 
 Up to version 0.6.0 the map was at garethyoder.github.io/backpacking-mapper. That address now leads to the new one. If

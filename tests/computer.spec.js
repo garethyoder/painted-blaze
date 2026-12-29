@@ -247,11 +247,11 @@ test("favorites work with the keyboard, and show in a second window", async ({ p
   await expect(heart(page)).toBeFocused();
   const other = await context.newPage(), wrong = await open(other, { id: null });
   await expect(heart(other)).toHaveAttribute("aria-pressed", "true");
+  await page.locator("#filters-open").click();
+  await page.locator("#filters").getByRole("button", { name: "Favorites 1" }).click();
+  await page.getByRole("button", { name: "Show 1 trail" }).click();
   await heart(other).click();
-  await expect(heart(page)).toHaveAttribute("aria-pressed", "false");
-  await page.getByText("Filters").click();
-  await page.getByLabel("Favorites only").check();
-  await expect(page.locator("#list")).toHaveText("You have no favorites yet. The heart beside a trail makes it one.");
+  await expect(page.locator("#list")).toContainText("You have no favorites yet. The heart beside a trail makes it one.");
   expect([errors, wrong]).toEqual([[], []]);
 });
 

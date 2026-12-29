@@ -3,7 +3,7 @@
     python scripts/link_neighbors.py
 
 Run it after build_neighbor.py, whenever a state was built again. Wikipedia allows only few requests at a time. Popularity is
-counted as in build_popularity.py, over the same 12 months, so that the stars mean the same. Needs only Python itself.
+counted as in build_popularity.py, over the same 12 months, so that the numbers mean the same. Needs only Python itself.
 """
 import json
 import math
@@ -17,7 +17,7 @@ from build_profiles import SAMPLE, meetings
 from common import DATA, along, ask, index_routes, load, main_route, save
 
 STATES = ["ny", "nj", "md", "wv", "oh"]
-# Articles about the trail itself, by their exact names, because a redirect is counted apart. A trail with none has no stars. The
+# Articles about the trail itself, by their exact names, because a redirect is counted apart. A trail with none has no number. The
 # pieces of the Appalachian and the Finger Lakes Trail are left out, because the article is about all of it, and so are North
 # Fork Mountain and Devil's Path, whose articles are about the mountains.
 ARTICLES = {

@@ -6,6 +6,8 @@ test("a feature request from the settings opens a filled-in issue on GitHub", as
   const errors = await open(page, { id: null });
   await page.evaluate(() => { window.open = (url) => { window.went = url; }; });
   await page.click("#settings-open");
+  const at = (id) => page.locator(id).boundingBox(); // the request is above the problem report
+  expect((await at("#wish-open")).y).toBeLessThan((await at("#report-map")).y);
   await page.click("#wish-open");
   await expect(page.locator("#wish")).toBeVisible();
   await page.click("#wish-send");
