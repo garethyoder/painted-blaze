@@ -9,6 +9,13 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.20.0 - 2026-12-29
+
+### Added
+- The accounts are open: *Settings*, *Sign in or sign up*. With one, your trips, favorites and markers are on all your devices, and you
+  can rate the trails that you walked and read what others think of them
+- The map has an address of its own, paintedblaze.com. The old one goes on working
+
 ## 0.19.0 - 2026-12-29
 
 ### Added

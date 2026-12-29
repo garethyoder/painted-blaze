@@ -95,7 +95,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | P4 | It is hosted on AWS S3, at the address that AWS gives it for free | Built | 2026-12-27 |
 | P5 | It is tested on several kinds of devices | Built, real phones still open | 2026-12-27 |
 | P6 | The old address leads to the new one, and people can take along what they saved there | Check on a phone | 2026-12-27 |
-| P7 | The address of the map is paintedblaze.com, and `test` has one under it. The address from AWS goes on working. What was saved there does not have to come along | In `test` | 2026-12-29 |
+| P7 | The address of the map is paintedblaze.com, and `test` has one under it. The address from AWS goes on working. What was saved there does not have to come along | Built | 2026-12-29 |
 
 ### Walking mode
 
@@ -412,8 +412,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 ## Still open
 
-- [ ] Switch on the accounts in `prod`. Until then the public map shows no
-  ratings (A11).
+- [x] Switch on the accounts in `prod`. Done on 2026-12-29. The map shows them with version 0.20.0
 - [ ] Nobody tells the owner when a comment is reported. Until there is a page for that, they are only on the trails' pages (A11,
   A4).
 - [ ] Try it on a real iPhone and a real Android phone, with the list under *On a real phone*.
@@ -469,6 +468,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-28 | T3, T4 and D9 added: the states around Pennsylvania, trails off the side trails, and notes for a refresh. "Not part of it" was everything outside Pennsylvania |
 | 2026-12-29 | D10 and D11 added: the name, which was "Backpacking Mapper" here and "PA Trails" on phones, the slogan, and what search engines show |
 | 2026-12-29 | D12 added: the logo and the look. Before, the icon was a mountain, and the colors were a lighter green |
+| 2026-12-29 | P7 is built: paintedblaze.com leads to the map, and its accounts are in `prod` |
 | 2026-12-29 | M23 changed: *Filters* had only the state, overnight trails and favorites, and no reset |
 | 2026-12-29 | T5 added: the map started with all states |
 | 2026-12-29 | S10 changed: the feature request was beside the problem report, after it |

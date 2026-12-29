@@ -9,6 +9,8 @@ http.createServer((ask, reply) => {
   const name = decodeURIComponent(new URL(ask.url, "http://x").pathname), file = path.join(root, name === "/" ? "index.html" : name);
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { reply.writeHead(404); return reply.end(); }
   reply.writeHead(200, { "Content-Type": TYPES[path.extname(file)] ?? "application/octet-stream" });
+  // The tests do not go near the real accounts. The ones about accounts have a stand-in of their own.
+  if (path.basename(file) === "cloud.js") return reply.end("window.CLOUD = null;");
   if (version && file.endsWith("sw.js")) return reply.end(fs.readFileSync(file, "utf8").replace('VERSION = "dev"', `VERSION = "${version}"`));
   fs.createReadStream(file).pipe(reply);
 }).listen(Number(process.env.PORT ?? 8123), "127.0.0.1");
