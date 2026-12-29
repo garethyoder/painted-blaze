@@ -1,6 +1,6 @@
 # Product requirements
 
-What Backpacking Mapper has to do, for whom, and how far along each part is. This is a living document: every new
+What Painted Blaze has to do, for whom, and how far along each part is. This is a living document: every new
 or changed requirement goes in here as it comes up. [README.md](README.md) explains how to use the map, and
 [AGENTS.md](AGENTS.md) how to work on it.
 
@@ -94,6 +94,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | P4 | It is hosted on AWS S3, at the address that AWS gives it for free | Built | 2026-12-27 |
 | P5 | It is tested on several kinds of devices | Built, real phones still open | 2026-12-27 |
 | P6 | The old address leads to the new one, and people can take along what they saved there | Check on a phone | 2026-12-27 |
+| P7 | The address of the map is paintedblaze.com, and `test` has one under it. The address from AWS goes on working | Planned, `test` first | 2026-12-29 |
 
 ### Walking mode
 
@@ -173,6 +174,10 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D7 | There are two environments in AWS, `test` and `prod` | Built | 2026-12-27 |
 | D8 | The owner gets a warning if `test` costs more than 10 cents | Built | 2026-12-28 |
 | D9 | Notes in a file say where the trail data comes from and how to refresh it | Built | 2026-12-28 |
+| D10 | It is called "Painted Blaze", with the slogan "Plan your trip. Follow the blaze." | Built | 2026-12-29 |
+| D11 | What search engines show makes clear that it is built for backpackers | Built | 2026-12-29 |
+| D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering | Check on a phone | 2026-12-29 |
+| D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
 
 ## Done when
 
@@ -329,8 +334,16 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - *Save my things* makes a file with someone's trips, favorites, markers and hikes. Opening it adds what is missing. Of a
   trip that is on the device already, the one that was changed last stays. Nothing is deleted. Saved maps are too big for
   it (P6, G4).
-- GitHub publishes to `prod` after a merge. `test` is published by hand before it, and its icon says *PA Trails test*
-  (D7).
+- GitHub publishes to `prod` after a merge. `test` is published by hand before it, and its icon says *Blaze test*
+  (D7). "Painted Blaze test" would be cut off under an icon, so that both looked the same.
+- What is in AWS keeps the old name "backpacking-mapper". Nobody who uses the map sees it there, and AWS would have to make
+  everything again under a new one (D10).
+- The old repository stays, because older copies of the map send their reports there, and the first address needs it (P6, D13).
+- The domain is at Cloudflare, but only as the place for its records. Visitors go straight to AWS, so there is one company
+  less that sees them (P7).
+- Shared links show the same title and description as search engines, with the logo (D11, D12).
+- The fonts are part of the map, so they work without service and no one else learns who opens it (D12).
+- Orange is only for the logo and small marks, because on the map it is the color of many blazes (D12).
 - On a phone, messages are at the top of the map, because an open page would cover them further down (P1).
 - People sign in on AWS's own page, so the map never gets to see a password. If a phone does not come back to the app after
   that, the page shows a code to paste there (A1).
@@ -441,3 +454,6 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-28 | M22 and M23 added: the height of 3D view, which was 1.5, and the filters |
 | 2026-12-29 | A11 and M21 changed: a rating showed from the first one on, and the list had no stars for popularity. Now the stars show until 5 people have rated a trail |
 | 2026-12-28 | T3, T4 and D9 added: the states around Pennsylvania, trails off the side trails, and notes for a refresh. "Not part of it" was everything outside Pennsylvania |
+| 2026-12-29 | D10 and D11 added: the name, which was "Backpacking Mapper" here and "PA Trails" on phones, the slogan, and what search engines show |
+| 2026-12-29 | D12 added: the logo and the look. Before, the icon was a mountain, and the colors were a lighter green |
+| 2026-12-29 | P7 and D13 added: an address of its own, which was the free one from AWS only (P4), and the new repository, which was `backpacking-mapper` |

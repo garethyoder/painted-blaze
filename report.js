@@ -1,7 +1,7 @@
 "use strict";
 // The forms for reporting a problem and for requesting a feature. They send nothing themselves: they open a filled-in issue on GitHub, or copy the text.
 window.reporter = function ({ trails, wayOf, spotOf }) {
-  const REPO = "https://github.com/garethyoder/backpacking-mapper";
+  const REPO = "https://github.com/garethyoder/painted-blaze";
   const $ = (id) => document.getElementById(id);
   const form = $("report"), trail = $("report-trail"), mile = $("report-mile"), text = $("report-text"), said = $("report-said");
   let place = null;

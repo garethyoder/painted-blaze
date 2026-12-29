@@ -26,7 +26,7 @@ window.hikes = (() => {
   function gpx({ name, points, markers = [] }) {
     const place = (tag, [lon, lat], inside) => `<${tag} lat="${lat.toFixed(6)}" lon="${lon.toFixed(6)}">${inside}</${tag}>`;
     return `<?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Backpacking Mapper" xmlns="http://www.topografix.com/GPX/1/1">
+<gpx version="1.1" creator="Painted Blaze" xmlns="http://www.topografix.com/GPX/1/1">
 ${markers.map((m) => place("wpt", m.at, `<name>${safe(m.name)}</name>`)).join("\n")}
 ${points.length ? `<trk><name>${safe(name)}</name>${runs(points).map((run) => `<trkseg>\n${run.map((p) => place("trkpt", p, `${p[2] === null ? "" : `<ele>${(p[2] * 0.3048).toFixed(1)}</ele>`}<time>${new Date(p[3]).toISOString()}</time>`)).join("\n")}\n</trkseg>`).join("")}</trk>` : ""}
 </gpx>

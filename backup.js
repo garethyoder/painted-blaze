@@ -7,7 +7,7 @@ window.backup = (() => {
   async function save() {
     const now = new Date(), hikes = await store.all("hikes").catch(() => []);
     const text = JSON.stringify({ kind: KIND, way: WAY, date: now.toISOString(), trips: trips.all(), favorites: trips.favorites(), markers: store.read("markers", []), turned: store.read("turned", []), hikes });
-    return window.hikes.send(new File([text], `PA-Trails-${now.toLocaleDateString("en-CA")}.json`, { type: "application/json" }), "My things from PA Trails");
+    return window.hikes.send(new File([text], `Painted-Blaze-${now.toLocaleDateString("en-CA")}.json`, { type: "application/json" }), "My things from Painted Blaze");
   }
 
   // ---------- opening one ----------

@@ -9,6 +9,17 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.18.0 - 2026-12-29
+
+### Changed
+- The map has a name: **Painted Blaze**. Plan your trip. Follow the blaze. It was "PA Trails" on the home screen. Your trips,
+  favorites and saved maps stay as they are
+- A new look: the logo is two painted blazes, the upper one to the right, which tells hikers that the trail turns right. The icon,
+  the colors, the letters, the sign-in page and the emails match it, in light and dark. If the map is on your home screen, the
+  new icon can take a few days to show
+- Search engines, and previews of a shared link, say that it is built for backpackers and what is in it
+- Problem reports, feature requests and questions go to the map's new page on GitHub, `painted-blaze`
+
 ## 0.17.0 - 2026-12-29
 
 ### Added

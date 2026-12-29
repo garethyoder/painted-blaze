@@ -26,7 +26,7 @@ test("what is saved in a file comes back on an empty device", async () => {
   let made = null;
   hikes.send = async (f) => { made = f; };
   await backup.save();
-  assert.match(made.name, /^PA-Trails-\d{4}-\d\d-\d\d\.json$/);
+  assert.match(made.name, /^Painted-Blaze-\d{4}-\d\d-\d\d\.json$/);
   wipe();
   assert.deepEqual(await backup.open(made), { trips: 2, favorites: 2, markers: 1, hikes: 1, updated: 0 });
   for (const [key, value] of Object.entries(kept)) assert.deepEqual(store.read(key), value);

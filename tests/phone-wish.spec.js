@@ -20,7 +20,7 @@ test("a feature request from the settings opens a filled-in issue on GitHub", as
   await page.click("#wish-send");
   await expect(page.locator("#wish-said")).toContainText("Your request is sent when");
   const went = new URL(await page.evaluate(() => window.went));
-  expect(went.origin + went.pathname).toBe("https://github.com/garethyoder/backpacking-mapper/issues/new");
+  expect(went.origin + went.pathname).toBe("https://github.com/garethyoder/painted-blaze/issues/new");
   expect(went.searchParams.get("title")).toBe("Feature request: Night mode & stars");
   expect(went.searchParams.get("body")).toBe(`Show #1 sunset?\nIt helps with camp.\n\n---\n- Map version: ${await page.evaluate(() => VERSION)}`);
   // Once it is passed on, the next one starts empty.

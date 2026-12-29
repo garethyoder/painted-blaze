@@ -6,7 +6,7 @@ const OURS = "backpacking-mapper-"; // other sites under the same address have f
 const NAME = `${OURS}${VERSION}`;
 const FILES = ["./", "style.css", "vendor/maplibre-gl.css", "vendor/maplibre-gl.js", "data/trails.js", "data/profiles.js", "data/points.js", "data/sides.js", "data/states.js", "data/popularity.js", "data/near-pa.js", "data/near-ny.js", "data/near-nj.js", "data/near-md.js", "data/near-wv.js", "data/near-oh.js", "data/near-links.js", "join.js", "data/guide.js", "data/towns.js",
   "cloud.js", "el.js", "blaze.js", "measure.js", "ahead.js", "store.js", "trips.js", "reviews.js", "offline.js", "backup.js", "install.js", "trail.js", "highlights.js", "fly.js", "report.js", "ask.js", "app.js", "settings.js", "record.js", "plan.js", "walk.js", "practice.js", "phone.js", "sync.js", "account.js",
-  "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
+  "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "favicon.ico", "icons/favicon.svg", "icons/logo.svg", "icons/logo-dark.svg", "vendor/atkinson-hyperlegible-next.woff2", "vendor/radio-canada-big.woff2"];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(NAME).then((cache) => cache.addAll(FILES.map((file) => new Request(file, { cache: "reload" }))))));
 self.addEventListener("activate", (e) => e.waitUntil((async () => {

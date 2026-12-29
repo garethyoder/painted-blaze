@@ -1,4 +1,6 @@
-# Backpacking Mapper
+# <picture><source media="(prefers-color-scheme: dark)" srcset="icons/logo-dark.svg"><img src="icons/logo.svg" width="360" alt="Painted Blaze"></picture>
+
+**Plan your trip. Follow the blaze.** A trip planner and trail map, built for backpackers.
 
 An interactive map of 29 backpacking trails in Pennsylvania and 49 in the states around it: a flat map and a 3D terrain
 view, with satellite, topo, road and hill-shading layers you can switch on and off. It also works as a free app on

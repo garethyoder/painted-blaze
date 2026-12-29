@@ -84,7 +84,11 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 - **Look at both** light and dark, computer and phone, and at a trail that is reversed or cut to a stretch.
 - **The privacy policy** in `index.html` has to stay true. If the page stores, sends or loads something new, change the
   policy and its date in the same turn.
-- **Colors** come from the variables at the top of `style.css`, so that dark mode works.
+- **Colors** come from the variables at the top of `style.css`, so that dark mode works. Orange is for the logo and a few small
+  marks, not for words or buttons.
+- **The logo** is two blazes, the upper one to the right, as hikers know it for a right turn. Never mirror, tilt or stretch it. It is
+  in `icons/`, and for the sign-in page in `server/logo.svg` and, as text, in `server/template.yaml`.
+- **Fonts** are in `vendor/` with their licenses, and never come from someone else's server.
 - **Names from map data** go into the page as text, with `el.js`, and never as HTML.
 - **If the address of the map changes,** run `node server/address.js` with the new one. It changes the link, the QR code
   and the README.
@@ -118,7 +122,10 @@ checks, and then `node server/publish.js prod`. Installed copies offer an update
 GitHub has no key to AWS. AWS lets in only the main branch, as a role that can replace the map's files and nothing else.
 The secret `AWS_PUBLISH_ROLE` on GitHub has the name of the role, because the account number is in it.
 
-`node server/publish.js test` puts the map from this computer into `test`. Its icon says *PA Trails test*. Try it on a
+Until version 0.18.0 the project was in the repository `backpacking-mapper`. Do not delete that one: older copies of the map send their
+problem reports there, and its GitHub Pages lead people from the first address to the newer one.
+
+`node server/publish.js test` puts the map from this computer into `test`. Its icon says *Blaze test*. Try it on a
 phone there before the merge.
 
 ## AWS
@@ -141,8 +148,12 @@ phone there before the merge.
 - **Touch only what is in the stacks `backpacking-mapper-test` and `backpacking-mapper-prod`.** The rest of the account
   is not part of this project.
 - **No account number, key or email address** in a file, a log or a message to others.
-- **Never delete `Site` in `prod`.** Its address cannot be had again, and it is in the QR code, in shared links and on
-  phones.
+- **Never delete `Site` in `prod`.** The address that AWS gave it cannot be had again, and it is in older QR codes, in shared links and on
+  phones. It goes on working next to an address of our own.
+- **An address of our own** is the parameter `Domain`. Give it once, with `--parameter-overrides "Environment=test Domain=..."`. AWS
+  remembers it. The deploy then waits for two CNAME records at Cloudflare, both *DNS only*: one that proves whose address it is
+  (`aws acm describe-certificate` shows it), and one that leads to the output `Target`. Both have to stay there for good.
+- **What people saved stays with the address where they saved it.** So a new address does not take over trips or offline maps.
 
 What to run in `server/`:
 

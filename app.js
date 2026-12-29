@@ -13,6 +13,9 @@
   // colors they could not be told apart there. Once a trail is chosen, or close up, they all wear their blazes.
   const COLORS = ["#c2185b", "#d84315", "#6a1b9a", "#1565c0", "#a3480b", "#00695c", "#ad1f1f", "#4527a0"];
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // For the words that are drawn on the map. A drawing does not wait for a font, so it is fetched before the map starts.
+  const FONT = '"Atkinson Hyperlegible Next", system-ui, sans-serif';
+  const fonts = Promise.all([600, 700].map((weight) => document.fonts.load(`${weight} 16px ${FONT}`))).catch(() => {});
 
   // What the pages beside the map (phone.js) want to be told or asked.
   const hooks = { letGo() {}, turning: () => false, goal: () => null, trip: () => null, mine() {}, chartHome: () => null, onSelect() {}, onTurn() {}, cover: () => null };
@@ -22,7 +25,7 @@
   trails.forEach((t, i) => {
     t.color = COLORS[i % COLORS.length];
     t.blaze = window.GUIDE.trails[t.id].blaze;
-    t.paint = paint(t.blaze) ?? { line: "#87948b", ink: "#4b5a52", pale: false, second: "" }; // gray, as side trails without a known color
+    t.paint = paint(t.blaze) ?? { line: "#7f9492", ink: "#455a59", pale: false, second: "" }; // gray, as side trails without a known color
     t.bounds = boundsOf(t.lines);
   });
   const BLAZED_FROM = 10, blazed = () => Boolean(state.selected) || map.getZoom() >= BLAZED_FROM;
@@ -75,7 +78,7 @@
       c.fillRect(0, 18.5 - 14.5 * [0, 0.2, 0.45, 0.7, 1][rate], 24, 24);
     } else if (path) c.fill(new Path2D(path), "evenodd");
     else {
-      c.font = `700 ${text.length > 1 ? 9 : 14}px system-ui, sans-serif`;
+      c.font = `700 ${text.length > 1 ? 9 : 14}px ${FONT}`;
       c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(text, 12, 12.7);
     }
     return canvas;
@@ -113,7 +116,7 @@
     attribution: '<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>',
   });
 
-  const DARK = "#1d2a24", FLAT = { layout: { "line-join": "round" } }; // no round ends, for lines made of dashes
+  const DARK = "#0c2b2e", FLAT = { layout: { "line-join": "round" } }; // no round ends, for lines made of dashes
   const stroke = (id, source, look = {}, more = {}) => ({ id, type: "line", source, layout: { "line-join": "round", "line-cap": "round" }, paint: look, ...more });
   // What the map has to know about a side trail. The bars keep one trail's id from being found inside another's.
   const sideShape = (s, i) => {
@@ -150,13 +153,13 @@
           mine: { type: "geojson", data: collection() },
         },
         layers: [
-          { id: "ground", type: "background", paint: { "background-color": "#e4e8dc" } },
+          { id: "ground", type: "background", paint: { "background-color": "#dfe8e5" } },
           { id: "satellite", type: "raster", source: "satellite", layout: { visibility: "none" } },
           { id: "topo", type: "raster", source: "topo", layout: { visibility: "none" } },
-          { id: "shade", type: "hillshade", source: "shade", paint: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#46584c" } },
+          { id: "shade", type: "hillshade", source: "shade", paint: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#3d5654" } },
           { id: "roads", type: "raster", source: "roads", layout: { visibility: "none" } },
-          { id: "states", type: "line", source: "states", paint: { "line-color": "#33453b", "line-width": 1.2, "line-dasharray": [3, 2] } },
-          { id: "state", type: "line", source: "state", paint: { "line-color": "#33453b", "line-width": 2, "line-dasharray": [3, 2] } },
+          { id: "states", type: "line", source: "states", paint: { "line-color": "#274345", "line-width": 1.2, "line-dasharray": [3, 2] } },
+          { id: "state", type: "line", source: "state", paint: { "line-color": "#274345", "line-width": 2, "line-dasharray": [3, 2] } },
           // Side trails are thin lines under the main ones: a rim, the color of their blazes, and bands across it for a
           // second color, as on the blaze itself. The ones without a known color are dashed.
           stroke("picked", "picked", { "line-color": "#5cc8ff", "line-width": 11 }),
@@ -229,31 +232,31 @@
       c.fillStyle = "#fff";
       if (what === "pin") { c.beginPath(); c.arc(26, 24, 8, 0, 7); c.fill(); } else { c.translate(12, 13); c.scale(1.17, 1.17); c.fill(new Path2D("M12 20.5l-1.3-1.2C5.9 15 3 12.3 3 8.9 3 6.2 5.1 4.1 7.8 4.1c1.6 0 3.1.7 4.2 1.9 1.1-1.2 2.6-1.9 4.2-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.4-2.9 6.1-7.7 10.4z")); }
     } else if (what === "goal") {
-      c.font = "700 26px system-ui, sans-serif";
+      c.font = `700 26px ${FONT}`;
       canvas.width = Math.ceil(c.measureText(text).width) + 28; canvas.height = 72;
       const x = canvas.width / 2;
       c.beginPath(); c.roundRect(3, 3, canvas.width - 6, 44, 12); c.moveTo(x - 11, 46); c.lineTo(x, 68); c.lineTo(x + 11, 46);
       c.strokeStyle = "#fff"; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(); c.fillStyle = color; c.fill();
-      c.font = "700 26px system-ui, sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#fff"; c.fillText(text, x, 26);
+      c.font = `700 26px ${FONT}`; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#fff"; c.fillText(text, x, 26);
     } else if (what === "side") {
-      const { name, blaze } = sides[text], font = "600 23px system-ui, sans-serif";
+      const { name, blaze } = sides[text], font = `600 23px ${FONT}`;
       c.font = font;
       canvas.width = Math.ceil(c.measureText(name).width) + 14; canvas.height = 78;
       c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
       // Above the line, not on it. On a dark map the words are light and what is around them is dark.
-      c.strokeStyle = color === "dark" ? "#101613" : "#fff"; c.lineWidth = 7; c.strokeText(name, canvas.width / 2, 15);
-      c.fillStyle = paint(blaze)?.ink ?? "#4b5a52"; c.fillText(name, canvas.width / 2, 15);
+      c.strokeStyle = color === "dark" ? "#071517" : "#fff"; c.lineWidth = 7; c.strokeText(name, canvas.width / 2, 15);
+      c.fillStyle = paint(blaze)?.ink ?? "#455a59"; c.fillText(name, canvas.width / 2, 15);
       if (color === "dark") { c.fillStyle = "#ffffff8c"; c.fillText(name, canvas.width / 2, 15); }
     } else {
       // Half miles are lighter than whole ones.
-      const half = text.includes("."), font = `${half ? 500 : 700} 22px system-ui, sans-serif`;
+      const half = text.includes("."), font = `${half ? 500 : 700} 22px ${FONT}`;
       c.font = font;
       canvas.width = Math.ceil(c.measureText(text).width) + 16; canvas.height = what === "post" ? 60 : 32;
       if (what === "post") for (const [style, width] of [["#fff", 8], [color, 4]]) { c.strokeStyle = style; c.lineWidth = width; c.beginPath(); c.moveTo(canvas.width / 2, 28); c.lineTo(canvas.width / 2, 60); c.stroke(); }
       c.beginPath(); c.roundRect(2, 2, canvas.width - 4, 28, 8);
-      c.fillStyle = "#fbfaf5"; c.fill();
+      c.fillStyle = "#f2f5f4"; c.fill();
       c.strokeStyle = color; c.lineWidth = half ? 2 : 4; c.stroke();
-      c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#1d2a24";
+      c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#0c2b2e";
       c.fillText(text, canvas.width / 2, 17);
     }
     map.addImage(id, c.getImageData(0, 0, canvas.width, canvas.height), { pixelRatio: 2 });
@@ -324,8 +327,8 @@
   // ---------- light and dark ----------
   // The parts of the look that belong to the map. The rest is in style.css.
   const LOOKS = {
-    light: { ground: "#e4e8dc", shadow: "#46584c", shine: "#ffffff", state: "#33453b", edge: "#ffffff", plain: "#87948b", rim: { dark: "#3a463f", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
-    dark: { ground: "#222c27", shadow: "#070b09", shine: "#55675d", state: "#a5b2a9", edge: "#46544c", plain: "#93a199", rim: { dark: "#0d1310", light: "#c4cec6" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
+    light: { ground: "#dfe8e5", shadow: "#3d5654", shine: "#ffffff", state: "#274345", edge: "#ffffff", plain: "#7f9492", rim: { dark: "#2f4648", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
+    dark: { ground: "#18302f", shadow: "#040d0e", shine: "#4a6866", state: "#a6bab8", edge: "#3a5654", plain: "#8ca19f", rim: { dark: "#081315", light: "#c0d0ce" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
   };
   const look = () => LOOKS[document.documentElement.dataset.look];
   function paintLook() {
@@ -750,6 +753,7 @@
     document.body.style.setProperty("--list-button", `${listButton}px`);
   }
   phone.addEventListener("change", writeListButton);
+  fonts.then(writeListButton); // its words are wider or narrower now
   function setPanel(open) {
     sliding?.();
     const slide = open !== listOpen && !phone.matches && !calm, { body } = document, panel = $("panel");

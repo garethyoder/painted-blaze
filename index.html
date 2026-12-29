@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1f5a41">
-<meta name="apple-mobile-web-app-title" content="PA Trails">
+<meta name="theme-color" content="#0f4b50">
+<meta name="apple-mobile-web-app-title" content="Painted Blaze">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
 <script>
@@ -17,7 +18,19 @@
     document.documentElement.dataset.look = look ?? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   }
 </script>
-<title>Backpacking map of Pennsylvania and its neighbors</title>
+<title>Painted Blaze: Backpacking Trip Planner and Trail Maps</title>
+<meta name="description" content="Built for backpackers. Plan overnight trips in Pennsylvania and the states around it, with trail maps, water, campsites, elevation and offline maps.">
+<link rel="canonical" href="https://d3gvwlv945bvuv.cloudfront.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Painted Blaze">
+<meta property="og:title" content="Painted Blaze: Backpacking Trip Planner and Trail Maps">
+<meta property="og:description" content="Built for backpackers. Plan overnight trips in Pennsylvania and the states around it, with trail maps, water, campsites, elevation and offline maps.">
+<meta property="og:url" content="https://d3gvwlv945bvuv.cloudfront.net/">
+<meta property="og:image" content="https://d3gvwlv945bvuv.cloudfront.net/icons/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Painted Blaze. Plan your trip. Follow the blaze.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -28,7 +41,8 @@
   <div id="browse">
     <header>
       <i class="pull" aria-hidden="true"></i>
-      <h1>Backpacking trails in and around Pennsylvania</h1>
+      <h1><img class="light" src="icons/logo.svg" width="565" height="110" alt="Painted Blaze"><img class="dark" src="icons/logo-dark.svg" width="565" height="110" alt="Painted Blaze"></h1>
+      <p class="slogan">Plan your trip. Follow the blaze.</p>
       <label class="search"><span class="sr">Find a trail, or ask for one</span>
         <input id="search" type="search" placeholder="Find a trail or place" autocomplete="off" enterkeyhint="search" aria-describedby="answer"></label>
       <p id="answer" role="status" hidden></p>
@@ -166,7 +180,7 @@
 <dialog id="terms" class="text" aria-labelledby="terms-title">
   <h2 id="terms-title" tabindex="-1" autofocus>Terms and conditions</h2>
   <p class="small">Last changed December 28, 2026</p>
-  <p>By using this map, you agree to these terms. If you do not agree, please do not use it.</p>
+  <p>By using Painted Blaze, you agree to these terms. If you do not agree, please do not use it.</p>
   <h3>For planning only</h3>
   <p>This is a free hobby project, not an official map and not a safety device. Do not rely on it alone to find your way, to find water or to get help. Carry a current official map and a compass, and know how to use them.</p>
   <h3>It can be wrong</h3>
@@ -208,7 +222,7 @@
   <p>With an account, you can post your stars and comments about a trail that you walked. Everyone can then see them, with the month of your walk and without your name or email address. So do not write anything private. You can stop showing them at any time, and they go when you delete the trip or your account. If you report a comment, we keep a code that stands for your account, so that each person counts once.</p>
   <p>A problem report becomes public on GitHub under your account there, with the trail, the place and what you wrote. So does a feature request, with what you wrote and the version of the map. Nothing is sent until you send it on GitHub. <i>Share</i> in the settings passes only the address of this map to the app you pick. A hike leaves your phone only if you share its file, which shows where you walked and when. “Save my things” puts your trips with their dates and notes, your stars and comments, your favorites, your markers and all of your hikes in one file, so choose with care who gets it.</p>
   <h3>Questions and changes</h3>
-  <p>Ask on <a href="https://github.com/garethyoder/backpacking-mapper/issues" target="_blank" rel="noopener">this map’s page on GitHub</a>. Questions there are public. If this policy changes, so does the date at the top.</p>
+  <p>Ask on <a href="https://github.com/garethyoder/painted-blaze/issues" target="_blank" rel="noopener">this map’s page on GitHub</a>. Questions there are public. If this policy changes, so does the date at the top.</p>
   <div class="row"><button class="shut">Close</button></div>
 </dialog>
 <dialog id="wish" aria-labelledby="wish-title">
@@ -216,7 +230,7 @@
     <h2 id="wish-title">Request a feature</h2>
     <label>Your idea in a few words <input id="wish-name" type="text" maxlength="80" pattern=".*\S.*" title="A few words" autocomplete="off" required></label>
     <label>What should it do, and when would it help you? <textarea id="wish-text" rows="5" maxlength="1500" required></textarea></label>
-    <p class="small">Requests are public. They go to this map’s page on GitHub, which needs a free account. You can read yours over there before you send it. <a href="https://github.com/garethyoder/backpacking-mapper/issues" target="_blank" rel="noopener">See what others have asked for</a>.</p>
+    <p class="small">Requests are public. They go to this map’s page on GitHub, which needs a free account. You can read yours over there before you send it. <a href="https://github.com/garethyoder/painted-blaze/issues" target="_blank" rel="noopener">See what others have asked for</a>.</p>
     <p id="wish-said" role="status"></p>
     <div class="row"><button id="wish-send" class="main">Continue to GitHub</button> <button id="wish-copy">Copy the text</button> <button id="wish-close" type="button" class="link">Close</button></div>
   </form>

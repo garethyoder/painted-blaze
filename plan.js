@@ -160,7 +160,7 @@ window.planner = function ({ app, say, others, onChange }) {
     app.whenReady(() => map.getSource("mine").setData(collection([
       ...hearts.map(({ id, at }) => shape("Point", at, { favorite: id, icon: "heart #c2255c" })),
       ...markers().map((m) => shape("Point", m.at, { marker: m.id, icon: "pin #b3261e" })),
-      ...goals.map(({ goal, n }) => shape("Point", goal.at, { goal: goal.id, trip: trip.id, icon: `goal ${goal.done || trip.finished ? "#6a736d" : "#1d2a24"} Day ${n}` })),
+      ...goals.map(({ goal, n }) => shape("Point", goal.at, { goal: goal.id, trip: trip.id, icon: `goal ${goal.done || trip.finished ? "#5d6d6c" : "#0c2b2e"} Day ${n}` })),
     ])));
   }
   function box(at, ...kids) {
