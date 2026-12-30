@@ -1,0 +1,993 @@
+{
+  "state": "AZ",
+  "checked": "2026-12-30",
+  "trails": {
+    "arizona-trail-south": {
+      "name": "Arizona National Scenic Trail (Mexico to Oracle)",
+      "where": "Over the Huachuca, Santa Rita, Rincon and Santa Catalina Mountains, from the Mexican border to the Tiger Mine Trailhead near Oracle (passages 1 to 13)",
+      "link": "https://aztrail.org/explore/passages/",
+      "rel": [
+        2804113
+      ],
+      "stops": [
+        [
+          -110.28276,
+          31.33367
+        ],
+        [
+          -110.7315,
+          32.65044
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The southernmost mile was closed in April 2026 for work on the border wall",
+      "miles": 211.9,
+      "miles_from": "https://aztrail.org/explore/passages/",
+      "wikipedia": null,
+      "camp": "No camping in Coronado National Memorial. In the Coronado National Forest camp 200 feet or more from water, for up to 14 days in 60. In Saguaro National Park camp only at Grass Shack or Manning Camp, with a permit from Recreation.gov, and make no fire at Grass Shack. In Colossal Cave Mountain Park use its campgrounds, for a fee. On state trust land stay in the trail’s 15-foot corridor, or get a State Land permit.",
+      "allow": {
+        "Saguaro National Park": "limited",
+        "Coronado National Memorial": "no",
+        "Colossal Cave": "limited",
+        "Coronado National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits along the trail, from the Arizona Trail Association",
+          "https://aztrail.org/explore/permits/"
+        ],
+        [
+          "Camping in Saguaro National Park",
+          "https://www.nps.gov/sagu/planyourvisit/camping.htm"
+        ],
+        [
+          "Questions and answers, from Coronado National Memorial",
+          "https://www.nps.gov/coro/faqs.htm"
+        ],
+        [
+          "Camping outside campgrounds, from the Coronado National Forest",
+          "https://www.fs.usda.gov/r03/coronado/recreation/dispersed-camping"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://aztrail.org/explore/passages/",
+        "https://aztrail.org/category/closures-reroutes/",
+        "https://aztrail.org/explore/permits/",
+        "https://www.nps.gov/sagu/planyourvisit/camping.htm",
+        "https://www.nps.gov/coro/faqs.htm",
+        "https://www.fs.usda.gov/r03/coronado/recreation/dispersed-camping"
+      ]
+    },
+    "arizona-trail-central": {
+      "name": "Arizona National Scenic Trail (Oracle to the Mogollon Rim)",
+      "where": "Past the Gila River, through the Superstition, Four Peaks and Mazatzal Mountains and along the Highline Trail, from the Tiger Mine Trailhead to Forest Road 300 on the Mogollon Rim (passages 14 to 26)",
+      "link": "https://aztrail.org/explore/passages/",
+      "rel": [
+        2804113
+      ],
+      "stops": [
+        [
+          -110.7315,
+          32.65044
+        ],
+        [
+          -111.25088,
+          34.45368
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": 273.7,
+      "miles_from": "https://aztrail.org/explore/passages/",
+      "wikipedia": null,
+      "camp": "You may camp in most places of the Tonto National Forest, but not at trailheads. Its Superstition and Mazatzal Wildernesses allow 14 days, and at most 15 people in a group. On land of the Bureau of Land Management camping away from campgrounds is allowed too. On state trust land stay in the trail’s 15-foot corridor. To camp outside it, get a State Land recreation permit.",
+      "allow": {
+        "Tonto National Forest": "yes",
+        "Superstition Wilderness": "yes",
+        "Mazatzal Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits along the trail, from the Arizona Trail Association",
+          "https://aztrail.org/explore/permits/"
+        ],
+        [
+          "Questions and answers, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/about-area/faqs"
+        ],
+        [
+          "No camping at trailheads, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+        ],
+        [
+          "Superstition Wilderness, from Wilderness Connect",
+          "https://wilderness.net/visit-wilderness/?ID=583"
+        ],
+        [
+          "Mazatzal Wilderness, from Wilderness Connect",
+          "https://wilderness.net/visit-wilderness/?ID=347"
+        ],
+        [
+          "Arizona National Scenic Trail, from the Bureau of Land Management",
+          "https://www.blm.gov/visit/arizona-national-scenic-trail"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://aztrail.org/explore/passages/",
+        "https://aztrail.org/category/closures-reroutes/",
+        "https://aztrail.org/explore/permits/",
+        "https://www.fs.usda.gov/r03/tonto/about-area/faqs",
+        "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions",
+        "https://wilderness.net/visit-wilderness/?ID=583",
+        "https://wilderness.net/visit-wilderness/?ID=347",
+        "https://www.blm.gov/visit/arizona-national-scenic-trail"
+      ]
+    },
+    "arizona-trail-north": {
+      "name": "Arizona National Scenic Trail (Mogollon Rim to the Grand Canyon)",
+      "where": "Past Mormon Lake, Flagstaff and the San Francisco Peaks, from Forest Road 300 on the Mogollon Rim to the South Kaibab Trailhead (passages 27 to 37)",
+      "link": "https://aztrail.org/explore/passages/",
+      "rel": [
+        2804113
+      ],
+      "stops": [
+        [
+          -111.25088,
+          34.45368
+        ],
+        [
+          -112.08344,
+          36.05335
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": 216.8,
+      "miles_from": "https://aztrail.org/explore/passages/",
+      "wikipedia": null,
+      "camp": "Around Flagstaff camping and campfires are banned all year (parts of passages 31 to 34): the trail’s maps show where. Elsewhere in the Coconino and Kaibab National Forests you may stay up to 14 days in 30. In the Coconino camp a quarter mile or more from places where animals drink. In the Kaibab camp a mile or more from campgrounds. In Grand Canyon National Park you need a backcountry permit, except in the campgrounds on the rim.",
+      "allow": {
+        "Grand Canyon National Park": "limited",
+        "Coconino National Forest": "limited",
+        "Kaibab National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits along the trail, from the Arizona Trail Association",
+          "https://aztrail.org/explore/permits/"
+        ],
+        [
+          "No camping near Flagstaff, from the Arizona Trail Association",
+          "https://aztrail.org/camping-ban-near-flagstaff-impacts-passages-31-32-33-34/"
+        ],
+        [
+          "Limit of 14 days, from the Coconino National Forest",
+          "https://www.fs.usda.gov/r03/coconino/alerts/14-day-camping-limit-consecutive-30-day-period-0"
+        ],
+        [
+          "Safety and rules, from the Coconino National Forest",
+          "https://www.fs.usda.gov/r03/coconino/safety-ethics"
+        ],
+        [
+          "Limit of 14 days, from the Kaibab National Forest",
+          "https://www.fs.usda.gov/r03/kaibab/alerts/14-day-camping-limit-consecutive-30-day-period"
+        ],
+        [
+          "No camping near campgrounds, from the Kaibab National Forest",
+          "https://www.fs.usda.gov/r03/kaibab/alerts/campingcampfire-closure-within-proximity-developed-sites"
+        ],
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://aztrail.org/explore/passages/",
+        "https://aztrail.org/category/closures-reroutes/",
+        "https://aztrail.org/explore/permits/",
+        "https://aztrail.org/camping-ban-near-flagstaff-impacts-passages-31-32-33-34/",
+        "https://www.fs.usda.gov/r03/coconino/alerts/14-day-camping-limit-consecutive-30-day-period-0",
+        "https://www.fs.usda.gov/r03/coconino/safety-ethics",
+        "https://www.fs.usda.gov/r03/kaibab/alerts/14-day-camping-limit-consecutive-30-day-period",
+        "https://www.fs.usda.gov/r03/kaibab/alerts/campingcampfire-closure-within-proximity-developed-sites",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+      ]
+    },
+    "arizona-trail-grand-canyon": {
+      "name": "Arizona National Scenic Trail (Grand Canyon to Utah)",
+      "where": "Through the Grand Canyon and over the Kaibab Plateau, from the South Kaibab Trailhead to the Utah line (passages 38 to 43)",
+      "link": "https://aztrail.org/explore/passages/",
+      "rel": [
+        2804113
+      ],
+      "stops": [
+        [
+          -112.08344,
+          36.05335
+        ],
+        [
+          -112.03499,
+          37.00112
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The North Kaibab Trail has been closed since the flood of August 29, 2026, and there is no way around it: look at the park’s page first",
+      "miles": 97.7,
+      "miles_from": "https://aztrail.org/explore/passages/",
+      "wikipedia": null,
+      "camp": "In the canyon camp only at Bright Angel or Cottonwood Campground, with a permit from Recreation.gov or from the Backcountry Information Center. No wood or charcoal fires. Food goes into the metal cans there. Other camping in the national park needs a permit too. In the Kaibab National Forest you may stay up to 14 days in 30, half a mile or more from campgrounds.",
+      "allow": {
+        "Grand Canyon National Park": "limited",
+        "Kaibab National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits along the trail, from the Arizona Trail Association",
+          "https://aztrail.org/explore/permits/"
+        ],
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ],
+        [
+          "Limit of 14 days, from the Kaibab National Forest",
+          "https://www.fs.usda.gov/r03/kaibab/alerts/14-day-camping-limit-consecutive-30-day-period"
+        ],
+        [
+          "No camping near campgrounds, from the Kaibab National Forest",
+          "https://www.fs.usda.gov/r03/kaibab/alerts/campingcampfire-closure-within-proximity-developed-sites"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://aztrail.org/explore/passages/",
+        "https://aztrail.org/category/closures-reroutes/",
+        "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm",
+        "https://aztrail.org/explore/permits/",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm",
+        "https://www.fs.usda.gov/r03/kaibab/alerts/14-day-camping-limit-consecutive-30-day-period",
+        "https://www.fs.usda.gov/r03/kaibab/alerts/campingcampfire-closure-within-proximity-developed-sites"
+      ]
+    },
+    "grand-canyon-rim-to-rim": {
+      "name": "Grand Canyon Rim to Rim",
+      "where": "North Kaibab and Bright Angel Trails, from the North Rim to Grand Canyon Village",
+      "link": "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+      "rel": [
+        2836789,
+        2836796,
+        2836804,
+        2836803
+      ],
+      "stops": [
+        [
+          -112.05665,
+          36.21709
+        ],
+        [
+          -112.14363,
+          36.05728
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "North Kaibab Trail, both bridges and two of the campgrounds closed after the flood of August 29, 2026: look at the park’s page first",
+      "miles": 23.5,
+      "miles_from": "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+      "wikipedia": null,
+      "camp": "You need a backcountry permit, from Recreation.gov, and there is a lottery for it. It costs $10 and $15 a person for each night. Camp only at Cottonwood, Bright Angel or Havasupai Gardens Campground, up to two nights at each, or four from November 15 to February 28. No wood or charcoal fires. All food goes into the metal can at your site.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/trail-distances.htm",
+        "https://www.nps.gov/grca/learn/news/significant-flash-flooding-closes-phantom-ranch-and-north-kaibab-trail.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "tonto-trail": {
+      "name": "Tonto Trail",
+      "where": "Along the Tonto Platform inside the Grand Canyon, from Hance Rapids to Garnet Canyon",
+      "link": "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+      "rel": [
+        2836546
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "No road reaches it: you come in on a trail from the rim. Water is scarce",
+      "miles": null,
+      "wikipedia": "Tonto Trail",
+      "camp": "You need a backcountry permit from Recreation.gov, for the use area of each night. From Horn Creek to Hermit Creek, at Granite and Hermit Rapids and on Horseshoe Mesa camp only at the marked sites. In other use areas you choose the place yourself: the park asks for 100 feet or more from water, except the Colorado River. No wood or charcoal fires.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Distances.pdf",
+        "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Hermit-Bright_Angel_to_Hermit.pdf",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "escalante-route": {
+      "name": "Escalante Route",
+      "where": "Tanner Trail, Escalante Route and New Hance Trail in the eastern Grand Canyon, from Lipan Point to the road near Moran Point",
+      "link": "https://www.nps.gov/grca/planyourvisit/upload/Escalante_Route.pdf",
+      "ways": [
+        "^(tanner trail|escalante route|new hance trail)$",
+        [
+          35.97,
+          -112.0,
+          36.13,
+          -111.8
+        ]
+      ],
+      "stops": [
+        [
+          -111.85256,
+          36.0326
+        ],
+        [
+          -111.93568,
+          35.99067
+        ]
+      ],
+      "blaze": "",
+      "note": "For people who know the canyon: loose, steep and in places exposed",
+      "miles": 26.3,
+      "miles_from": "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Distances.pdf",
+      "wikipedia": "Escalante Route",
+      "camp": "You need a backcountry permit from Recreation.gov, for the use area of each night. You choose the place yourself, and most people camp on the beaches of the Colorado River. Leave the large ones to big river groups. Away from the river the park asks for 100 feet or more from water. No wood or charcoal fires.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Escalante Route, from the National Park Service",
+          "https://www.nps.gov/grca/planyourvisit/upload/Escalante_Route.pdf"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/upload/Escalante_Route.pdf",
+        "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Distances.pdf",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "hermit-tonto": {
+      "name": "Hermit Trail to Bright Angel Trail",
+      "where": "Hermit, Tonto and Bright Angel Trails below the South Rim, from Hermits Rest to Grand Canyon Village",
+      "link": "https://www.nps.gov/grca/planyourvisit/upload/Hermit_Trail.pdf",
+      "rel": [
+        2836831,
+        2836546,
+        2836803
+      ],
+      "stops": [
+        [
+          -112.21251,
+          36.06046
+        ],
+        [
+          -112.14363,
+          36.05728
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 25.3,
+      "miles_from": "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Distances.pdf",
+      "wikipedia": null,
+      "camp": "You need a backcountry permit from Recreation.gov. Camp only at the marked sites: Hermit Creek, Hermit Rapids, Granite Rapids, Monument, Cedar Spring, Salt and Horn Creeks, and Havasupai Gardens. Camping anywhere else along the way is not allowed. No wood or charcoal fires. Bring a box, metal bag or canister that keeps animals out of your food.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Hermit Trail, from the National Park Service",
+          "https://www.nps.gov/grca/planyourvisit/upload/Hermit_Trail.pdf"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/upload/Hermit_Trail.pdf",
+        "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Distances.pdf",
+        "https://www.nps.gov/grca/planyourvisit/upload/Tonto_Hermit-Bright_Angel_to_Hermit.pdf",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "thunder-river": {
+      "name": "Thunder River Trail",
+      "where": "North side of the Grand Canyon, from Indian Hollow to the Colorado River at Tapeats Creek, with the Deer Creek Trail",
+      "link": "https://www.nps.gov/grca/planyourvisit/upload/Thunder_River_Deer_Creek.pdf",
+      "rel": [
+        2841711,
+        8648261,
+        2856231
+      ],
+      "stops": [
+        [
+          -112.48824,
+          36.45894
+        ],
+        [
+          -112.46923,
+          36.37094
+        ]
+      ],
+      "blaze": "",
+      "miles": 15.1,
+      "miles_from": "https://www.nps.gov/grca/planyourvisit/upload/Thunder_River_Deer_Creek.pdf",
+      "wikipedia": "Thunder River Trail",
+      "camp": "You need a backcountry permit from Recreation.gov. At Tapeats Creek and Deer Creek camp only at the marked sites. On the Esplanade and in Surprise Valley you choose the place yourself. The park asks for 100 feet or more from water, except the Colorado River. No wood or charcoal fires. Climbing and rappelling in the narrows of Deer Creek are not allowed.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Thunder River and Deer Creek, from the National Park Service",
+          "https://www.nps.gov/grca/planyourvisit/upload/Thunder_River_Deer_Creek.pdf"
+        ],
+        [
+          "Its trails, campgrounds and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/upload/Thunder_River_Deer_Creek.pdf",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "nankoweap": {
+      "name": "Nankoweap Trail",
+      "where": "Northeast Grand Canyon, from Saddle Mountain to the Colorado River",
+      "link": "https://www.nps.gov/grca/planyourvisit/upload/Nankoweap_Trail.pdf",
+      "rel": [
+        2837839
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "The park calls it the most difficult of its named trails: not for a first trip or alone",
+      "miles": 11,
+      "miles_from": "https://www.nps.gov/grca/planyourvisit/upload/Nankoweap_Trail.pdf",
+      "wikipedia": "Nankoweap Trail",
+      "camp": "You need a backcountry permit from Recreation.gov. There are small places to camp between Marion Point and Tilted Mesa, at Nankoweap Creek and at the Colorado River. The park asks for 100 feet or more from water, except the river. No wood or charcoal fires. You may also camp in the Kaibab National Forest near the trailhead.",
+      "allow": {
+        "Grand Canyon National Park": "limited",
+        "Kaibab National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits of Grand Canyon National Park",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Nankoweap Trail, from the National Park Service",
+          "https://www.nps.gov/grca/planyourvisit/upload/Nankoweap_Trail.pdf"
+        ],
+        [
+          "Its rules for the backcountry",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grca/planyourvisit/upload/Nankoweap_Trail.pdf",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-regs.htm"
+      ]
+    },
+    "havasu-falls": {
+      "name": "Havasupai Trail (Havasu Falls)",
+      "where": "Havasupai Indian Reservation, from Hualapai Hilltop through Supai to the campground and Mooney Falls",
+      "link": "https://havasupaireservations.com/",
+      "rel": [
+        8264386
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 10,
+      "miles_from": "https://havasupaireservations.com/",
+      "wikipedia": "Havasupai Trail",
+      "camp": "Only with a permit from the Havasupai Tribe, bought ahead. In 2026 it was $455 a person for three nights. Camp only in the campground, two miles beyond Supai, not at Hualapai Hilltop. No campfires, alcohol or drones. Check in first at Grand Canyon Caverns, with your identity card, and wear the wristband.",
+      "allow": {
+        "Havasupai": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits, from the Havasupai Tribe",
+          "https://havasupaireservations.com/"
+        ],
+        [
+          "Its rules",
+          "https://havasupaireservations.com/havasupai-entrance-permit-rules-and-regulations/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://havasupaireservations.com/",
+        "https://theofficialhavasupaitribe.com/",
+        "https://havasupaireservations.com/havasupai-entrance-permit-rules-and-regulations/"
+      ]
+    },
+    "peralta-dutchman": {
+      "name": "Peralta and Dutchman Loop",
+      "where": "Superstition Wilderness, around Weavers Needle from the Peralta Trailhead",
+      "link": "https://wilderness.net/visit-wilderness/?ID=583",
+      "rel": [
+        4478482,
+        18864601
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the wilderness for up to 14 days, with at most 15 people in a group. The Tonto National Forest allows camping in most places, but not at trailheads. Nobody has checked its rules about fires and water for this map yet.",
+      "allow": {
+        "Tonto National Forest": "yes",
+        "Superstition Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Superstition Wilderness, from Wilderness Connect",
+          "https://wilderness.net/visit-wilderness/?ID=583"
+        ],
+        [
+          "Questions and answers, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/about-area/faqs"
+        ],
+        [
+          "No camping at trailheads, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://wilderness.net/visit-wilderness/?ID=583",
+        "https://www.fs.usda.gov/r03/tonto/about-area/faqs",
+        "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+      ]
+    },
+    "reavis-ranch": {
+      "name": "Reavis Ranch Trail",
+      "where": "Superstition Wilderness, from the Reavis Trailhead in the north to Rogers Trough",
+      "link": "https://www.fs.usda.gov/r03/tonto/recreation/trails/reavis-ranch",
+      "rel": [
+        18864588
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": 17,
+      "miles_from": "https://www.fs.usda.gov/r03/tonto/recreation/trails/reavis-ranch",
+      "wikipedia": null,
+      "camp": "You may camp in the wilderness for up to 14 days, with at most 15 people in a group. The Tonto National Forest allows camping in most places, but not at trailheads. Nobody has checked its rules about fires and water for this map yet.",
+      "allow": {
+        "Tonto National Forest": "yes",
+        "Superstition Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Reavis Ranch Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r03/tonto/recreation/trails/reavis-ranch"
+        ],
+        [
+          "Superstition Wilderness, from Wilderness Connect",
+          "https://wilderness.net/visit-wilderness/?ID=583"
+        ],
+        [
+          "Questions and answers, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/about-area/faqs"
+        ],
+        [
+          "No camping at trailheads, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r03/tonto/recreation/trails/reavis-ranch",
+        "https://wilderness.net/visit-wilderness/?ID=583",
+        "https://www.fs.usda.gov/r03/tonto/about-area/faqs",
+        "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+      ]
+    },
+    "mazatzal-divide": {
+      "name": "Mazatzal Divide Trail",
+      "where": "Along the crest of the Mazatzal Wilderness, from near the Mount Peeley Trailhead northward",
+      "link": "https://www.fs.usda.gov/recarea/tonto/recreation/recarea/?recid=35271&actid=50",
+      "rel": [
+        4447508
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 27,
+      "miles_from": "https://www.fs.usda.gov/recarea/tonto/recreation/recarea/?recid=35271&actid=50",
+      "wikipedia": null,
+      "camp": "You may camp in the wilderness for up to 14 days, with at most 15 people in a group. The Tonto National Forest allows camping in most places, but not at trailheads. Nobody has checked its rules about fires and water for this map yet.",
+      "allow": {
+        "Tonto National Forest": "yes",
+        "Mazatzal Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Mazatzal Divide Trail, from the Forest Service",
+          "https://www.fs.usda.gov/recarea/tonto/recreation/recarea/?recid=35271&actid=50"
+        ],
+        [
+          "Mazatzal Wilderness, from Wilderness Connect",
+          "https://wilderness.net/visit-wilderness/?ID=347"
+        ],
+        [
+          "Questions and answers, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/about-area/faqs"
+        ],
+        [
+          "No camping at trailheads, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/recarea/tonto/recreation/recarea/?recid=35271&actid=50",
+        "https://wilderness.net/visit-wilderness/?ID=347",
+        "https://www.fs.usda.gov/r03/tonto/about-area/faqs",
+        "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+      ]
+    },
+    "highline-az": {
+      "name": "Highline National Recreation Trail",
+      "where": "Below the Mogollon Rim, from the Pine Trailhead to the 260 Trailhead",
+      "link": "https://www.fs.usda.gov/r03/tonto/recreation/trails/highline",
+      "rel": [
+        4188405
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 55,
+      "miles_from": "https://www.fs.usda.gov/r03/tonto/recreation/trails/highline",
+      "wikipedia": "Highline National Recreation Trail",
+      "camp": "The Tonto National Forest allows camping in most places, but not at trailheads. After the Washington Fire of 2025 it asks people not to camp near the washes east of Chase Creek, because of floods. Nobody has checked its rules about fires and water for this map yet.",
+      "allow": {
+        "Tonto National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Questions and answers, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/about-area/faqs"
+        ],
+        [
+          "No camping at trailheads, from the Tonto National Forest",
+          "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions"
+        ],
+        [
+          "The burned area, from the Arizona Trail Association",
+          "https://aztrail.org/category/closures-reroutes/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r03/tonto/recreation/trails/highline",
+        "https://www.fs.usda.gov/r03/tonto/about-area/faqs",
+        "https://www.fs.usda.gov/r03/tonto/alerts/occupancy-and-use-prohibitions",
+        "https://aztrail.org/category/closures-reroutes/"
+      ]
+    },
+    "aravaipa-canyon": {
+      "name": "Aravaipa Canyon",
+      "where": "Aravaipa Canyon Wilderness, from the west trailhead to the east trailhead",
+      "link": "https://www.blm.gov/visit/aravaipa-canyon-wilderness",
+      "rel": [
+        18864825
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "There is no built trail: you walk in and beside the creek",
+      "miles": 12.25,
+      "miles_from": "https://www.blm.gov/visit/aravaipa-canyon-wilderness",
+      "wikipedia": null,
+      "camp": "Everyone needs a permit, for day trips too. Get it on Recreation.gov. You may stay up to 3 days and 2 nights, with at most 10 people. There are no marked campsites. No pets. The land at both ends belongs to The Nature Conservancy: walk through it, and respect that it is private.",
+      "allow": {
+        "Aravaipa Canyon": "limited"
+      },
+      "camp_links": [
+        [
+          "Aravaipa Canyon permits, from the Bureau of Land Management",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/aravaipa"
+        ],
+        [
+          "Aravaipa Canyon Wilderness",
+          "https://www.blm.gov/visit/aravaipa-canyon-wilderness"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/visit/aravaipa-canyon-wilderness",
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/aravaipa"
+      ]
+    },
+    "black-canyon-az": {
+      "name": "Black Canyon National Recreation Trail",
+      "where": "Sonoran Desert north of Phoenix, from the Carefree Highway toward Prescott",
+      "link": "https://www.blm.gov/visit/black-canyon-national-recreation-trail",
+      "rel": [
+        15569997
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Shared with bicycles and horses",
+      "miles": 80,
+      "miles_from": "https://www.blm.gov/visit/black-canyon-national-recreation-trail",
+      "wikipedia": null,
+      "camp": "No permit and no fee. On land of the Bureau of Land Management you may camp up to 14 days in 28, except where signs say that it is closed. On state trust land beside the trail you need a permit from the state. Look up the fire restrictions before you go. Nobody has checked the rules of the towns and county land along it for this map yet.",
+      "allow": {
+        "Bureau of Land Management": "yes"
+      },
+      "camp_links": [
+        [
+          "Black Canyon Trail, from the Bureau of Land Management",
+          "https://www.blm.gov/visit/black-canyon-national-recreation-trail"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/visit/black-canyon-national-recreation-trail"
+      ]
+    },
+    "chiricahua-crest": {
+      "name": "Chiricahua Crest Trail",
+      "where": "Chiricahua Wilderness, from Barfoot Lookout near Rustler Park to Sentinel Peak",
+      "link": "https://www.fs.usda.gov/r03/coronado/recreation/crest-270-wilderness-bdry-monte-vi",
+      "ways": [
+        "^crest trail (no\\.? ?)?#?270",
+        [
+          31.78,
+          -109.34,
+          31.95,
+          -109.2
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "No permit is needed to camp in the wilderness. Camp 200 feet or more from water, water tanks too, and a mile or more from campgrounds, for up to 14 days in 60. No camping at the Rustler Park Trailhead. Nobody has checked the rules about fires for this map yet.",
+      "allow": {
+        "Coronado National Forest": "yes",
+        "Chiricahua Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping outside campgrounds, from the Coronado National Forest",
+          "https://www.fs.usda.gov/r03/coronado/recreation/dispersed-camping"
+        ],
+        [
+          "Rustler Park Trailhead, from the Coronado National Forest",
+          "https://www.fs.usda.gov/r03/coronado/recreation/rustler-park-trailhead"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r03/coronado/recreation/crest-270-wilderness-bdry-monte-vi",
+        "https://www.fs.usda.gov/r03/coronado/recreation/crest-270-barfoot-lookout-wilderness",
+        "https://www.fs.usda.gov/r03/coronado/recreation/crest-270-jctn-saddle-sentinel-peak",
+        "https://www.fs.usda.gov/r03/coronado/recreation/dispersed-camping",
+        "https://www.fs.usda.gov/r03/coronado/recreation/rustler-park-trailhead"
+      ]
+    },
+    "mount-baldy-az": {
+      "name": "Mount Baldy Loop",
+      "where": "White Mountains: West Baldy, East Baldy and Crossover Trails in the Mount Baldy Wilderness",
+      "link": "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/west-baldy-trail-94",
+      "ways": [
+        "^(west baldy|east baldy|.*baldy crossover|crossover trail)",
+        [
+          33.88,
+          -109.6,
+          33.98,
+          -109.44
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": 17.5,
+      "miles_from": "https://wilderness.net/visit-wilderness/?ID=372",
+      "wikipedia": null,
+      "camp": "At most 6 people may camp together. Camp 50 feet or more from the trail and 100 feet or more from streams and wet meadows. Fires only in a pan or a pit, with dead wood from the ground, and no new rings of stones. The top of Mount Baldy is on the White Mountain Apache Reservation and closed to everyone else.",
+      "allow": {
+        "Apache-Sitgreaves": "yes",
+        "Apache National Forest": "yes",
+        "Mount Baldy Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "West Baldy Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/west-baldy-trail-94"
+        ],
+        [
+          "East Baldy Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/east-baldy-trail-95"
+        ],
+        [
+          "Rules for guides, from the Apache-Sitgreaves National Forests",
+          "https://www.fs.usda.gov/sites/nfs/files/r03/apache-sitgreaves/publication/USE%20A-S%20Annual%20Operating%20Plan%20Final%20Fillable%202025%20USE%201.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/west-baldy-trail-94",
+        "https://wilderness.net/visit-wilderness/?ID=372",
+        "https://www.fs.usda.gov/recarea/asnf/specialplaces/recarea/?recid=74389&actid=50",
+        "https://www.fs.usda.gov/r03/apache-sitgreaves/recreation/trails/east-baldy-trail-95",
+        "https://www.fs.usda.gov/sites/nfs/files/r03/apache-sitgreaves/publication/USE%20A-S%20Annual%20Operating%20Plan%20Final%20Fillable%202025%20USE%201.pdf"
+      ]
+    },
+    "grand-enchantment-az": {
+      "name": "Grand Enchantment Trail (Arizona)",
+      "where": "From Phoenix through the Superstition Mountains and past Aravaipa Canyon to the New Mexico line",
+      "link": "https://www.simblissity.net/get/",
+      "rel": [
+        4485206
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "No signs or blazes, and partly on dirt roads or without a path: you need the maps of its guide",
+      "miles": null,
+      "wikipedia": null,
+      "camp": null,
+      "allow": {},
+      "camp_links": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grand_Enchantment_Trail"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Hayduke Trail and Paria Canyon",
+      "On the map with Utah, also inside Arizona"
+    ],
+    [
+      "Royal Arch Loop (Grand Canyon)",
+      "Not a path all the way: the park says that it needs a rappel of 20 feet, a rope and climbing"
+    ],
+    [
+      "West Fork of Oak Creek",
+      "A walk in the creek without a trail after the first miles. In Oak Creek Canyon camping is allowed only in campgrounds"
+    ],
+    [
+      "West Clear Creek",
+      "The trail is 5.5 miles. After that you wade and swim through the canyon"
+    ],
+    [
+      "Maricopa Trail",
+      "A trail around the Phoenix area. No official page found about sleeping along it"
+    ],
+    [
+      "Great Western Trail",
+      "Mostly roads for motor vehicles"
+    ],
+    [
+      "General Crook Trail",
+      "In OpenStreetMap it is called incomplete"
+    ],
+    [
+      "Cabin Loop (Mogollon Rim)",
+      "No official page with its length or its rules for camping found. Its trails are Houston Brothers, Barbershop, U-Bar, Fred Haught and General Crook"
+    ],
+    [
+      "Galiuro Mountains, East and West Divide Trails",
+      "Little known, and the two are not connected in OpenStreetMap (8077296 and 8077292)"
+    ],
+    [
+      "Eagle National Recreation Trail",
+      "In OpenStreetMap (20992312), but no official page found"
+    ],
+    [
+      "Humphreys Peak and Kendrick Mountain",
+      "Known for day hikes"
+    ]
+  ],
+  "to_check": [
+    "Forest Service pages refuse automatic reading. Everything from them is from what a search showed, so read them once in a browser: Coronado, Tonto, Coconino, Kaibab and Apache-Sitgreaves",
+    "Grand Canyon: on December 23, 2026 the Arizona Trail Association still called the North Kaibab Trail closed. The park’s page about closures could not be read. A closure of the North Kaibab Trail for the water pipe was also planned from October 15, 2026",
+    "Arizona Trail in OpenStreetMap: complete, 779.5 miles without a hole, 800 by the association. The bypass through Flagstaff (passage 33) and around the Pusch Ridge Wilderness (11e, relation 18505892) are not in it",
+    "Rim to Rim: the line in OpenStreetMap crosses the river on the black bridge, with the River Trail, and not on the silver bridge",
+    "Escalante Route: the names of all three paths are verified in OpenStreetMap",
+    "Tonto Trail: the park’s table has 84.2 miles from Hance Rapids to Bass Canyon, and nothing for the rest to Garnet Canyon. OpenStreetMap has 91.6 in all",
+    "Nankoweap: 11 miles are from the park’s trailhead to the river. OpenStreetMap has 12.5, with a part in the Kaibab National Forest",
+    "Mazatzal Divide: the Forest Service says 27 miles, Wilderness Connect 29, the relation has 30.7",
+    "Black Canyon Trail: 80 miles from the Bureau of Land Management, about 88 in the relation, which also has loops, and four ways marked as suspect near 34.01 north. The names of the public land there are not known, so look at what allow finds",
+    "Chiricahua Crest: only the name Crest Trail #270C (Junction Saddle to Sentinel Peak) is verified in OpenStreetMap. If the parts to the north have another name, change the pattern",
+    "Mount Baldy: West Baldy Trail #94 is verified in OpenStreetMap, the names of East Baldy and of the Crossover Trail are not. The wilderness was closed after a fire in June 2025, and nobody could see if it is open again. 17.5 miles are 14 for the two trails and 3.5 for the Crossover Trail",
+    "The Superstition loop: about 19 miles in OpenStreetMap, no official length found",
+    "Grand Enchantment Trail: nobody has read the camping rules along its part in Arizona. Where it goes is from Wikipedia, https://en.wikipedia.org/wiki/Grand_Enchantment_Trail"
+  ]
+}

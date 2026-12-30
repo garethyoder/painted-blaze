@@ -9,12 +9,16 @@ the gauged streams in each group had a day without any flow between June and Oct
     3  reliable stream         3%                (89 gauges)
     2  small stream            17%               (34 gauges)
     1  trickle                 34%               (8 gauges, so this one is rough)
+
+The other states have a rule of their own, `rate_elsewhere`, because so little rain falls in much of the West. It was checked in the same way,
+with 663 gauges in 26 river basins from Maine to California. `python scripts/gauges.py` does that again and prints the result.
 """
 import json
 import math
 import re
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from common import KX, KY, PASDA, ask, contains
 
@@ -26,9 +30,15 @@ APART = 400  # metres between two points on the same stream, where a trail follo
 CELL = 100  # metres
 SQUARE_MILE = 2.58999  # square kilometres
 STREAM, CHANNEL, LAKE, INTERMITTENT = 460, 558, 390, 46003  # USGS codes; a channel is the middle line of a wide river
+AFTER_RAIN, SOMETIMES_LAKE = 46007, 39001  # a stream that runs only after rain, and a lake that dries up
 # Parts of the state where gauged streams of 2 to 20 square miles run dry far more often than elsewhere.
 DRY = {"Northwestern Glaciated Plateau Section", "Susquehanna Lowland Section", "Waynesburg Hills Section",
        "Glaciated Low Plateau Section"}
+# For the other states: from this much water for each square mile on, a stream counts as one in a rainy place, as in Pennsylvania. In a drier
+# place it needs so much water to be reliable, or a small stream. All in cubic feet a second, averaged over the year.
+WET, SURE, SMALL = 0.5, 100, 20
+# River basins where even the streams that this calls reliable run dry in many summers. gauges.py finds them, and they get one level less.
+PARCHED = Path(__file__).parent / "parched.json"
 # Pollution that boiling or a filter does not take out, and how to name it.
 CHEMICAL = [(r"MINE DRAINAGE|MINING", "mine drainage"), (r"LEAD|CADMIUM", "lead and other metals"), (r"PFOS", "PFAS chemicals")]
 
@@ -42,6 +52,21 @@ def rate(miles, intermittent, dry):
     if miles >= 2:
         return 2 if dry else 3
     return 2 if miles >= 0.5 and not dry else 1
+
+
+def rate_elsewhere(a, miles, parched=()):
+    """The same for a mapped stream in any other state, or None if it is not worth showing.
+
+    In dry country the land that drains to a stream says little: a wash can drain 500 square miles and have water for a week in the
+    year. So what counts there is whether the map calls the stream steady, and how much water USGS worked out for it."""
+    if a["fcode"] == AFTER_RAIN:
+        return None
+    if a["fcode"] == INTERMITTENT:
+        return 1
+    flow, whole = a.get("qema") or 0, (a["divdasqkm"] or 0) / SQUARE_MILE  # cubic feet a second over a year, and square miles
+    here = flow * miles / whole if whole else 0
+    level = rate(miles, False, False) if whole and flow / whole >= WET else 3 if here >= SURE else 2 if here >= SMALL else 1
+    return max(1, level - (a.get("basin") in parched))
 
 
 def batches(trails):
@@ -165,8 +190,8 @@ def pollution(listed, name, x, y):
     return " and ".join(chemical), dirty
 
 
-def stream_points(trails):
-    """Points for data/points.js, without the trails they are near."""
+def stream_points(trails, elsewhere=False):
+    """Points for data/points.js, without the trails they are near. `elsewhere` is for the states other than Pennsylvania."""
     chunks = batches(trails)
     streams = [f for f in along_routes(chunks, NHD + "3/query", 80, STREAM_FIELDS)
                if f["attributes"]["ftype"] in (STREAM, CHANNEL) and f["attributes"]["divdasqkm"]]
@@ -177,14 +202,19 @@ def stream_points(trails):
                 for cell in cells(c, d):
                     polluted[cell].append((f["attributes"], c, d))
     water = along_routes(chunks, NHD + "9/query", 80, "permanent_identifier,gnis_name,ftype,fcode,areasqkm", maxAllowableOffset=0.00005)
-    lakes = [f for f in water if f["attributes"]["ftype"] == LAKE and (f["attributes"]["gnis_name"] or f["attributes"]["areasqkm"] >= 0.01)]
+    lakes = [f for f in water if f["attributes"]["ftype"] == LAKE and not (elsewhere and f["attributes"]["fcode"] == SOMETIMES_LAKE) and (f["attributes"]["gnis_name"] or f["attributes"]["areasqkm"] >= 0.01)]
     wide = [f for f in along_routes(chunks, NHD + "8/query", 60, "permanent_identifier,gnis_name,ftype,fcode,areasqkm", maxAllowableOffset=0.00005)
             if f["attributes"]["ftype"] == STREAM]
     regions = ask(PASDA + "DCNR2/MapServer/25/query", keep=True, f="json", where="1=1", outFields="SECTION_", outSR=4326,
                   maxAllowableOffset=0.002, geometryPrecision=4, returnGeometry="true")["features"]
     region = contains([(f["attributes"]["SECTION_"], f["geometry"]["rings"]) for f in regions])
 
-    points = []
+    points, parched = [], json.loads(PARCHED.read_text()) if elsewhere else ()
+
+    def named(level, miles):
+        if level == 1 and miles >= 2:
+            return "Stream that is often dry"
+        return {4: "River or large stream", 3: "Reliable stream", 2: "Small stream", 1: "Trickle"}[level]
 
     def add(kind, name, level, x, y, miles=None):
         chemical, dirty = pollution(polluted, name, x, y)
@@ -203,8 +233,9 @@ def stream_points(trails):
     taken = defaultdict(list)
     for _, n, at, x, y in spread(meetings(trails, shapes), river):
         miles = drained(info[n], at / length[n] if length[n] else 1)
-        level = rate(miles, info[n]["fcode"] == INTERMITTENT, region(x / KX, y / KY) in DRY)
-        add({4: "River or large stream", 3: "Reliable stream", 2: "Small stream", 1: "Trickle"}[level], info[n]["gnis_name"], level, x, y, miles)
+        level = rate_elsewhere(info[n], miles, parched) if elsewhere else rate(miles, info[n]["fcode"] == INTERMITTENT, region(x / KX, y / KY) in DRY)
+        if level:
+            add(named(level, miles) if elsewhere else named(level, 0), info[n]["gnis_name"], level, x, y, miles)
         taken[river(n)].append((x, y))
 
     # The middle of a wide river can be far from a trail along its bank, so look for the banks too. They
@@ -223,7 +254,9 @@ def stream_points(trails):
         for (_, _, _, x, y), a in zip(shore, pool.map(middle, shore)):
             miles = (a and a["divdasqkm"] or 0) / SQUARE_MILE
             if miles >= 20 and all(math.dist((x, y), p) > 2 * APART for p in taken[a["levelpathi"]]):
-                add("River or large stream", a["gnis_name"], 4, x, y, miles)
+                level = rate_elsewhere(a, miles, parched) if elsewhere else 4
+                if level:
+                    add(named(level, miles), a["gnis_name"], level, x, y, miles)
                 taken[a["levelpathi"]].append((x, y))
 
     shores = [[metres(r) for r in f["geometry"]["rings"]] for f in lakes]

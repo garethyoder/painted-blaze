@@ -1,0 +1,1368 @@
+{
+  "state": "FL",
+  "checked": "2026-12-30",
+  "trails": {
+    "florida-trail-big-cypress": {
+      "name": "Florida Trail (Big Cypress to Lake Okeechobee)",
+      "where": "South Florida, from the Oasis Visitor Center to Clewiston on Lake Okeechobee",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480290
+      ],
+      "stops": [
+        [
+          -81.0338,
+          25.8572
+        ],
+        [
+          -81.0886,
+          26.2597
+        ],
+        [
+          -80.9463,
+          26.4054
+        ],
+        [
+          -80.9499,
+          26.6239
+        ],
+        [
+          -80.9199,
+          26.7545
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "note": "Part of the Miami Canal is closed until further notice. White blazes lead around it on roads.",
+      "miles": 94.2,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "In the backcountry of Big Cypress you may camp in a tent, but not within half a mile of roads and developed areas. Hang food or use a bear canister. In the Seminole Reservation there is no camping, and you need its release, signed before a notary, to walk through. North of it camp only at the water district’s signed sites, one night at each, with its free license.",
+      "allow": {
+        "Big Cypress National Preserve": "yes",
+        "Seminole": "no"
+      },
+      "camp_links": [
+        [
+          "Camping in Big Cypress, from the National Park Service",
+          "https://www.nps.gov/bicy/planyourvisit/eatingsleeping.htm"
+        ],
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Free license to camp, from the South Florida Water Management District",
+          "https://www.sfwmd.gov/community-residents/recreation/sul"
+        ],
+        [
+          "The water district’s rule for camping",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-40E-7-529"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://www.nps.gov/bicy/planyourvisit/eatingsleeping.htm",
+        "https://floridatrail.org/permits/",
+        "https://www.sfwmd.gov/community-residents/recreation/sul",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-40E-7-529",
+        "https://www.nps.gov/bicy/learn/management/upload/BICY-Compendium-Final-07-22-2026_digitallysigned.pdf",
+        "https://floridatrail.org/trail-closures-and-notices/"
+      ]
+    },
+    "florida-trail-okeechobee-west": {
+      "name": "Florida Trail (Lake Okeechobee, west side)",
+      "where": "On the dike from Clewiston past Moore Haven to the Kissimmee River near Okeechobee",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480290,
+        14480289
+      ],
+      "stops": [
+        [
+          -80.9199,
+          26.7545
+        ],
+        [
+          -80.9305,
+          26.7668
+        ],
+        [
+          -81.0875,
+          26.8351
+        ],
+        [
+          -81.1215,
+          26.8833
+        ],
+        [
+          -81.1221,
+          26.9569
+        ],
+        [
+          -81.014,
+          27.0161
+        ],
+        [
+          -80.8674,
+          27.1527
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 55.5,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "There are free camping areas on the dike or beside it, most with a shelter, a table and a fire ring. They have no drinking water. There are also campgrounds near the trail. Nobody has checked the rules of the dike with the Army Corps of Engineers for this map yet.",
+      "camp_links": [
+        [
+          "Lake Okeechobee Scenic Trail, from the Army Corps of Engineers",
+          "https://www.saj.usace.army.mil/Missions/Civil-Works/Recreation/Lake-Okeechobee-Scenic-Trail/"
+        ],
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://www.saj.usace.army.mil/Missions/Civil-Works/Recreation/Lake-Okeechobee-Scenic-Trail/",
+        "https://floridatrail.org/permits/",
+        "https://florida-outdoors.com/lost.htm"
+      ]
+    },
+    "florida-trail-okeechobee-east": {
+      "name": "Florida Trail (Lake Okeechobee, east side)",
+      "where": "On the dike from Clewiston past Pahokee and Port Mayaca to the Kissimmee River near Okeechobee",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480290,
+        14480289
+      ],
+      "stops": [
+        [
+          -80.9199,
+          26.7545
+        ],
+        [
+          -80.8604,
+          26.732
+        ],
+        [
+          -80.8058,
+          26.6985
+        ],
+        [
+          -80.7148,
+          26.7012
+        ],
+        [
+          -80.6675,
+          26.8245
+        ],
+        [
+          -80.6106,
+          26.9515
+        ],
+        [
+          -80.6621,
+          27.0889
+        ],
+        [
+          -80.7638,
+          27.193
+        ],
+        [
+          -80.8308,
+          27.1966
+        ],
+        [
+          -80.8674,
+          27.1527
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 57.4,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "There are free camping areas on the dike or beside it, most with a shelter, a table and a fire ring. They have no drinking water. There are also campgrounds near the trail. Nobody has checked the rules of the dike with the Army Corps of Engineers for this map yet.",
+      "camp_links": [
+        [
+          "Lake Okeechobee Scenic Trail, from the Army Corps of Engineers",
+          "https://www.saj.usace.army.mil/Missions/Civil-Works/Recreation/Lake-Okeechobee-Scenic-Trail/"
+        ],
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://www.saj.usace.army.mil/Missions/Civil-Works/Recreation/Lake-Okeechobee-Scenic-Trail/",
+        "https://floridatrail.org/permits/",
+        "https://florida-outdoors.com/lost.htm"
+      ]
+    },
+    "florida-trail-kissimmee-river": {
+      "name": "Florida Trail (Kissimmee River)",
+      "where": "From Lake Okeechobee up the Kissimmee River to the Three Lakes area, where the trail splits around Orlando",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480290,
+        14480289
+      ],
+      "stops": [
+        [
+          -80.8674,
+          27.1527
+        ],
+        [
+          -80.9962,
+          27.308
+        ],
+        [
+          -81.0418,
+          27.3832
+        ],
+        [
+          -81.152,
+          27.4669
+        ],
+        [
+          -81.1948,
+          27.5419
+        ],
+        [
+          -81.1475,
+          27.6615
+        ],
+        [
+          -81.2062,
+          27.8049
+        ],
+        [
+          -81.1228,
+          27.928
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 113.8,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "On the water district’s land camp only at its signed sites, one night at each, with its free license. Kissimmee Prairie Preserve State Park needs a reservation and a fee. In Three Lakes camp only at the marked sites. If you hike through on the Florida Trail you need no permit there, but its Prairie Lakes part needs a free one, and is closed to camping during some hunts.",
+      "allow": {
+        "Kissimmee Prairie": "limited",
+        "Three Lakes": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "The water district’s rule for camping",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-40E-7-529"
+        ],
+        [
+          "Free license to camp, from the South Florida Water Management District",
+          "https://www.sfwmd.gov/community-residents/recreation/sul"
+        ],
+        [
+          "Camping at Three Lakes, from Florida’s wildlife commission",
+          "https://myfwc.com/recreation/lead/three-lakes/things-to-do/camping/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://floridatrail.org/permits/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-40E-7-529",
+        "https://www.sfwmd.gov/community-residents/recreation/sul",
+        "https://myfwc.com/recreation/lead/three-lakes/things-to-do/camping/"
+      ]
+    },
+    "florida-trail-orlando-east": {
+      "name": "Florida Trail (east of Orlando)",
+      "where": "From the Three Lakes area through Tosohatchee and Little Big Econ to the 88 Store in the Ocala National Forest",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480289,
+        14480288
+      ],
+      "stops": [
+        [
+          -81.1228,
+          27.928
+        ],
+        [
+          -81.021,
+          28.0014
+        ],
+        [
+          -80.9683,
+          28.0252
+        ],
+        [
+          -80.898,
+          28.1106
+        ],
+        [
+          -80.9617,
+          28.4618
+        ],
+        [
+          -80.9844,
+          28.5417
+        ],
+        [
+          -81.0484,
+          28.6132
+        ],
+        [
+          -81.1317,
+          28.6813
+        ],
+        [
+          -81.2136,
+          28.6767
+        ],
+        [
+          -81.305,
+          28.7163
+        ],
+        [
+          -81.428,
+          28.8192
+        ],
+        [
+          -81.5492,
+          28.9766
+        ],
+        [
+          -81.6869,
+          29.2709
+        ],
+        [
+          -81.8213,
+          29.3647
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 204,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "At Three Lakes, Bull Creek, Triple N Ranch and Tosohatchee camp only at the marked sites for people who hike through. In state forests camp only at their sites, some by reservation. On the St. Johns water district’s land camp only at its sites, with a free reservation two days before. In the Ocala National Forest you may camp anywhere outside hunting season, and only at marked sites during it. Hang food there or use a bear canister.",
+      "allow": {
+        "Three Lakes": "limited",
+        "Bull Creek": "limited",
+        "Triple N Ranch": "limited",
+        "Tosohatchee": "limited",
+        "State Forest": "limited",
+        "Ocala National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Florida’s rules for wildlife areas, northeast",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-065"
+        ],
+        [
+          "Camping at Tosohatchee, from Florida’s wildlife commission",
+          "https://myfwc.com/recreation/lead/tosohatchee/things-to-do/camping/"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ],
+        [
+          "Camping, from the St. Johns River Water Management District",
+          "https://www.sjrwmd.com/lands/recreation/camping/"
+        ],
+        [
+          "The trail by region, from the Florida Trail Association",
+          "https://floridatrail.org/the-florida-trail-by-region/"
+        ],
+        [
+          "Food and bears in Florida’s national forests, from the Florida Trail Association",
+          "https://floridatrail.org/2009-012-national-forest-bear-policy/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://floridatrail.org/permits/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-065",
+        "https://myfwc.com/recreation/lead/tosohatchee/things-to-do/camping/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
+        "https://www.sjrwmd.com/lands/recreation/camping/",
+        "https://floridatrail.org/2009-012-national-forest-bear-policy/",
+        "https://floridatrail.org/trail-closures-and-notices/",
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Seminole-State-Forest",
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Little-Big-Econ-State-Forest"
+      ]
+    },
+    "florida-trail-orlando-west": {
+      "name": "Florida Trail (west of Orlando)",
+      "where": "From the Three Lakes area through the Green Swamp, Withlacoochee State Forest and the Cross Florida Greenway to the 88 Store in the Ocala National Forest",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480289,
+        14480288
+      ],
+      "stops": [
+        [
+          -81.1228,
+          27.928
+        ],
+        [
+          -81.2944,
+          28.198
+        ],
+        [
+          -81.4132,
+          28.2832
+        ],
+        [
+          -81.6677,
+          28.2522
+        ],
+        [
+          -81.8555,
+          28.3033
+        ],
+        [
+          -81.9185,
+          28.3047
+        ],
+        [
+          -82.0586,
+          28.3148
+        ],
+        [
+          -82.1155,
+          28.3733
+        ],
+        [
+          -82.1527,
+          28.5072
+        ],
+        [
+          -82.2121,
+          28.5241
+        ],
+        [
+          -82.3146,
+          28.6176
+        ],
+        [
+          -82.4061,
+          28.7097
+        ],
+        [
+          -82.3521,
+          28.8559
+        ],
+        [
+          -82.4668,
+          29.0258
+        ],
+        [
+          -82.1708,
+          29.0498
+        ],
+        [
+          -82.0495,
+          29.1429
+        ],
+        [
+          -82.0113,
+          29.1837
+        ],
+        [
+          -81.9487,
+          29.2158
+        ],
+        [
+          -81.8213,
+          29.3647
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 239.5,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "In the Green Swamp camp only at the Southwest Florida water district’s sites, with a free reservation by the day before. In Withlacoochee State Forest camp only in the marked camp zones. In the Ocala National Forest you may camp anywhere outside hunting season, and only at marked sites during it. Hang food there or use a bear canister. Nobody has checked the rules of the Cross Florida Greenway for this map yet.",
+      "allow": {
+        "Green Swamp": "limited",
+        "Withlacoochee State Forest": "limited",
+        "Ocala National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Camping, from the Southwest Florida Water Management District",
+          "https://www.swfwmd.state.fl.us/recreation/camping"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ],
+        [
+          "The trail by region, from the Florida Trail Association",
+          "https://floridatrail.org/the-florida-trail-by-region/"
+        ],
+        [
+          "Food and bears in Florida’s national forests, from the Florida Trail Association",
+          "https://floridatrail.org/2009-012-national-forest-bear-policy/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://floridatrail.org/permits/",
+        "https://www.swfwmd.state.fl.us/recreation/camping",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
+        "https://floridatrail.org/2009-012-national-forest-bear-policy/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-062"
+      ]
+    },
+    "florida-trail-north": {
+      "name": "Florida Trail (Ocala to the Suwannee River)",
+      "where": "North Florida, from the 88 Store in the Ocala National Forest through Osceola and along the Suwannee River to Twin Rivers State Forest",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480288,
+        14480289,
+        14480287
+      ],
+      "stops": [
+        [
+          -81.8213,
+          29.3647
+        ],
+        [
+          -81.7985,
+          29.5122
+        ],
+        [
+          -81.7533,
+          29.65
+        ],
+        [
+          -81.8588,
+          29.7645
+        ],
+        [
+          -81.9519,
+          29.8249
+        ],
+        [
+          -82.0689,
+          29.831
+        ],
+        [
+          -82.3577,
+          30.0279
+        ],
+        [
+          -82.41,
+          30.2069
+        ],
+        [
+          -82.6169,
+          30.3487
+        ],
+        [
+          -82.7644,
+          30.3322
+        ],
+        [
+          -83.0154,
+          30.4236
+        ],
+        [
+          -83.1352,
+          30.4213
+        ],
+        [
+          -83.2554,
+          30.2991
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 221.3,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "In the Ocala and Osceola National Forests camp only at marked sites during gun season. Outside it you may camp elsewhere too. Hang food or use a bear canister. Camp Blanding has no camping, and you need its permit to walk through. State forests and Gold Head Branch State Park have camping only at their sites. The Suwannee River water district asks for no permit to camp by the trail on its land.",
+      "allow": {
+        "Ocala National Forest": "limited",
+        "Osceola National Forest": "limited",
+        "Camp Blanding": "no",
+        "State Forest": "limited",
+        "Gold Head": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Food and bears in Florida’s national forests, from the Florida Trail Association",
+          "https://floridatrail.org/2009-012-national-forest-bear-policy/"
+        ],
+        [
+          "Florida’s rules for wildlife areas, north central",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-062"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ],
+        [
+          "Permits, from the Suwannee River Water Management District",
+          "https://mysuwanneeriver.com/131/Do-I-Need-Authorization"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://floridatrail.org/permits/",
+        "https://floridatrail.org/2009-012-national-forest-bear-policy/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-062",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
+        "https://mysuwanneeriver.com/131/Do-I-Need-Authorization",
+        "https://floridatrail.org/trail-closures-and-notices/",
+        "https://floridatrail.org/9-1-26-map-17-camp-blanding-re-opened-with-permit-required/",
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Twin-Rivers-State-Forest"
+      ]
+    },
+    "florida-trail-panhandle-east": {
+      "name": "Florida Trail (Suwannee River to the Apalachicola River)",
+      "where": "The eastern Panhandle, from Twin Rivers State Forest through the Aucilla, St. Marks and the Apalachicola National Forest to Blountstown",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480287,
+        14480288
+      ],
+      "stops": [
+        [
+          -83.2554,
+          30.2991
+        ],
+        [
+          -83.356,
+          30.3941
+        ],
+        [
+          -83.6535,
+          30.3545
+        ],
+        [
+          -83.9237,
+          30.2067
+        ],
+        [
+          -84.0015,
+          30.1398
+        ],
+        [
+          -84.2043,
+          30.1545
+        ],
+        [
+          -84.4106,
+          30.0765
+        ],
+        [
+          -84.6785,
+          30.1767
+        ],
+        [
+          -84.8938,
+          30.2165
+        ],
+        [
+          -85.0186,
+          30.3054
+        ],
+        [
+          -85.045,
+          30.4458
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "miles": 192.0,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "In the St. Marks refuge only people who hike all the way through may camp: at eight sites, reserved ahead, one night at each, with no open fires. In the Aucilla wildlife area use the marked hike-in sites. In the Apalachicola National Forest camp only at marked sites during gun season. Outside it you may camp elsewhere too. Hang food there or use a bear canister.",
+      "allow": {
+        "St. Marks National Wildlife Refuge": "limited",
+        "Aucilla": "limited",
+        "Apalachicola National Forest": "limited",
+        "State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "The Florida Trail in the St. Marks refuge, from the Fish and Wildlife Service",
+          "https://www.fws.gov/sites/default/files/documents/2024-03/florida-trail-info-st-marks-nwr.pdf"
+        ],
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Florida’s rules for wildlife areas, northwest",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ],
+        [
+          "Food and bears in Florida’s national forests, from the Florida Trail Association",
+          "https://floridatrail.org/2009-012-national-forest-bear-policy/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://www.fws.gov/sites/default/files/documents/2024-03/florida-trail-info-st-marks-nwr.pdf",
+        "https://floridatrail.org/permits/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
+        "https://floridatrail.org/2009-012-national-forest-bear-policy/"
+      ]
+    },
+    "florida-trail-panhandle-west": {
+      "name": "Florida Trail (Apalachicola River to Fort Pickens)",
+      "where": "The western Panhandle, from Blountstown through Econfina Creek and Eglin to the trail’s north end at Fort Pickens",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480287
+      ],
+      "stops": [
+        [
+          -85.045,
+          30.4458
+        ],
+        [
+          -85.1533,
+          30.5227
+        ],
+        [
+          -85.4367,
+          30.5468
+        ],
+        [
+          -85.6543,
+          30.4238
+        ],
+        [
+          -85.8434,
+          30.4338
+        ],
+        [
+          -85.9092,
+          30.5332
+        ],
+        [
+          -86.1075,
+          30.5619
+        ],
+        [
+          -86.3678,
+          30.7186
+        ],
+        [
+          -86.5723,
+          30.6871
+        ],
+        [
+          -86.7516,
+          30.6975
+        ],
+        [
+          -86.8548,
+          30.6328
+        ],
+        [
+          -86.9239,
+          30.5687
+        ],
+        [
+          -86.8636,
+          30.4001
+        ],
+        [
+          -87.0348,
+          30.3535
+        ],
+        [
+          -87.2896,
+          30.3286
+        ]
+      ],
+      "part": true,
+      "blaze": "orange",
+      "note": "Hurricane Isaias closed parts in October 2026. Read the club’s notices before you go.",
+      "miles": 231.1,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "On Eglin everybody aged 16 or older needs its permit, and one more to camp, only at the marked sites. At Econfina Creek, Florida Trail hikers may use the marked hike-in sites without a permit. Pine Log State Forest has camping only at its sites. On the seashore camp only at the Fort Pickens campground, reserved ahead. Nobody has checked the rules of the Nokuse land for this map yet.",
+      "allow": {
+        "Eglin": "limited",
+        "Econfina Creek": "limited",
+        "Pine Log State Forest": "limited",
+        "Gulf Islands National Seashore": "limited"
+      },
+      "camp_links": [
+        [
+          "The Florida Trail on Eglin",
+          "https://eglin.isportsman.net/FloridaTrail.aspx"
+        ],
+        [
+          "Permits and reservations, from the Florida Trail Association",
+          "https://floridatrail.org/permits/"
+        ],
+        [
+          "Florida’s rules for wildlife areas, northwest",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063"
+        ],
+        [
+          "The Florida Trail on the Gulf Islands, from the National Park Service",
+          "https://www.nps.gov/thingstodo/florida-national-scenic-trail.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://eglin.isportsman.net/FloridaTrail.aspx",
+        "https://floridatrail.org/permits/",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063",
+        "https://www.nps.gov/thingstodo/florida-national-scenic-trail.htm",
+        "https://floridatrail.org/trail-closures-and-notices/",
+        "https://floridatrail.org/11-24-2026-western-panhandle-trail-conditions/",
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Pine-Log-State-Forest"
+      ]
+    },
+    "florida-trail-blackwater": {
+      "name": "Florida Trail (Blackwater side trail)",
+      "where": "Side trail from Eglin through Blackwater River State Forest to the Alabama line. The Eastern Continental Trail goes this way",
+      "link": "https://floridatrail.org/the-florida-trail-by-region/",
+      "rel": [
+        14480287
+      ],
+      "stops": [
+        [
+          -86.8548,
+          30.6328
+        ],
+        [
+          -86.8881,
+          30.6618
+        ],
+        [
+          -86.8822,
+          30.712
+        ],
+        [
+          -86.8839,
+          30.7854
+        ],
+        [
+          -86.7,
+          30.9051
+        ],
+        [
+          -86.776,
+          30.9969
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "miles": 45.9,
+      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+      "wikipedia": null,
+      "camp": "In Blackwater River State Forest and on the Hutton land camp only at the marked campsites, all year.",
+      "allow": {
+        "Blackwater River State Forest": "limited",
+        "Hutton": "limited"
+      },
+      "camp_links": [
+        [
+          "Florida’s rules for wildlife areas, northwest",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ],
+        [
+          "Blackwater River State Forest, from the Florida Forest Service",
+          "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Blackwater-River-State-Forest"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-68A-15-063",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Blackwater-River-State-Forest",
+        "https://floridatrail.org/trail-closures-and-notices/"
+      ]
+    },
+    "eastern-continental-trail-keys": {
+      "name": "Eastern Continental Trail (Key West to Big Cypress)",
+      "where": "From Key West over the Keys and along the Everglades to the start of the Florida Trail at the Oasis Visitor Center",
+      "link": "https://www.floridastateparks.org/parks-and-trails/florida-keys-overseas-heritage-trail",
+      "rel": [
+        2119335,
+        20066137,
+        20066136,
+        14480290
+      ],
+      "stops": [
+        [
+          -81.7975,
+          24.5465
+        ],
+        [
+          -80.4442,
+          25.2869
+        ],
+        [
+          -80.4984,
+          25.761
+        ],
+        [
+          -81.0343,
+          25.7602
+        ],
+        [
+          -81.0338,
+          25.8572
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 200,
+      "miles_from": "https://floridahikes.com/eastern-continental-trail/",
+      "wikipedia": null,
+      "camp": "In the Keys some state parks have campsites, and there are private ones. In the backcountry of Big Cypress you may camp in a tent, but not within half a mile of roads and developed areas. Nobody has checked the rules of the South Dade Greenway and the levees for this map yet.",
+      "allow": {
+        "Big Cypress National Preserve": "yes"
+      },
+      "camp_links": [
+        [
+          "Florida Keys Overseas Heritage Trail, from Florida State Parks",
+          "https://www.floridastateparks.org/parks-and-trails/florida-keys-overseas-heritage-trail"
+        ],
+        [
+          "Camping in Big Cypress, from the National Park Service",
+          "https://www.nps.gov/bicy/planyourvisit/eatingsleeping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.floridastateparks.org/parks-and-trails/florida-keys-overseas-heritage-trail",
+        "https://floridahikes.com/eastern-continental-trail/",
+        "https://www.nps.gov/bicy/planyourvisit/eatingsleeping.htm",
+        "https://www.nps.gov/bicy/learn/management/upload/BICY-Compendium-Final-07-22-2026_digitallysigned.pdf"
+      ],
+      "limited": true,
+      "note": "Mostly bicycle paths, roads and levees"
+    },
+    "ocean-to-lake": {
+      "name": "Ocean to Lake Hiking Trail",
+      "where": "From the beach at Hobe Sound through Jonathan Dickinson State Park and Corbett to Lake Okeechobee near Port Mayaca",
+      "link": "https://www.loxfltrail.org/Ocean2LakeHikingTrail.html",
+      "rel": [
+        7037710
+      ],
+      "go": "east",
+      "blaze": "orange",
+      "miles": 61.4,
+      "miles_from": "https://www.loxfltrail.org/OTLDataBook.pdf",
+      "wikipedia": "Ocean to Lake Trail",
+      "camp": "Camp only at the named camps along the trail. The two in Jonathan Dickinson State Park need a permit and cost a fee, and the two in Loxahatchee Slough need a permit before you go. No fires at the Big Marsh, Soggy Socks and Lucky Hammock camps. No camping in Hungryland, at Riverbend Park or on the banks of canals.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Camps and permits, from the Loxahatchee chapter of the Florida Trail Association",
+          "https://www.loxfltrail.org/O2LakeContacts.pdf"
+        ],
+        [
+          "Camping at Jonathan Dickinson State Park",
+          "https://www.floridastateparks.org/parks-and-trails/jonathan-dickinson-state-park/experiences-amenities"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.loxfltrail.org/Ocean2LakeHikingTrail.html",
+        "https://www.loxfltrail.org/OTLDataBook.pdf",
+        "https://www.loxfltrail.org/O2LakeContacts.pdf",
+        "https://www.floridastateparks.org/parks-and-trails/jonathan-dickinson-state-park/experiences-amenities"
+      ]
+    },
+    "citrus-withlacoochee": {
+      "name": "Citrus Hiking Trail",
+      "where": "Four loops in the Citrus Tract of Withlacoochee State Forest, near Inverness",
+      "link": "https://suncoast.floridatrail.org/web/citrus_hiking_trail.php",
+      "ways": [
+        "citrus.*(trail|loop)|^loop [a-d]\\b|^florida (national scenic )?trail",
+        [
+          28.68,
+          -82.5,
+          28.86,
+          -82.32
+        ]
+      ],
+      "loop": true,
+      "miles": 40.6,
+      "miles_from": "https://floridatrail.org/the-florida-trail-by-region/",
+      "camp": "Camp only in the camp zones on Loops B, C and D, inside the trees with yellow bands. The first to come gets the place. Make only a small fire to cook. Carry out your trash.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "The Florida Forest Service’s leaflet for the trail",
+          "https://ccmedia.fdacs.gov/content/download/82291/file/Citrus%20Hiking%20Trails%20Revised%2003-2018.pdf"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "blaze": "",
+      "sources": [
+        "https://suncoast.floridatrail.org/web/citrus_hiking_trail.php",
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://ccmedia.fdacs.gov/content/download/82291/file/Citrus%20Hiking%20Trails%20Revised%2003-2018.pdf",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+      ]
+    },
+    "richloam-withlacoochee": {
+      "name": "Richloam Hiking Trail",
+      "where": "North and south loop in the Richloam Tract of Withlacoochee State Forest, east of Dade City",
+      "link": "https://suncoast.floridatrail.org/web/richloam_hiking_trail.php",
+      "ways": [
+        "^richloam",
+        [
+          28.42,
+          -82.22,
+          28.6,
+          -82.0
+        ]
+      ],
+      "loop": true,
+      "blaze": "yellow",
+      "miles": 25.9,
+      "miles_from": "https://floridatrail.org/the-florida-trail-by-region/",
+      "camp": "Camp only in the camp zones, inside the trees with yellow bands. Make only a small fire to cook.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "The Florida Forest Service’s leaflet for the trail",
+          "https://ccmedia.fdacs.gov/content/download/82304/file/RichloamHikingTrailBrochure-032020.pdf"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "sources": [
+        "https://suncoast.floridatrail.org/web/richloam_hiking_trail.php",
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://ccmedia.fdacs.gov/content/download/82304/file/RichloamHikingTrailBrochure-032020.pdf",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+      ]
+    },
+    "croom-withlacoochee": {
+      "name": "Croom Hiking Trail",
+      "where": "Three loops in the Croom Tract of Withlacoochee State Forest, near Brooksville",
+      "link": "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Withlacoochee-State-Forest",
+      "ways": [
+        "croom.*(trail|loop)|^loop [a-c]\\b|^florida (national scenic )?trail",
+        [
+          28.53,
+          -82.36,
+          28.64,
+          -82.18
+        ]
+      ],
+      "loop": true,
+      "blaze": "yellow",
+      "miles": 20.1,
+      "miles_from": "https://floridatrail.org/the-florida-trail-by-region/",
+      "camp": "Camp only in the two primitive camp zones, West and East, inside the trees with yellow bands. Make only a small fire to cook.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "The Florida Forest Service’s leaflet for the trail",
+          "https://ccmedia.fdacs.gov/content/download/115593/file/croom-hiking-trail-brochure.pdf"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "sources": [
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Withlacoochee-State-Forest",
+        "https://floridatrail.org/the-florida-trail-by-region/",
+        "https://ccmedia.fdacs.gov/content/download/115593/file/croom-hiking-trail-brochure.pdf",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+      ]
+    },
+    "myakka": {
+      "name": "Myakka Hiking Trail",
+      "where": "Loops through the prairie of Myakka River State Park, east of Sarasota",
+      "link": "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/experiences-amenities",
+      "rel": [
+        4489501
+      ],
+      "loop": true,
+      "miles": 38.9,
+      "miles_from": "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/experiences-amenities",
+      "camp": "Camp only at the six primitive campgrounds along the trail. Reserve a site by phone with the park. There is a fee for each person and night, and at most four people to a site. Three of the six have a pump, and its water has to be treated. No pets.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Primitive camping at Myakka River State Park",
+          "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/experiences-amenities"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "blaze": "",
+      "sources": [
+        "https://www.floridastateparks.org/parks-and-trails/myakka-river-state-park/experiences-amenities"
+      ]
+    },
+    "torreya": {
+      "name": "Torreya State Park loops",
+      "where": "Two loops over the bluffs of the Apalachicola River in Torreya State Park, near Bristol",
+      "link": "https://www.floridastateparks.org/parks-and-trails/torreya-state-park/experiences-amenities",
+      "ways": [
+        "torreya|rock bluff|river bluff|weeping ridge",
+        [
+          30.53,
+          -85.0,
+          30.61,
+          -84.92
+        ]
+      ],
+      "loop": true,
+      "miles": 13,
+      "miles_from": "https://www.floridastateparks.org/sites/default/files/media/file/tor-brochure.pdf",
+      "camp": "Camp only at the park’s primitive camps, which you reach on foot. Reserve a site ahead with Florida State Parks.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Primitive camping at Torreya State Park",
+          "https://www.floridastateparks.org/parks-and-trails/torreya-state-park/experiences-amenities"
+        ],
+        [
+          "The park’s leaflet",
+          "https://www.floridastateparks.org/sites/default/files/media/file/tor-brochure.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "blaze": "",
+      "sources": [
+        "https://www.floridastateparks.org/parks-and-trails/torreya-state-park/experiences-amenities",
+        "https://www.floridastateparks.org/sites/default/files/media/file/tor-brochure.pdf"
+      ]
+    },
+    "wekiwa-springs": {
+      "name": "Wekiwa Springs Main Hiking Trail",
+      "where": "Loop in Wekiwa Springs State Park, near Apopka and Orlando",
+      "link": "https://www.floridastateparks.org/parks-and-trails/wekiwa-springs-state-park/experiences-amenities",
+      "rel": [
+        16762495
+      ],
+      "loop": true,
+      "blaze": "white",
+      "miles": null,
+      "camp": "Camp only at the park’s two hike-in sites, Camp Cozy and Big Fork. You need a reservation, by phone with the park, and there is a fee for each person and night. Be there two hours before the park closes.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Primitive camping at Wekiwa Springs State Park",
+          "https://www.floridastateparks.org/parks-and-trails/wekiwa-springs-state-park/experiences-amenities"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "sources": [
+        "https://www.floridastateparks.org/parks-and-trails/wekiwa-springs-state-park/experiences-amenities",
+        "https://www.openstreetmap.org/relation/16762495"
+      ]
+    },
+    "arbuckle": {
+      "name": "Arbuckle Trail",
+      "where": "Around the Arbuckle Tract of Lake Wales Ridge State Forest, near Frostproof",
+      "link": "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Lake-Wales-Ridge-State-Forest",
+      "ways": [
+        "arbuckle",
+        [
+          27.6,
+          -81.48,
+          27.73,
+          -81.34
+        ]
+      ],
+      "loop": true,
+      "miles": 25,
+      "miles_from": "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Lake-Wales-Ridge-State-Forest",
+      "camp": "Camp only at the trail’s eight hike-in campsites, with a reservation.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Lake Wales Ridge State Forest, from the Florida Forest Service",
+          "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Lake-Wales-Ridge-State-Forest"
+        ],
+        [
+          "Florida’s rule for camping in state forests",
+          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "blaze": "",
+      "sources": [
+        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Lake-Wales-Ridge-State-Forest",
+        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+      ]
+    },
+    "coastal-prairie": {
+      "name": "Coastal Prairie Trail",
+      "where": "Everglades National Park, from the Flamingo campground to Clubhouse Beach",
+      "link": "https://www.nps.gov/ever/planyourvisit/coastal-prairie-trail.htm",
+      "rel": [
+        4616526
+      ],
+      "go": "east",
+      "note": "Open, but no longer kept clear",
+      "miles": 7.5,
+      "miles_from": "https://www.nps.gov/ever/planyourvisit/coastal-prairie-trail.htm",
+      "camp": "Camp at Clubhouse Beach, at the end of the trail. You need a wilderness permit from Recreation.gov, for a fee. On beach sites make a fire only below the high-tide line.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Coastal Prairie Trail, from the National Park Service",
+          "https://www.nps.gov/ever/planyourvisit/coastal-prairie-trail.htm"
+        ],
+        [
+          "Wilderness trips in the Everglades, from the National Park Service",
+          "https://www.nps.gov/ever/planyourvisit/wilderness-trip-planner.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "wikipedia": null,
+      "blaze": "",
+      "sources": [
+        "https://www.nps.gov/ever/planyourvisit/coastal-prairie-trail.htm",
+        "https://www.nps.gov/ever/planyourvisit/wilderness-trip-planner.htm"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Lake Okeechobee Scenic Trail",
+      "It is the two Florida Trail pieces around the lake"
+    ],
+    [
+      "Jonathan Dickinson State Park loops",
+      "A white loop of about 8 miles and a green one of 5. The park’s two backpack camps are on the Ocean to Lake Hiking Trail, which is here"
+    ],
+    [
+      "Bradwell Bay, St. Marks, Econfina Creek and Jackson Red Ground Trail",
+      "Parts of the Florida Trail pieces"
+    ],
+    [
+      "Big Oak Trail",
+      "12.5 miles at Suwannee River State Park, partly the Florida Trail. The park’s page names no camp on it"
+    ],
+    [
+      "DuPuis loops",
+      "Four loops, 22 miles, with three free backpack camps. No route in OpenStreetMap, and neither the names of its paths nor its box could be checked. The Ocean to Lake Hiking Trail goes through"
+    ],
+    [
+      "Lower Wekiva Loop",
+      "About 11 miles, relation 16773882. It has only one camp zone"
+    ],
+    [
+      "Lake Kissimmee State Park loops",
+      "Two short loops, 13 miles together, with two camps"
+    ],
+    [
+      "Florida Coast-to-Coast Trail, Withlacoochee State Trail, Palatka-Lake Butler State Trail",
+      "Paved bicycle and rail trails. The Florida Trail uses parts of some"
+    ]
+  ],
+  "to_check": [
+    "The Florida Trail’s relations were read as lists of ways. Whether they have holes was not measured, except that relation 14480290 starts at the south end and 14480287 has the north end and reaches the Alabama line.",
+    "The stops of the Florida Trail are from the official line on the Florida Trail Association’s map. The borders at Winquepin Street and at Blountstown are worked out from the miles in the data book: no free page names them.",
+    "Clewiston is the border at Lake Okeechobee because the detour of the closed Miami Canal ends there. The data book’s miles are for the old border near Lake Harbor, about 8 miles east. OpenStreetMap may have either way.",
+    "Eastern Continental Trail: the road from Key Largo to the South Dade Greenway, about 10 miles on US 1, may be in none of the relations. The same is true for the 8 miles from Loop Road to the Oasis Visitor Center.",
+    "Big Cypress: the club says that permits ended in July 2025, but some pages of the National Park Service still speak of one.",
+    "Lake Okeechobee: the page of the Army Corps of Engineers refused to open, so camping there is from a search. An old page says that no permit is needed. The number of camps differs: 13 or 14.",
+    "National forests: the Forest Service’s pages refused to open. The rules are from the Florida Trail Association and from the state’s rules for wildlife areas. They are marked as limited because of the hunting season.",
+    "Suwannee River: the district asks for no permit beside the Florida Trail, but the state’s rules for Big Shoals, Holton Creek and Middle Aucilla speak of the district’s permit.",
+    "Blackwater side trail: blue on the Florida Trail Association’s map, but orange in OpenStreetMap.",
+    "Citrus: the forest’s leaflet says that the loops have yellow blazes, the club’s page says orange. So there is no color.",
+    "Citrus, Croom, Torreya and Arbuckle: the names of the paths in OpenStreetMap are not verified. For Richloam the names were seen for the south loop only. That Arbuckle is a loop is not verified.",
+    "Myakka: the relation has 32.6 miles, the park says 38.9. Blaze color not found.",
+    "Torreya: whether the trails are open after Hurricane Isaias of October 2026 is not known. No blaze color found for Arbuckle, Torreya and Coastal Prairie.",
+    "Closures that will end one day: the Miami Canal, parts of the western Panhandle such as the Yellow River Ravines, Sugar Creek on the Suwannee, and high water at Little Big Econ."
+  ]
+}

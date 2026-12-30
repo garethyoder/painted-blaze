@@ -1,0 +1,947 @@
+{
+  "state": "CO",
+  "checked": "2026-12-30",
+  "trails": {
+    "colorado-trail-north": {
+      "name": "Colorado Trail (Denver to Marshall Pass)",
+      "where": "From Waterton Canyon near Denver over Kenosha Pass, Breckenridge, Twin Lakes and the east side of the Collegiate Peaks to Marshall Pass",
+      "link": "https://coloradotrail.org/trail/",
+      "rel": [
+        19469031,
+        19467582,
+        19469030
+      ],
+      "stops": [
+        [
+          -105.0937,
+          39.491
+        ],
+        [
+          -106.2492,
+          38.3917
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "With the east route around the Collegiate Peaks. The west route is a trail of its own here",
+      "miles": 267.5,
+      "miles_from": "https://coloradotrail.org/trail/segments-of-the-ct/",
+      "wikipedia": null,
+      "camp": "Camping is allowed along most of the trail, but not in Waterton Canyon, by the South Platte River, or on private land. In the first miles, in the South Platte Ranger District, camp half a mile from campgrounds and trailheads, and 100 feet from water and trails. The Lost Creek and Collegiate Peaks wildernesses ask for 100 feet too, and for a free permit at the way in. No fires above 11,000 feet in the Collegiate Peaks. No dogs in Waterton Canyon.",
+      "allow": {
+        "Pike National Forest": "limited",
+        "San Isabel National Forest": "yes",
+        "Lost Creek Wilderness": "yes",
+        "Collegiate Peaks Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Questions and answers, from the Colorado Trail Foundation",
+          "https://coloradotrail.org/traveling-the-ct/faq/"
+        ],
+        [
+          "Camping in the South Platte Ranger District, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/recreation/south-platte-ranger-district-recreation"
+        ],
+        [
+          "Food storage, from the Colorado Trail Foundation",
+          "https://coloradotrail.org/traveling-the-ct/food-storage/"
+        ],
+        [
+          "Rules of the Collegiate Peaks Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations"
+        ],
+        [
+          "Rules of the Lost Creek Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/alerts/lost-creek-wilderness-occupancy-and-use-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://coloradotrail.org/trail/",
+        "https://coloradotrail.org/trail/segments-of-the-ct/",
+        "https://coloradotrail.org/traveling-the-ct/faq/",
+        "https://coloradotrail.org/traveling-the-ct/food-storage/",
+        "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations",
+        "https://www.fs.usda.gov/r02/psicc/alerts/lost-creek-wilderness-occupancy-and-use-restrictions",
+        "https://www.fs.usda.gov/r02/psicc/recreation/south-platte-ranger-district-recreation",
+        "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+      ]
+    },
+    "colorado-trail-south": {
+      "name": "Colorado Trail (Marshall Pass to Durango)",
+      "where": "From Marshall Pass through the La Garita and San Juan Mountains, past Silverton, to Junction Creek near Durango",
+      "link": "https://coloradotrail.org/trail/",
+      "rel": [
+        19469031,
+        19467582,
+        19469030
+      ],
+      "stops": [
+        [
+          -106.2492,
+          38.3917
+        ],
+        [
+          -107.90288,
+          37.33135
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 218.7,
+      "miles_from": "https://coloradotrail.org/trail/segments-of-the-ct/",
+      "wikipedia": null,
+      "camp": "Camping is allowed along most of the trail, but not on private land near towns. Fill in the free permit where the trail enters a wilderness. In the San Juan National Forest and in the Weminuche Wilderness, camp 100 feet or more from water. Keep food out of reach of bears: the Colorado Trail Foundation advises a hard bear canister.",
+      "allow": {
+        "San Juan National Forest": "yes",
+        "Rio Grande National Forest": "yes",
+        "Gunnison National Forest": "yes",
+        "Weminuche Wilderness": "yes",
+        "La Garita Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Questions and answers, from the Colorado Trail Foundation",
+          "https://coloradotrail.org/traveling-the-ct/faq/"
+        ],
+        [
+          "Food storage, from the Colorado Trail Foundation",
+          "https://coloradotrail.org/traveling-the-ct/food-storage/"
+        ],
+        [
+          "Rules of the wildernesses, from the San Juan National Forest",
+          "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations"
+        ],
+        [
+          "Camping in the San Juan National Forest",
+          "https://www.fs.usda.gov/r02/sanjuan/recreation/dispersed-camping-guidelines"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://coloradotrail.org/trail/",
+        "https://coloradotrail.org/trail/segments-of-the-ct/",
+        "https://coloradotrail.org/traveling-the-ct/faq/",
+        "https://coloradotrail.org/traveling-the-ct/food-storage/",
+        "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations",
+        "https://www.fs.usda.gov/r02/sanjuan/recreation/dispersed-camping-guidelines"
+      ]
+    },
+    "collegiate-west": {
+      "name": "Colorado Trail (Collegiate West)",
+      "where": "From Twin Lakes along the Continental Divide, over Hope Pass, Cottonwood Pass and Monarch Pass, to the ridge above South Fooses Creek",
+      "link": "https://coloradotrail.org/trail/segments-of-the-ct/",
+      "rel": [
+        3823497
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Shares its line with the Continental Divide Trail. With the east route it makes the Collegiate Loop, about 160 miles",
+      "miles": 83.2,
+      "miles_from": "https://coloradotrail.org/trail/segments-of-the-ct/",
+      "wikipedia": null,
+      "camp": "Camping is allowed along most of the trail, but not on private land. Fill in the free permit where the trail enters the Collegiate Peaks Wilderness. There, camp 100 feet or more from lakes, streams and trails, and make no fire above 11,000 feet or within 100 feet of water and trails. Along the Monarch Crest the Forest Service asks for 100 feet from the trail. The Colorado Trail Foundation advises a hard bear canister.",
+      "allow": {
+        "San Isabel National Forest": "yes",
+        "Gunnison National Forest": "yes",
+        "Collegiate Peaks Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Questions and answers, from the Colorado Trail Foundation",
+          "https://coloradotrail.org/traveling-the-ct/faq/"
+        ],
+        [
+          "Rules of the Collegiate Peaks Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations"
+        ],
+        [
+          "Monarch Crest, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/recreation/trails/continental-divide-trail-531-monarch-crest"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://coloradotrail.org/trail/segments-of-the-ct/",
+        "https://coloradotrail.org/traveling-the-ct/faq/",
+        "https://coloradotrail.org/traveling-the-ct/food-storage/",
+        "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations",
+        "https://www.fs.usda.gov/r02/psicc/recreation/trails/continental-divide-trail-531-monarch-crest"
+      ]
+    },
+    "continental-divide-co-south": {
+      "name": "Continental Divide Trail (Colorado, New Mexico to Monarch Pass)",
+      "where": "From the New Mexico line near Cumbres Pass through the South San Juan and Weminuche wildernesses to Monarch Pass",
+      "link": "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+      "rel": [
+        19113150
+      ],
+      "stops": [
+        [
+          -106.45715,
+          36.9939
+        ],
+        [
+          -106.3256,
+          38.4966
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp along the trail in the national forests. In the South San Juan and Weminuche wildernesses, camp 100 feet or more from water, and make no wood fire closer than that. Groups are limited to 15 people there. Along the Monarch Crest the Forest Service asks for 100 feet from the trail. Some wildernesses have a box with a free permit that you have to fill in.",
+      "allow": {
+        "San Juan National Forest": "yes",
+        "Rio Grande National Forest": "yes",
+        "Gunnison National Forest": "yes",
+        "Weminuche Wilderness": "yes",
+        "South San Juan Wilderness": "yes",
+        "La Garita Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/explore-the-trail/thruhiking/"
+        ],
+        [
+          "Rules of the wildernesses, from the San Juan National Forest",
+          "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations"
+        ],
+        [
+          "Weminuche and South San Juan, from the Rio Grande National Forest",
+          "https://www.fs.usda.gov/r02/riogrande/alerts/weminuche-wilderness-and-south-san-juan-wilderness-restrictions"
+        ],
+        [
+          "Monarch Crest, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/recreation/trails/continental-divide-trail-531-monarch-crest"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations",
+        "https://www.fs.usda.gov/r02/riogrande/alerts/weminuche-wilderness-and-south-san-juan-wilderness-restrictions",
+        "https://www.fs.usda.gov/r02/sanjuan/recreation/dispersed-camping-guidelines",
+        "https://www.fs.usda.gov/r02/psicc/recreation/trails/continental-divide-trail-531-monarch-crest"
+      ]
+    },
+    "continental-divide-co-central": {
+      "name": "Continental Divide Trail (Colorado, Monarch Pass to Berthoud Pass)",
+      "where": "From Monarch Pass along the Collegiate Peaks, past Twin Lakes, Copper Mountain and Grays Peak, to Berthoud Pass",
+      "link": "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+      "rel": [
+        19113150
+      ],
+      "stops": [
+        [
+          -106.3256,
+          38.4966
+        ],
+        [
+          -105.7767,
+          39.7981
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp along the trail in the national forests. Fill in the free permit where the trail enters a wilderness. In the Collegiate Peaks Wilderness, camp 100 feet or more from lakes, streams and trails, and make no fire above 11,000 feet. Near Leadville and Salida food has to be out of reach of bears: 10 feet up and 4 feet out from the tree, or in a hard container.",
+      "allow": {
+        "San Isabel National Forest": "yes",
+        "Gunnison National Forest": "yes",
+        "Collegiate Peaks Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/explore-the-trail/thruhiking/"
+        ],
+        [
+          "Rules of the Collegiate Peaks Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations"
+        ],
+        [
+          "Food storage, from the Pike and San Isabel National Forests",
+          "https://www.fs.usda.gov/r02/psicc/alerts/food-storage-prohibitions-pike-san-isabel-national-forests"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.fs.usda.gov/r02/gmug/alerts/collegiate-peaks-wilderness-occupancy-and-use-regulations",
+        "https://www.fs.usda.gov/r02/psicc/alerts/food-storage-prohibitions-pike-san-isabel-national-forests"
+      ]
+    },
+    "continental-divide-co-north": {
+      "name": "Continental Divide Trail (Colorado, Berthoud Pass to Wyoming)",
+      "where": "From Berthoud Pass through the Indian Peaks, Rocky Mountain National Park and the Mount Zirkel Wilderness to the Wyoming line",
+      "link": "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+      "rel": [
+        19113150
+      ],
+      "stops": [
+        [
+          -105.7767,
+          39.7981
+        ],
+        [
+          -105.6947,
+          40.3096
+        ],
+        [
+          -106.8613,
+          41.0026
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In Rocky Mountain National Park, camp only at the sites on your permit, which has a fee. A hard bear canister is required, and fires are forbidden. In the Indian Peaks Wilderness you need a permit from Recreation.gov from June 1 to September 15. In the James Peak Wilderness, camp 100 feet or more from water and trail, and make no fire. In the Mount Zirkel Wilderness, camp 100 feet or more from lakes, streams and trails.",
+      "allow": {
+        "Rocky Mountain National Park": "limited",
+        "Indian Peaks Wilderness": "limited",
+        "James Peak Wilderness": "yes",
+        "Mount Zirkel Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Backpacking in Rocky Mountain National Park",
+          "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm"
+        ],
+        [
+          "Permits for the Indian Peaks Wilderness",
+          "https://www.recreation.gov/permits/4675318"
+        ],
+        [
+          "Permits, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/explore-the-trail/thruhiking/"
+        ],
+        [
+          "The trail in the Arapaho and Roosevelt National Forests",
+          "https://www.fs.usda.gov/r02/arp/recreation/trails/continental-divide-trail-arapaho-and-roosevelt-national-forests"
+        ],
+        [
+          "Mount Zirkel Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/mount-zirkel-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm",
+        "https://www.recreation.gov/permits/4675318",
+        "https://www.fs.usda.gov/r02/arp/recreation/trails/continental-divide-trail-arapaho-and-roosevelt-national-forests",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/mount-zirkel-wilderness"
+      ]
+    },
+    "four-pass-loop": {
+      "name": "Four Pass Loop",
+      "where": "Maroon Bells-Snowmass Wilderness near Aspen, over West Maroon, Frigid Air, Trail Rider and Buckskin passes",
+      "link": "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness",
+      "ways": [
+        "maroon|north fork|crystal|geneva|trail rider|snowmass|frigid|four pass|fravert",
+        [
+          39.02,
+          -107.066,
+          39.125,
+          -106.94
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Four passes above 12,000 feet. Often under snow from October to June",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Every night needs a permit from Recreation.gov for the zone where you camp, all year. In the busy season it has a fee. A bear canister is required. Camp 100 feet or more from lakes, streams and trails. Within a quarter mile of Crater Lake and Geneva Lake, camp only at the designated sites. No fires above 10,800 feet, within a quarter mile of Crater Lake, or within 100 feet of water and trails.",
+      "allow": {
+        "Maroon Bells": "limited"
+      },
+      "camp_links": [
+        [
+          "Maroon Bells-Snowmass Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness"
+        ],
+        [
+          "Overnight permits, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675333"
+        ],
+        [
+          "Rules of the wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/whiteriver/alerts/maroon-bells-snowmass-wilderness-camping-and-other-rules"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness",
+        "https://www.recreation.gov/permits/4675333",
+        "https://www.fs.usda.gov/r02/whiteriver/alerts/maroon-bells-snowmass-wilderness-camping-and-other-rules",
+        "https://www.cmc.org/education-adventure/trips/routes-places/four-pass-loop"
+      ]
+    },
+    "conundrum-creek": {
+      "name": "Conundrum Creek Trail",
+      "where": "Maroon Bells-Snowmass Wilderness near Aspen, from the trailhead to Conundrum Hot Springs",
+      "link": "https://www.fs.usda.gov/r02/whiteriver/recreation/trails/conundrum-creek-trailhead-1981",
+      "ways": [
+        "^conundrum",
+        [
+          38.985,
+          -106.93,
+          39.13,
+          -106.84
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "To hot springs, and back the same way",
+      "miles": 8.5,
+      "miles_from": "https://www.fs.usda.gov/r02/whiteriver/recreation/trails/conundrum-creek-trailhead-1981",
+      "wikipedia": null,
+      "camp": "Every night needs a permit from Recreation.gov, all year. Camp only at the numbered site that you reserved. From June 1 to September 1 you may stay three nights. A bear canister is required. No campfires, and no dogs in the valley above Silver Dollar Pond.",
+      "allow": {
+        "Maroon Bells": "limited"
+      },
+      "camp_links": [
+        [
+          "Conundrum Creek Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r02/whiteriver/recreation/trails/conundrum-creek-trailhead-1981"
+        ],
+        [
+          "Overnight permits, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675333"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/whiteriver/recreation/trails/conundrum-creek-trailhead-1981",
+        "https://www.recreation.gov/permits/4675333",
+        "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness"
+      ]
+    },
+    "lost-creek-loop": {
+      "name": "Lost Creek Wilderness Loop",
+      "where": "Pike National Forest southwest of Denver, over Hankins Pass and McCurdy Park and back along Goose Creek",
+      "link": "https://www.fs.usda.gov/r02/psicc/recreation/lost-creek-wilderness",
+      "ways": [
+        "goose creek|hankins pass|lake park|brookside|mccurdy",
+        [
+          39.15,
+          -105.47,
+          39.25,
+          -105.36
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": 24,
+      "miles_from": "https://www.cmc.org/education-adventure/trips/routes-places/bpx-routes-places/bpx-3-day-goose-creek-mccurdy-park-loop",
+      "wikipedia": null,
+      "camp": "Fill in the free permit at the trailhead. Camp 100 feet or more from lakes, streams and trails, and make no campfire closer than that. The Forest Service advises a stove. Groups are limited to 15 people. Dogs have to be on a leash.",
+      "allow": {
+        "Lost Creek Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Lost Creek Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/recreation/lost-creek-wilderness"
+        ],
+        [
+          "Rules of the wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/alerts/lost-creek-wilderness-occupancy-and-use-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/psicc/recreation/lost-creek-wilderness",
+        "https://www.fs.usda.gov/r02/psicc/alerts/lost-creek-wilderness-occupancy-and-use-restrictions",
+        "https://www.cmc.org/education-adventure/trips/routes-places/bpx-routes-places/bpx-3-day-goose-creek-mccurdy-park-loop"
+      ]
+    },
+    "elk-park-needleton": {
+      "name": "Elk Park to Needleton",
+      "where": "Weminuche Wilderness, between two stops of the Durango and Silverton train, by Elk Creek, Vallecito Creek, Columbine Pass and Chicago Basin",
+      "link": "https://www.fs.usda.gov/r02/sanjuan/recreation/weminuche-wilderness",
+      "ways": [
+        "elk creek|elk park|colorado trail|continental divide|vallecito|johnson creek|needle",
+        [
+          37.56,
+          -107.72,
+          37.745,
+          -107.47
+        ]
+      ],
+      "stops": [
+        [
+          -107.6594,
+          37.7266
+        ],
+        [
+          -107.6951,
+          37.6229
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The train stops at both ends",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "No permit is needed. Camp 100 feet or more from water. Groups are limited to 15 people. In the Needle Creek valley, with Chicago Basin, and in Vestal Basin, campfires and wood stoves are forbidden. Camping is forbidden at Twin Lakes above Chicago Basin. The Forest Service lists more places near Needle Creek and in Vestal Basin with limits on camping: read its rules before you go.",
+      "allow": {
+        "Weminuche Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the wildernesses, from the San Juan National Forest",
+          "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations"
+        ],
+        [
+          "Needle Creek Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r02/sanjuan/recreation/trails/needle-creek-trail"
+        ],
+        [
+          "Weminuche and South San Juan, from the Rio Grande National Forest",
+          "https://www.fs.usda.gov/r02/riogrande/alerts/weminuche-wilderness-and-south-san-juan-wilderness-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/sanjuan/wilderness/wilderness-rules-and-regulations",
+        "https://www.fs.usda.gov/r02/sanjuan/recreation/trails/needle-creek-trail",
+        "https://www.fs.usda.gov/r02/riogrande/alerts/weminuche-wilderness-and-south-san-juan-wilderness-restrictions",
+        "https://www.fs.usda.gov/r02/sanjuan/recreation/weminuche-wilderness"
+      ]
+    },
+    "continental-divide-loop": {
+      "name": "Continental Divide Loop (Rocky Mountain)",
+      "where": "Rocky Mountain National Park, from Grand Lake up the North Inlet and Tonahutu trails, which meet near Flattop Mountain",
+      "link": "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm",
+      "rel": [
+        6747529
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at the park’s numbered or named sites that are on your permit. The permit has a fee. Reserve it at Recreation.gov from March 1, and pick it up yourself at a wilderness office. Bring a hard bear canister: without one you get no permit. Keep it 200 feet from your tent. Campfires are forbidden.",
+      "allow": {
+        "Rocky Mountain National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking in Rocky Mountain National Park",
+          "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm"
+        ],
+        [
+          "The campsites, from the park",
+          "https://www.nps.gov/romo/planyourvisit/site_details.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/romo/planyourvisit/wilderness-overnight-backpacking.htm",
+        "https://www.nps.gov/romo/planyourvisit/site_details.htm",
+        "https://www.nps.gov/romo/planyourvisit/tonahutu-meadows.htm"
+      ]
+    },
+    "pawnee-buchanan-loop": {
+      "name": "Pawnee–Buchanan Loop",
+      "where": "Indian Peaks Wilderness near Nederland, over Pawnee Pass and Buchanan Pass",
+      "link": "https://www.fs.usda.gov/r02/arp/recreation/indian-peaks-wilderness",
+      "ways": [
+        "pawnee pass|buchann?an pass|cascade creek|beaver creek|mitchell|long lake|brainard",
+        [
+          40.055,
+          -105.72,
+          40.15,
+          -105.55
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "From June 1 to September 15 every night needs a permit from Recreation.gov, for the zone where you camp. It has a fee. Camp 100 feet or more from lakes, streams and trails. Fires are forbidden on the east side of the Divide, and at Pawnee, Crater and other lakes on the west side. Four Lakes is closed to camping from May 1 to November 15. Bear canisters are required near all trailheads, and advised everywhere.",
+      "allow": {
+        "Indian Peaks Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Overnight permits, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675318"
+        ],
+        [
+          "Indian Peaks Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/arp/recreation/indian-peaks-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.recreation.gov/permits/4675318",
+        "https://www.fs.usda.gov/r02/arp/recreation/indian-peaks-wilderness"
+      ]
+    },
+    "zirkel-circle": {
+      "name": "Zirkel Circle",
+      "where": "Mount Zirkel Wilderness near Steamboat Springs, past Gilpin Lake and Gold Creek Lake",
+      "link": "https://www.fs.usda.gov/r02/mbrtb/recreation/trails/slavonia-trailhead-trail-1150-1161-1162",
+      "ways": [
+        "gilpin|gold creek",
+        [
+          40.76,
+          -106.74,
+          40.81,
+          -106.66
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": 11,
+      "miles_from": "https://www.steamboatchamber.com/blog/post/explore-nature-on-the-hike-to-gilpin-lake/",
+      "wikipedia": null,
+      "camp": "Camping is restricted within a quarter mile of Gilpin Lake and Gold Creek Lake. Elsewhere, camp and make fires 100 feet or more from lakes, streams and trails, or farther where a sign says so. The Forest Service advises 200 feet and a stove.",
+      "allow": {
+        "Mount Zirkel Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "The trails at Slavonia, from the Forest Service",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/trails/slavonia-trailhead-trail-1150-1161-1162"
+        ],
+        [
+          "Mount Zirkel Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/mount-zirkel-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/trails/slavonia-trailhead-trail-1150-1161-1162",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/mount-zirkel-wilderness",
+        "https://www.steamboatchamber.com/blog/post/explore-nature-on-the-hike-to-gilpin-lake/"
+      ]
+    },
+    "gore-range": {
+      "name": "Gore Range Trail",
+      "where": "Eagles Nest Wilderness, along the east side of the Gore Range from Copper Mountain to the Spring Creek area north of Green Mountain Reservoir",
+      "link": "https://www.fs.usda.gov/recarea/whiteriver/recreation/recarea?actid=51&recid=40689",
+      "ways": [
+        "^gore range",
+        [
+          39.49,
+          -106.32,
+          39.9,
+          -106.09
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 50,
+      "miles_from": "https://www.fs.usda.gov/recarea/whiteriver/recreation/recarea?actid=51&recid=40689",
+      "wikipedia": null,
+      "camp": "To camp, fill in the free form at the trailhead and carry it. Camp 100 feet or more from lakes, streams and trails, and not where a sign forbids it. No fires within 100 feet of streams and trails, within a quarter mile of a lake, or above 11,000 feet. Groups are limited to 15 people. Dogs have to be on a leash.",
+      "allow": {
+        "Eagles Nest Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Eagles Nest Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/whiteriver/recreation/eagles-nest-wilderness"
+        ],
+        [
+          "Rules of the wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/whiteriver/alerts/eagles-nest-wilderness-occupancy-and-use"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/whiteriver/recreation/eagles-nest-wilderness",
+        "https://www.fs.usda.gov/r02/whiteriver/alerts/eagles-nest-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/recarea/whiteriver/recreation/recarea?actid=51&recid=40689"
+      ]
+    },
+    "rainbow-trail-co": {
+      "name": "Rainbow Trail",
+      "where": "San Isabel National Forest, along the east foot of the Sangre de Cristo Mountains and west past Salida toward Marshall Pass",
+      "link": "https://www.fs.usda.gov/r02/psicc/recreation/trails/rainbow-trail-1336-san-carlos-ranger-district",
+      "rel": [
+        1627010,
+        6623518,
+        6632398
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Motorcycles and bicycles may use it too",
+      "miles": 105,
+      "miles_from": "https://trails.colorado.gov/trails/rainbow-20055",
+      "wikipedia": null,
+      "camp": "In the San Isabel National Forest, camp 100 feet or more from water, for at most 14 days. On side trails into the Sangre de Cristo Wilderness, camp 100 feet or more from trails too. Food has to be out of reach of bears: 10 feet up and 4 feet out from the tree, or in a hard container.",
+      "allow": {
+        "San Isabel National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Pike and San Isabel National Forests",
+          "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+        ],
+        [
+          "Food storage, from the Pike and San Isabel National Forests",
+          "https://www.fs.usda.gov/r02/psicc/alerts/food-storage-prohibitions-pike-san-isabel-national-forests"
+        ],
+        [
+          "Wildernesses, from the Pike and San Isabel National Forests",
+          "https://www.fs.usda.gov/r02/psicc/wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/psicc/recreation/trails/rainbow-trail-1336-san-carlos-ranger-district",
+        "https://trails.colorado.gov/trails/rainbow-20055",
+        "https://www.fs.usda.gov/r02/psicc/alerts/san-isabel-national-forest-occupancy-and-use-restrictions",
+        "https://www.fs.usda.gov/r02/psicc/alerts/food-storage-prohibitions-pike-san-isabel-national-forests",
+        "https://www.fs.usda.gov/r02/psicc/wilderness",
+        "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+      ]
+    },
+    "chinese-wall-loop": {
+      "name": "Chinese Wall and Devil’s Causeway Loop",
+      "where": "Flat Tops Wilderness near Yampa, from Stillwater Reservoir past the Lost Lakes and back along the Chinese Wall",
+      "link": "https://www.fs.usda.gov/r02/mbrtb/recreation/devils-causeway",
+      "ways": [
+        "east fork|lost lake|chinese wall|bear river|devil.?s causeway",
+        [
+          39.99,
+          -107.27,
+          40.12,
+          -107.11
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "With the short way over the Devil’s Causeway it is a loop of about 11 miles",
+      "miles": 26,
+      "miles_from": "https://www.cmc.org/education-adventure/trips/routes-places/bpx-routes-places/bpx-4-day-chinese-wall-devils-causeway-loop-from-stillwater-reservoir",
+      "wikipedia": null,
+      "camp": "No permit is needed, but fill in the sheet at the trailhead. Camp 100 feet or more from lakes, streams and trails, and make no campfire closer than that. No camping within a quarter mile of Trappers, Hooper, Keener and Smith lakes. A page of the Routt National Forest limits groups to 12, people and animals together.",
+      "allow": {
+        "Flat Tops Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Flat Tops Wilderness, from the White River National Forest",
+          "https://www.fs.usda.gov/r02/whiteriver/alerts/flat-tops-wilderness-occupancy-and-use"
+        ],
+        [
+          "Flat Tops Wilderness, from the Routt National Forest",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/flat-tops-wilderness-routt"
+        ],
+        [
+          "Devil’s Causeway, from the Forest Service",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/devils-causeway"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/whiteriver/alerts/flat-tops-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/flat-tops-wilderness-routt",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/devils-causeway",
+        "https://www.cmc.org/education-adventure/trips/routes-places/bpx-routes-places/bpx-4-day-chinese-wall-devils-causeway-loop-from-stillwater-reservoir"
+      ]
+    },
+    "rawah": {
+      "name": "Blue Lake and Rawah Trails",
+      "where": "Rawah Wilderness west of Fort Collins, from the Blue Lake Trailhead near Chambers Lake to the Rawah Trailhead",
+      "link": "https://www.fs.usda.gov/r02/arp/recreation/rawah-wilderness",
+      "rel": [
+        7328611,
+        7328551
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp 200 feet or more from lakes, streams and trails, and make no fire closer than that. No camping within a quarter mile of Blue Lake and Hang Lake. No campfires above 10,800 feet. Groups of more than 12, people and animals together, need a permit.",
+      "allow": {
+        "Rawah Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Rawah Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/arp/recreation/rawah-wilderness"
+        ],
+        [
+          "Rules of the wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/arp/alerts/rawah-comanche-peak-neota-cache-la-poudre-wildernesses-restrictions"
+        ],
+        [
+          "Blue Lake Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r02/arp/recreation/trails/blue-lake-trail"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/arp/recreation/rawah-wilderness",
+        "https://www.fs.usda.gov/r02/arp/alerts/rawah-comanche-peak-neota-cache-la-poudre-wildernesses-restrictions",
+        "https://www.fs.usda.gov/r02/arp/recreation/trails/blue-lake-trail"
+      ]
+    },
+    "sand-ramp": {
+      "name": "Sand Ramp Trail",
+      "where": "Great Sand Dunes National Park, along the foot of the mountains beside the dunes, from the campground to Sand Creek",
+      "link": "https://www.nps.gov/grsa/planyourvisit/backpacking.htm",
+      "ways": [
+        "^sand ramp trail",
+        [
+          37.74,
+          -105.6,
+          37.85,
+          -105.49
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The north part is hard to follow",
+      "miles": 11.6,
+      "miles_from": "https://www.nps.gov/grsa/planyourvisit/backpacking.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the trail’s seven designated sites, within 50 feet of the post, with a permit from Recreation.gov. It costs 6 dollars, and you cannot get it at the park. At most 6 people. No pets. Use a gas stove: a campfire is allowed only in the ring at Sand Creek. Keep food in a bear-proof container, or hang it 10 feet up and 5 feet out from the trunk.",
+      "allow": {
+        "Great Sand Dunes National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking in Great Sand Dunes",
+          "https://www.nps.gov/grsa/planyourvisit/backpacking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/grsa/planyourvisit/backpacking.htm"
+      ]
+    },
+    "barr-trail": {
+      "name": "Barr Trail",
+      "where": "Pike National Forest, from Manitou Springs past Barr Camp to the top of Pikes Peak",
+      "link": "https://www.fs.usda.gov/r02/psicc/recreation/trails/barr-trail-620",
+      "rel": [
+        4467561
+      ],
+      "go": "east",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": "Barr Trail",
+      "camp": "Barr Camp, on the way up, has places to sleep for a fee. An open shelter is about 9 miles up, just below the last trees. In the national forest, camp 100 feet or more from water, for at most 14 days. Barr Camp allows no campfires, and says that they are forbidden to campers on the whole mountain.",
+      "allow": {
+        "Pike National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Barr Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r02/psicc/recreation/trails/barr-trail-620"
+        ],
+        [
+          "Barr Camp",
+          "https://barrcamp.com/"
+        ],
+        [
+          "Rules of the Pike and San Isabel National Forests",
+          "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/psicc/recreation/trails/barr-trail-620",
+        "https://barrcamp.com/",
+        "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+      ]
+    },
+    "big-dominguez": {
+      "name": "Big Dominguez Trail",
+      "where": "Dominguez Canyon Wilderness south of Grand Junction, up the canyon from the Gunnison River to Dominguez Campground",
+      "link": "https://www.blm.gov/sites/blm.gov/files/documents/files/recreation_in_dcw.pdf",
+      "ways": [
+        "big dominguez",
+        [
+          38.73,
+          -108.57,
+          38.84,
+          -108.36
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "The way in is a road along the railroad from the Bridgeport Trailhead",
+      "miles": 13,
+      "miles_from": "https://www.blm.gov/sites/blm.gov/files/documents/files/recreation_in_dcw.pdf",
+      "wikipedia": null,
+      "camp": "No camping in the Day Use Zone, which ends at wooden posts in each canyon. Above it there are no marked campsites: use places that were camped on before. In Zone 2 you have to carry out solid human waste. Groups are limited to 12 people there. Campfires only with dead wood from the ground. From May 1 to Labor Day weekend the camps on the Gunnison River are for boaters only.",
+      "allow": {
+        "Dominguez Canyon Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Recreation in Dominguez Canyon Wilderness, from the BLM",
+          "https://www.blm.gov/sites/blm.gov/files/documents/files/recreation_in_dcw.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/sites/blm.gov/files/documents/files/recreation_in_dcw.pdf"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Kokopelli’s Trail",
+      "A bicycle trail from Loma to Moab, largely on dirt roads"
+    ],
+    [
+      "Collegiate Loop",
+      "It is the east and the west route of the Colorado Trail, and both are on the map"
+    ],
+    [
+      "Ring the Peak",
+      "The trail around Pikes Peak is not finished, and OpenStreetMap has only a few pieces of it"
+    ],
+    [
+      "American Discovery Trail (Colorado)",
+      "Mostly on roads and city paths"
+    ],
+    [
+      "Colorado Front Range Trail",
+      "Mostly city paths"
+    ],
+    [
+      "Denver Orbital Trail",
+      "City paths around Denver, without places to camp"
+    ],
+    [
+      "Little Dominguez Canyon",
+      "The BLM says that the trail is hard to see and often blocked by beaver ponds"
+    ],
+    [
+      "Capitol Lake, Snowmass Lake, Missouri Lakes and other short overnight trips",
+      "Shorter than 15 miles"
+    ]
+  ],
+  "to_check": [
+    "The Forest Service’s site refused the request, so its rules are from what the search showed of its pages. Nobody opened them",
+    "Nobody checked whether the relations in OpenStreetMap have holes: only their lists of members were read. This is true of the Colorado Trail, Collegiate West and the Continental Divide Trail too",
+    "Colorado Trail: the two pieces meet at Marshall Pass, where segment 15 of the guide ends. The coordinates are from the trail map of USGS",
+    "Continental Divide Trail: the middle stop of the north piece, on Flattop Mountain, makes the line follow the loop through Rocky Mountain National Park instead of the short way. An old page of the Forest Service says about 650 miles for Colorado. The coalition’s pages gave no number for it",
+    "Colorado Trail and Continental Divide Trail: the rules of the La Garita, Holy Cross, Mount Massive and Vasquez wildernesses were not found",
+    "Four Pass Loop: the names of the paths in OpenStreetMap were not checked. They are taken from the trail map of USGS. The Colorado Mountain Club says 26 or 28 miles. If the line is longer, it may go around by Lead King Basin instead of the short cut to Geneva Lake",
+    "Conundrum Creek, Lost Creek, Elk Park to Needleton, Pawnee–Buchanan, Zirkel Circle, Gore Range, Chinese Wall, Sand Ramp and Big Dominguez: the names of the paths in OpenStreetMap were not checked. They are taken from the trail map of USGS",
+    "Lost Creek Wilderness Loop: the line may go by the Hankins Pass and Brookside-McCurdy trails instead of the Lake Park Trail. Both are about as long",
+    "Elk Park to Needleton: reports say 36 to 48 miles, the trail map of USGS about 34. The Forest Service lists the Needle Creek valley among the places with limits on camping, and also says that the first places to camp are in Chicago Basin. What exactly is closed there needs a look at its page",
+    "Pawnee–Buchanan Loop: between the Mitchell Lake and Long Lake trailheads it may need a stretch of road, and then the loop is not closed in the paths. The price of the permit is 5 or 11 dollars, depending on the page",
+    "Zirkel Circle: what exactly is restricted within a quarter mile of the lakes was not found",
+    "Rainbow Trail: which end the relation starts at was not checked. The state’s trail map says 105 miles, with motorcycles allowed on all of it",
+    "Rawah: the two relations may not touch between Blue Lake and Grassy Pass. The trail map of USGS has about 1.6 miles of the West Branch Trail between them",
+    "Flat Tops: the two forests give different limits for groups, 12 and 15",
+    "Pike and San Isabel National Forests: the order about camping is new since December 2, 2026 (02-12-00-26-49, to December 1, 2028). The South Platte Ranger District, on the first part of the Colorado Trail, says on its page that camping with a car is only at marked sites, and gives backpackers the rule that is in the text",
+    "Barr Trail: the Forest Service says that fires may be built at the open shelter, and Barr Camp says that they are forbidden on the whole mountain. The text has the stricter one. The length was not found on an official page"
+  ]
+}

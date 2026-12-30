@@ -16,7 +16,7 @@ someone is, and work without service. Listing an app in a store costs more than 
 
 ## Who it is for
 
-People who plan and walk backpacking trips in Pennsylvania and the states around it. They plan at home on a computer, and carry an iPhone or
+People who plan and walk backpacking trips in the 48 connected states. They plan at home on a computer, and carry an iPhone or
 an Android phone on the trail.
 
 ## Goals
@@ -33,7 +33,7 @@ an Android phone on the trail.
 ## Not part of it
 
 - A paid listing in an app store (P2).
-- Trails outside Pennsylvania and the six states around it.
+- Trails outside the 48 connected states.
 - Replacing an official map. The water ratings are estimates, and rules and closures change.
 
 ## Requirements
@@ -74,6 +74,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | M21 | The list starts with the most popular trail, and shows how popular each one is, as a number up to 5 with one decimal place, in a box with *Stars* through its bottom line and without the word popularity, until it has a rating from hikers (A11) | Built | 2026-12-28 |
 | M22 | 3D view has a height of 2.5 by default | Built | 2026-12-28 |
 | M23 | The options under the search are together in *Filters*, which opens and closes. They include length, loop or point to point, popularity and whatever else helps a backpacker to choose, react at once, and have a *Reset all* | Built | 2026-12-28 |
+| M24 | Every trail shows how popular it is, also those without an article on Wikipedia. An estimate can be told from the rest | Built | 2026-12-29 |
 
 ### Trails on the map
 
@@ -84,6 +85,9 @@ The wording follows the original requests. M1 is the first version of the map, f
 | T3 | The backpacking trails of the states around Pennsylvania are on the map too, with their side trails and connectors | Built | 2026-12-28 |
 | T4 | Trails that branch off a side trail or connector are on the map as well, so that people can put together shorter routes | Built | 2026-12-28 |
 | T5 | The map opens on the state that someone is in, or on the closest one that has trails. That is no filter: the list has all the trails | Built | 2026-12-29 |
+| T6 | The backpacking trails of New England and the rest of the East are on the map too, with their side trails and connectors | Planned | 2026-12-29 |
+| T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | Planned | 2026-12-29 |
+| T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | Planned | 2026-12-29 |
 
 ### Phone app
 
@@ -179,6 +183,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D11 | What search engines show makes clear that it is built for backpackers | Built | 2026-12-29 |
 | D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering. While the list is closed on a computer, the logo is on the button that opens it | Check on a phone | 2026-12-29 |
 | D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
+| D14 | A page in the project says for every trail where its data is from, so that it can be refreshed | Planned | 2026-12-29 |
 
 ## Done when
 
@@ -206,6 +211,7 @@ Open `index.html` and go through this before a change counts as done:
 | M21 | Look at the list of trails, then type "longest" in the search box | The Appalachian Trail is first, and then the longest trail is first |
 | M22 | Press *3D view* | The height says 2.5 |
 | M23 | Open *Filters*, press *Loop*, pull the right end of the slider to 50 miles and press *Show*. Then press *Reset all* | The numbers and the map change with each step, both filters stand under the search box, and then all trails are back |
+| M24 | Look for the Raccoon Loop in the list, and open it | It has a number in a dashed box, and its page says that this is estimated, and from what |
 | M9 | Switch on *Dark mode* and open the map again | It is still dark |
 | M10 | Report a problem from a trail and from a place, up to the page on GitHub | Trail, mile and position are filled in |
 | S10 | Press *Settings*, then *Request a feature*, fill it in and go on to the page on GitHub | The title starts with "Feature request", and the idea is filled in |
@@ -218,6 +224,7 @@ Open `index.html` and go through this before a change counts as done:
 | T2 | Pick any trail | It is the widest line, with a dark edge, and the other trails turn pale |
 | T3 | Open *Filters*, choose *Maryland* under *State*, and pick the Catoctin Trail | Only Maryland's trails are listed, and its page has a chart, water, camps, parking and side trails |
 | T5 | Open the published map in Pennsylvania | The map is on Pennsylvania, nothing stands beside *Filters*, and the list has the trails of all states |
+| T6 | Open *Filters*, choose *Maine* under *State*, and pick the Appalachian Trail there. Then zoom in on it | The page says for a moment that it gets the details, and then has the chart, water, camps, and side trails, which are on the map too |
 | T4 | On the same page, open *Paths off the side trails* | Each says which side trail it branches off, and a click shows them on the map |
 
 ### On a real phone
@@ -270,11 +277,13 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - Nobody publishes how many people walk these trails. So popularity is how often a trail's article on Wikipedia was read in
   the last 12 full months, because that is public and counted in the same way for all (M21).
 - Popularity and ratings are both stars in a box. So the box of a rating is filled, and the trail's page says in words where
-  the stars are from. A trail whose popularity nobody knows has no box. For popularity, one more means twice as many readers (M21, A11).
+  the stars are from. An estimate has a dashed box. For popularity, one more means twice as many readers (M21, A11).
 - People still choose stars when they rate a trail, because that is quicker than a number (A9).
 - The 5 people count for each trail by itself. Comments show from the first one on, each with its own number (A11).
 - The state comes from AWS's guess for an internet address, because asking everybody for their location at the start would scare
   people off. Phones often look as if they were in another state. The answer goes only to the visitor's own device (T5).
+- The estimate is the number of different people who recorded a plant or an animal on iNaturalist close to the trail. We compared it with the
+  readers on Wikipedia for 36 trails before we used it. Where there are readers, they count (M24).
 - For someone who is more than 500 miles from all the trails, the map opens on all states. So does the map opened as a file (T5).
 - A state that someone chose holds until the map is opened again (T3, T5).
 - A question in the search box puts the best answer first, and
@@ -374,7 +383,12 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - The 10 cents are for each month. A first email comes at 5 cents. For `prod` it is $1 (D8).
 - Pennsylvania's trails keep their own data, and each other state has a file of its own. So a refresh of one state cannot move the
   miles of a trip in another (T3, D9).
-- A trail through several states has an entry for each state or region, such as *Appalachian Trail (Maryland)* (T3).
+- A trail through several states has an entry for each state or region, such as *Appalachian Trail (Maryland)* (T3). One that a person can
+  walk in some weeks, such as the Benton MacKaye Trail, has one entry (T6).
+- The map starts with a short list of the trails outside Pennsylvania, because all of the data would be more than 15 MB. The rest of a state comes when someone needs
+  it (T6).
+- Left out: trails whose clubs allow no camping, rail trails, walks from town to town, and trails that are mostly not mapped. DATA.md names
+  them (T6).
 - A wilderness without an official main trail has the outside of its network of paths as the main route (T3).
 - Side trails go two steps out from a main trail, and up to 5 miles from it (T4).
 - Where nobody has checked a new trail's camping rules, its page says so and tells people to ask (T3).
@@ -382,16 +396,17 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 ## Limits
 
-- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 27 of them are not checked.
+- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of @ASK@ of them are not checked.
   Their pages say so. DATA.md lists what is missing (T3).
-- Only Pennsylvania's list of polluted streams is on the map, and the water ratings were set with Pennsylvania's stream gauges
-  (T3).
+- Only Pennsylvania's list of polluted streams is on the map (T3).
 - The map shows the shorter routes, but it cannot add up a loop over several trails for you (T4).
 - The water ratings are estimates, and in a drought even a reliable stream can stop. Most springs, taps and wells have no
   rating, because no source has one (M13).
 - The search knows only what the map knows. It cannot answer questions about dogs, swimming, crowds or permits (M19).
-- Popularity shows interest, not footsteps. For a trail through several states it counts readers of the whole trail. The
-  Raccoon Loop has no article, so its popularity is not known, and it is last (M21).
+- Popularity shows interest, not footsteps. For a trail through several states it counts readers of the whole trail (M21).
+- The popularity of @GUESS@ trails is an estimate. It puts trails in nearly the same order as the readers on Wikipedia do, but one trail can be off by two
+  stars, and trails in busy parks near cities come out too high (M24).
+- Outside Pennsylvania, a trail that nobody has opened on this device before has only a rough line and no page without service (T6).
 - Points of interest are only as complete as the public maps. Nobody has mapped the Warrior Trail's shelters, or parking
   within a mile of the Bucktail Path (M5, M12).
 - Rules, notices and phone numbers are copied by hand. Each page says when they were read (M3).
@@ -399,7 +414,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - The Mason-Dixon Trail has four gaps, 71 miles in all, where it leaves Pennsylvania (M1).
 - Without a GitHub account, people can only copy the text of a report or a request, because there is no address to send it to (M10,
   S10).
-- Until there are accounts, what someone plans on a computer gets to a phone only with the file from *Save my things*. If
+- Without an account, what someone plans on a computer gets to a phone only with the file from *Save my things*. If
   the browser's data is cleared, trips and favorites are gone (A2, G4, G5).
 - GPS stops when the screen is off, so a recording pauses while the phone is locked (W5).
 - iPhones do not vibrate for a web page, so there the off-trail warning is only on the screen (W4).
@@ -477,3 +492,5 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-29 | P7 and D13 added: an address of its own, which was the free one from AWS only (P4), and the new repository, which was `backpacking-mapper` |
 | 2026-12-29 | T5 changed: the state was also a filter at the start, with a button, and the list had only its trails |
 | 2026-12-29 | D12 changed: the button that opens the list had two arrows, and now has the logo |
+| 2026-12-29 | T6 and M24 added: New England and the rest of the East, and stars for the trails without an article on Wikipedia. "Not part of it" was everything beyond the six states around Pennsylvania |
+| 2026-12-29 | T7, T8 and D14 added: long trails from end to end, all 48 connected states, and a page about the sources. "Not part of it" was everything west of Ohio and in Florida |

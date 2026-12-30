@@ -1,0 +1,467 @@
+{
+  "state": "IN",
+  "checked": "2026-12-30",
+  "trails": {
+    "knobstone": {
+      "name": "Knobstone Trail",
+      "where": "Clark and Jackson-Washington State Forests, from Deam Lake to Delaney Park",
+      "link": "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/",
+      "rel": [
+        4644135
+      ],
+      "go": "south",
+      "blaze": "white",
+      "note": "Water is scarce. Bring it, or leave some at the road crossings before you start",
+      "miles": 60,
+      "miles_from": "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-about/",
+      "wikipedia": "Knobstone Trail",
+      "camp": "Free, and no permit. Camp on public land only, a quarter mile or more from roads, recreation areas and trailheads, and 100 feet or more from the trail. No camping from mile marker 0 to 2, from 30 to 34, at Elk Creek or in nature preserves. At most 6 people at a site. Call the DNR dispatch, 812-837-9536, before you stay overnight. A fire has to be in a pit 12 inches wide or less. Check for burn bans.",
+      "allow": {
+        "Clark State Forest": "yes",
+        "Jackson-Washington State Forest": "yes",
+        "Elk Creek": "no",
+        "Deam Lake": "no"
+      },
+      "camp_links": [
+        [
+          "Knobstone Trail rules, from the Indiana DNR",
+          "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-hiking-and-rules"
+        ],
+        [
+          "Camping along trails, from Indiana's state forests",
+          "https://www.in.gov/dnr/forestry/properties/recreation/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-hiking-and-rules",
+        "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-about/",
+        "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/",
+        "https://www.in.gov/dnr/forestry/files/or-ktnorth.pdf",
+        "https://www.in.gov/dnr/forestry/properties/recreation/"
+      ]
+    },
+    "tecumseh": {
+      "name": "Tecumseh Trail",
+      "where": "Morgan-Monroe and Yellowwood State Forests, from the Morgan-Monroe office to Panther Creek",
+      "link": "https://www.hoosierhikerscouncil.org/tecumseh-trail/",
+      "rel": [
+        7240414
+      ],
+      "go": "north",
+      "blaze": "white",
+      "note": "No road reaches the south end. The last parking is about 2 miles before it",
+      "miles": 42,
+      "miles_from": "https://www.hoosierhikerscouncil.org/tecumseh-trail/",
+      "wikipedia": "Tecumseh Trail",
+      "camp": "Camp only in the marked areas: the backcountry area of Morgan-Monroe, the area at Indian Hill in Yellowwood, the three shelters, and the campgrounds for a fee. Backcountry camping is free, but register first, at a forest office, at the box outside the Morgan-Monroe office, or by email. Stay a quarter mile or more from roads and parking. At most 6 people and 3 nights. No camping on other private land. Areas can close for logging or fire danger.",
+      "allow": {
+        "Morgan-Monroe State Forest": "limited",
+        "Yellowwood State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Tecumseh Trail Guide, from the Hoosier Hikers Council",
+          "https://www.hoosierhikerscouncil.org/assets/Tecumseh_Trail_Guide.pdf"
+        ],
+        [
+          "Camping along trails, from Indiana's state forests",
+          "https://www.in.gov/dnr/forestry/properties/recreation/"
+        ],
+        [
+          "Map and rules of Yellowwood State Forest",
+          "https://www.in.gov/dnr/forestry/files/fo-Yellowwood_map.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.hoosierhikerscouncil.org/tecumseh-trail/",
+        "https://www.hoosierhikerscouncil.org/assets/Tecumseh_Trail_Guide.pdf",
+        "https://www.in.gov/dnr/forestry/properties/recreation/",
+        "https://www.in.gov/dnr/forestry/files/fo-morgan-monroe-map.pdf",
+        "https://www.in.gov/dnr/forestry/files/fo-Yellowwood_map.pdf"
+      ]
+    },
+    "adventure-hiking-in": {
+      "name": "Adventure Hiking Trail",
+      "where": "Harrison-Crawford State Forest and O'Bannon Woods State Park, near Corydon",
+      "link": "https://www.in.gov/dnr/forestry/files/fo-HCSF_adventure_hiking_map.pdf",
+      "blaze": "green",
+      "note": "Green and white blazes. Bicycles are allowed too. Water is scarce. Two links here go over other paths of the forest, because the map that we use has holes there",
+      "miles": 25,
+      "miles_from": "https://www.in.gov/dnr/forestry/files/fo-HCSF_adventure_hiking_map.pdf",
+      "wikipedia": null,
+      "camp": "You may camp along the trail in Harrison-Crawford State Forest, without a permit. Not in O'Bannon Woods State Park outside its campground, not at the Pioneer Picnic Area, and not in nature preserves. The shelters along the trail are for whoever comes first. At most 6 people at a site. A fire has to be in a pit 12 inches wide or less. Check for burn bans.",
+      "allow": {
+        "Harrison-Crawford State Forest": "yes",
+        "O'Bannon Woods": "no"
+      },
+      "camp_links": [
+        [
+          "Adventure Trail map, from the Indiana DNR",
+          "https://www.in.gov/dnr/forestry/files/fo-HCSF_adventure_hiking_map.pdf"
+        ],
+        [
+          "Camping along trails, from Indiana's state forests",
+          "https://www.in.gov/dnr/forestry/properties/recreation/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.in.gov/dnr/forestry/files/fo-HCSF_adventure_hiking_map.pdf",
+        "https://www.in.gov/dnr/forestry/properties/recreation/",
+        "https://www.in.gov/dnr/outdoor-recreation/trails/backpacking/"
+      ],
+      "ways": [
+        "",
+        [
+          38.135,
+          -86.32,
+          38.235,
+          -86.225
+        ]
+      ],
+      "stops": [
+        [
+          -86.271,
+          38.1571
+        ],
+        [
+          -86.2481,
+          38.1443
+        ],
+        [
+          -86.2361,
+          38.1676
+        ],
+        [
+          -86.2395,
+          38.2018
+        ],
+        [
+          -86.2661,
+          38.2156
+        ],
+        [
+          -86.2776,
+          38.2098
+        ],
+        [
+          -86.2912,
+          38.2002
+        ],
+        [
+          -86.3036,
+          38.1972
+        ],
+        [
+          -86.2953,
+          38.1898
+        ],
+        [
+          -86.3068,
+          38.1784
+        ],
+        [
+          -86.3006,
+          38.1768
+        ],
+        [
+          -86.271,
+          38.1571
+        ]
+      ],
+      "part": true
+    },
+    "low-gap-in": {
+      "name": "Low Gap Trail",
+      "where": "Morgan-Monroe State Forest, near Martinsville",
+      "link": "https://www.in.gov/dnr/forestry/files/fo-morgan-monroe-map.pdf",
+      "rel": [
+        13090529
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Shares about 8 miles with the Tecumseh Trail",
+      "miles": 9.8,
+      "miles_from": "https://www.in.gov/dnr/forestry/files/fo-morgan-monroe-map.pdf",
+      "wikipedia": null,
+      "camp": "Camp only in the backcountry area east of Low Gap Road. It is free, but you have to register at the forest office first. Stay a quarter mile or more from roads and parking. At most 6 people and 3 nights. Small fires are allowed, in a pit 12 inches wide or less, unless there is a burn ban.",
+      "allow": {
+        "Morgan-Monroe State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Map and rules of Morgan-Monroe State Forest",
+          "https://www.in.gov/dnr/forestry/files/fo-morgan-monroe-map.pdf"
+        ],
+        [
+          "Camping along trails, from Indiana's state forests",
+          "https://www.in.gov/dnr/forestry/properties/recreation/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.in.gov/dnr/forestry/files/fo-morgan-monroe-map.pdf",
+        "https://www.in.gov/dnr/forestry/properties/recreation/",
+        "https://www.hoosierhikerscouncil.org/assets/Tecumseh_Trail_Guide.pdf",
+        "https://www.in.gov/dnr/outdoor-recreation/trails/backpacking/"
+      ]
+    },
+    "hoosier-heritage": {
+      "name": "Hoosier Heritage Trail",
+      "where": "From Deam Lake over the Knobstone Trail, Hoosier National Forest and the Tecumseh Trail to Morgan-Monroe State Forest",
+      "link": "https://hoosierheritagetrail.org/",
+      "rel": [
+        20439749
+      ],
+      "go": "south",
+      "blaze": "white",
+      "note": "A new route that joins the Knobstone and Tecumseh Trails. About a quarter of it is on roads",
+      "miles": 161,
+      "miles_from": "https://hoosierheritagetrail.org/",
+      "wikipedia": null,
+      "camp": "Along the Knobstone and Tecumseh Trails the rules of those two trails hold: in the state forests only along these trails, and on the Tecumseh Trail only in the marked areas, after you register. Nobody has checked the rules of the land between them for this map yet.",
+      "sources": [
+        "https://hoosierheritagetrail.org/",
+        "https://hoosierheritagetrail.org/which-indiana-backpacking-trail-should-you-hike/",
+        "https://hoosierheritagetrail.org/introducing-a-new-route-from-the-knobstone-to-hoosier-national-forest/",
+        "https://www.in.gov/dnr/forestry/properties/recreation/",
+        "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-hiking-and-rules",
+        "https://www.hoosierhikerscouncil.org/assets/Tecumseh_Trail_Guide.pdf",
+        "https://www.openstreetmap.org/relation/20439749"
+      ],
+      "allow": {
+        "Clark State Forest": "yes",
+        "Jackson-Washington State Forest": "limited",
+        "Elk Creek": "no",
+        "Deam Lake": "no",
+        "Morgan-Monroe State Forest": "limited",
+        "Yellowwood State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping along trails, from Indiana's state forests",
+          "https://www.in.gov/dnr/forestry/properties/recreation/"
+        ],
+        [
+          "Knobstone Trail rules, from the Indiana DNR",
+          "https://www.in.gov/dnr/forestry/properties/knobstone-trail-conditions-reroutes-maps/knobstone-trail-hiking-and-rules"
+        ],
+        [
+          "Tecumseh Trail Guide, from the Hoosier Hikers Council",
+          "https://www.hoosierhikerscouncil.org/assets/Tecumseh_Trail_Guide.pdf"
+        ]
+      ],
+      "camp_read": "page"
+    },
+    "two-lakes-in": {
+      "name": "Two Lakes Loop Trail",
+      "where": "Hoosier National Forest, around Indian and Celina Lakes, north of Tell City",
+      "link": "https://www.fs.usda.gov/r09/hoosier/recreation/trails/two-lakes-loop-trail",
+      "ways": [
+        "^two lakes",
+        [
+          38.15,
+          -86.69,
+          38.24,
+          -86.56
+        ]
+      ],
+      "loop": true,
+      "blaze": "white",
+      "note": "White diamonds mark the loop, and orange ones the paths that link to it",
+      "miles": 15.7,
+      "miles_from": "https://www.fs.usda.gov/r09/hoosier/recreation/trails/two-lakes-loop-trail",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest for free, 100 feet or more from trails and water, and 300 feet or more from trailheads. The same distances hold for campfires. There are designated campsites too.",
+      "allow": {
+        "Hoosier National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of Hoosier National Forest",
+          "https://www.fs.usda.gov/r09/hoosier/about-area/rules-and-regulations"
+        ],
+        [
+          "Two Lakes Loop, from the National Recreation Trails",
+          "https://nrtapplication.org/trails/two-lakes-loop"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://nrtapplication.org/trails/two-lakes-loop",
+        "https://www.fs.usda.gov/r09/hoosier/recreation/trails/two-lakes-loop-trail",
+        "https://www.fs.usda.gov/r09/hoosier/about-area/rules-and-regulations",
+        "https://www.in.gov/dnr/outdoor-recreation/trails/backpacking/"
+      ]
+    },
+    "deam-wilderness": {
+      "name": "Charles C. Deam Wilderness Loop",
+      "where": "Hoosier National Forest, south of Monroe Lake, near Bloomington",
+      "link": "https://www.fs.usda.gov/r09/hoosier/recreation/charles-c-deam-wilderness",
+      "ways": [
+        "^(grubb ridge|axsom branch|cope hollow|terr?ill ridge|martin hollow|hayes trail|hays trail|peninsula trail|sycamore)",
+        [
+          39.0,
+          -86.45,
+          39.1,
+          -86.27
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "The way around the trails of the wilderness, 36 miles in all. The best-known campsites are at the end of the Peninsula Trail",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "There are about 25 designated campsites with small signs and numbers. Anywhere else, camp 100 feet or more from trails and water, and 300 feet or more from trailheads. The same distances hold for campfires. Site 21 is closed. No carts, bicycles or motors in the wilderness.",
+      "allow": {
+        "Hoosier National Forest": "yes",
+        "Deam Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Charles C. Deam Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r09/hoosier/recreation/charles-c-deam-wilderness"
+        ],
+        [
+          "Rules of Hoosier National Forest",
+          "https://www.fs.usda.gov/r09/hoosier/about-area/rules-and-regulations"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/hoosier/recreation/charles-c-deam-wilderness",
+        "https://www.fs.usda.gov/r09/hoosier/about-area/rules-and-regulations",
+        "https://www.visitbloomington.com/things-to-do/forests/hoosier-national-forest/",
+        "https://www.in.gov/dnr/outdoor-recreation/trails/backpacking/"
+      ]
+    },
+    "adena-trace": {
+      "name": "Adena Trace",
+      "where": "Around the south half of Brookville Lake, near Brookville",
+      "link": "https://www.hoosierhikerscouncil.org/adena-trail/",
+      "rel": [
+        22056092,
+        2085582,
+        2085585,
+        2085586,
+        2085583
+      ],
+      "stops": [
+        [
+          -85.0007,
+          39.506
+        ],
+        [
+          -84.9926,
+          39.4573
+        ],
+        [
+          -84.9897,
+          39.4432
+        ],
+        [
+          -84.9852,
+          39.4416
+        ],
+        [
+          -84.9791,
+          39.4467
+        ],
+        [
+          -84.9766,
+          39.4478
+        ],
+        [
+          -84.9611,
+          39.4802
+        ],
+        [
+          -84.9574,
+          39.4983
+        ],
+        [
+          -84.9803,
+          39.4949
+        ],
+        [
+          -84.9891,
+          39.5081
+        ]
+      ],
+      "blaze": "",
+      "note": "The road over the Fairfield Causeway, about half a mile, closes the loop. Bicycles are allowed on parts of the east side",
+      "miles": 25.3,
+      "miles_from": "https://www.hoosierhikerscouncil.org/adena-trail/",
+      "wikipedia": null,
+      "camp": "The Hoosier Hikers Council, which built much of the trail, says that you may camp only in the campground on the east side of the lake.",
+      "allow": {
+        "Brookville": "limited"
+      },
+      "camp_links": [
+        [
+          "Adena Trace, from the Hoosier Hikers Council",
+          "https://www.hoosierhikerscouncil.org/adena-trail/"
+        ],
+        [
+          "Brookville Lake, from the Indiana DNR",
+          "https://www.in.gov/dnr/state-parks/parks-lakes/brookville-lake/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.hoosierhikerscouncil.org/adena-trail/",
+        "https://www.in.gov/dnr/state-parks/parks-lakes/brookville-lake/",
+        "https://www.in.gov/dnr/outdoor-recreation/trails/backpacking/",
+        "https://content.govdelivery.com/accounts/INDNR/bulletins/359fb69"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Three Lakes Trail",
+      "The forest allows backcountry camping only on the Low Gap Trail and the Tecumseh Trail"
+    ],
+    [
+      "American Discovery Trail",
+      "About three quarters of it in Indiana is on roads"
+    ],
+    [
+      "Dunes Long Trail",
+      "Along the towns and beaches of the lake shore. Nobody checked whether one may camp on the way"
+    ],
+    [
+      "Hickory Ridge Trails",
+      "A network of 48.7 miles without one way through, for horses above all. The Hoosier Heritage Trail uses part of it"
+    ],
+    [
+      "German Ridge Trail",
+      "24 miles, shared with horses and bicycles, and nobody could check its line or its name in OpenStreetMap"
+    ],
+    [
+      "Birdseye, Oriole, Shirley Creek, Spring Valley and Youngs Creek Trails",
+      "Shorter than 18 miles, and less known for overnight trips"
+    ],
+    [
+      "Shades State Park Backpack Trail",
+      "About 4 miles"
+    ],
+    [
+      "Mogan Ridge West Trail",
+      "Only half of its 12 miles are on a public map"
+    ]
+  ],
+  "to_check": [
+    "Knobstone Trail: the DNR says 60 miles. OpenStreetMap has 51, and other hikers measured 45 to 52. The forests' page on camping lists mile markers 30 to 34 as closed for camping, but the rules page of the trail does not",
+    "Knobstone Hiking Trail (160 miles): OpenStreetMap has no relation for it. Its association lost the easements of the Pioneer section, which is now a road walk",
+    "Tecumseh Trail: a railroad has closed Indian Hill Road since 2020. OpenStreetMap may show the way around it, with a mile on State Road 45. Nobody checked which one is open now",
+    "Hoosier Heritage Trail: a new route from 2026, by a small association. Its site says 161 miles in one place and 170 in another. In OpenStreetMap a small piece at Beanblossom Bottoms, its north end, is not joined to the rest. The color is from the route in OpenStreetMap. The rules of the national forest and of the towns and roads between the two trails were not checked for it",
+    "The Forest Service refused to show its pages (403). The rules of Hoosier National Forest, and the pages on Two Lakes, Mogan Ridge and the Deam Wilderness, are only from what a search showed",
+    "Two Lakes and Mogan Ridge West: the names are right in OpenStreetMap for the part that the American Discovery Trail uses. Nobody checked that the loops are complete",
+    "Deam Wilderness: only the names Terrill Ridge Trail, Axsom Branch Trail and Sycamore Trail were checked in OpenStreetMap. The others are from a tourism page. Nobody knows how long the way around is",
+    "Mogan Ridge West: the Forest Service says 12.3 miles on one page and 11.5 on another",
+    "Adena Trace: OpenStreetMap has holes, of about a mile between the Scenic Trail and Beach Road (Garr Hill), 0.2 miles at the dam, and the causeway. No DNR page that was opened says where one may camp along it",
+    "Low Gap Trail: no source gives a color for the blazes. The forest says numbered posts, decals or paint"
+  ]
+}

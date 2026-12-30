@@ -1,0 +1,1015 @@
+{
+  "state": "MT",
+  "checked": "2026-12-30",
+  "trails": {
+    "continental-divide-mt-state-line": {
+      "name": "Continental Divide Trail (Yellowstone to Chief Joseph Pass)",
+      "where": "The state line of Montana and Idaho, from the Wyoming line near Yellowstone over the Centennial Mountains, Bannock Pass and Lemhi Pass to Chief Joseph Pass",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+      "rel": [
+        19113149
+      ],
+      "stops": [
+        [
+          -111.0493,
+          44.4083
+        ],
+        [
+          -113.9331,
+          45.6859
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "wikipedia": null,
+      "states": [
+        "MT",
+        "ID"
+      ],
+      "note": "Long stretches have little shade",
+      "miles": null,
+      "camp": "You may camp in the national forests along the trail: at most 16 days in a row at one place in Montana, and 14 days in the Caribou-Targhee Forest in Idaho. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here. Nobody has checked the rules of the other public land and the private land along it for this map yet.",
+      "allow": {
+        "Caribou-Targhee": "yes"
+      },
+      "camp_links": [
+        [
+          "Food storage along the trail, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/wp-content/uploads/Food-Storage-Requirements-by-Unit-Sheet1-5.pdf"
+        ],
+        [
+          "Food storage, from the Beaverhead-Deerlodge National Forest",
+          "https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts/annual-food-storage-order"
+        ],
+        [
+          "Food storage, from the Caribou-Targhee National Forest",
+          "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-217-food-storage-order"
+        ],
+        [
+          "Camping in the Caribou-Targhee National Forest",
+          "https://www.fs.usda.gov/r04/caribou-targhee/safety-ethics/dispersed-camping"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+        "https://cdtcoalition.org/wp-content/uploads/Food-Storage-Requirements-by-Unit-Sheet1-5.pdf",
+        "https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts/annual-food-storage-order",
+        "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-217-food-storage-order",
+        "https://www.fs.usda.gov/r04/caribou-targhee/safety-ethics/dispersed-camping",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "continental-divide-mt-pintler": {
+      "name": "Continental Divide Trail (Chief Joseph Pass to MacDonald Pass)",
+      "where": "Through the Anaconda-Pintler Wilderness and past Butte, from Chief Joseph Pass to MacDonald Pass west of Helena",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+      "rel": [
+        19113149
+      ],
+      "stops": [
+        [
+          -113.9331,
+          45.6859
+        ],
+        [
+          -112.30851,
+          46.56078
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "wikipedia": null,
+      "miles": null,
+      "camp": "You may camp in the national forests, for at most 16 days in a row at one place. Anaconda-Pintler Wilderness: sign in at the trailhead, groups of at most 12, and no campfires within a quarter mile of many of the lakes. From March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here. Nobody has checked the rules of the land between the forests for this map yet.",
+      "camp_links": [
+        [
+          "Rules of the Anaconda-Pintler Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/beaverhead-deerlodge/recreation/anaconda-pintler-wilderness-specific-regulations"
+        ],
+        [
+          "Food storage, from the Beaverhead-Deerlodge National Forest",
+          "https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts/annual-food-storage-order"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ],
+        [
+          "Food storage along the trail, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/wp-content/uploads/Food-Storage-Requirements-by-Unit-Sheet1-5.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+        "https://www.fs.usda.gov/r01/beaverhead-deerlodge/recreation/anaconda-pintler-wilderness-specific-regulations",
+        "https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts/annual-food-storage-order",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting",
+        "https://cdtcoalition.org/wp-content/uploads/Food-Storage-Requirements-by-Unit-Sheet1-5.pdf"
+      ]
+    },
+    "continental-divide-mt-bob-marshall": {
+      "name": "Continental Divide Trail (MacDonald Pass to Marias Pass)",
+      "where": "From MacDonald Pass west of Helena through the Scapegoat and Bob Marshall Wildernesses, under the Chinese Wall, to Marias Pass",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+      "rel": [
+        19113149
+      ],
+      "stops": [
+        [
+          -112.30851,
+          46.56078
+        ],
+        [
+          -113.3533,
+          48.3187
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "wikipedia": null,
+      "miles": null,
+      "camp": "You may camp in the national forests, for at most 16 days in a row at one place. But never below the Chinese Wall, between Salt Mountain and Cliff Mountain in the Moose Creek valley. Groups may have at most 15 people in the wildernesses. From March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "camp_links": [
+        [
+          "Rules of the three wildernesses, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/order-01-15-00-25-01-bob-marshall-scapegoat-and-great-bear-wilderness-restrictions"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+        "https://www.fs.usda.gov/r01/alerts/order-01-15-00-25-01-bob-marshall-scapegoat-and-great-bear-wilderness-restrictions",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "continental-divide-mt-glacier": {
+      "name": "Continental Divide Trail (Glacier National Park)",
+      "where": "From Marias Pass past Two Medicine, St. Mary and Many Glacier to the Canadian border at Waterton Lake",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/idaho-montana/",
+      "rel": [
+        19113149
+      ],
+      "stops": [
+        [
+          -113.3533,
+          48.3187
+        ],
+        [
+          -113.9061,
+          48.9987
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "wikipedia": null,
+      "note": "Another way ends at Chief Mountain. It is lower, for early and late in the season",
+      "miles": 110,
+      "miles_from": "https://www.nps.gov/glac/planyourvisit/national-scenic-trails.htm",
+      "camp": "You need a permit for every night. From May to October it costs $10, and $7 for each person and night. You may camp only in the park’s campgrounds in the wilderness, on the nights that your permit says. Eat only in the food area, and hang all food there or keep it in a certified bear-resistant container. Wood fires only at the few campgrounds that allow them. No dogs. Grizzly bears live here. The miles on the Blackfeet Reservation need a permit of their own.",
+      "allow": {
+        "Glacier National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "The rules of Glacier National Park",
+          "https://www.nps.gov/glac/learn/management/compendium.htm"
+        ],
+        [
+          "Permits, from the Continental Divide Trail Coalition",
+          "https://cdtcoalition.org/explore-the-trail/thruhiking/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/glac/planyourvisit/national-scenic-trails.htm",
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/"
+      ]
+    },
+    "pacific-northwest-mt": {
+      "name": "Pacific Northwest Trail (Montana)",
+      "where": "From Chief Mountain through Glacier National Park, the Whitefish Range, Eureka and the Yaak to the Idaho line",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/rocky-mountains/",
+      "rel": [
+        11225404
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Much of it has no signs, and some of it follows roads",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Glacier National Park: you need a permit for every night ($10, and $7 for each person and night, from May to October), and may camp only at the campgrounds on it. In the Flathead and Kootenai National Forests you may camp for free, for at most 16 days in a row at one place. From March to December, all food must be kept from bears there, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Glacier National Park": "limited",
+        "Flathead National Forest": "yes",
+        "Kootenai National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pnt.org/pnta/know-before-you-go/rocky-mountains/",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.nps.gov/glac/planyourvisit/national-scenic-trails.htm",
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "glacier-north-circle": {
+      "name": "North Circle",
+      "where": "Glacier National Park, from Many Glacier through the Ptarmigan Tunnel, over Stoney Indian Pass, past Fifty Mountain and back over Swiftcurrent Pass",
+      "link": "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+      "blaze": "",
+      "camp": "You need a permit for every night. From May to October it costs $10, and $7 for each person and night. You may camp only in the park’s campgrounds in the wilderness, on the nights that your permit says. Eat only in the food area, and hang all food there or keep it in a certified bear-resistant container. Wood fires only at the few campgrounds that allow them. No dogs. Grizzly bears live here.",
+      "allow": {
+        "Glacier National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "The rules of Glacier National Park",
+          "https://www.nps.gov/glac/learn/management/compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "miles": null,
+      "wikipedia": null,
+      "ways": [
+        "^(ptarmigan (trail|tunnel)|belly river trail|cosley lake cutoff|stoney indian pass trail|waterton valley trail|highline/continental divide trail|swiftcurrent pass/continental divide trail)",
+        [
+          48.74,
+          -113.93,
+          48.95,
+          -113.64
+        ]
+      ],
+      "stops": [
+        [
+          -113.67526,
+          48.80025
+        ],
+        [
+          -113.746,
+          48.928
+        ],
+        [
+          -113.862,
+          48.853
+        ],
+        [
+          -113.771,
+          48.773
+        ],
+        [
+          -113.6785,
+          48.7976
+        ]
+      ],
+      "note": "The doors of the Ptarmigan Tunnel are open from about the middle of July to late September",
+      "sources": [
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "https://www.nps.gov/glac/planyourvisit/hikingmanyglacier.htm"
+      ]
+    },
+    "dawson-pitamakan": {
+      "name": "Dawson and Pitamakan Pass Loop",
+      "where": "Glacier National Park, from Two Medicine over two passes on the Continental Divide",
+      "link": "https://www.nps.gov/thingstodo/glacier-full-day-hike.htm",
+      "blaze": "",
+      "camp": "You need a permit for every night. From May to October it costs $10, and $7 for each person and night. You may camp only in the park’s campgrounds in the wilderness, on the nights that your permit says. Eat only in the food area, and hang all food there or keep it in a certified bear-resistant container. Wood fires only at the few campgrounds that allow them. No dogs. Grizzly bears live here.",
+      "allow": {
+        "Glacier National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "The rules of Glacier National Park",
+          "https://www.nps.gov/glac/learn/management/compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "miles": null,
+      "wikipedia": null,
+      "ways": [
+        "dawson|pitamakan|north shore|cut ?bank pass",
+        [
+          48.475,
+          -113.49,
+          48.522,
+          -113.34
+        ]
+      ],
+      "loop": true,
+      "sources": [
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "https://www.nps.gov/thingstodo/glacier-full-day-hike.htm"
+      ]
+    },
+    "gunsight-pass": {
+      "name": "Gunsight Pass Trail",
+      "where": "Glacier National Park, from Jackson Glacier Overlook past Gunsight Lake and Sperry Chalet to Lake McDonald",
+      "link": "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+      "blaze": "",
+      "camp": "You need a permit for every night. From May to October it costs $10, and $7 for each person and night. You may camp only in the park’s campgrounds in the wilderness, on the nights that your permit says. Eat only in the food area, and hang all food there or keep it in a certified bear-resistant container. Wood fires only at the few campgrounds that allow them. No dogs. Grizzly bears live here.",
+      "allow": {
+        "Glacier National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "The rules of Glacier National Park",
+          "https://www.nps.gov/glac/learn/management/compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "miles": null,
+      "wikipedia": null,
+      "ways": [
+        "gunsight|sperry",
+        [
+          48.58,
+          -113.89,
+          48.7,
+          -113.62
+        ]
+      ],
+      "go": "east",
+      "note": "Snow can stay on the pass far into the summer",
+      "sources": [
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "https://www.nps.gov/glac/planyourvisit/national-scenic-trails.htm"
+      ]
+    },
+    "boulder-pass": {
+      "name": "Boulder Pass Trail",
+      "where": "Glacier National Park, from Kintla Lake over Boulder Pass and Brown Pass to Bowman Lake",
+      "link": "https://www.nps.gov/glac/planyourvisit/hikingnorthfork.htm",
+      "blaze": "",
+      "camp": "You need a permit for every night. From May to October it costs $10, and $7 for each person and night. You may camp only in the park’s campgrounds in the wilderness, on the nights that your permit says. Eat only in the food area, and hang all food there or keep it in a certified bear-resistant container. Wood fires only at the few campgrounds that allow them. No dogs. Grizzly bears live here.",
+      "allow": {
+        "Glacier National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for camping, from Glacier National Park",
+          "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm"
+        ],
+        [
+          "The rules of Glacier National Park",
+          "https://www.nps.gov/glac/learn/management/compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "miles": null,
+      "wikipedia": null,
+      "rel": [
+        7024308,
+        11225404
+      ],
+      "stops": [
+        [
+          -114.3525,
+          48.9353
+        ],
+        [
+          -114.0356,
+          48.9508
+        ],
+        [
+          -114.202,
+          48.83
+        ]
+      ],
+      "part": true,
+      "note": "Another way goes from Brown Pass to Goat Haunt at Waterton Lake",
+      "sources": [
+        "https://www.nps.gov/glac/planyourvisit/how-to-wilderness-permit.htm",
+        "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "https://www.nps.gov/glac/planyourvisit/hikingnorthfork.htm"
+      ]
+    },
+    "beaten-path": {
+      "name": "The Beaten Path",
+      "where": "Beartooth Mountains, Absaroka-Beartooth Wilderness, from East Rosebud Lake past Fossil Lake to the Clarks Fork near Cooke City",
+      "link": "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/east-rosebud-trail-15",
+      "ways": [
+        "^(east rosebud|russell creek|(the )?beaten path)",
+        [
+          44.99,
+          -109.93,
+          45.23,
+          -109.6
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may not camp or make a fire within 200 feet of a lake or 100 feet of a stream. No campfires at all from Fossil Lake to Twin Outlets Lake. Groups may have at most 15 people, and stay at most 16 days at one place. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Custer Gallatin": "yes"
+      },
+      "camp_links": [
+        [
+          "East Rosebud Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/east-rosebud-trail-15"
+        ],
+        [
+          "Leaflet about the East Rosebud Trail, from the Forest Service",
+          "https://www.fs.usda.gov/sites/nfs/files/r01/custergallatin/publication/East%20Rosebud%20Brochure%202026.pdf"
+        ],
+        [
+          "Rules of the Absaroka-Beartooth Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/custergallatin/AB%20Wilderness%20Regs.pdf"
+        ],
+        [
+          "Food storage, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/east-rosebud-trail-15",
+        "https://www.fs.usda.gov/sites/nfs/files/r01/custergallatin/publication/East%20Rosebud%20Brochure%202026.pdf",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/custergallatin/AB%20Wilderness%20Regs.pdf",
+        "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order",
+        "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order"
+      ]
+    },
+    "sundance-pass": {
+      "name": "Sundance Pass (Lake Fork and West Fork of Rock Creek)",
+      "where": "Beartooth Mountains near Red Lodge, Absaroka-Beartooth Wilderness, over Sundance Pass from one valley to the other",
+      "link": "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/lake-fork-trail-2",
+      "ways": [
+        "^(west fork|lake fork|sundance)",
+        [
+          45.04,
+          -109.62,
+          45.2,
+          -109.38
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Snow often closes the pass until the middle of July",
+      "miles": 20.5,
+      "miles_from": "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/lake-fork-trail-2",
+      "wikipedia": null,
+      "camp": "You may not camp or make a fire within 200 feet of a lake or 100 feet of a stream. No campfires in Black Canyon, off the Lake Fork Trail. Groups may have at most 15 people, and stay at most 16 days at one place. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Custer Gallatin": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Absaroka-Beartooth Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/custergallatin/AB%20Wilderness%20Regs.pdf"
+        ],
+        [
+          "Food storage, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order"
+        ],
+        [
+          "Orders for the wildernesses around Yellowstone, from the Forest Service",
+          "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/west-fork-trail-1",
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/trails/lake-fork-trail-2",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/custergallatin/AB%20Wilderness%20Regs.pdf",
+        "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order",
+        "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order"
+      ]
+    },
+    "gallatin-crest": {
+      "name": "Gallatin Crest Trail",
+      "where": "Gallatin Range south of Bozeman, from Hyalite Canyon along the crest (the Devil’s Backbone) to Buffalo Horn Creek",
+      "link": null,
+      "ways": [
+        "gallatin (crest|divide)|devil.?s backbone|^hyalite (creek|peak|trail)|^buffalo horn",
+        [
+          45.07,
+          -111.27,
+          45.47,
+          -110.88
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Water is scarce on the crest",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days in a row at one place. Near the roads in Hyalite Canyon you may camp only in campgrounds and at sites with a sign, and in all of its valley make a fire only in the metal rings there. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Custer Gallatin": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in Hyalite Canyon, from the Forest Service",
+          "https://www.fs.usda.gov/r01/custergallatin/alerts/hyalite-area-occupancy-order"
+        ],
+        [
+          "Camping, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/recreation/camping-cabins"
+        ],
+        [
+          "Food storage, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://backpackingroutes.com/gallatin-crest-trail/",
+        "https://www.theoutbound.com/montana/backpacking/backpack-the-gallatin-crest-trail",
+        "https://www.fs.usda.gov/r01/custergallatin/alerts/hyalite-area-occupancy-order",
+        "https://www.hyalite.org/camping",
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "spanish-peaks": {
+      "name": "Spanish Peaks Loop",
+      "where": "Lee Metcalf Wilderness, Madison Range west of Bozeman: from Spanish Creek up Falls Creek, along the High Lakes Trail and back down the South Fork",
+      "link": null,
+      "ways": [
+        "",
+        [
+          45.32,
+          -111.48,
+          45.46,
+          -111.32
+        ]
+      ],
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days in a row at one place. Groups may have at most 15 people. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here. Nobody has checked how far from the lakes one has to camp here for this map yet.",
+      "allow": {
+        "Custer Gallatin": "yes"
+      },
+      "camp_links": [
+        [
+          "Orders for the wildernesses around Yellowstone, from the Forest Service",
+          "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order"
+        ],
+        [
+          "Food storage, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order",
+        "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ],
+      "stops": [
+        [
+          -111.3772,
+          45.4473
+        ],
+        [
+          -111.4004,
+          45.4185
+        ],
+        [
+          -111.4596,
+          45.3928
+        ],
+        [
+          -111.4115,
+          45.3946
+        ],
+        [
+          -111.3772,
+          45.4473
+        ]
+      ],
+      "part": true
+    },
+    "bridger-range-mt": {
+      "name": "Bridger Mountains National Recreation Trail",
+      "where": "Along the Bridger Range north of Bozeman, from Fairy Lake to the College M trailhead",
+      "link": "https://www.fs.usda.gov/r01/custergallatin/recreation/fairy-lake-trailhead",
+      "ways": [
+        "^bridger (foothills|mountains?|range|ridge)",
+        [
+          45.69,
+          -111.03,
+          45.95,
+          -110.92
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days in a row at one place. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Custer Gallatin": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/recreation/camping-cabins"
+        ],
+        [
+          "Food storage, from the Custer Gallatin National Forest",
+          "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/fairy-lake-trailhead",
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/college-m-trailhead-and-picnic-area",
+        "https://www.fs.usda.gov/r01/custergallatin/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r01/custergallatin/safety-ethics/food-storage-order",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "chinese-wall-mt": {
+      "name": "Chinese Wall Loop",
+      "where": "Bob Marshall Wilderness west of Augusta, from Benchmark up the West Fork of the Sun River, along the Wall, and back by Moose Creek and Rock Creek",
+      "link": "https://cdtcoalition.org/hike_suggestion/chinese-wall-bob-marshall-wilderness-complex-lewis-and-clark-national-forest/",
+      "ways": [
+        "",
+        [
+          47.46,
+          -113.17,
+          47.8,
+          -112.8
+        ]
+      ],
+      "blaze": "",
+      "note": "Shares the Wall with the Continental Divide Trail",
+      "miles": 75,
+      "miles_from": "https://cdtcoalition.org/hike_suggestion/chinese-wall-bob-marshall-wilderness-complex-lewis-and-clark-national-forest/",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days in a row at one place. But never below the Chinese Wall, between Salt Mountain and Cliff Mountain in the Moose Creek valley. Groups may have at most 15 people. From March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "camp_links": [
+        [
+          "Rules of the three wildernesses, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/order-01-15-00-25-01-bob-marshall-scapegoat-and-great-bear-wilderness-restrictions"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/hike_suggestion/chinese-wall-bob-marshall-wilderness-complex-lewis-and-clark-national-forest/",
+        "https://www.fs.usda.gov/r01/alerts/order-01-15-00-25-01-bob-marshall-scapegoat-and-great-bear-wilderness-restrictions",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ],
+      "stops": [
+        [
+          -112.8849,
+          47.493
+        ],
+        [
+          -112.9446,
+          47.5538
+        ],
+        [
+          -113.0657,
+          47.5841
+        ],
+        [
+          -113.1247,
+          47.6631
+        ],
+        [
+          -113.1595,
+          47.7262
+        ],
+        [
+          -113.1198,
+          47.7413
+        ],
+        [
+          -112.9365,
+          47.7861
+        ],
+        [
+          -112.9119,
+          47.7252
+        ],
+        [
+          -112.8793,
+          47.6235
+        ],
+        [
+          -112.8849,
+          47.493
+        ]
+      ],
+      "part": true
+    },
+    "alpine-seven": {
+      "name": "Alpine Trail 7 (Swan Crest)",
+      "where": "The crest of the Swan Range east of Kalispell, through the Jewel Basin",
+      "link": "https://www.fs.usda.gov/r01/flathead/recreation/jewel-basin-hiking-area",
+      "ways": [
+        "^(alpine (trail|#|no|7)|alpine$|swan crest)",
+        [
+          47.75,
+          -114.15,
+          48.42,
+          -113.6
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days at one place. Jewel Basin: at most 14 days, groups of at most 12, dogs on a leash, and no open fires within 500 feet of Twin, Picnic, Birch and Crater Lakes. From March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Flathead National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Jewel Basin, from the Forest Service",
+          "https://www.fs.usda.gov/r01/flathead/recreation/jewel-basin-hiking-area"
+        ],
+        [
+          "Camping, from the Flathead National Forest",
+          "https://www.fs.usda.gov/r01/flathead/recreation/camping-cabins"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/flathead/recreation/jewel-basin-hiking-area",
+        "https://www.fs.usda.gov/sites/nfs/files/r01/flathead/publication/alerts/Jewel%20Basin%20Hiking%20Area%20Regulations.pdf",
+        "https://www.fs.usda.gov/r01/flathead/recreation/camping-cabins",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+      ]
+    },
+    "rattlesnake-mt": {
+      "name": "Rattlesnake Main Trail",
+      "where": "Rattlesnake National Recreation Area and Wilderness, north of Missoula",
+      "link": "https://www.fs.usda.gov/r01/lolo/recreation/trails/rattlesnake-main-trail-515",
+      "ways": [
+        "^(main )?rattlesnake (main|creek|corridor|trail)",
+        [
+          46.91,
+          -114.03,
+          47.17,
+          -113.8
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The first nine miles are an old road",
+      "miles": 18.3,
+      "miles_from": "https://www.fs.usda.gov/r01/lolo/recreation/trails/rattlesnake-main-trail-515",
+      "wikipedia": null,
+      "camp": "You may camp only when you are more than three miles from the main trailhead. The South Zone, the part around it, is closed from 10 in the evening to 6 in the morning. Beyond it you may stay at most 16 days at one place. From March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Grizzly bears live here.",
+      "allow": {
+        "Lolo National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Rattlesnake Main Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r01/lolo/recreation/trails/rattlesnake-main-trail-515"
+        ],
+        [
+          "Where one may camp, from Visit Montana",
+          "https://data.visitmt.com/data/site/6995"
+        ],
+        [
+          "Camping rules, from the Lolo National Forest",
+          "https://www.fs.usda.gov/r01/lolo/alerts/forest-regional-and-other-regulations"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/lolo/recreation/trails/rattlesnake-main-trail-515",
+        "https://www.fs.usda.gov/r01/lolo/recreation/rattlesnake-national-recreation-area-wilderness",
+        "https://data.visitmt.com/data/site/6995",
+        "https://www.fs.usda.gov/r01/lolo/alerts/forest-regional-and-other-regulations",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+      ]
+    },
+    "state-line-mt": {
+      "name": "State Line Trail (Bitterroot Divide)",
+      "where": "Along the line of Montana and Idaho south of Superior, through the Great Burn",
+      "link": "https://visitmt.com/listing/state-line-trail-4282",
+      "ways": [
+        "^state ?line( |$)",
+        [
+          46.6,
+          -115.72,
+          47.3,
+          -114.5
+        ]
+      ],
+      "go": "south",
+      "states": [
+        "MT",
+        "ID"
+      ],
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Lolo National Forest in Montana you may camp, for at most 16 days in a row at one place. The limit in Idaho is 14 days. In Montana, from March to December, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree. Nobody has checked the food rules of the forests on the Idaho side for this map yet.",
+      "allow": {
+        "Lolo National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping rules, from the Lolo National Forest",
+          "https://www.fs.usda.gov/r01/lolo/alerts/forest-regional-and-other-regulations"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ],
+        [
+          "Food storage order for northwest Montana, from the Forest Service",
+          "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://visitmt.com/listing/state-line-trail-4080",
+        "https://visitmt.com/listing/state-line-trail-4282",
+        "https://www.fs.usda.gov/r01/lolo/alerts/forest-regional-and-other-regulations",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting",
+        "https://igbconline.org/wp-content/uploads/2023/06/R1-2023-02-NCDE-Food-Storage-Order-Final.pdf"
+      ]
+    },
+    "blodgett-canyon": {
+      "name": "Blodgett Canyon Trail",
+      "where": "Bitterroot Mountains west of Hamilton, up a deep canyon to Blodgett Lake and Blodgett Pass in the Selway-Bitterroot Wilderness",
+      "link": "https://www.fs.usda.gov/r01/bitterroot/recreation/blodgett-trailhead",
+      "ways": [
+        "^blodgett( (canyon|creek|pass))?( trail)?( (#|no\\.? ?)?19)?$",
+        [
+          46.24,
+          -114.52,
+          46.32,
+          -114.22
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, for at most 16 days in a row at one place. In the Selway-Bitterroot Wilderness, groups may have at most 20 people. From March 1 to December 1, all food must be kept from bears, in a certified bear-resistant container, or hung 10 feet up and 4 feet out from the tree.",
+      "camp_links": [
+        [
+          "Food storage, from the Bitterroot National Forest",
+          "https://www.fs.usda.gov/r01/bitterroot/alerts/bitterroot-national-forest-food-storage-order"
+        ],
+        [
+          "How long one may stay, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ],
+        [
+          "Group size, from the Bitterroot National Forest",
+          "https://www.fs.usda.gov/r01/bitterroot/recreation/trails/canyon-creek-trail-525"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/bitterroot/recreation/blodgett-trailhead",
+        "https://www.fs.usda.gov/r01/bitterroot/alerts/bitterroot-national-forest-food-storage-order",
+        "https://www.fs.usda.gov/r01/bitterroot/recreation/trails/canyon-creek-trail-525",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Cabinet Divide Trail",
+      "OpenStreetMap has only its southern part, and no page was found about the whole trail"
+    ],
+    [
+      "Crazy Mountains, Big Timber Canyon to Cottonwood",
+      "No official page was found about the way across"
+    ],
+    [
+      "Anaconda-Pintler Wilderness",
+      "Its main trail is part of the Continental Divide Trail, which is on the map"
+    ],
+    [
+      "Mission Mountains Wilderness",
+      "Nothing official was found about the rules for camping"
+    ],
+    [
+      "Scotchman Peaks",
+      "No trail of about 15 miles or more was found there"
+    ],
+    [
+      "Sapphire Crest",
+      "No official page was found that describes it as one trail"
+    ],
+    [
+      "Great Divide Mountain Bike Route",
+      "A bicycle route, mostly on roads"
+    ],
+    [
+      "River’s Edge Trail",
+      "A path in the city of Great Falls"
+    ],
+    [
+      "Pioneer Loop National Recreation Trail",
+      "Only 2 of its 35 miles are on a public map"
+    ],
+    [
+      "Refrigerator Canyon to Meriwether",
+      "Only 8 of its 18 miles are on a public map"
+    ]
+  ],
+  "to_check": [
+    "The names of the paths in OpenStreetMap are not verified for: dawson-pitamakan (its Dawson half), gunsight-pass, beaten-path, sundance-pass, gallatin-crest, spanish-peaks, bridger-range-mt, chinese-wall-mt (its eastern half), alpine-seven, rattlesnake-mt, state-line-mt, blodgett-canyon, pioneer-loop and gates-of-the-mountains",
+    "The Forest Service refused to show its pages to a program. So the rules of the national forests are from what searches showed of those pages",
+    "glacier-north-circle: a quarter mile on the road at Swiftcurrent closes the loop, and is not in the named paths",
+    "Continental Divide Trail: the rules of the Bureau of Land Management, the Salmon-Challis National Forest and private land along the state line",
+    "Continental Divide Trail: the Blackfeet permit comes from April to March. Its price was not found",
+    "gallatin-crest: where the southern end is, and what private land is near it. The Forest Service has no page about the whole trail that a search found",
+    "alpine-seven: where the southern end is. Sources tell of 55 to 72 miles",
+    "spanish-peaks: how far from lakes one has to camp in the Lee Metcalf Wilderness",
+    "rattlesnake-mt: the rule of three miles is from the tourist office of the state, not from the Forest Service",
+    "state-line-mt: the food rules on the Idaho side, and if the Idaho file has the same trail. Visit Montana has two pieces of 28.2 and 18.3 miles",
+    "gates-of-the-mountains: group size and other rules of the wilderness",
+    "pioneer-loop: its length is from 1979, and it may be a horseshoe and not a loop"
+  ]
+}

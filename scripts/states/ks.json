@@ -1,0 +1,218 @@
+{
+  "state": "KS",
+  "checked": "2026-12-30",
+  "trails": {
+    "elk-river-ks": {
+      "name": "Elk River Hiking Trail",
+      "where": "Along the bluffs of Elk City Lake near Independence, from the west end of the dam to the US 160 bridge over the Elk River",
+      "link": "https://www.kansastrailscouncil.org/trails/",
+      "ways": [
+        "elk river",
+        [
+          37.24,
+          -95.91,
+          37.29,
+          -95.785
+        ]
+      ],
+      "go": "east",
+      "blaze": "blue",
+      "note": "Has mile markers. Carry your water: you cannot get down to the river from the trail",
+      "miles": 15,
+      "miles_from": "https://www.nrtapplication.org/trails/elk-river-hiking-trail",
+      "wikipedia": null,
+      "camp": "Camping is allowed along the trail, says the state's travel office. The land belongs to the Army Corps of Engineers. On its land, fires are allowed only in fireplaces, grills and other places made for them, so bring a stove. You may stay up to 14 days in 30 at one lake. The Corps answers questions at 620-336-2741.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Elk River Hiking Trail, from Kansas Tourism",
+          "https://www.travelks.com/listing/elk-river-hiking-trail/1358/"
+        ],
+        [
+          "Camping on land of the Corps of Engineers (36 CFR 327.7)",
+          "https://www.law.cornell.edu/cfr/text/36/327.7"
+        ],
+        [
+          "Fires on land of the Corps of Engineers (36 CFR 327.10)",
+          "https://www.law.cornell.edu/cfr/text/36/327.10"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nrtapplication.org/trails/elk-river-hiking-trail",
+        "https://www.travelks.com/listing/elk-river-hiking-trail/1358/",
+        "https://map.kstrails.org/?trail=103",
+        "https://www.law.cornell.edu/cfr/text/36/327.7",
+        "https://www.law.cornell.edu/cfr/text/36/327.10"
+      ]
+    },
+    "perry-lake-ks": {
+      "name": "Perry Lake Hiking Trail",
+      "where": "Around a peninsula on the east side of Perry Lake, northeast of Topeka",
+      "link": "https://map.kstrails.org/?trail=30",
+      "ways": [
+        "perry|military",
+        [
+          39.13,
+          -95.465,
+          39.24,
+          -95.385
+        ]
+      ],
+      "stops": [
+        [
+          -95.3957,
+          39.2338
+        ],
+        [
+          -95.4587,
+          39.2087
+        ],
+        [
+          -95.4326,
+          39.1451
+        ],
+        [
+          -95.404,
+          39.189
+        ]
+      ],
+      "blaze": "blue",
+      "note": "A loop. 5.6 of its miles are on roads, between its two ends in the northeast",
+      "miles": 29,
+      "miles_from": "https://www.recreation.gov/camping/campgrounds/233631",
+      "wikipedia": "Perry Lake Trail",
+      "camp": "On this land of the Army Corps of Engineers you may camp only at places that it has opened for camping. The trail passes the campgrounds at Slough Creek and Longview Park. Fires only in the fire rings there, and firewood only from Jefferson County. Look up on which dates they are open. The Corps answers questions at 785-597-5144.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Slough Creek Campground, from the Corps of Engineers",
+          "https://www.recreation.gov/camping/campgrounds/233631"
+        ],
+        [
+          "Longview Campground, from the Corps of Engineers",
+          "https://www.recreation.gov/camping/campgrounds/233544"
+        ],
+        [
+          "Camping on land of the Corps of Engineers (36 CFR 327.7)",
+          "https://www.law.cornell.edu/cfr/text/36/327.7"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nrtapplication.org/trails/perry-lake-trail",
+        "https://map.kstrails.org/?trail=30",
+        "https://www.kansastrailscouncil.org/wp-content/uploads/2012/09/perry-hiking-trails.pdf",
+        "https://www.recreation.gov/camping/campgrounds/233631",
+        "https://www.recreation.gov/camping/campgrounds/233544",
+        "https://www.law.cornell.edu/cfr/text/36/327.7"
+      ]
+    },
+    "george-latham": {
+      "name": "George Latham Trail",
+      "where": "Woodridge Park on the northwest side of Clinton Lake, west of Lawrence",
+      "link": "https://www.recreation.gov/camping/campgrounds/10351837",
+      "ways": [
+        "latham",
+        [
+          38.92,
+          -95.445,
+          38.945,
+          -95.41
+        ]
+      ],
+      "stops": [
+        [
+          -95.4359,
+          38.9271
+        ],
+        [
+          -95.42,
+          38.9373
+        ],
+        [
+          -95.4349,
+          38.9263
+        ]
+      ],
+      "blaze": "blue",
+      "note": "A short loop for a first night out. Both ends are at the parking lot",
+      "miles": 4.5,
+      "miles_from": "https://www.recreation.gov/camping/campgrounds/10351837",
+      "wikipedia": null,
+      "camp": "You may camp with a tent anywhere in the park and along the trail. There are more than 50 simple campsites, some of them along the trail. Fires only in the fire rings of the Corps, with dead wood from the ground. No alcohol. At most eight people and two tents at a campsite, and 14 days in 30. The park has drinking water and a toilet.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Woodridge Park, from the Corps of Engineers",
+          "https://www.recreation.gov/camping/campgrounds/10351837"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/camping/campgrounds/10351837",
+        "https://www.nrtapplication.org/trails/george-o-latham-jr-trail",
+        "https://map.kstrails.org/?trail=54"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "American Discovery Trail in Kansas",
+      "About 570 miles, and most of it is on paved and gravel roads"
+    ],
+    [
+      "Flint Hills Trail",
+      "A rail trail. The state park says that it has no camping"
+    ],
+    [
+      "Prairie Spirit Trail",
+      "A rail trail through towns, and the state park has no camping"
+    ],
+    [
+      "Santa Fe Companion Trail (Cimarron National Grassland)",
+      "19 miles of open prairie beside the old Santa Fe Trail. What a search showed of the order of the Forest Service does not make clear where one may camp along it"
+    ],
+    [
+      "Kanopolis State Park (Horsethief Canyon, Rockin K and Prairie Trails)",
+      "About 24 miles that hikers share with horses. Nothing official was found that allows camping away from the campgrounds"
+    ],
+    [
+      "Table Mound Trail (Elk City State Park)",
+      "Only 3 miles"
+    ],
+    [
+      "Clinton Lake North Shore Trails",
+      "Nobody may camp along the trails"
+    ],
+    [
+      "Trails at Hillsdale, Big Hill, Pomona, Melvern and El Dorado Lakes",
+      "Made for horses, and nobody has checked where one may camp along them"
+    ],
+    [
+      "Trails in Tallgrass Prairie National Preserve",
+      "Day hikes: the preserve is not known to allow camping. Nobody has checked its page"
+    ],
+    [
+      "Chautauqua Hills Trail",
+      "Only 5 of its 11 miles are on a public map"
+    ]
+  ],
+  "to_check": [
+    "None of the four trails has a relation in OpenStreetMap. The patterns for the names of their paths are guesses and not verified. The boxes are from the lines on map.kstrails.org, the map of the Kansas trails",
+    "Elk River: the Corps of Engineers in Tulsa refuses automated reading. That camping is allowed along the trail is from the listing of Kansas Tourism, which gives the Corps as the contact. No page of the Corps itself was read",
+    "Elk River: Kansas State Parks says that a permit is required on the trail, but this may be about the trails in the state park only",
+    "Perry Lake: no official page that could be read says in words if one may camp along the trail. The rule here is the general one of the Corps. Wikipedia also says that camping is not allowed along the trail, but only at two campgrounds",
+    "Perry Lake: its miles are 29 or 30, and 5.6 of them are on roads (map of the Kansas Trails Council). The map has stops in place of loop, because the paths alone do not close",
+    "Perry Lake: the dates on which Slough Creek and Longview are open. A release of the Corps from 2017 said that Longview closes on October 1",
+    "George Latham: if the campsites cost something or have to be booked. It is 4.5 miles in one source and 3.8 on map.kstrails.org",
+    "Chautauqua Hills: the pages of Kansas State Parks refuse automated reading, so its rules are from what searches showed. The park says 11 miles, and the loops on map.kstrails.org add up to about 9. It may not close as one loop",
+    "Chautauqua Hills: the brochure says for hikers only, but the park's own pages and map.kstrails.org have bicycles too"
+  ]
+}

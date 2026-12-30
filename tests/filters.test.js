@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test"), assert = require("node:assert/strict");
 const { load, trailOf } = require("./load.js");
-load("data/guide.js", "data/towns.js", "data/popularity.js", "ask.js", "filters.js");
+load("data/guide.js", "data/towns.js", "data/popularity.js", "data/people.js", "ask.js", "filters.js");
 const { GROUPS, SORTS, STOPS, fresh, passes, left, lengths, sort, active, toggle, milesText, daysText } = window.filters;
 const ids = TRAIL_DATA.trails.map((t) => t.id), me = { walked: new Set(["old-loggers"]), favorites: new Set(["loyalsock"]), rated: (id) => ({ loyalsock: 4.2, "west-rim": 3.4 })[id] ?? null };
 const all = GROUPS.flatMap((g) => g.options.map((option) => [g, option]));

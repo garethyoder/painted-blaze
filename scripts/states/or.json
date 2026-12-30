@@ -1,0 +1,897 @@
+{
+  "state": "OR",
+  "checked": "2026-12-30",
+  "trails": {
+    "pacific-crest-or-south": {
+      "name": "Pacific Crest Trail (Oregon, south)",
+      "where": "Siskiyou Mountains, Sky Lakes, Crater Lake and Mount Thielsen, from the California line to Willamette Pass",
+      "link": "https://www.pcta.org/discover-the-trail/geography/",
+      "rel": [
+        1255155,
+        1258061,
+        1260310,
+        1260388
+      ],
+      "stops": [
+        [
+          -122.91125,
+          42.00005
+        ],
+        [
+          -122.0337,
+          43.5972
+        ]
+      ],
+      "part": true,
+      "camp": "In Crater Lake National Park you need a free permit. Camp a mile or more from roads, 100 feet from water and out of sight of trails. Fires are not allowed there. In Sky Lakes Wilderness camp 100 feet from lakes and 50 feet from streams. In the Mount Thielsen and Diamond Peak wilderness areas fill out the free permit at the trailhead. Nobody has checked the rules of the land south of Sky Lakes for this map yet.",
+      "allow": {
+        "Crater Lake": "limited",
+        "Sky Lakes": "yes",
+        "Thielsen": "yes",
+        "Diamond Peak": "yes"
+      },
+      "camp_links": [
+        [
+          "Where the Pacific Crest Trail needs a permit",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "Pacific Crest Trail at Crater Lake, from the National Park Service",
+          "https://www.nps.gov/crla/planyourvisit/pacific-crest-trail.htm"
+        ],
+        [
+          "Camping away from the roads at Crater Lake",
+          "https://www.nps.gov/crla/planyourvisit/backcountry-faq.htm"
+        ],
+        [
+          "Sky Lakes Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/sky-lakes-wilderness-rogue-river-siskiyou-national-forest"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/geography/",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.nps.gov/crla/planyourvisit/pacific-crest-trail.htm",
+        "https://www.nps.gov/crla/planyourvisit/backcountry-faq.htm",
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/sky-lakes-wilderness-rogue-river-siskiyou-national-forest",
+        "https://www.nps.gov/crla/planyourvisit/summer-backcountry-camping.htm",
+        "https://www.fs.usda.gov/r06/fremont-winema/wilderness",
+        "https://www.fs.usda.gov/r06/deschutes/recreation/trails/pacific-crest-national-scenic-trail-mt-thielson",
+        "https://www.fs.usda.gov/r06/deschutes/recreation/trails/pacific-crest-national-scenic-trail-diamond-peak"
+      ]
+    },
+    "pacific-crest-or-north": {
+      "name": "Pacific Crest Trail (Oregon, north)",
+      "where": "Three Sisters, Mount Jefferson and Mount Hood, from Willamette Pass to the Bridge of the Gods at Cascade Locks",
+      "link": "https://www.pcta.org/discover-the-trail/geography/",
+      "rel": [
+        1260401,
+        1268073,
+        1268116
+      ],
+      "stops": [
+        [
+          -122.0337,
+          43.5972
+        ],
+        [
+          -121.8976,
+          45.6617
+        ]
+      ],
+      "part": true,
+      "camp": "From June 15 to October 15 every night in the Three Sisters, Mount Washington and Mount Jefferson wilderness areas needs a permit from Recreation.gov, for $6 a group. No campfires above 5,700 feet there. At the Matthieu Lakes camp only at the marked sites. In the Mount Hood and Mark O. Hatfield wilderness areas fill out the free permit at the trailhead. Nobody has checked the rules of the Warm Springs Reservation for this map yet.",
+      "allow": {
+        "Three Sisters": "limited",
+        "Washington Wilderness": "limited",
+        "Jefferson Wilderness": "limited",
+        "Hood Wilderness": "yes",
+        "Hatfield": "yes"
+      },
+      "camp_links": [
+        [
+          "Where the Pacific Crest Trail needs a permit",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "Permits for the Central Cascades, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675311"
+        ],
+        [
+          "Rules of the Deschutes wilderness areas, from the Forest Service",
+          "https://www.fs.usda.gov/r06/deschutes/wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/geography/",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.recreation.gov/permits/4675311",
+        "https://www.fs.usda.gov/r06/deschutes/wilderness",
+        "https://www.fs.usda.gov/r06/deschutes/alerts/wilderness-permit-camping-fire-restrictions-order",
+        "https://www.fs.usda.gov/r06/willamette/permits/central-cascades-wilderness-permits"
+      ]
+    },
+    "oregon-coast-north": {
+      "name": "Oregon Coast Trail (north)",
+      "where": "Beaches, headlands and coast towns, from the mouth of the Columbia River to Florence",
+      "stops": [
+        [
+          -124.0094,
+          46.2244
+        ],
+        [
+          -124.10842,
+          43.96678
+        ]
+      ],
+      "note": "Some stretches are on the shoulder of US 101, and the line crosses two bays by boat. Check the tides",
+      "camp": "Most state park campgrounds have cheap places for hikers, without a reservation. You may camp on some beaches, above the high tide line, but not next to a state park or in most towns, nor anywhere from the Columbia River to the south edge of Cannon Beach. In places where the snowy plover nests, camping is prohibited from March 15 to September 15. There is a hikers' camp on Tillamook Head.",
+      "link": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95",
+      "rel": [
+        8310290
+      ],
+      "part": true,
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Oregon Coast Trail, from Oregon State Parks",
+          "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95"
+        ],
+        [
+          "Where to sleep on the Oregon Coast Trail, from Trailkeepers of Oregon",
+          "https://trailkeepersoforegon.org/overnight/"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95",
+        "https://trailkeepersoforegon.org/overnight/",
+        "https://trailkeepersoforegon.org/oct-faq/"
+      ]
+    },
+    "oregon-coast-south": {
+      "name": "Oregon Coast Trail (south)",
+      "where": "The Oregon Dunes, Cape Blanco and the Boardman coast, from Florence to the California line",
+      "stops": [
+        [
+          -124.10842,
+          43.96678
+        ],
+        [
+          -124.2114,
+          41.9985
+        ]
+      ],
+      "note": "Some stretches are on the shoulder of US 101. Check the tides",
+      "camp": "Most state park campgrounds have cheap places for hikers, without a reservation. You may camp on some beaches, above the high tide line, but not next to a state park or in Bandon, Gold Beach and Brookings. In the Oregon Dunes you may camp away from the beach. On beaches where the snowy plover nests, mostly between Florence and Bandon, camping is prohibited from March 15 to September 15.",
+      "link": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95",
+      "rel": [
+        8310290
+      ],
+      "part": true,
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Oregon Coast Trail, from Oregon State Parks",
+          "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95"
+        ],
+        [
+          "Where to sleep on the Oregon Coast Trail, from Trailkeepers of Oregon",
+          "https://trailkeepersoforegon.org/overnight/"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://stateparks.oregon.gov/index.cfm?do=v.page&id=95",
+        "https://trailkeepersoforegon.org/overnight/",
+        "https://trailkeepersoforegon.org/oct-faq/"
+      ]
+    },
+    "timberline": {
+      "name": "Timberline Trail",
+      "where": "Around Mount Hood, in Mount Hood National Forest",
+      "link": "https://www.fs.usda.gov/r06/mthood/recreation/trails/timberline-trail-600",
+      "rel": [
+        7641482
+      ],
+      "loop": true,
+      "miles": 41.5,
+      "miles_from": "https://www.fs.usda.gov/sites/nfs/files/r06/mthood/publication/TimberlineTrailROG.pdf",
+      "wikipedia": "Timberline Trail",
+      "camp": "From May 15 to October 15 fill out the free wilderness permit at the trailhead. A group may have 12 people at most. Do not camp in meadows, in the islands of trees at Elk Cove and Elk Meadows, or within 500 feet of Ramona Falls. Campfires are prohibited within 500 feet of Ramona Falls and McNeil Point, in those islands of trees, and in Paradise Park.",
+      "allow": {
+        "Hood Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Timberline Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/mthood/recreation/trails/timberline-trail-600"
+        ],
+        [
+          "The leaflet about the trail",
+          "https://www.fs.usda.gov/sites/nfs/files/r06/mthood/publication/TimberlineTrailROG.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "sources": [
+        "https://www.fs.usda.gov/r06/mthood/recreation/trails/timberline-trail-600",
+        "https://www.fs.usda.gov/sites/nfs/files/r06/mthood/publication/TimberlineTrailROG.pdf"
+      ]
+    },
+    "three-sisters-loop": {
+      "name": "Three Sisters Loop",
+      "where": "Around the Three Sisters volcanoes, in Three Sisters Wilderness near Bend",
+      "link": "https://www.recreation.gov/permits/4675311",
+      "rel": [
+        11488552
+      ],
+      "loop": true,
+      "camp": "From June 15 to October 15 every night needs a permit from Recreation.gov, for $6 a group. A group may have 12 people at most. At Green Lakes, Moraine Lake and the Matthieu Lakes camp only at the marked sites, and leave the basin if all are taken. In the Obsidian area and Linton Meadows camp 100 feet from water. No campfires above 5,700 feet.",
+      "allow": {
+        "Three Sisters": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the Central Cascades, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675311"
+        ],
+        [
+          "Rules of the Deschutes wilderness areas, from the Forest Service",
+          "https://www.fs.usda.gov/r06/deschutes/wilderness"
+        ],
+        [
+          "Order about camping and fires, from the Forest Service",
+          "https://www.fs.usda.gov/r06/deschutes/alerts/wilderness-permit-camping-fire-restrictions-order"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.recreation.gov/permits/4675311",
+        "https://www.fs.usda.gov/r06/deschutes/wilderness",
+        "https://www.fs.usda.gov/r06/deschutes/alerts/wilderness-permit-camping-fire-restrictions-order"
+      ]
+    },
+    "rogue-river-or": {
+      "name": "Rogue River Trail",
+      "where": "The wild canyon of the lower Rogue River, from Grave Creek to Foster Bar",
+      "link": "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/rogue-wsr/camping",
+      "rel": [
+        10741511
+      ],
+      "go": "east",
+      "miles": 40,
+      "miles_from": "https://www.blm.gov/sites/default/files/docs/2021-05/rogue-river-trail-guide.pdf",
+      "note": "Fire damage of 2025 closed the last 3.5 miles in the west through 2026. Ask before you go",
+      "camp": "You may camp anywhere along the river that suits you, unless a sign says no, for up to 14 days. Not at the Grave Creek boat ramp. Within 400 feet of the river fires are allowed only in a fire pan. Carry out the ashes. Keep food and garbage in the bear boxes, inside the electric fences or up the hoists that many camps have.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping on the Rogue River, from the BLM",
+          "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/rogue-wsr/camping"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/rogue-wsr/camping",
+        "https://www.blm.gov/sites/default/files/docs/2021-05/rogue-river-trail-guide.pdf",
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/trails/rogue-river-national-recreation-trail-1160",
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/alerts/rogue-river-national-recreation-trail-emergency-closure"
+      ]
+    },
+    "corvallis-to-the-sea": {
+      "name": "Corvallis-to-the-Sea Trail",
+      "where": "Across the Coast Range, from Corvallis to the ocean at Ona Beach",
+      "link": "https://c2ctrail.org/",
+      "rel": [
+        14706511
+      ],
+      "go": "east",
+      "wikipedia": "Corvallis to the Sea Trail",
+      "miles": 60,
+      "miles_from": "https://c2ctrail.org/current-status-and-advisories/",
+      "note": "Two stretches need a free permit from Starker Forests, which you get only in person",
+      "camp": "Camp only on Forest Service land. You may not camp on the first 18 miles from Corvallis, except at the Marys River Grange if you ask ahead, nor on the last 6 miles before the ocean. Posts along the trail show where camping is prohibited. No campfires, except at Big Elk Campground.",
+      "allow": {
+        "Siuslaw National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Where you may camp, from the club of the trail",
+          "https://c2ctrail.org/hiking-the-trail/where-can-i-camp_d/"
+        ],
+        [
+          "Permits and rules, from the club of the trail",
+          "https://c2ctrail.org/hiking-the-trail/permits-rules-precautions/"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "sources": [
+        "https://c2ctrail.org/",
+        "https://c2ctrail.org/current-status-and-advisories/",
+        "https://c2ctrail.org/hiking-the-trail/where-can-i-camp_d/",
+        "https://c2ctrail.org/hiking-the-trail/permits-rules-precautions/"
+      ]
+    },
+    "north-umpqua": {
+      "name": "North Umpqua Trail",
+      "where": "Along the North Umpqua River, from Swiftwater near Glide to Maidu Lake below the crest of the Cascades",
+      "link": "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/north-umpqua-wsr",
+      "ways": [
+        "^north umpqua trail",
+        [
+          43.1,
+          -123.1,
+          43.45,
+          -121.9
+        ]
+      ],
+      "go": "west",
+      "wikipedia": "North Umpqua Trail",
+      "miles": 79,
+      "miles_from": "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/north-umpqua-wsr",
+      "camp": "In Umpqua National Forest you may camp for up to 14 days in one place, but not at trailheads or within a mile of campgrounds. Along the lower river the BLM asks people not to camp outside the campgrounds, except at the marked places at Wright Creek and Williams Creek. Nobody has checked the rules of the BLM land in the first miles for this map yet.",
+      "allow": {
+        "Umpqua National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "North Umpqua River, from the BLM",
+          "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/north-umpqua-wsr"
+        ],
+        [
+          "Camping in Umpqua National Forest",
+          "https://www.fs.usda.gov/r06/umpqua/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "sources": [
+        "https://www.blm.gov/programs/national-conservation-lands/oregon-washington/north-umpqua-wsr",
+        "https://www.fs.usda.gov/r06/umpqua/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r06/umpqua/alerts/14-day-stay-limit-across-umpqua-national-forest",
+        "https://www.fs.usda.gov/r06/umpqua/recreation/groups/north-umpqua-trail-1414",
+        "https://www.fs.usda.gov/r06/umpqua/recreation/calf-trailhead"
+      ]
+    },
+    "wallowa-river-loop": {
+      "name": "Wallowa River Loop",
+      "where": "Eagle Cap Wilderness, from Wallowa Lake over Polaris Pass and through the Lakes Basin",
+      "link": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/eagle-cap-wilderness",
+      "ways": [
+        "^(east fork wallowa|west fork wallowa|polaris|glacier lake|moccasin|lakes basin) trail",
+        [
+          45.13,
+          -117.33,
+          45.28,
+          -117.18
+        ]
+      ],
+      "loop": true,
+      "camp": "Fill out the free wilderness permit at the trailhead, one for each group. Camp 100 feet or more from lakes. No campfires within 100 feet of any lake, or within a quarter mile of the popular ones, such as Glacier, Mirror and Moccasin. In the Lakes Basin a group may have 6 people at most, and 12 elsewhere.",
+      "allow": {
+        "Eagle Cap": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of Eagle Cap Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/eagle-cap-wilderness-occupancy-and-use"
+        ],
+        [
+          "Eagle Cap Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/eagle-cap-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/eagle-cap-wilderness",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/eagle-cap-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/boundary-campground"
+      ]
+    },
+    "fremont-or": {
+      "name": "Fremont National Recreation Trail",
+      "where": "Fremont National Forest, from Yamsay Mountain over Winter Rim to the Warner Mountains near Lakeview",
+      "link": "https://www.fs.usda.gov/r06/fremont-winema/recreation/groups/fremont-national-recreation-trail-160",
+      "rel": [
+        14320212
+      ],
+      "go": "north",
+      "wikipedia": "Fremont National Recreation Trail",
+      "miles": 134,
+      "miles_from": "https://www.nrtapplication.org/trails/fremont-trail",
+      "note": "About 6 miles between Cox Pass and Mill Trailhead are not built",
+      "camp": "You may camp in the national forest, for up to 14 days in one place and 28 days in a year.",
+      "allow": {
+        "Fremont": "yes",
+        "Winema": "yes"
+      },
+      "camp_links": [
+        [
+          "Orders of Fremont-Winema National Forest",
+          "https://www.fs.usda.gov/r06/fremont-winema/alerts"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "sources": [
+        "https://www.fs.usda.gov/r06/fremont-winema/recreation/groups/fremont-national-recreation-trail-160",
+        "https://www.nrtapplication.org/trails/fremont-trail",
+        "https://www.fs.usda.gov/r06/fremont-winema/alerts"
+      ]
+    },
+    "metolius-windigo": {
+      "name": "Metolius-Windigo Trail",
+      "where": "East side of the Cascades, from the Metolius River near Sisters to Windigo Pass",
+      "link": "https://www.nrtapplication.org/trails/metolius-windigo-trail",
+      "rel": [
+        10243169
+      ],
+      "go": "north",
+      "miles": 120,
+      "miles_from": "https://www.nrtapplication.org/trails/metolius-windigo-trail",
+      "note": "Made for horses, with horse camps along the way",
+      "camp": "In Deschutes National Forest you may camp outside the campgrounds, 30 feet or more from water. If you go into the Three Sisters Wilderness beside the trail, every night from June 15 to October 15 needs a permit from Recreation.gov.",
+      "allow": {
+        "Deschutes National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in Deschutes National Forest",
+          "https://www.fs.usda.gov/r06/deschutes/recreation/camping-cabins"
+        ],
+        [
+          "Permits for the Central Cascades, from Recreation.gov",
+          "https://www.recreation.gov/permits/4675311"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.nrtapplication.org/trails/metolius-windigo-trail",
+        "https://www.fs.usda.gov/r06/deschutes/recreation/camping-cabins",
+        "https://www.recreation.gov/permits/4675311"
+      ]
+    },
+    "mckenzie-river": {
+      "name": "McKenzie River Trail",
+      "where": "Willamette National Forest, from McKenzie Bridge past Blue Pool and Clear Lake",
+      "link": "https://www.fs.usda.gov/r06/willamette/recreation/trails/mckenzie-river-national-recreation-trail-3507",
+      "rel": [
+        2453754
+      ],
+      "go": "south",
+      "miles": 26.5,
+      "miles_from": "https://www.fs.usda.gov/r06/willamette/recreation/mckenzie-river-area",
+      "camp": "Along part of the lower trail you may camp only in the campgrounds. Elsewhere in the national forest use a campsite that is already there. Where there is none, camp at least 100 feet from water.",
+      "allow": {
+        "Willamette National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "McKenzie River Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/willamette/recreation/trails/mckenzie-river-national-recreation-trail-3507"
+        ],
+        [
+          "Rules of Willamette National Forest",
+          "https://www.fs.usda.gov/r06/willamette/recreation/rules-and-guidelines"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/willamette/recreation/trails/mckenzie-river-national-recreation-trail-3507",
+        "https://www.fs.usda.gov/r06/willamette/recreation/mckenzie-river-area",
+        "https://www.fs.usda.gov/r06/willamette/recreation/rules-and-guidelines"
+      ]
+    },
+    "middle-fork-willamette": {
+      "name": "Middle Fork Willamette Trail",
+      "where": "Willamette National Forest, from Sand Prairie Campground near Oakridge to the head of the river at Timpanogas Lake",
+      "link": "https://www.nrtapplication.org/trails/middle-fork-trail",
+      "rel": [
+        11569951
+      ],
+      "go": "west",
+      "miles": 27,
+      "miles_from": "https://www.nrtapplication.org/trails/middle-fork-trail",
+      "camp": "In the national forest you may camp outside the campgrounds. Use a campsite that is already there. Where there is none, camp at least 100 feet from water.",
+      "allow": {
+        "Willamette National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of Willamette National Forest",
+          "https://www.fs.usda.gov/r06/willamette/recreation/rules-and-guidelines"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.nrtapplication.org/trails/middle-fork-trail",
+        "https://www.fs.usda.gov/r06/willamette/recreation/rules-and-guidelines"
+      ]
+    },
+    "upper-rogue-river": {
+      "name": "Upper Rogue River Trail",
+      "where": "Along the upper Rogue River, from Prospect past Natural Bridge to the edge of Crater Lake National Park",
+      "link": "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/upper-rogue-river-trail-1034",
+      "rel": [
+        7517380
+      ],
+      "go": "south",
+      "miles": 47.1,
+      "miles_from": "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/upper-rogue-river-trail-1034",
+      "camp": "Where the trail is in Crater Lake National Park, you need the park's free permit to camp, not within a quarter mile of Boundary Springs, and you may not make a fire. Nobody has checked the rules of the national forest, where most of the trail is, for this map yet.",
+      "allow": {
+        "Crater Lake": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping away from the roads at Crater Lake",
+          "https://www.nps.gov/crla/planyourvisit/backcountry-faq.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/upper-rogue-river-trail-1034",
+        "https://www.nps.gov/crla/planyourvisit/backcountry-faq.htm"
+      ]
+    },
+    "illinois-river-or": {
+      "name": "Illinois River Trail",
+      "where": "Edge of the Kalmiopsis Wilderness, from Briggs Creek near Selma to Oak Flat near Agness",
+      "link": "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/illinois-river-west-trailhead",
+      "rel": [
+        13987802
+      ],
+      "go": "east",
+      "wikipedia": "Illinois River Trail",
+      "camp": "In Kalmiopsis Wilderness at most 12 people may camp together. Along the river fires are allowed only in a fire pan. At Oak Flat, the west end, there are simple campsites. Nobody has checked the rules of the rest of the national forest for this map yet.",
+      "allow": {
+        "Kalmiopsis": "yes"
+      },
+      "camp_links": [
+        [
+          "Kalmiopsis Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/kalmiopsis-wilderness"
+        ],
+        [
+          "West trailhead at Oak Flat",
+          "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/illinois-river-west-trailhead"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/illinois-river-west-trailhead",
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/kalmiopsis-wilderness"
+      ]
+    },
+    "eagle-creek-or": {
+      "name": "Eagle Creek Trail",
+      "where": "Columbia River Gorge, from Eagle Creek near Cascade Locks past Tunnel Falls to Wahtum Lake",
+      "link": "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/eagle-creek-trailhead-trail-440",
+      "rel": [
+        13332402
+      ],
+      "go": "north",
+      "camp": "Do not camp north of High Bridge. Within 200 feet of Wahtum Lake camp only at the designated campsites. Campfires are prohibited from June 1 to September 15, and at other times within 100 feet of the trail. Fill out the free wilderness permit where the wilderness begins.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Eagle Creek Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/eagle-creek-trailhead-trail-440"
+        ],
+        [
+          "Mark O. Hatfield Wilderness",
+          "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/mark-o-hatfield-wilderness-columbia-gorge"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/eagle-creek-trailhead-trail-440",
+        "https://www.fs.usda.gov/r06/columbiarivergorge/recreation/mark-o-hatfield-wilderness-columbia-gorge",
+        "https://www.fs.usda.gov/r06/mthood/recreation/trails/eagle-creek-trail-440-columbia-river-gorge"
+      ]
+    },
+    "elkhorn-crest": {
+      "name": "Elkhorn Crest Trail",
+      "where": "Ridge of the Elkhorn Mountains near Baker City, from Anthony Lakes to Marble Pass",
+      "link": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/elkhorn-crest-national-recreation-trail-1611",
+      "rel": [
+        9497394
+      ],
+      "go": "north",
+      "miles": 23,
+      "miles_from": "https://www.nrtapplication.org/trails/elkhorn-crest",
+      "camp": "In North Fork John Day Wilderness, which has the north part of the trail, at most 12 people may camp together, for up to 14 days. You may not camp at the trailhead near Anthony Lake. Nobody has checked the rules of the rest of the national forest for this map yet.",
+      "allow": {
+        "North Fork John Day": "yes"
+      },
+      "camp_links": [
+        [
+          "North Fork John Day Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/north-fork-john-day-wilderness-wallowa-whitman"
+        ],
+        [
+          "The trailhead at Anthony Lakes",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/elkhorn-crest-trailhead"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/elkhorn-crest-national-recreation-trail-1611",
+        "https://www.nrtapplication.org/trails/elkhorn-crest",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/north-fork-john-day-wilderness-wallowa-whitman",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/elkhorn-crest-trailhead"
+      ]
+    },
+    "snake-river-or": {
+      "name": "Snake River Trail (Oregon side)",
+      "where": "Hells Canyon, along the Oregon bank from Dug Bar to Saddle Creek",
+      "link": "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/snake-river-trail-1726",
+      "ways": [
+        "^snake river trail",
+        [
+          45.36,
+          -116.72,
+          45.82,
+          -116.44
+        ]
+      ],
+      "go": "north",
+      "note": "Look out for rattlesnakes and poison ivy",
+      "camp": "You may camp along the river. Open campfires are not allowed within a quarter mile of it, and a fire pan is required all year. In summer, from June 1 to September 30, even that is only for charcoal or a gas stove. Do not cut firewood, not even driftwood.",
+      "allow": {
+        "Hells Canyon": "yes"
+      },
+      "camp_links": [
+        [
+          "Snake River Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/snake-river-trail-1726"
+        ],
+        [
+          "Fires along the Snake River",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/snake-river-fire-restrictions-06-01-09-30"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/snake-river-trail-1726",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/snake-river-fire-restrictions-06-01-09-30",
+        "https://www.fs.usda.gov/media/174184"
+      ]
+    },
+    "lower-deschutes": {
+      "name": "Lower Deschutes River Trail",
+      "where": "Canyon of the Deschutes River, on an old railroad bed from its mouth at the Columbia to Macks Canyon",
+      "link": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=29",
+      "ways": [
+        "^deschutes river trail",
+        [
+          45.37,
+          -120.95,
+          45.65,
+          -120.8
+        ]
+      ],
+      "go": "north",
+      "miles": 23,
+      "miles_from": "https://www.blm.gov/visit/macks-canyon-recreation-site",
+      "note": "Shared with bicycles. The 12 miles in the south are rough and not maintained",
+      "camp": "You may camp along the lower 24 miles of the river, but not on islands or private land. Pay for parking overnight at the state park. From June 1 to October 15 no fires, not even charcoal, but gas stoves are allowed. In the other months make a fire only in a metal fire pan, and carry out the ashes.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Deschutes River State Recreation Area, from Oregon State Parks",
+          "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=29"
+        ],
+        [
+          "Camping on the lower Deschutes, from the BLM",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/oregon-washington/lower-deschutes/camping"
+        ]
+      ],
+      "camp_read": "page",
+      "blaze": "",
+      "wikipedia": null,
+      "sources": [
+        "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=29",
+        "https://www.blm.gov/visit/macks-canyon-recreation-site",
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/oregon-washington/lower-deschutes/camping"
+      ]
+    },
+    "waldo-lake": {
+      "name": "Waldo Lake Trail (Jim Weaver Loop)",
+      "where": "Around Waldo Lake, high in the Cascades near Willamette Pass",
+      "link": "https://www.fs.usda.gov/r06/willamette/recreation/trails/jim-weaver-loop-trail-waldo-lake-trail-3590",
+      "ways": [
+        "^jim weaver loop",
+        [
+          43.66,
+          -122.1,
+          43.78,
+          -121.98
+        ]
+      ],
+      "stops": [
+        [
+          -122.0051,
+          43.7612
+        ],
+        [
+          -122.0035,
+          43.7569
+        ]
+      ],
+      "note": "The last third of a mile of the circle goes through North Waldo Campground",
+      "camp": "Put up your tent at least 200 feet from the shore. Do not camp or make a fire on the islands. Fill out the free wilderness permit at the trailhead.",
+      "allow": {
+        "Waldo Lake": "yes"
+      },
+      "camp_links": [
+        [
+          "Waldo Lake Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/willamette/recreation/trails/jim-weaver-loop-trail-waldo-lake-trail-3590"
+        ],
+        [
+          "Waldo Lake, from the Forest Service",
+          "https://www.fs.usda.gov/r06/willamette/recreation/waldo-lake-area"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/willamette/recreation/trails/jim-weaver-loop-trail-waldo-lake-trail-3590",
+        "https://www.fs.usda.gov/r06/willamette/recreation/waldo-lake-area",
+        "https://www.fs.usda.gov/r06/willamette/permits/central-cascades-wilderness-permits"
+      ]
+    },
+    "rogue-umpqua-divide": {
+      "name": "Rogue-Umpqua Divide Trail",
+      "where": "Ridge between the Rogue and the Umpqua, west of Crater Lake",
+      "link": "https://www.fs.usda.gov/r06/umpqua/recreation/trails/rogue-umpqua-divide-trail",
+      "ways": [
+        "rogue.umpqua divide trail",
+        [
+          42.88,
+          -122.62,
+          43.15,
+          -122.3
+        ]
+      ],
+      "go": "south",
+      "camp": "In Rogue-Umpqua Divide Wilderness at most 12 people may camp together. In Umpqua National Forest you may stay for up to 14 days in one place.",
+      "allow": {
+        "Umpqua Divide": "yes",
+        "Umpqua National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rogue-Umpqua Divide Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/rogue-umpqua-divide-wilderness-rogue-siskiyou"
+        ],
+        [
+          "Wilderness areas of Umpqua National Forest",
+          "https://www.fs.usda.gov/r06/umpqua/wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "sources": [
+        "https://www.fs.usda.gov/r06/umpqua/recreation/trails/rogue-umpqua-divide-trail",
+        "https://www.fs.usda.gov/r06/rogue-siskiyou/recreation/rogue-umpqua-divide-wilderness-rogue-siskiyou",
+        "https://www.fs.usda.gov/r06/umpqua/wilderness",
+        "https://www.fs.usda.gov/r06/umpqua/alerts/14-day-stay-limit-across-umpqua-national-forest"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Oregon Desert Trail",
+      "OpenStreetMap has only about 16 miles of its 750, near Bend. Much of the rest has no path or is on old roads"
+    ],
+    [
+      "Blue Mountains Trail",
+      "530 miles, and OpenStreetMap has no route for it. It is put together from many trails and roads"
+    ],
+    [
+      "Oregon Timber Trail",
+      "A bicycle route"
+    ],
+    [
+      "Bigfoot Trail",
+      "Mostly in California"
+    ],
+    [
+      "Wilson River Trail",
+      "Mostly walked and cycled by the day. OpenStreetMap has it only as a bicycle route, although people may camp in Tillamook State Forest"
+    ],
+    [
+      "North Fork John Day River Trail",
+      "23 miles through a wilderness, but its name was not found in OpenStreetMap"
+    ],
+    [
+      "Big Indian and Little Blitzen gorges on Steens Mountain",
+      "Two dead ends. The loop between them needs roads"
+    ],
+    [
+      "Salmonberry and Banks-Vernonia trails",
+      "Rail trails"
+    ],
+    [
+      "Wildwood Trail and Willamette Greenway",
+      "In the city of Portland"
+    ]
+  ],
+  "to_check": [
+    "The website of the Forest Service refused to be read by a program (error 403). Everything from fs.usda.gov, its links too, is from what a search showed of the pages. Nobody opened them",
+    "Pacific Crest Trail: the state line is taken at 122.91125 west, 42.00005 north. California's piece has to end at the same point. The north end is the middle of the Bridge of the Gods (121.8976 west, 45.6617 north), where Washington's section H begins. Nobody found an official rule for camping on the Warm Springs Reservation. Hikers say to stay on the trail there. The dates of the permit season at Mount Thielsen differ: from Memorial Day to October 31 at the trail's club, June 15 to October 15 at the Forest Service",
+    "Pacific Crest Trail: the club says 455.2 miles for all of Oregon. OpenStreetMap has 450, without a gap",
+    "Oregon Coast Trail: OpenStreetMap has 392 miles without its alternates, the state says 362. Its line has no gap longer than an eighth of a mile, and crosses Nehalem Bay and Tillamook Bay by boat. No official page was found that says who takes hikers over",
+    "Timberline and Three Sisters loops: the seasonal fire rules change every year",
+    "Rogue River Trail: the order that closed the 3.5 miles between Foster Bar and Flora Dell Creek ends on December 31, 2026. Is the trail open again?",
+    "Fremont Trail: OpenStreetMap has 125 miles with gaps of 6.6 and 1.6 miles. The fires of 2021 closed a part, and nobody found out if it is open again",
+    "North Umpqua Trail: a rule of the BLM from 1995, to camp 100 to 500 feet from the trail, could not be confirmed. A search showed all segments but Marsters by name",
+    "Deschutes National Forest: its limit of 14 days ran out on November 15, 2026. A new one is likely. The rule of 30 feet from water is only from a search",
+    "Upper Rogue River Trail: no rule for camping in the national forest was found. The Forest Service says both 43 and 47.1 miles",
+    "McKenzie River Trail: which part of the lower trail has the ban on camping outside campgrounds",
+    "Metolius-Windigo Trail: OpenStreetMap has 159 miles, with parallel branches. Other sources say 120 and 150",
+    "Middle Fork Willamette Trail: OpenStreetMap has 31 miles, and the register of National Recreation Trails says 27",
+    "Wallowa River Loop: no agency calls it that. It is made of six named trails, about 35 miles. The Glacier Lake Trail and the Moccasin Trail are 270 feet apart in OpenStreetMap",
+    "Rogue-Umpqua Divide Trail: about 22 of 31 miles were found by its name, with two gaps of almost a mile. The forests give different limits for groups",
+    "Snake River Trail: 44 miles were found by its name, with a gap of 0.3 miles. The rules for fires are from an order that ended on September 30, 2026, and comes back every year",
+    "Eagle Creek Trail: whether camping has to be at designated campsites all along the trail, or only near the lakes"
+  ]
+}

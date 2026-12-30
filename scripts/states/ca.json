@@ -1,0 +1,1366 @@
+{
+  "state": "CA",
+  "checked": "2026-12-30",
+  "trails": {
+    "pacific-crest-ca-campo": {
+      "name": "Pacific Crest Trail (California: Campo to San Gorgonio Pass)",
+      "where": "From the Mexican border at Campo over the Laguna and San Jacinto Mountains to Interstate 10",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1246902,
+        1246901
+      ],
+      "stops": [
+        [
+          -116.46698,
+          32.58973
+        ],
+        [
+          -116.6947,
+          33.92482
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 209.5,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "You need a permit to camp in the Cleveland National Forest, and another one in the San Jacinto Mountains, from the San Bernardino National Forest or Mount San Jacinto State Park. In the Laguna Mountain Recreation Area, about miles 40 to 53, camp only in campgrounds. A stove needs the free California Campfire Permit. Campfires are generally not allowed in Southern California. Nobody has checked the rules of Anza-Borrego Desert State Park for this map yet.",
+      "allow": {
+        "Cleveland National Forest": "limited",
+        "San Jacinto": "limited"
+      },
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378"
+      ]
+    },
+    "pacific-crest-ca-san-gorgonio": {
+      "name": "Pacific Crest Trail (California: San Gorgonio Pass to Agua Dulce)",
+      "where": "From Interstate 10 over the San Bernardino and San Gabriel Mountains to Agua Dulce",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1236787,
+        1238538
+      ],
+      "stops": [
+        [
+          -116.6947,
+          33.92482
+        ],
+        [
+          -118.32621,
+          34.49632
+        ]
+      ],
+      "part": true,
+      "note": "A piece near Williamson Rock has been closed: look before you go",
+      "blaze": "",
+      "miles": 245,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "The trail association lists no place here that needs a permit. A stove needs the free California Campfire Permit. Campfires are generally not allowed in Southern California. A piece near Williamson Rock, from the Angeles Crest Highway to the Burkhart Trail, is closed until December 31, 2026: ask if that was made longer. Nobody has checked the rules of the San Bernardino and Angeles National Forests for this map yet.",
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ],
+        [
+          "Closed area at Williamson Rock, from the Angeles National Forest",
+          "https://www.fs.usda.gov/r05/angeles/alerts/williamson-rock-area-and-trail-closure"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378",
+        "https://www.fs.usda.gov/r05/angeles/alerts/williamson-rock-area-and-trail-closure"
+      ]
+    },
+    "pacific-crest-ca-agua-dulce": {
+      "name": "Pacific Crest Trail (California: Agua Dulce to Walker Pass)",
+      "where": "From Agua Dulce across the Mojave Desert and the Tehachapi Mountains to Highway 178",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1243366,
+        1243414
+      ],
+      "stops": [
+        [
+          -118.32621,
+          34.49632
+        ],
+        [
+          -118.02694,
+          35.66295
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 197.5,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "The trail association lists no place here that needs a permit. A stove needs the free California Campfire Permit. Campfires are generally not allowed in Southern California, nor on private land, which is about a tenth of the trail in all. Nobody has checked the rules of the land along this part for this map yet.",
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378"
+      ]
+    },
+    "pacific-crest-ca-walker-pass": {
+      "name": "Pacific Crest Trail (California: Walker Pass to Tuolumne Meadows)",
+      "where": "The southern Sierra Nevada: Mount Whitney, Kings Canyon, and Yosemite to Highway 120",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1243679,
+        1244686
+      ],
+      "stops": [
+        [
+          -118.02694,
+          35.66295
+        ],
+        [
+          -119.35312,
+          37.87703
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 290.5,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "North of Kennedy Meadows you need a wilderness permit for every night, often with a limit for each day. As a rule one permit, from the agency where you start, is good for the whole trip. In the parks, camp 100 feet from water. Bear canisters are required in Yosemite and most of Sequoia and Kings Canyon. No fires above 10,000 feet, or 9,600 in Yosemite. In Yosemite, camp at least 4 trail miles from Tuolumne Meadows.",
+      "allow": {
+        "Sequoia National Park": "limited",
+        "Kings Canyon National Park": "limited",
+        "Inyo National Forest": "limited",
+        "Sierra National Forest": "limited",
+        "Yosemite": "limited"
+      },
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ],
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378",
+        "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+      ]
+    },
+    "pacific-crest-ca-tuolumne": {
+      "name": "Pacific Crest Trail (California: Tuolumne Meadows to Donner Pass)",
+      "where": "From Yosemite past Sonora Pass, Carson Pass and Lake Tahoe to Donner Pass",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1245492,
+        1246906,
+        1247934
+      ],
+      "stops": [
+        [
+          -119.35312,
+          37.87703
+        ],
+        [
+          -120.3262,
+          39.31674
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 214.6,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "You need a permit for every night in Yosemite and in the Hoover, Emigrant, Carson-Iceberg, Mokelumne and Desolation Wildernesses. At Carson Pass, camp only at the marked sites. In Yosemite, camp at least 4 trail miles from Tuolumne Meadows and 100 feet from water and trail, with a bear canister. Where this is also the Tahoe Rim Trail, no campfires, and a hard bear canister. A stove needs the free California Campfire Permit.",
+      "allow": {
+        "Yosemite": "limited",
+        "Hoover Wilderness": "limited",
+        "Emigrant Wilderness": "limited",
+        "Carson-Iceberg": "limited",
+        "Mokelumne Wilderness": "limited",
+        "Desolation Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ],
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ],
+        [
+          "Permits and rules, from the Tahoe Rim Trail Association",
+          "https://tahoerimtrail.org/permits-and-regulations/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://tahoerimtrail.org/permits-and-regulations/"
+      ]
+    },
+    "pacific-crest-ca-donner": {
+      "name": "Pacific Crest Trail (California: Donner Pass to Burney Falls)",
+      "where": "From Donner Pass past Sierra City, Belden and Lassen Volcanic National Park to Burney Falls",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1249228,
+        1249245,
+        1251009
+      ],
+      "stops": [
+        [
+          -120.3262,
+          39.31674
+        ],
+        [
+          -121.65311,
+          41.01077
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 261.9,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "In Lassen Volcanic National Park you need a permit from recreation.gov for every night, and a bear canister from April 16 to November 30. No fires. Camp 100 feet from water, half a mile from roads and buildings, and a quarter mile from hot springs. The trail association lists no other place here that needs a permit. A stove needs the free California Campfire Permit. Nobody has checked the rules of McArthur-Burney Falls State Park for this map yet.",
+      "allow": {
+        "Lassen Volcanic": "limited"
+      },
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ],
+        [
+          "Rules for the backcountry, from Lassen Volcanic National Park",
+          "https://www.nps.gov/lavo/learn/management/backcountryregulations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378",
+        "https://www.nps.gov/lavo/learn/management/backcountryregulations.htm",
+        "https://www.nps.gov/lavo/planyourvisit/wilderness-permit-information.htm"
+      ]
+    },
+    "pacific-crest-ca-burney": {
+      "name": "Pacific Crest Trail (California: Burney Falls to the Oregon line)",
+      "where": "From Burney Falls past Castle Crags, the Trinity Alps, the Marble Mountains and Seiad Valley to Oregon",
+      "link": "https://www.pcta.org/",
+      "rel": [
+        1253065,
+        1253310,
+        1255154,
+        1255155
+      ],
+      "stops": [
+        [
+          -121.65311,
+          41.01077
+        ],
+        [
+          -122.91334,
+          42.00392
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "miles": 272.7,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "In the Trinity Alps Wilderness you need a permit for every night. It is free, and has no limit. The trail association lists no other place here that needs one. A stove needs the free California Campfire Permit. Ask first if campfires are allowed. Nobody has checked the rules of Castle Crags State Park for this map yet.",
+      "allow": {
+        "Trinity Alps": "limited"
+      },
+      "camp_links": [
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "One free permit for 500 miles or more in one trip, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/"
+        ],
+        [
+          "California Campfire Permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.pcta.org/discover-the-trail/permits/california-fire-permit/",
+        "https://www.pcta.org/discover-the-trail/permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.openstreetmap.org/relation/1225378"
+      ]
+    },
+    "john-muir": {
+      "name": "John Muir Trail",
+      "where": "Yosemite Valley to the top of Mount Whitney, through Yosemite, Kings Canyon and Sequoia",
+      "link": "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+      "rel": [
+        1244828
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "From Mount Whitney it is about 11 more miles down to a road",
+      "miles": 211,
+      "miles_from": "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+      "wikipedia": "John Muir Trail",
+      "camp": "One wilderness permit is good for the whole trip. You get it where you start. From Yosemite, only 45 people a day may go on over Donohue Pass. Bear canisters are required in Yosemite and most of Sequoia and Kings Canyon. Camp 100 feet from water, and in Yosemite also from the trail and 4 trail miles from the valley. If you start at Happy Isles, not in Little Yosemite Valley on the first night. No fires above 9,600 feet in Yosemite or 10,000 feet farther south.",
+      "allow": {
+        "Yosemite": "limited",
+        "Sequoia National Park": "limited",
+        "Kings Canyon National Park": "limited",
+        "Inyo National Forest": "limited",
+        "Sierra National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "John Muir Trail, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+        ],
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "https://www.openstreetmap.org/relation/1244828"
+      ]
+    },
+    "tahoe-rim": {
+      "name": "Tahoe Rim Trail",
+      "where": "Around Lake Tahoe, on the ridges of the Sierra Nevada and the Carson Range",
+      "link": "https://tahoerimtrail.org/",
+      "rel": [
+        3094865
+      ],
+      "loop": true,
+      "states": [
+        "CA",
+        "NV"
+      ],
+      "blaze": "",
+      "miles": 165,
+      "miles_from": "https://tahoerimtrail.org/backpacking-thru-hiking/",
+      "wikipedia": "Tahoe Rim Trail",
+      "camp": "Camp 100 to 300 feet from the trail and 200 feet from water, but not at trailheads. In the Desolation Wilderness you need a permit from recreation.gov. There is one for people who walk the whole trail: at most 2 nights, and not at Lake Aloha. In Lake Tahoe Nevada State Park, camp only at Marlette Peak, Hobart or North Canyon. A hard bear canister is required everywhere. No campfires. A gas stove needs the California Campfire Permit, in Nevada too.",
+      "allow": {
+        "Desolation Wilderness": "limited",
+        "Lake Tahoe Nevada State Park": "limited",
+        "Toiyabe National Forest": "yes",
+        "Tahoe National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits and rules, from the Tahoe Rim Trail Association",
+          "https://tahoerimtrail.org/permits-and-regulations/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://tahoerimtrail.org/permits-and-regulations/",
+        "https://tahoerimtrail.org/backpacking-thru-hiking/",
+        "https://www.openstreetmap.org/relation/3094865"
+      ]
+    },
+    "high-sierra": {
+      "name": "High Sierra Trail",
+      "where": "Sequoia National Park, from Crescent Meadow to the top of Mount Whitney",
+      "link": "https://www.nps.gov/seki/planyourvisit/high-sierra-trail.htm",
+      "rel": [
+        1714300,
+        1244828
+      ],
+      "stops": [
+        [
+          -118.74906,
+          36.5548
+        ],
+        [
+          -118.29214,
+          36.57859
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The last 13 miles are also the John Muir Trail. A road on the other side is about 11 miles farther",
+      "miles": 62,
+      "miles_from": "https://www.nps.gov/seki/planyourvisit/high-sierra-trail.htm",
+      "wikipedia": "High Sierra Trail",
+      "camp": "You need a wilderness permit. In the main season, from late May to late September, there is a limit for each day: book at recreation.gov, for $15 and $5 a person. At Bearpaw Meadow, camp only at the marked sites. One night at Hamilton Lakes, two at Crabtree and Guitar Lake, none at Timberline Lake. Camp 100 feet from water, or at an old site 25 feet or more from it. Bear canisters are required in most of the park. No fires at Hamilton Lakes or higher up.",
+      "allow": {
+        "Sequoia National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/seki/planyourvisit/high-sierra-trail.htm",
+        "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "https://www.openstreetmap.org/relation/1714300"
+      ]
+    },
+    "rae-lakes": {
+      "name": "Rae Lakes Loop",
+      "where": "Kings Canyon National Park, from Road’s End in Cedar Grove over Glen Pass",
+      "link": "https://www.nps.gov/seki/planyourvisit/rae-lakes-loop.htm",
+      "rel": [
+        1710944
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "The bridge above Paradise Valley is gone, and the river can be too dangerous to cross",
+      "miles": 41.4,
+      "miles_from": "https://www.nps.gov/seki/planyourvisit/rae-lakes-loop.htm",
+      "wikipedia": null,
+      "camp": "You need a wilderness permit. In the main season, from late May to late September, there is a limit for each day: book at recreation.gov, for $15 and $5 a person. A bear canister is required. In Lower Paradise Valley, camp only at the marked sites. Two nights at most in Paradise Valley, one at each of the Rae Lakes, none within a quarter mile of Bullfrog Lake. No fires above 10,000 feet.",
+      "allow": {
+        "Kings Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Rae Lakes Loop, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/rae-lakes-loop.htm"
+        ],
+        [
+          "Permits, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/seki/planyourvisit/rae-lakes-loop.htm",
+        "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.openstreetmap.org/relation/1710944"
+      ]
+    },
+    "lost-coast": {
+      "name": "Lost Coast Trail",
+      "where": "The coast of Humboldt and Mendocino Counties, from the Mattole River past Shelter Cove to Usal Beach",
+      "link": "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/california/kingrange",
+      "rel": [
+        6125620
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Parts of the beach can only be passed at low tide. Between the two halves you walk on roads at Shelter Cove",
+      "miles": 50,
+      "miles_from": "https://www.parks.ca.gov/?page_id=28158",
+      "wikipedia": null,
+      "camp": "In the King Range, the northern half, you need a permit from recreation.gov for every trip with a night: $12 for each person over 16, and $6. There are 60 a day from May 15 to September 15, and 30 in the other months. Everybody needs a hard bear canister. No campfires during fire restrictions, usually early summer through fall. In Sinkyone Wilderness State Park, the southern half, use the simple campsites every 3 to 5 miles, and register and pay when you start.",
+      "allow": {
+        "King Range": "limited",
+        "Sinkyone": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the King Range, from the Bureau of Land Management",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/california/kingrange"
+        ],
+        [
+          "Trip planning guide for the King Range (PDF)",
+          "https://www.blm.gov/sites/default/files/docs/2023-02/King_Range_Trip_Planning%20_Guide_2022_508.pdf"
+        ],
+        [
+          "Sinkyone Wilderness State Park",
+          "https://www.parks.ca.gov/?page_id=28158"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/california/kingrange",
+        "https://www.blm.gov/sites/default/files/docs/2023-02/King_Range_Trip_Planning%20_Guide_2022_508.pdf",
+        "https://www.blm.gov/sites/default/files/docs/2025-08/KingRangeFactSheet4Aug2025_508.pdf",
+        "https://www.parks.ca.gov/?page_id=28158",
+        "https://www.parks.ca.gov/?page_id=429",
+        "https://www.openstreetmap.org/relation/6125620"
+      ]
+    },
+    "skyline-to-the-sea": {
+      "name": "Skyline-to-the-Sea Trail",
+      "where": "The Santa Cruz Mountains, from Saratoga Gap by Castle Rock through Big Basin to the ocean",
+      "link": "https://www.parks.ca.gov/scmtrailcamps",
+      "rel": [
+        1855761
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Closed between Big Basin and the ocean since the fire of 2020",
+      "miles": 29.5,
+      "miles_from": "https://en.wikipedia.org/wiki/Skyline-to-the-Sea_Trail",
+      "wikipedia": "Skyline-to-the-Sea Trail",
+      "camp": "Only the part from Castle Rock to the day-use area of Big Basin is open. Camp only at trail camps, and book first: $15 a site for a night, and $8 for the booking. Castle Rock and Waterman Gap are open. All trail camps in Big Basin are closed since the fire of 2020. No fires, except at Castle Rock in the rainy season. Be in camp by sunset. No dogs.",
+      "allow": {
+        "Castle Rock State Park": "limited",
+        "Big Basin": "no"
+      },
+      "camp_links": [
+        [
+          "Trail camps in the Santa Cruz Mountains, from California State Parks",
+          "https://www.parks.ca.gov/scmtrailcamps"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.parks.ca.gov/scmtrailcamps",
+        "https://sempervirens.org/visit/skyline-to-the-sea-trail/",
+        "https://www.parks.ca.gov/?page_id=31302",
+        "https://www.parks.ca.gov/?page_id=540",
+        "https://www.parks.ca.gov/?page_id=538",
+        "https://en.wikipedia.org/wiki/Skyline-to-the-Sea_Trail",
+        "https://www.openstreetmap.org/relation/1855761"
+      ]
+    },
+    "backbone": {
+      "name": "Backbone Trail",
+      "where": "Santa Monica Mountains, from Point Mugu State Park to Will Rogers State Historic Park",
+      "link": "https://www.nps.gov/samo/planyourvisit/backbonetrail.htm",
+      "rel": [
+        2748910
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Few places to camp. The park advises day hikes",
+      "miles": 67,
+      "miles_from": "https://www.nps.gov/samo/planyourvisit/backbonetrail.htm",
+      "wikipedia": "Backbone Trail",
+      "camp": "Camp only in campgrounds. On the trail there are Musch Trail Camp in Topanga State Park, for 8 tents, which you cannot book, and Danielson Ranch in Point Mugu State Park, for groups only. No campfires at Musch. The camp in La Jolla Canyon is closed after a landslide. Near the trail are the campgrounds of Malibu Creek State Park (1.5 miles) and Circle X Ranch (2.1 miles), which you book.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping on the Backbone Trail, from the National Park Service",
+          "https://www.nps.gov/samo/planyourvisit/campingonthebbt.htm"
+        ],
+        [
+          "What is closed in Point Mugu State Park",
+          "https://www.parks.ca.gov/?page_id=630"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/samo/planyourvisit/backbonetrail.htm",
+        "https://www.nps.gov/samo/planyourvisit/campingonthebbt.htm",
+        "https://www.nps.gov/samo/planyourvisit/bbt-faqs.htm",
+        "https://www.parks.ca.gov/?page_id=630",
+        "https://www.parks.ca.gov/?page_id=629",
+        "https://www.openstreetmap.org/relation/2748910"
+      ]
+    },
+    "trans-catalina": {
+      "name": "Trans-Catalina Trail",
+      "where": "Catalina Island, from Avalon to Parsons Landing and back to Two Harbors",
+      "link": "https://catalinaconservancy.org/recreation/trans-catalina-trail/",
+      "rel": [
+        12550621
+      ],
+      "stops": [
+        [
+          -118.32445,
+          33.3429
+        ],
+        [
+          -118.52594,
+          33.44154
+        ],
+        [
+          -118.54302,
+          33.47081
+        ],
+        [
+          -118.49858,
+          33.44573
+        ]
+      ],
+      "blaze": "",
+      "miles": 38.5,
+      "miles_from": "https://catalinaconservancy.org/recreation/trans-catalina-trail/",
+      "wikipedia": "Trans-Catalina Trail",
+      "camp": "Every hiker needs a hiking permit. It is free, from the Catalina Island Conservancy. Camp only in the campgrounds: Hermit Gulch, Black Jack, Little Harbor, Two Harbors and Parsons Landing. You pay for each person, and book early, because they fill up. No fires at Black Jack. Parsons Landing has no running water: you buy a locker with water when you book. Stove fuel is not allowed on the ferry.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Trans-Catalina Trail, from the Catalina Island Conservancy",
+          "https://catalinaconservancy.org/recreation/trans-catalina-trail/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://catalinaconservancy.org/recreation/trans-catalina-trail/",
+        "https://en.wikipedia.org/wiki/Trans-Catalina_Trail",
+        "https://www.openstreetmap.org/relation/12550621"
+      ]
+    },
+    "bigfoot": {
+      "name": "Bigfoot Trail",
+      "where": "The Klamath Mountains, from the Yolla Bolly Wilderness to the ocean at Crescent City",
+      "link": "https://www.bigfoottrail.org/",
+      "rel": [
+        18971291
+      ],
+      "go": "south",
+      "states": [
+        "CA",
+        "OR"
+      ],
+      "blaze": "",
+      "note": "A route of older trails and roads, not one marked trail",
+      "miles": 360,
+      "miles_from": "https://www.bigfoottrail.org/",
+      "wikipedia": "Bigfoot Trail",
+      "camp": "In the Trinity Alps Wilderness you need a permit for every night, which is free, and a bear canister at Canyon Creek and Swift Creek. No permit for a night in the Russian and Marble Mountain Wildernesses. In Redwood National and State Parks, camp only at the marked sites, with a free permit that you get online a day or more before. A stove needs the free California Campfire Permit. Nobody has checked the rules of the other places on the way for this map yet.",
+      "allow": {
+        "Klamath National Forest": "yes",
+        "Trinity Alps": "limited",
+        "Redwood": "limited"
+      },
+      "camp_links": [
+        [
+          "Trinity Alps Wilderness, from the Shasta-Trinity National Forest",
+          "https://www.fs.usda.gov/r05/shasta-trinity/alerts/trinity-alps-wilderness-area-restrictions"
+        ],
+        [
+          "Wildernesses of the Klamath National Forest",
+          "https://www.fs.usda.gov/r05/klamath/wilderness"
+        ],
+        [
+          "Backcountry camping, from Redwood National and State Parks",
+          "https://www.nps.gov/redw/planyourvisit/backcountry.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.bigfoottrail.org/",
+        "https://www.bigfoottrail.org/route/trail-regions/",
+        "https://www.fs.usda.gov/r05/shasta-trinity/alerts/trinity-alps-wilderness-area-restrictions",
+        "https://www.fs.usda.gov/r05/klamath/wilderness",
+        "https://www.nps.gov/redw/planyourvisit/backcountry.htm",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.openstreetmap.org/relation/18971291"
+      ]
+    },
+    "theodore-solomons": {
+      "name": "Theodore Solomons Trail",
+      "where": "The Sierra Nevada, from Horseshoe Meadow to Glacier Point in Yosemite, lower than the John Muir Trail",
+      "link": null,
+      "rel": [
+        5549623
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "An old route that nobody looks after as a whole. Parts are hard to find",
+      "miles": 271.3,
+      "miles_from": "https://en.wikipedia.org/wiki/Theodore_Solomons_Trail",
+      "wikipedia": "Theodore Solomons Trail",
+      "camp": "You need a wilderness permit for every night in the national parks and in the wildernesses of the Inyo and Sierra National Forests. As a rule one permit, from the agency where you start, is good for the whole trip. In the parks, camp 100 feet from water. In Yosemite a bear canister is required, and you camp 4 trail miles or more from Glacier Point. No fires above 9,600 feet in Yosemite.",
+      "allow": {
+        "Sequoia National Park": "limited",
+        "Kings Canyon National Park": "limited",
+        "Yosemite": "limited",
+        "Inyo National Forest": "limited",
+        "Sierra National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Theodore_Solomons_Trail",
+        "https://socalhiker.net/backpacking/theodore-solomons-trail/?amp",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.openstreetmap.org/relation/5549623"
+      ]
+    },
+    "mount-whitney": {
+      "name": "Mount Whitney Trail",
+      "where": "Inyo National Forest, from Whitney Portal to the highest top outside Alaska",
+      "link": "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney",
+      "rel": [
+        3289187
+      ],
+      "go": "east",
+      "blaze": "",
+      "miles": 10.7,
+      "miles_from": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+      "wikipedia": "Mount Whitney Trail",
+      "camp": "Everybody needs a permit, for a day hike too. From May 1 to November 1 only 60 people a day may start a trip with a night: take part in the lottery at recreation.gov in February. $15 a person. Camp 25 feet or more from the trail and 100 feet from water, but not at Mirror Lake or Trailside Meadow. No campfires. A bear canister is required. Pack out your human waste.",
+      "allow": {
+        "Inyo National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Mount Whitney, from the Inyo National Forest",
+          "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney",
+        "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits",
+        "https://www.openstreetmap.org/relation/3289187"
+      ]
+    },
+    "high-sierra-camp-loop": {
+      "name": "High Sierra Camp Loop",
+      "where": "Yosemite National Park, around Tuolumne Meadows by Vogelsang, Merced Lake, Sunrise, May Lake and Glen Aulin",
+      "link": "https://www.nps.gov/yose/planyourvisit/tuolumne-meadows-backpacking-trails.htm",
+      "rel": [
+        16490843
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": 48.2,
+      "miles_from": "https://www.nps.gov/yose/planyourvisit/tuolumne-meadows-backpacking-trails.htm",
+      "wikipedia": null,
+      "camp": "You need a wilderness permit. Each trailhead has a limit for each day, and from late April through October you have to book at recreation.gov. Within a mile of the High Sierra Camps, use only the campgrounds there. Elsewhere camp 100 feet from water and trail, a mile from roads, and 4 trail miles from Tuolumne Meadows. A bear canister is required. Fires only in old fire rings below 9,600 feet.",
+      "allow": {
+        "Yosemite": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ],
+        [
+          "Permits, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildpermits.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/yose/planyourvisit/tuolumne-meadows-backpacking-trails.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+        "https://www.openstreetmap.org/relation/16490843"
+      ]
+    },
+    "grand-canyon-tuolumne": {
+      "name": "Grand Canyon of the Tuolumne",
+      "where": "Yosemite National Park, from White Wolf down to Pate Valley and up to Tuolumne Meadows",
+      "link": "https://www.nps.gov/yose/planyourvisit/tioga-road-backpacking-trails.htm",
+      "rel": [
+        19099681
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 30.8,
+      "miles_from": "https://www.nps.gov/yose/planyourvisit/tioga-road-backpacking-trails.htm",
+      "wikipedia": null,
+      "camp": "You need a wilderness permit. Each trailhead has a limit for each day, and from late April through October you have to book at recreation.gov. Camp 100 feet from water and trail, a mile from roads, and 4 trail miles from Tuolumne Meadows. Glen Aulin, with its campground, is the last place to camp before the meadows. A bear canister is required. Fires only in old fire rings below 9,600 feet.",
+      "allow": {
+        "Yosemite": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules for the wilderness, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
+        ],
+        [
+          "Permits, from Yosemite National Park",
+          "https://www.nps.gov/yose/planyourvisit/wildpermits.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/yose/planyourvisit/tioga-road-backpacking-trails.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
+        "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+        "https://www.openstreetmap.org/relation/19099681"
+      ]
+    },
+    "north-south-lake": {
+      "name": "North Lake to South Lake Loop",
+      "where": "John Muir Wilderness and Kings Canyon National Park, near Bishop, through Evolution Valley",
+      "link": "https://www.fs.usda.gov/r05/inyo/recreation/trails/piute-pass-trail-north-lake",
+      "rel": [
+        15402289
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "The two ends are some miles apart by road",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need a wilderness permit from the Inyo National Forest for a trip with a night. From May 1 to November 1 there is a limit for each day: 30 people at Piute Pass and 36 at Bishop Pass. A bear canister is required at Bishop Pass and in Dusy Basin, where you may stay two nights. In the national park, camp 100 feet from water. No fires above 10,000 feet, and none from North Lake to Piute Pass.",
+      "allow": {
+        "Kings Canyon National Park": "limited",
+        "Inyo National Forest": "limited",
+        "Sierra National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Piute Pass Trail, from the Inyo National Forest",
+          "https://www.fs.usda.gov/r05/inyo/recreation/trails/piute-pass-trail-north-lake"
+        ],
+        [
+          "Bishop Pass Trail, from the Inyo National Forest",
+          "https://www.fs.usda.gov/r05/inyo/recreation/trails/bishop-pass-trail-south-lake"
+        ],
+        [
+          "Rules for the wilderness, from Sequoia and Kings Canyon National Parks",
+          "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r05/inyo/recreation/trails/piute-pass-trail-north-lake",
+        "https://www.fs.usda.gov/r05/inyo/recreation/trails/bishop-pass-trail-south-lake",
+        "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
+        "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits",
+        "https://www.openstreetmap.org/relation/15402289"
+      ]
+    },
+    "ohlone-wilderness": {
+      "name": "Ohlone Wilderness Trail",
+      "where": "The hills east of San Francisco Bay, from Mission Peak through Sunol to Del Valle",
+      "link": "https://www.ebparks.org/permits/ohlone-wilderness",
+      "rel": [
+        11260605
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 28,
+      "miles_from": "https://www.ebparks.org/recreation/camping/backpack-camping-faqs",
+      "wikipedia": null,
+      "camp": "Camp only at the backpack camps, and book by phone two working days or more before: 1-888-327-2757. $15 a site for a night, and $8 for the booking. A hiking permit has not been needed since January 1, 2026. No campfires, only stoves. No dogs overnight.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Questions about backpack camping, from the East Bay Regional Park District",
+          "https://www.ebparks.org/recreation/camping/backpack-camping-faqs"
+        ],
+        [
+          "Ohlone Wilderness Trail, from the East Bay Regional Park District",
+          "https://www.ebparks.org/permits/ohlone-wilderness"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.ebparks.org/recreation/camping/backpack-camping-faqs",
+        "https://www.ebparks.org/permits/ohlone-wilderness",
+        "https://www.ebparks.org/about-us/whats-new/news/permit-requirement-discontinued-ohlone-wilderness-trail",
+        "https://www.openstreetmap.org/relation/11260605"
+      ]
+    },
+    "pine-ridge": {
+      "name": "Pine Ridge Trail",
+      "where": "Ventana Wilderness, from Big Sur past Sykes to China Camp",
+      "link": "https://www.fs.usda.gov/r05/lospadres/recreation/pine-ridge-trailhead-big-sur",
+      "rel": [
+        18961535
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Closed after the fires of 2026",
+      "miles": 19.5,
+      "miles_from": "https://en.wikipedia.org/wiki/Pine_Ridge_Trail",
+      "wikipedia": "Pine Ridge Trail",
+      "camp": "The Forest Service has closed most of the forest here after the fires of 2026, until January 31, 2027. Ask if it is open again. The first part, in Pfeiffer Big Sur State Park, is closed until further notice. At other times you need no wilderness permit in the Los Padres National Forest. A stove needs the free California Campfire Permit. Fires only in fire rings.",
+      "allow": {
+        "Los Padres National Forest": "limited",
+        "Pfeiffer Big Sur": "no"
+      },
+      "camp_links": [
+        [
+          "The order that closes the forest",
+          "https://inciweb.wildfire.gov/incident-publication/calpf-timber-fire/forest-closure-order-number-0507512611-timber-plaskett-fire-road-and-trail-closure-09-27-2026"
+        ],
+        [
+          "Pfeiffer Big Sur State Park",
+          "https://www.parks.ca.gov/?page_id=570"
+        ],
+        [
+          "Wildernesses of the Los Padres National Forest",
+          "https://www.fs.usda.gov/r05/lospadres/wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://inciweb.wildfire.gov/incident-publication/calpf-timber-fire/forest-closure-order-number-0507512611-timber-plaskett-fire-road-and-trail-closure-09-27-2026",
+        "https://www.parks.ca.gov/?page_id=570",
+        "https://www.fs.usda.gov/r05/lospadres/wilderness",
+        "https://en.wikipedia.org/wiki/Pine_Ridge_Trail",
+        "https://www.openstreetmap.org/relation/18961535"
+      ]
+    },
+    "condor-monterey": {
+      "name": "Condor Trail (Monterey section)",
+      "where": "Santa Lucia Mountains above Big Sur, from Salmon Creek to Botchers Gap",
+      "link": "https://www.condortrail.com/",
+      "rel": [
+        12335229
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The north end of a route of about 400 miles from Lake Piru. Closed after the fires of 2026",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "The Forest Service has closed most of the forest here after the fires of 2026, until January 31, 2027. Ask if it is open again. At other times you need no wilderness permit in the Los Padres National Forest. A stove needs the free California Campfire Permit. Fires only in fire rings.",
+      "allow": {
+        "Los Padres National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "The order that closes the forest",
+          "https://inciweb.wildfire.gov/incident-publication/calpf-timber-fire/forest-closure-order-number-0507512611-timber-plaskett-fire-road-and-trail-closure-09-27-2026"
+        ],
+        [
+          "Wildernesses of the Los Padres National Forest",
+          "https://www.fs.usda.gov/r05/lospadres/wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://santabarbaratrails.org/community-organizations/condor-trail-association/",
+        "https://inciweb.wildfire.gov/incident-publication/calpf-timber-fire/forest-closure-order-number-0507512611-timber-plaskett-fire-road-and-trail-closure-09-27-2026",
+        "https://www.fs.usda.gov/r05/lospadres/wilderness",
+        "https://www.openstreetmap.org/relation/12335229"
+      ]
+    },
+    "gabrielino": {
+      "name": "Gabrielino Trail",
+      "where": "San Gabriel Mountains above Los Angeles, from Altadena to Chantry Flat",
+      "link": "https://fs.usda.gov/r05/angeles/newsroom/releases/several-popular-areas-reopen-angeles-national-forest",
+      "rel": [
+        2748598
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": "Gabrielino Trail",
+      "camp": "There are trail camps on the way, such as Spruce Grove, Valley Forge and West Fork. At Valley Forge the first to come gets the site. For a stove or fire you need the free California Campfire Permit, also at trail camps. When the fire danger is high, fires are allowed only in developed campgrounds, and in the worst times no stoves either. Nobody has checked the other camping rules of the Angeles National Forest for this map yet.",
+      "camp_links": [
+        [
+          "Campgrounds and trail camps, from the Angeles National Forest (PDF)",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/angeles/Angeles%20NF%20Campground%20List.pdf"
+        ],
+        [
+          "Fire rules, from the Angeles National Forest",
+          "https://www.fs.usda.gov/r05/angeles/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/angeles/Angeles%20NF%20Campground%20List.pdf",
+        "https://www.fs.usda.gov/r05/angeles/fire/fire-restrictions",
+        "https://fs.usda.gov/r05/angeles/newsroom/releases/several-popular-areas-reopen-angeles-national-forest",
+        "https://www.fs.usda.gov/r05/angeles/recreation/trails/valley-forge-trail-camp-hike-campground",
+        "https://en.wikipedia.org/wiki/Gabrielino_Trail",
+        "https://www.openstreetmap.org/relation/2748598"
+      ]
+    },
+    "silver-moccasin": {
+      "name": "Silver Moccasin Trail",
+      "where": "San Gabriel Mountains, from Chantry Flat over Mount Baden-Powell to Vincent Gap",
+      "link": "https://www.fs.usda.gov/r05/angeles/recreation/trails/silver-moccasin-trail",
+      "rel": [
+        2748610
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Partly the same way as the Gabrielino Trail and the Pacific Crest Trail",
+      "miles": 53,
+      "miles_from": "https://en.wikipedia.org/wiki/Silver_Moccasin_Trail",
+      "wikipedia": "Silver Moccasin Trail",
+      "camp": "There are trail camps on the way, such as Spruce Grove and West Fork. For a stove or fire you need the free California Campfire Permit, also at trail camps. When the fire danger is high, fires are allowed only in developed campgrounds, and in the worst times no stoves either. Nobody has checked the other camping rules of the Angeles National Forest for this map yet.",
+      "camp_links": [
+        [
+          "Campgrounds and trail camps, from the Angeles National Forest (PDF)",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/angeles/Angeles%20NF%20Campground%20List.pdf"
+        ],
+        [
+          "Fire rules, from the Angeles National Forest",
+          "https://www.fs.usda.gov/r05/angeles/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/angeles/Angeles%20NF%20Campground%20List.pdf",
+        "https://www.fs.usda.gov/r05/angeles/fire/fire-restrictions",
+        "https://www.fs.usda.gov/r05/angeles/recreation/trails/silver-moccasin-trail",
+        "https://en.wikipedia.org/wiki/Silver_Moccasin_Trail",
+        "https://www.openstreetmap.org/relation/2748610"
+      ]
+    },
+    "snag-lake": {
+      "name": "Snag Lake Loop",
+      "where": "Lassen Volcanic National Park, from Butte Lake past Cinder Cone",
+      "link": "https://www.nps.gov/lavo/planyourvisit/butte-lake-area-trails.htm",
+      "ways": [
+        "^(butte lake( to snag lake)? trail|bathtub lake trail|cinder cone trail|nobles.?emigrant trail)",
+        [
+          40.49,
+          -121.34,
+          40.575,
+          -121.275
+        ]
+      ],
+      "stops": [
+        [
+          -121.30209,
+          40.56385
+        ],
+        [
+          -121.31698,
+          40.49871
+        ],
+        [
+          -121.28951,
+          40.56855
+        ]
+      ],
+      "blaze": "",
+      "note": "Burned in 2021. In places the trail is hard to see",
+      "miles": 13,
+      "miles_from": "https://www.nps.gov/lavo/planyourvisit/butte-lake-area-trails.htm",
+      "wikipedia": null,
+      "camp": "You need a permit from recreation.gov: $6, and $5 for each person from 16 years. There is no limit. Camp 100 feet from water, half a mile from roads and buildings and out of their sight, and a quarter mile from Cinder Cone and the Painted Dunes. A bear canister is required from April 16 to November 30. No campfires, only gas and liquid fuel stoves. No pets. At most 10 people in a group.",
+      "allow": {
+        "Lassen Volcanic": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules for the backcountry, from Lassen Volcanic National Park",
+          "https://www.nps.gov/lavo/learn/management/backcountryregulations.htm"
+        ],
+        [
+          "Permits, from Lassen Volcanic National Park",
+          "https://www.nps.gov/lavo/planyourvisit/wilderness-permit-information.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/lavo/planyourvisit/butte-lake-area-trails.htm",
+        "https://www.nps.gov/lavo/learn/management/backcountryregulations.htm",
+        "https://www.nps.gov/lavo/planyourvisit/wilderness-permit-information.htm",
+        "https://www.openstreetmap.org/relation/19033474"
+      ]
+    },
+    "stuart-fork": {
+      "name": "Stuart Fork Trail",
+      "where": "Trinity Alps Wilderness, from Bridge Camp past Morris Meadow to Emerald and Sapphire Lakes",
+      "link": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/stuart-fork",
+      "ways": [
+        "^stuart.? fork( trail)?$",
+        [
+          40.82,
+          -123.07,
+          41.05,
+          -122.85
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Hard to follow beyond Emerald Lake",
+      "miles": 15,
+      "miles_from": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/stuart-fork",
+      "wikipedia": null,
+      "camp": "You need a wilderness permit for every night. It is free, and has no limit. At most 10 people in a group. Hang your food so that no bear can get it, or use a canister. Some high places have a ban on wood fires: look at the map of the order. A stove or fire needs the free California Campfire Permit.",
+      "allow": {
+        "Trinity Alps": "limited",
+        "Shasta-Trinity National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Trinity Alps Wilderness, from the Shasta-Trinity National Forest",
+          "https://www.fs.usda.gov/r05/shasta-trinity/alerts/trinity-alps-wilderness-area-restrictions"
+        ],
+        [
+          "Where the trail needs a permit, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/stuart-fork",
+        "https://www.fs.usda.gov/r05/shasta-trinity/alerts/trinity-alps-wilderness-area-restrictions",
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Trail%20and%20Lake%20Information%20Trinity%20Alps%20Wilderness%20ROG.pdf"
+      ]
+    },
+    "point-reyes-coast": {
+      "name": "Coast Trail (Point Reyes)",
+      "where": "Point Reyes National Seashore, from the hostel past Coast Camp and Wildcat Camp to Palomarin",
+      "link": "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+      "ways": [
+        "^coast trail",
+        [
+          37.9,
+          -122.9,
+          38.06,
+          -122.72
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Limantour Road is closed. The closest open parking for the north end is at Bear Valley",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only in the four campgrounds, Coast, Wildcat, Glen and Sky, with a permit that you book at recreation.gov, often three months before. $30 a night for up to 6 people. At most four nights. No dogs at the campgrounds. No wood or charcoal fires at Wildcat.",
+      "allow": {
+        "Point Reyes": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping, from Point Reyes National Seashore",
+          "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm"
+        ],
+        [
+          "Campgrounds, from Point Reyes National Seashore",
+          "https://www.nps.gov/pore/planyourvisit/campgrounds.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+        "https://www.nps.gov/pore/planyourvisit/campgrounds.htm",
+        "https://www.nps.gov/pore/planyourvisit/wildcat-campground.htm"
+      ]
+    },
+    "california-riding-hiking-joshua-tree": {
+      "name": "California Riding and Hiking Trail (Joshua Tree)",
+      "where": "Joshua Tree National Park, from Black Rock Canyon to the North Entrance",
+      "link": "https://www.nps.gov/places/california-riding-and-hiking-trailhead.htm",
+      "ways": [
+        "^california (riding (and|&) hiking|hiking (and|&) riding) trail",
+        [
+          33.93,
+          -116.45,
+          34.13,
+          -115.98
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "No water on the way. Too hot in summer",
+      "miles": 36.6,
+      "miles_from": "https://www.nps.gov/places/california-riding-and-hiking-trailhead.htm",
+      "wikipedia": null,
+      "camp": "You need a permit, for $6, from recreation.gov or the permit office in Twentynine Palms. It is for certain zones, at most three nights in each. Camp a mile from trailheads, half a mile from roads and 200 feet from the trail, and not in day-use areas. No campfires. Bring all your water: you may store some in the lockers at trailheads before. Pack out human waste.",
+      "allow": {
+        "Joshua Tree": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking, from Joshua Tree National Park",
+          "https://www.nps.gov/jotr/planyourvisit/backpacking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/jotr/planyourvisit/backpacking.htm",
+        "https://www.nps.gov/places/california-riding-and-hiking-trailhead.htm"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Condor Trail, the southern part",
+      "OpenStreetMap has only the section in Monterey County of this route of about 400 miles from Lake Piru to Botchers Gap"
+    ],
+    [
+      "American Discovery Trail in California",
+      "Mostly roads and bicycle trails, and nowhere to camp on long parts"
+    ],
+    [
+      "California Coastal Trail",
+      "Not finished. Much of it is on roads and beaches where nobody may camp. The Lost Coast and Point Reyes are on the map"
+    ],
+    [
+      "Bay Area Ridge Trail",
+      "A ring of day hikes with holes in it, and few places to camp"
+    ],
+    [
+      "Juan Bautista de Anza Trail and California Mission Trail",
+      "Historic routes, mostly on roads and through cities"
+    ],
+    [
+      "Big SEKI Loop",
+      "A private route on trails that are on the map already"
+    ],
+    [
+      "Sierra High Route",
+      "For the most part it has no trail"
+    ],
+    [
+      "Emigrant Wilderness",
+      "A net of trails without one known route. The Pacific Crest Trail passes its edge"
+    ],
+    [
+      "Four Lakes Loop, Trinity Alps",
+      "A loop of 5 miles at the end of a long way in. OpenStreetMap has no route for it, and the names could not be checked"
+    ],
+    [
+      "Summit Trail, South Warner Wilderness",
+      "Good for a trip with a night, but nobody could check how OpenStreetMap has it, and the length was not on an official page"
+    ],
+    [
+      "Redwood National and State Parks Coastal Trail",
+      "Its sections are joined by busy roads"
+    ],
+    [
+      "Mokelumne Coast to Crest Trail",
+      "Not finished, and mostly in the foothills"
+    ],
+    [
+      "East Bay Skyline Trail",
+      "A day hike in parts, with hardly any places to camp for a few people"
+    ]
+  ],
+  "to_check": [
+    "Pacific Crest Trail: what is closed right now. The closure page of the trail association could not be read. The closure at Williamson Rock ends on December 31, 2026, if the forest does not make it longer.",
+    "Pacific Crest Trail: the rules of Anza-Borrego Desert, McArthur-Burney Falls and Castle Crags State Parks, and of the national forests without a permit.",
+    "Rae Lakes Loop: the page of the park speaks of a temporary closure in Lower Paradise Valley, and does not say what is closed.",
+    "The names of the paths for the California Riding and Hiking Trail, the Coast Trail at Point Reyes and the Stuart Fork Trail are not verified on the spot: each may have holes or another spelling in OpenStreetMap.",
+    "Snag Lake Loop: about 0.7 mile between the parking area and the trail on the east shore of Butte Lake has other names or none, so the loop does not close.",
+    "The Forest Service refuses to be read by programs. Its rules are from what a search showed: Mount Whitney, North Lake to South Lake, Stuart Fork, Pine Ridge, Condor, Gabrielino, Silver Moccasin and a part of Bigfoot.",
+    "Tuolumne Meadows to Donner Pass: the miles are to Interstate 80, about 4 miles north of the end on this map. The next piece is as much longer.",
+    "Bigfoot Trail: rules in the Yolla Bolly, Red Buttes and Siskiyou Wildernesses, in the Six Rivers and Mendocino National Forests, and in Oregon, where it goes for some miles.",
+    "Backbone Trail: whether Musch Trail Camp is open after the Palisades Fire of 2025.",
+    "Gabrielino and Silver Moccasin Trails: whether trail camps are open, and what is closed after the fires of 2024 and 2025.",
+    "Length of the Gabrielino Trail, of the Coast Trail at Point Reyes, of the Monterey section of the Condor Trail, and from North Lake to South Lake, from an official page."
+  ]
+}

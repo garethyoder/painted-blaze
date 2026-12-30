@@ -87,6 +87,7 @@ input[type=range] { accent-color: var(--on); width: 100%; }
 /* Stars: a number in a box, and the word goes through its bottom line. What hikers gave is filled. */
 .score { position: relative; display: inline-block; margin-bottom: 6px; vertical-align: middle; }
 .score b { display: block; min-width: 50px; padding: 2px 6px 7px; border: 1px solid var(--edge); border-radius: 7px; color: var(--ink); font-size: 15px; line-height: 19px; text-align: center; }
+.score.guess b { border-style: dashed; }
 .score span { position: absolute; left: 50%; bottom: -5px; transform: translateX(-50%); padding: 0 4px; border-radius: 3px; background: var(--paper); color: var(--soft); font-size: 11px; line-height: 12px; }
 .rated b { border-color: var(--fill); background: var(--fill); color: var(--fill-ink); }
 #list .rank { margin-top: 3px; }
@@ -619,3 +620,7 @@ main { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100dvh; }
     body:not(.no-panel) .maplibregl-ctrl-bottom-left { left: min(400px, 46vw); }
   }
 }
+/* A trail of another state while its details are on their way: join.js. */
+#getting { display: none; padding: 0 18px; }
+#trail.rough #getting { display: block; }
+#trail.rough #trail-body, #trail.rough #trail-rating, #trail.rough #chart-show { display: none; }

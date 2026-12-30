@@ -1,0 +1,433 @@
+{
+  "state": "ND",
+  "checked": "2026-12-29",
+  "trails": {
+    "north-country-nd-west": {
+      "name": "North Country Trail (western North Dakota)",
+      "where": "From Lake Sakakawea State Park along the McClusky and New Rockford Canals to the north end of Lake Ashtabula",
+      "link": "https://northcountrytrail.org/the-trail/north-dakota/",
+      "rel": [
+        13334245
+      ],
+      "stops": [
+        [
+          -101.4534656,
+          47.5196233
+        ],
+        [
+          -97.977534,
+          47.340207
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "The last 80 miles, from the New Rockford Canal to Lake Ashtabula, are mostly on roads",
+      "miles": 264,
+      "miles_from": "https://northcountrytrail.org/maps/nd_map_series.pdf",
+      "wikipedia": null,
+      "camp": "Camping is not allowed in Audubon National Wildlife Refuge, so walk the 15.5 miles from Coleharbor to the McClusky Canal in one day. Along that canal and at the Chain of Lakes, the Bureau of Reclamation allows camping only in designated areas. The trail club says that its land inside the canal fence is fine too, so ask first. In Lonetree you may camp for up to 10 days, unless a sign says no. Do not drink from the canals, even if you filter it.",
+      "allow": {
+        "Audubon National Wildlife Refuge": "no",
+        "Lonetree": "yes",
+        "McClusky Canal": "limited",
+        "Chain of Lakes": "limited",
+        "Lake Sakakawea State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Campsites from Lake Sakakawea to the New Rockford Canal, from the trail club",
+          "https://northcountrytrail.org/files/chapters/fly/FLY-Campsites%202023.pdf"
+        ],
+        [
+          "Chain of Lakes and McClusky Canal, from the Bureau of Reclamation",
+          "https://www.usbr.gov/gp/dkao/col/docs/ChainOfLakesBrochure_508.pdf"
+        ],
+        [
+          "Wildlife management areas, from North Dakota Game and Fish",
+          "https://gf.nd.gov/wma"
+        ],
+        [
+          "Trail alerts, from the trail club",
+          "https://northcountrytrail.org/the-trail/trail-alerts/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/north-dakota/",
+        "https://northcountrytrail.org/maps/nd_map_series.pdf",
+        "https://northcountrytrail.org/files/chapters/fly/FLY-Campsites%202023.pdf",
+        "https://northcountrytrail.org/the-trail/trail-alerts/",
+        "https://www.usbr.gov/gp/dkao/col/docs/ChainOfLakesBrochure_508.pdf",
+        "https://gf.nd.gov/wma",
+        "https://northcountrytrail.org/trail-highlight-western-terminus/",
+        "https://northcountrytrail.org/trail/north-dakota/fly/"
+      ]
+    },
+    "north-country-nd-east": {
+      "name": "North Country Trail (eastern North Dakota)",
+      "where": "From the north end of Lake Ashtabula past Valley City and Fort Ransom and over the Sheyenne National Grassland to the Red River at Abercrombie",
+      "link": "https://northcountrytrail.org/the-trail/north-dakota/",
+      "rel": [
+        13334245
+      ],
+      "stops": [
+        [
+          -97.977534,
+          47.340207
+        ],
+        [
+          -96.7162281,
+          46.4441999
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Sheep with guard dogs graze along the trail in the Sheyenne National Grassland from May through September",
+      "miles": 190,
+      "miles_from": "https://northcountrytrail.org/maps/nd_map_series.pdf",
+      "wikipedia": null,
+      "camp": "On the Sheyenne National Grassland you may camp anywhere except at trailheads. In the Sheyenne River State Forest, backcountry camping is free, for up to 14 days. At Lake Ashtabula, the Army Corps of Engineers allows camping only at its designated sites. Most state wildlife areas allow it for up to 10 days, unless a sign says no. Much of the rest is private land or road. The trail club has a list of places to sleep from Lisbon to Abercrombie.",
+      "allow": {
+        "Sheyenne National Grassland": "yes",
+        "Sheyenne River State Forest": "yes",
+        "Ashtabula": "limited",
+        "Fort Ransom State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Water and camping from Lisbon to Abercrombie, from the trail club",
+          "https://northcountrytrail.org/files/chapters/dpc/NCNST%20Water%20and%20Camping_Ransom%20and%20Richland_DPC.pdf"
+        ],
+        [
+          "Maps of North Dakota with the rules of the grassland, from the trail club",
+          "https://northcountrytrail.org/maps/nd_map_series.pdf"
+        ],
+        [
+          "State forest rules, from the North Dakota Forest Service",
+          "https://www.ndsu.edu/ndfs/state-forest-rules"
+        ],
+        [
+          "Camping at lakes of the Army Corps of Engineers, federal rule",
+          "https://www.law.cornell.edu/cfr/text/36/327.7"
+        ],
+        [
+          "Wildlife management areas, from North Dakota Game and Fish",
+          "https://gf.nd.gov/wma"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/north-dakota/",
+        "https://northcountrytrail.org/maps/nd_map_series.pdf",
+        "https://northcountrytrail.org/trail/north-dakota/srv/",
+        "https://northcountrytrail.org/files/chapters/srv/SRV%20Chapter%20Segments.pdf",
+        "https://northcountrytrail.org/files/chapters/dpc/NCNST%20Water%20and%20Camping_Ransom%20and%20Richland_DPC.pdf",
+        "https://northcountrytrail.org/the-trail/trail-alerts/",
+        "https://www.ndsu.edu/ndfs/state-forest-rules",
+        "https://www.law.cornell.edu/cfr/text/36/327.7",
+        "https://gf.nd.gov/wma",
+        "https://northcountrytrail.org/trail/north-dakota/dpc/"
+      ]
+    },
+    "maah-daah-hey": {
+      "name": "Maah Daah Hey Trail",
+      "where": "The Little Missouri badlands, from Burning Coal Vein Campground past Medora and Theodore Roosevelt National Park to CCC Campground near Watford City",
+      "link": "https://mdhta.com/trails/maah-daah-hey/",
+      "rel": [
+        11562289
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "A turtle is its mark. It crosses the Little Missouri River twice, without a bridge",
+      "miles": 144,
+      "miles_from": "https://mdhta.com/trails/maah-daah-hey/",
+      "wikipedia": "Maah Daah Hey Trail",
+      "camp": "On Forest Service land you may camp for free and without a permit, but not within a quarter mile of campgrounds and trailheads. Camping is not allowed on state or private land. In Theodore Roosevelt National Park you need a free permit. Camp there out of sight of roads and trails, a quarter mile from roads and trailheads and 200 feet from water, without a fire. The campgrounds along the trail are 10 to 30 miles apart.",
+      "allow": {
+        "Little Missouri National Grassland": "yes",
+        "Dakota Prairie": "yes",
+        "Theodore Roosevelt National Park": "limited",
+        "Rough Rider State Park": "limited",
+        "Trust Land": "no"
+      },
+      "camp_links": [
+        [
+          "Questions about the Maah Daah Hey Trail, from its association",
+          "https://mdhta.com/faq/"
+        ],
+        [
+          "Dispersed camping, from the Forest Service",
+          "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands"
+        ],
+        [
+          "Backpack camping, from the National Park Service",
+          "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://mdhta.com/trails/maah-daah-hey/",
+        "https://mdhta.com/faq/",
+        "https://mdhta.com/trail-guide/",
+        "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands",
+        "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+      ]
+    },
+    "buffalo-gap-nd": {
+      "name": "Buffalo Gap Trail",
+      "where": "Little Missouri National Grassland, around the west side of the South Unit of Theodore Roosevelt National Park near Medora",
+      "link": "https://mdhta.com/trails/buffalo-gap/",
+      "ways": [
+        "^buffalo gap trail$",
+        [
+          46.88,
+          -103.7,
+          47.05,
+          -103.54
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Both ends are on the Maah Daah Hey Trail. Made for mountain bikes as the way around the park",
+      "miles": 18.9,
+      "miles_from": "https://mdhta.com/trails/buffalo-gap/",
+      "wikipedia": null,
+      "camp": "On Forest Service land you may camp for free and without a permit, but not within a quarter mile of campgrounds, trailheads and other places in use, and for at most 14 days at one place. Campfires are allowed when it is safe, so look at the alerts first. Camping is not allowed on state or private land. Buffalo Gap Campground is on a short side trail.",
+      "allow": {
+        "Little Missouri National Grassland": "yes",
+        "Dakota Prairie": "yes",
+        "Trust Land": "no"
+      },
+      "camp_links": [
+        [
+          "Dispersed camping, from the Forest Service",
+          "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands"
+        ],
+        [
+          "Questions about the Maah Daah Hey Trails, from their association",
+          "https://mdhta.com/faq/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://mdhta.com/trails/buffalo-gap/",
+        "https://mdhta.com/faq/",
+        "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands",
+        "https://www.fs.usda.gov/r01/dpg/safety-ethics/campfires-grasslands"
+      ]
+    },
+    "cottonwood-bennett": {
+      "name": "Cottonwood and Bennett Loop",
+      "where": "Little Missouri National Grassland, from Bennett Campground south of the North Unit of Theodore Roosevelt National Park",
+      "link": "https://mdhta.com/trails/cottonwood/",
+      "ways": [
+        "^(?:cottonwood|bennett|maah daah hey) trail$",
+        [
+          47.435,
+          -103.41,
+          47.5,
+          -103.34
+        ]
+      ],
+      "blaze": "",
+      "note": "The Cottonwood and Bennett Trails, and about 5 miles of the Maah Daah Hey Trail",
+      "miles": 15,
+      "miles_from": "https://mdhta.com/trails/cottonwood/",
+      "wikipedia": null,
+      "camp": "On Forest Service land you may camp for free and without a permit, but not within a quarter mile of campgrounds, trailheads and other places in use, and for at most 14 days at one place. Campfires are allowed when it is safe, so look at the alerts first. Camping is not allowed on state or private land.",
+      "allow": {
+        "Little Missouri National Grassland": "yes",
+        "Dakota Prairie": "yes",
+        "Trust Land": "no"
+      },
+      "camp_links": [
+        [
+          "Dispersed camping, from the Forest Service",
+          "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands"
+        ],
+        [
+          "Questions about the Maah Daah Hey Trails, from their association",
+          "https://mdhta.com/faq/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://mdhta.com/trails/cottonwood/",
+        "https://mdhta.com/trails/bennett/",
+        "https://mdhta.com/faq/",
+        "https://www.fs.usda.gov/r01/dpg/recreation/dispersed-camping-grasslands",
+        "https://www.fs.usda.gov/r01/dpg/safety-ethics/campfires-grasslands"
+      ],
+      "usgs": [
+        "Cottonwood",
+        "Bennett"
+      ],
+      "stops": [
+        [
+          -103.3524,
+          47.489
+        ],
+        [
+          -103.3937,
+          47.4929
+        ],
+        [
+          -103.3569,
+          47.4437
+        ],
+        [
+          -103.3538,
+          47.4894
+        ],
+        [
+          -103.3524,
+          47.489
+        ]
+      ],
+      "part": true
+    },
+    "achenbach": {
+      "name": "Achenbach Trail",
+      "where": "Theodore Roosevelt National Park, North Unit, from Juniper Campground over the Achenbach Hills to Oxbow Overlook and back",
+      "link": "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+      "ways": [
+        "^(?:north achenbach|south achenbach|achenbach|buckhorn) trail$",
+        [
+          47.55,
+          -103.46,
+          47.64,
+          -103.27
+        ]
+      ],
+      "stops": [
+        [
+          -103.339,
+          47.593
+        ],
+        [
+          -103.4425,
+          47.604
+        ],
+        [
+          -103.331,
+          47.5955
+        ]
+      ],
+      "blaze": "",
+      "note": "Two river crossings without a bridge: ask at the visitor center how deep the water is. Ends at the Buckhorn Trail, half a mile from its start",
+      "miles": 18,
+      "miles_from": "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+      "wikipedia": null,
+      "camp": "You need a free permit from the North Unit Visitor Center. There are no set campsites. Camp where nobody sees you from a road or trail, at least a quarter mile from roads and trailheads and 200 feet from water. Fires are not allowed, only a stove. At most 10 people in a group, and no pets. No water out there is approved for drinking, so carry all that you need.",
+      "allow": {
+        "Theodore Roosevelt National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpack camping, from the National Park Service",
+          "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+        "https://www.nps.gov/thingstodo/north-unit-backcountry-trails.htm",
+        "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+      ]
+    },
+    "paddock-talkington": {
+      "name": "Upper Paddock and Talkington Loop",
+      "where": "Theodore Roosevelt National Park, South Unit, east of the scenic drive",
+      "link": "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+      "ways": [
+        "^(?:(?:upper |lower )?talkington|(?:upper )?paddock creek|rim) trail$",
+        [
+          46.885,
+          -103.445,
+          46.975,
+          -103.3
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "miles": 15.4,
+      "miles_from": "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+      "wikipedia": null,
+      "camp": "You need a free permit from the South Unit Visitor Center. There are no set campsites. Camp where nobody sees you from a road or trail, at least a quarter mile from roads and trailheads and 200 feet from water. Fires are not allowed, only a stove. At most 10 people in a group, and no pets. No water out there is approved for drinking, so carry all that you need.",
+      "allow": {
+        "Theodore Roosevelt National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpack camping, from the National Park Service",
+          "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thro/planyourvisit/hiking-and-trail-information.htm",
+        "https://www.nps.gov/thingstodo/south-unit-backcountry-trails.htm",
+        "https://www.nps.gov/thro/planyourvisit/backcountry-camping.htm"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Petrified Forest Loop",
+      "10.4 miles in the South Unit of Theodore Roosevelt National Park, mostly a day hike. No source found that it is known for overnight trips. OpenStreetMap has its paths as Petrified Forest Loop Trail, with a piece of the Maah Daah Hey Trail"
+    ],
+    [
+      "Buckhorn Trail",
+      "A loop of 11.4 miles in the North Unit of Theodore Roosevelt National Park. A part of it is in the Achenbach Trail here"
+    ],
+    [
+      "Lower Loop (Jones Creek, Lower Talkington and Lower Paddock Creek)",
+      "11.4 miles in the South Unit of Theodore Roosevelt National Park, a day hike"
+    ],
+    [
+      "Long X Trail",
+      "5.8 miles, and about 11 as a loop with the Maah Daah Hey Trail"
+    ],
+    [
+      "Wolf Trail",
+      "8.8 miles near the North Unit of Theodore Roosevelt National Park"
+    ],
+    [
+      "Summit Trail",
+      "A slump closed it. Only 0.4 miles are open"
+    ],
+    [
+      "Oak Leaf Trail",
+      "A loop of 4 miles in the Sheyenne National Grassland. The North Country Trail is the long one there"
+    ],
+    [
+      "Turtle Mountain State Forest",
+      "18 miles of short trails for all kinds of use. Backcountry camping is free there, but no page describes one longer route, and nobody checked whether OpenStreetMap has the trails"
+    ],
+    [
+      "Little Missouri State Park",
+      "More than 40 miles of horse trails, many on private land. The park only tells of its campgrounds, not of camping along the trails"
+    ],
+    [
+      "Cross Ranch State Park",
+      "16 miles, but as separate trails of 2 to 5 miles"
+    ],
+    [
+      "Pembina Gorge",
+      "Trails shared with motor vehicles, and no page was found about camping along them"
+    ]
+  ],
+  "to_check": [
+    "North Country Trail: the Bureau of Reclamation says that camping is only permitted in designated areas (Chain of Lakes and McClusky Canal). The list of the trail club from 2023 says that dispersed camping is allowed on its land along the canal, inside the fence. Nobody asked them which is right: chainlakes@usbr.gov.",
+    "North Country Trail: no official rule was found for camping along the New Rockford Canal. The map of the club has the words Dispersed camping at Egg Lake Wildlife Management Area, near mile 149.",
+    "North Country Trail: a detour around a slide on the McClusky Canal (maps ND-009 and ND-010) is there for some years. It was not checked which way OpenStreetMap has.",
+    "North Country Trail: OpenStreetMap has it with the roads between its parts. Only 12 of the 549 pieces were looked at, and they follow the route of the club from west to east. Small holes are possible.",
+    "North Country Trail: no page of the Army Corps names the primitive sites along Lake Ashtabula. The trail club tells of one 4.5 miles south of Karnak and one at Baldhill Creek.",
+    "Maah Daah Hey Trail and the grassland: the site of the Forest Service refuses programs, so its rules are only from what a search showed. The rest is from the trail association, whose page was read.",
+    "Maah Daah Hey Trail: 6 of its 65 pieces in OpenStreetMap were compared with the track of the association, from mile 7 to the north end, and all fit. The first miles at Burning Coal Vein were not looked at.",
+    "Cottonwood and Bennett Loop: the names of the Cottonwood and Bennett Trails in OpenStreetMap are not verified.",
+    "Upper Paddock and Talkington Loop: OpenStreetMap has Upper Paddock Creek Trail, Paddock Creek Trail and Talkington Trail. The names of the upper Talkington Trail and the Rim Trail are not verified, so the loop may not close. The park gives 15.4 miles on one page and 16.4 on another.",
+    "Achenbach Trail: OpenStreetMap has Achenbach, North Achenbach and Buckhorn Trail. The half mile between Juniper Campground and the Buckhorn Trail has no name that was found, so the trail is given with stops, not as a loop.",
+    "The names of the land in allow (Trust Land, McClusky Canal, Chain of Lakes, Ashtabula, Dakota Prairie) are not compared with the land map."
+  ]
+}

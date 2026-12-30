@@ -1,0 +1,1094 @@
+{
+  "state": "MI",
+  "checked": "2026-12-30",
+  "trails": {
+    "north-country-mi-upper-west": {
+      "name": "North Country Trail (Michigan, western Upper Peninsula)",
+      "where": "From the Wisconsin line at the Montreal River through the Porcupine Mountains and the Trap Hills to Marquette",
+      "link": "https://northcountrytrail.org/the-trail/michigan/",
+      "rel": [
+        11140515
+      ],
+      "stops": [
+        [
+          -90.4142,
+          46.5574
+        ],
+        [
+          -87.3923,
+          46.5414
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Remote. Near its start is a road walk of 17 miles",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In Ottawa National Forest and Gogebic County Forest you may camp where you like. In the Porcupine Mountains only at the marked sites, with a permit for $20 a night, and in Craig Lake State Park only at its sites, booked ahead. On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. Hang up your food. Nobody has checked the rules of the McCormick Wilderness for this map yet.",
+      "allow": {
+        "Ottawa National Forest": "yes",
+        "Gogebic County Forest": "yes",
+        "Porcupine Mountains": "limited",
+        "Craig Lake": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping at the western end, from the Ni-Miikanaake Chapter",
+          "https://northcountrytrail.org/files/chapters/nmk/NMK-Segment-Guide-2025.pdf"
+        ],
+        [
+          "Porcupine Mountains backcountry camping, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/places/v-centers/porkies/backcountry-camping-registration"
+        ],
+        [
+          "Craig Lake State Park, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/craiglake"
+        ],
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/11140515",
+        "https://northcountrytrail.org/files/chapters/nmk/NMK-Segment-Guide-2025.pdf",
+        "https://www.michigan.gov/dnr/places/v-centers/porkies/backcountry-camping-registration",
+        "https://www.michigan.gov/recsearch/parks/craiglake",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://northcountrytrail.org/new-maps-up-2018/"
+      ]
+    },
+    "north-country-mi-upper-east": {
+      "name": "North Country Trail (Michigan, eastern Upper Peninsula)",
+      "where": "From Marquette along Pictured Rocks and Tahquamenon Falls to the Mackinac Bridge and Mackinaw City",
+      "link": "https://northcountrytrail.org/the-trail/michigan/",
+      "rel": [
+        11140515
+      ],
+      "stops": [
+        [
+          -87.3923,
+          46.5414
+        ],
+        [
+          -84.7321,
+          45.7837
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Has Pictured Rocks. You may walk over the Mackinac Bridge on Labor Day only",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In Pictured Rocks camp only at the sites in your permit: $15, and $5 a person each night, booked ahead. No pets there. In Tahquamenon Falls State Park only at its sites, booked ahead. In Hiawatha National Forest you may camp where you like. On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. Near the Two Hearted River camp 400 feet or more from the water.",
+      "allow": {
+        "Pictured Rocks": "limited",
+        "Tahquamenon Falls": "limited",
+        "Hiawatha National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Pictured Rocks backcountry camping, from the National Park Service",
+          "https://www.nps.gov/piro/planyourvisit/backcountry.htm"
+        ],
+        [
+          "North Country Trail in Michigan, from the trail association",
+          "https://northcountrytrail.org/the-trail/michigan/"
+        ],
+        [
+          "Tahquamenon Falls State Park, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/tahquamenonfalls"
+        ],
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Orders for state forest land, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/11140515",
+        "https://www.nps.gov/piro/planyourvisit/backcountry.htm",
+        "https://www.nps.gov/piro/planyourvisit/upload/Backcountry_Travel_Planner_2026_508.pdf",
+        "https://www.michigan.gov/recsearch/parks/tahquamenonfalls",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf",
+        "https://northcountrytrail.org/files/chapters/mac/Segment%20Guide_NCTA%20Marquette%20Area%20Chapter-2023.pdf"
+      ]
+    },
+    "north-country-mi-lower-north": {
+      "name": "North Country Trail (Michigan, northern Lower Peninsula)",
+      "where": "From Mackinaw City past Petoskey, the Jordan Valley and Kalkaska to Hodenpyl Dam",
+      "link": "https://northcountrytrail.org/the-trail/michigan/",
+      "rel": [
+        11140515
+      ],
+      "stops": [
+        [
+          -84.7321,
+          45.7837
+        ],
+        [
+          -85.8252,
+          44.3727
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. In the Jordan Valley camp only at the campsites, such as Pinney Bridge, and in Wilderness State Park only at its sites. Not on road walks, near rail trails, or on the private land that the trail crosses, such as the Blissfest farm.",
+      "allow": {
+        "Wilderness State Park": "limited",
+        "Mackinaw State Forest": "limited",
+        "Pere Marquette State Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Trail guide of the Harbor Springs Chapter",
+          "https://northcountrytrail.org/files/chapters/hrb/NCTA-HRB_Trail-Guide.pdf"
+        ],
+        [
+          "Wilderness State Park, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/wilderness"
+        ],
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Orders for state forest land, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/11140515",
+        "https://northcountrytrail.org/files/chapters/hrb/NCTA-HRB_Trail-Guide.pdf",
+        "https://www.michigan.gov/recsearch/parks/wilderness",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf",
+        "https://northcountrytrail.org/trail/michigan/gtc/"
+      ]
+    },
+    "north-country-mi-lower-west": {
+      "name": "North Country Trail (Michigan, Manistee National Forest to Kent County)",
+      "where": "From Hodenpyl Dam through the Manistee National Forest, White Cloud and Lowell to the Barry County line near Middleville",
+      "link": "https://northcountrytrail.org/the-trail/michigan/",
+      "rel": [
+        11140515
+      ],
+      "stops": [
+        [
+          -85.8252,
+          44.3727
+        ],
+        [
+          -85.3588,
+          42.7695
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Manistee National Forest you may camp without a permit, 200 feet or more from water, if it is not posted. In state game areas only from September 11 to May 14, with a camp registration card, a mile or more from campgrounds. Nobody has checked the rules of the Kent County parks for this map yet.",
+      "allow": {
+        "Manistee National Forest": "yes",
+        "State Game Area": "limited"
+      },
+      "camp_links": [
+        [
+          "North Country Trail in Michigan, from the trail association",
+          "https://northcountrytrail.org/the-trail/michigan/"
+        ],
+        [
+          "Camp registration card with the rules, from the Michigan DNR",
+          "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/11140515",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://northcountrytrail.org/trail/michigan/",
+        "https://northcountrytrail.org/trail/michigan/wmi/"
+      ]
+    },
+    "north-country-mi-lower-south": {
+      "name": "North Country Trail (Michigan, southern Lower Peninsula)",
+      "where": "From the Barry County line near Middleville past Yankee Springs, Battle Creek and Marshall to the Ohio line",
+      "link": "https://northcountrytrail.org/the-trail/michigan/",
+      "rel": [
+        11140515
+      ],
+      "stops": [
+        [
+          -85.3588,
+          42.7695
+        ],
+        [
+          -84.4283,
+          41.7052
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Many miles are on roads, with few places to camp",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In state game areas you may camp only from September 11 to May 14, with a camp registration card, a mile or more from campgrounds. In Yankee Springs and Fort Custer recreation areas only at the campgrounds. Most of the rest is roads and private land. Nobody has checked the rules south of Calhoun County for this map yet.",
+      "allow": {
+        "State Game Area": "limited",
+        "Recreation Area": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping near the trail, from the Chief Noonday Chapter",
+          "https://northcountrytrail.org/files/chapters/cnd/NCTA-CND-Camping-2025.pdf"
+        ],
+        [
+          "Camp registration card with the rules, from the Michigan DNR",
+          "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/11140515",
+        "https://northcountrytrail.org/files/chapters/cnd/NCTA-CND-Camping-2025.pdf",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://northcountrytrail.org/trail/michigan/"
+      ],
+      "limited": true
+    },
+    "greenstone-ridge": {
+      "name": "Greenstone Ridge Trail",
+      "where": "Isle Royale National Park, along the crest of the island from Windigo to the northeast end",
+      "link": "https://www.nps.gov/tripideas/backpack-the-greenstone-ridge-trail.htm",
+      "rel": [
+        20106869
+      ],
+      "go": "west",
+      "miles": 40,
+      "miles_from": "https://www.nps.gov/tripideas/backpack-the-greenstone-ridge-trail.htm",
+      "wikipedia": "Greenstone Ridge Trail",
+      "note": "You need a boat or seaplane to get to the island",
+      "blaze": "",
+      "camp": "Camp at the campgrounds. Everybody needs a permit, which is free for six people or fewer. You get it when you arrive or on the Ranger III, and it does not hold a site. Fires only at the few campgrounds that allow them. Keep food in a food locker or a hard container that animals cannot open. Camping off the trail needs an extra permit. No pets. The park is open from April 16 to October 31.",
+      "allow": {
+        "Isle Royale": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking and camping on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping.htm"
+        ],
+        [
+          "Camping rules of Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm"
+        ],
+        [
+          "Food storage on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/food-storage.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/tripideas/backpack-the-greenstone-ridge-trail.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm",
+        "https://www.nps.gov/isro/planyourvisit/food-storage.htm",
+        "https://www.nps.gov/isro/planyourvisit/fees.htm",
+        "https://www.openstreetmap.org/relation/20106869"
+      ]
+    },
+    "minong-ridge": {
+      "name": "Minong Ridge Trail",
+      "where": "Isle Royale National Park, from Windigo to McCargoe Cove",
+      "link": "https://www.nps.gov/tripideas/backpack-the-minong-ridge-trail.htm",
+      "rel": [
+        20106872
+      ],
+      "go": "west",
+      "miles": 32.1,
+      "miles_from": "https://www.nps.gov/tripideas/backpack-the-minong-ridge-trail.htm",
+      "wikipedia": null,
+      "note": "The hardest trail of the island, for people with experience",
+      "blaze": "",
+      "camp": "Camp at the campgrounds. Everybody needs a permit, which is free for six people or fewer. You get it when you arrive or on the Ranger III, and it does not hold a site. Fires only at the few campgrounds that allow them. Keep food in a food locker or a hard container that animals cannot open. Camping off the trail needs an extra permit. No pets. The park is open from April 16 to October 31.",
+      "allow": {
+        "Isle Royale": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking and camping on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping.htm"
+        ],
+        [
+          "Camping rules of Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm"
+        ],
+        [
+          "Food storage on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/food-storage.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/tripideas/backpack-the-minong-ridge-trail.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm",
+        "https://www.nps.gov/isro/planyourvisit/food-storage.htm",
+        "https://www.nps.gov/isro/planyourvisit/fees.htm",
+        "https://www.openstreetmap.org/relation/20106872"
+      ]
+    },
+    "feldtmann-loop": {
+      "name": "Feldtmann Loop",
+      "where": "Isle Royale National Park, around the southwest end from Windigo past Feldtmann Lake and Siskiwit Bay",
+      "link": "https://www.nps.gov/tripideas/backpack-the-feldtmann-loop.htm",
+      "rel": [
+        12361106,
+        20106874,
+        20106873,
+        20106869
+      ],
+      "stops": [
+        [
+          -89.1478,
+          47.9219
+        ],
+        [
+          -89.1821,
+          47.8478
+        ],
+        [
+          -89.0006,
+          47.8899
+        ],
+        [
+          -89.0439,
+          47.9346
+        ],
+        [
+          -89.1492,
+          47.918
+        ]
+      ],
+      "part": true,
+      "miles": 30.1,
+      "miles_from": "https://www.nps.gov/tripideas/backpack-the-feldtmann-loop.htm",
+      "wikipedia": null,
+      "note": "Ends where it starts. The last miles are on the Greenstone Ridge Trail",
+      "blaze": "",
+      "camp": "Camp at the campgrounds. Everybody needs a permit, which is free for six people or fewer. You get it when you arrive or on the Ranger III, and it does not hold a site. Fires only at the few campgrounds that allow them. Keep food in a food locker or a hard container that animals cannot open. Camping off the trail needs an extra permit. No pets. The park is open from April 16 to October 31.",
+      "allow": {
+        "Isle Royale": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking and camping on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping.htm"
+        ],
+        [
+          "Camping rules of Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm"
+        ],
+        [
+          "Food storage on Isle Royale, from the National Park Service",
+          "https://www.nps.gov/isro/planyourvisit/food-storage.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/tripideas/backpack-the-feldtmann-loop.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping.htm",
+        "https://www.nps.gov/isro/planyourvisit/camping-regulations.htm",
+        "https://www.nps.gov/isro/planyourvisit/food-storage.htm",
+        "https://www.nps.gov/isro/planyourvisit/fees.htm",
+        "https://www.openstreetmap.org/relation/12361106",
+        "https://www.openstreetmap.org/relation/20106874",
+        "https://www.openstreetmap.org/relation/20106873",
+        "https://www.openstreetmap.org/relation/20106869"
+      ]
+    },
+    "porcupine-mountains": {
+      "name": "Porcupine Mountains Loop",
+      "where": "Porcupine Mountains Wilderness State Park, around the Escarpment, Mirror Lake and Lake Superior",
+      "link": "https://www.michigan.gov/recsearch/parks/porkies",
+      "ways": [
+        "^(escarpment|government peak|big carp river|little carp river|lake superior|correction line|(north |south )?mirror lake) (trail|bridge)",
+        [
+          46.7,
+          -89.98,
+          46.83,
+          -89.66
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Made of several trails of the park",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at the marked backcountry sites, with a permit: $20 a night for up to six people, the most that may stay together. Book up to six months ahead, and check in at the visitor center, or from the middle of October to the middle of May at the park office. All sites have a fire ring, and most have a pole to hang your food on.",
+      "allow": {
+        "Porcupine Mountains": "limited"
+      },
+      "camp_links": [
+        [
+          "Porcupine Mountains backcountry camping, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/places/v-centers/porkies/backcountry-camping-registration"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.gov/dnr/places/v-centers/porkies/backcountry-camping-registration",
+        "https://www.michigan.gov/recsearch/parks/porkies",
+        "https://www.openstreetmap.org/relation/11140515"
+      ]
+    },
+    "manistee-river": {
+      "name": "Manistee River Loop",
+      "where": "Manistee National Forest, on both sides of the river between Red Bridge and Hodenpyl Dam",
+      "link": null,
+      "ways": [
+        "^(manistee river trail|north country national scenic trail)$",
+        [
+          44.275,
+          -85.9,
+          44.372,
+          -85.8
+        ]
+      ],
+      "stops": [
+        [
+          -85.8565,
+          44.2834
+        ],
+        [
+          -85.8235,
+          44.3628
+        ],
+        [
+          -85.8442,
+          44.3614
+        ],
+        [
+          -85.8772,
+          44.2836
+        ]
+      ],
+      "blaze": "",
+      "note": "Out on the Manistee River Trail, back on the North Country Trail, and a short road walk over Red Bridge",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "The Manistee River Trail has 43 simple campsites, marked by posts with numbers. Those at Red Bridge have to be booked from Memorial Day weekend to Labor Day weekend. The others are for whoever comes first. Elsewhere in the forest you may camp without a permit, 200 feet or more from water, if it is not posted. After 16 days you have to move on.",
+      "allow": {
+        "Manistee National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Upper Manistee River campsites, from the Forest Service",
+          "https://www.recreation.gov/camping/campgrounds/10049020"
+        ],
+        [
+          "Camping in Huron-Manistee National Forests, from the Forest Service",
+          "https://www.fs.usda.gov/r09/huron-manistee/recreation/camping-cabins"
+        ],
+        [
+          "North Country Trail in Michigan, from the trail association",
+          "https://northcountrytrail.org/the-trail/michigan/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.recreation.gov/camping/campgrounds/10049020",
+        "https://www.fs.usda.gov/r09/huron-manistee/recreation/camping-cabins",
+        "https://www.fs.usda.gov/recarea/hmnf/recreation/recarea/?recid=18710&actid=50",
+        "https://northcountrytrail.org/the-trail/michigan/"
+      ]
+    },
+    "high-country-pathway": {
+      "name": "High Country Pathway",
+      "where": "Pigeon River Country and the forests east of it, near Vanderbilt and Atlanta",
+      "link": "https://www.michigan.gov/recsearch/trails/high-country-pathway",
+      "rel": [
+        2450544,
+        2438894
+      ],
+      "stops": [
+        [
+          -84.4657,
+          45.1563
+        ],
+        [
+          -84.2928,
+          45.0705
+        ],
+        [
+          -84.1686,
+          45.114
+        ],
+        [
+          -84.2109,
+          45.234
+        ],
+        [
+          -84.4151,
+          45.2979
+        ],
+        [
+          -84.4659,
+          45.1563
+        ]
+      ],
+      "blaze": "",
+      "note": "A loop. Bicycles use it too",
+      "miles": 82,
+      "miles_from": "https://www.michigan.gov/recsearch/trails/high-country-pathway",
+      "wikipedia": null,
+      "camp": "On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. State forest campgrounds along the way have no bookings. In Pigeon River Country do not camp within 600 feet of Hemlock, Ford, West Lost, Section Four, Lost, North Twin and South Twin lakes. In Clear Lake State Park only at its campsites.",
+      "allow": {
+        "State Forest": "yes",
+        "Clear Lake State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Orders for state forest land, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf"
+        ],
+        [
+          "High Country Pathway, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/trails/high-country-pathway"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.gov/recsearch/trails/high-country-pathway",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf",
+        "https://www.openstreetmap.org/relation/2450544",
+        "https://www.openstreetmap.org/relation/2438894"
+      ]
+    },
+    "waterloo-pinckney": {
+      "name": "Waterloo-Pinckney Trail",
+      "where": "From Big Portage Lake in Waterloo Recreation Area to Silver Lake in Pinckney Recreation Area",
+      "link": "https://www.michigan.org/property/waterloo-pinckney-trail",
+      "rel": [
+        14293308
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 33.9,
+      "miles_from": "https://www.michigan.org/property/waterloo-pinckney-trail",
+      "wikipedia": "Waterloo-Pinckney Trail",
+      "camp": "Camp only at the campgrounds along the trail: Portage Lake, The Pines, Sugarloaf, Green Lake, Blind Lake and Crooked Lake. The Pines and Blind Lake are for people on foot. The Pines is for those who hike the whole trail, for one night. You can book them. You may not make a camp of your own.",
+      "allow": {
+        "Recreation Area": "limited"
+      },
+      "camp_links": [
+        [
+          "Waterloo-Pinckney Trail, from the state's travel office",
+          "https://www.michigan.org/property/waterloo-pinckney-trail"
+        ],
+        [
+          "Waterloo Recreation Area, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/waterloo"
+        ],
+        [
+          "Pinckney Recreation Area, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/pinckney"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.org/property/waterloo-pinckney-trail",
+        "https://www.michigan.gov/recsearch/parks/waterloo",
+        "https://www.michigan.gov/recsearch/parks/pinckney",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.openstreetmap.org/relation/14293308"
+      ]
+    },
+    "potawatomi-mi": {
+      "name": "Potawatomi Trail",
+      "where": "Pinckney Recreation Area, from Silver Lake around Blind Lake and Halfmoon Lake",
+      "link": "https://www.michigan.gov/recsearch/parks/pinckney",
+      "rel": [
+        12381241
+      ],
+      "stops": [
+        [
+          -83.9641,
+          42.4171
+        ],
+        [
+          -84.0035,
+          42.4492
+        ],
+        [
+          -84.0228,
+          42.4114
+        ],
+        [
+          -83.9726,
+          42.4085
+        ],
+        [
+          -83.9646,
+          42.4149
+        ]
+      ],
+      "blaze": "",
+      "note": "A loop, shared with mountain bikes",
+      "miles": 17.4,
+      "miles_from": "https://www.michigan.org/property/pinckney-potawatomi-trail",
+      "wikipedia": null,
+      "camp": "Camp only at the campgrounds. Blind Lake, about halfway, has 10 sites that you hike to, with a pump for water, a toilet and fire rings. Book it ahead. Burn only dead wood from the ground.",
+      "allow": {
+        "Pinckney": "limited"
+      },
+      "camp_links": [
+        [
+          "Pinckney Recreation Area, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/parks/pinckney"
+        ],
+        [
+          "Camp registration card with the rules, from the Michigan DNR",
+          "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.gov/recsearch/parks/pinckney",
+        "https://www.michigan.org/property/pinckney-potawatomi-trail",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.openstreetmap.org/relation/12381241"
+      ]
+    },
+    "fox-river": {
+      "name": "Fox River Pathway",
+      "where": "Lake Superior State Forest, from Seney to Kingston Lake near Pictured Rocks",
+      "link": "https://www.michigan.org/property/fox-river-pathway",
+      "rel": [
+        17333037
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 27.5,
+      "miles_from": "https://www.michigan.org/property/fox-river-pathway",
+      "wikipedia": null,
+      "camp": "You may camp along the pathway, a mile or more from the Fox River and Kingston Lake state forest campgrounds, if you put up a free camp registration card. The two campgrounds have simple sites for a fee, and no bookings.",
+      "allow": {
+        "State Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Fox River Pathway, from the state's travel office",
+          "https://www.michigan.org/property/fox-river-pathway"
+        ],
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Fox River State Forest Campground, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/sfcampgroundsa-m/foxriver"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.org/property/fox-river-pathway",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.michigan.gov/recsearch/sfcampgroundsa-m/foxriver",
+        "https://www.openstreetmap.org/relation/17333037"
+      ]
+    },
+    "jordan-river": {
+      "name": "Jordan River Pathway",
+      "where": "Mackinaw State Forest, from Deadman's Hill around the Jordan Valley",
+      "link": "https://www.michigan.org/property/jordan-valley-pathway",
+      "ways": [
+        "^jordan (river|valley) pathway",
+        [
+          44.98,
+          -85.05,
+          45.06,
+          -84.92
+        ]
+      ],
+      "stops": [
+        [
+          -84.9428,
+          45.0495
+        ],
+        [
+          -84.97,
+          45.0374
+        ],
+        [
+          -85.0301,
+          45.0144
+        ],
+        [
+          -84.9897,
+          44.993
+        ],
+        [
+          -84.9428,
+          45.0495
+        ]
+      ],
+      "blaze": "",
+      "note": "A loop. The North Country Trail shares its west side",
+      "miles": 18,
+      "miles_from": "https://www.michigan.org/property/jordan-valley-pathway",
+      "wikipedia": "Jordan River Pathway",
+      "camp": "In the Jordan Valley you may camp only at the campsites. Pinney Bridge State Forest Campground is about halfway. It has 15 tent sites, for whoever comes first, for a fee.",
+      "allow": {
+        "Mackinaw State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Orders for state forest land: Jordan Valley, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf"
+        ],
+        [
+          "Pinney Bridge campground, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/sfcampgroundsn-z/pinneybridge"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Land-Use-Orders/LUOD_Chap_IV_State_Forest_Lands.pdf",
+        "https://www.michigan.gov/recsearch/sfcampgroundsn-z/pinneybridge",
+        "https://www.michigan.org/property/jordan-valley-pathway"
+      ]
+    },
+    "fife-lake": {
+      "name": "Fife Lake Loop",
+      "where": "Pere Marquette State Forest, near Fife Lake and the Manistee River",
+      "link": "https://northcountrytrail.org/files/chapters/gtc/Fife-Lake-Loop-Trail_2026.pdf",
+      "rel": [
+        16375517,
+        11140515
+      ],
+      "stops": [
+        [
+          -85.3938,
+          44.5773
+        ],
+        [
+          -85.4254,
+          44.4993
+        ],
+        [
+          -85.3793,
+          44.5049
+        ],
+        [
+          -85.3632,
+          44.5629
+        ],
+        [
+          -85.3938,
+          44.5773
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "A loop of the Fife Lake Trail and the North Country Trail",
+      "miles": 21,
+      "miles_from": "https://northcountrytrail.org/files/chapters/gtc/Fife-Lake-Loop-Trail_2026.pdf",
+      "wikipedia": null,
+      "camp": "On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. Spring Lake and Old US-131 are state forest campgrounds on the loop.",
+      "allow": {
+        "State Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Camp registration card with the rules, from the Michigan DNR",
+          "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/files/chapters/gtc/Fife-Lake-Loop-Trail_2026.pdf",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.openstreetmap.org/relation/16375517"
+      ]
+    },
+    "bay-de-noc-grand-island": {
+      "name": "Bay de Noc-Grand Island Trail",
+      "where": "Hiawatha National Forest, from Rapid River north to Ackerman Lake near Munising",
+      "link": "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail",
+      "rel": [
+        3149603
+      ],
+      "go": "south",
+      "blaze": "blue",
+      "note": "Shared with horses and bicycles",
+      "miles": 40,
+      "miles_from": "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail",
+      "wikipedia": null,
+      "camp": "You need no permit to camp. The Forest Service names the trailheads and Haymeadow Creek Campground as places for backpackers. You may also camp elsewhere in the Hiawatha National Forest. Boil or treat all water.",
+      "allow": {
+        "Hiawatha National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Bay de Noc-Grand Island Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail"
+        ],
+        [
+          "North Country Trail in Michigan, from the trail association",
+          "https://northcountrytrail.org/the-trail/michigan/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/hiawatha/recreation/trails/bay-de-noc-grand-island-national-recreation-trail",
+        "https://northcountrytrail.org/the-trail/michigan/",
+        "https://www.openstreetmap.org/relation/3149603"
+      ]
+    },
+    "shore-to-shore-mi": {
+      "name": "Michigan Shore-to-Shore Trail",
+      "where": "Across the Lower Peninsula, from Empire on Lake Michigan to Oscoda on Lake Huron",
+      "link": "https://www.michigan.gov/recsearch/trails/shore-to-shore-trail",
+      "rel": [
+        13778933
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Made for horses, and open to hikers",
+      "miles": 220,
+      "miles_from": "https://www.michigan.gov/recsearch/trails/shore-to-shore-trail",
+      "wikipedia": "Michigan Shore-to-Shore Trail",
+      "camp": "On state forest land you may camp more than a mile from a state forest campground, if you put up a free camp registration card. In the Huron and Manistee national forests you may camp without a permit, 200 feet or more from water, if it is not posted. The trail camps along the way are made for people with horses.",
+      "allow": {
+        "State Forest": "yes",
+        "National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Shore-to-Shore Trail, from the Michigan DNR",
+          "https://www.michigan.gov/recsearch/trails/shore-to-shore-trail"
+        ],
+        [
+          "Backpacking and camping in state forests, from the Michigan DNR",
+          "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack"
+        ],
+        [
+          "Camping in Huron-Manistee National Forests, from the Forest Service",
+          "https://www.fs.usda.gov/r09/huron-manistee/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.michigan.gov/recsearch/trails/shore-to-shore-trail",
+        "https://www.michigan.gov/dnr/things-to-do/camping-and-lodging/backpack",
+        "https://www.michigan.gov/-/media/Project/Websites/dnr/Documents/Forms/folder2/PR4134_CampRegCard.pdf",
+        "https://www.fs.usda.gov/r09/huron-manistee/recreation/camping-cabins",
+        "https://www.openstreetmap.org/relation/13778933"
+      ]
+    },
+    "north-manitou": {
+      "name": "North Manitou Island Loop",
+      "where": "Sleeping Bear Dunes National Lakeshore, on an island in Lake Michigan",
+      "link": "https://www.nps.gov/slbe/planyourvisit/northmanitouisland.htm",
+      "ways": [
+        ".",
+        [
+          45.06,
+          -86.08,
+          45.165,
+          -85.95
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "No ferry in 2026, because the docks are being moved. The Park Service expects the island to open again in 2027",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need a backcountry permit, which you buy before you go. Camp almost anywhere, but not on a trail, and 300 feet or more from Lake Michigan, lakes, streams, buildings and other camps. The Village Campground has eight sites. Fires only in its two fire rings, so bring a stove. No more than 10 people together. Keep food in a hard container or hang it up. No pets.",
+      "allow": {
+        "Sleeping Bear Dunes": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping on North Manitou Island, from the National Park Service",
+          "https://www.nps.gov/slbe/planyourvisit/nmicamping.htm"
+        ],
+        [
+          "Backcountry camping at Sleeping Bear Dunes, from the National Park Service",
+          "https://www.nps.gov/slbe/planyourvisit/backcountrycamping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/slbe/planyourvisit/nmicamping.htm",
+        "https://www.nps.gov/slbe/planyourvisit/backcountrycamping.htm",
+        "https://www.nps.gov/slbe/planyourvisit/northmanitouisland.htm"
+      ]
+    },
+    "grand-island": {
+      "name": "Grand Island Loop",
+      "where": "Hiawatha National Forest, around an island in Lake Superior near Munising",
+      "link": "https://www.recreation.gov/camping/campgrounds/10288329",
+      "ways": [
+        ".",
+        [
+          46.45,
+          -86.73,
+          46.575,
+          -86.6
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "You get there by ferry or with your own boat. Bicycles use it too",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp at the campsites. From Memorial Day to Columbus Day you have to book them, for up to four nights. Cobble Cove, Flat Rock and Muskrat Point are for whoever comes first. You may collect dead wood for a fire in the fire ring. Black bears live here: keep food and trash in the bear locker or on the bear pole. There is a fee of $5 a person for the island.",
+      "allow": {
+        "Hiawatha National Forest": "limited",
+        "Grand Island": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping on Grand Island, from the Forest Service",
+          "https://www.recreation.gov/camping/campgrounds/10288329"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/camping/campgrounds/10288329"
+      ]
+    },
+    "nordhouse-dunes": {
+      "name": "Nordhouse Dunes Loop",
+      "where": "Nordhouse Dunes Wilderness, Manistee National Forest, on Lake Michigan south of Manistee",
+      "link": "https://www.fs.usda.gov/r09/huron-manistee/recreation/nordhouse-dunes-wilderness-area-0",
+      "ways": [
+        ".",
+        [
+          44.083,
+          -86.5,
+          44.121,
+          -86.425
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "About 10 miles of trails, for a short trip with a night in the dunes",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp 400 feet or more from Lake Michigan and from the edge of the wilderness, 200 feet or more from Nordhouse Lake, and 100 feet or more from the trails. No fires within 400 feet of Lake Michigan or 200 feet of Nordhouse Lake, and do not burn driftwood. No more than 10 people at a campsite.",
+      "allow": {
+        "Manistee National Forest": "yes",
+        "Nordhouse Dunes": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Nordhouse Dunes Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r09/huron-manistee/alerts/nordhouse-dunes-wilderness-area-restrictions"
+        ],
+        [
+          "Nordhouse Dunes Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r09/huron-manistee/recreation/nordhouse-dunes-wilderness-area-0"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/huron-manistee/recreation/nordhouse-dunes-wilderness-area-0",
+        "https://www.fs.usda.gov/r09/huron-manistee/alerts/nordhouse-dunes-wilderness-area-restrictions",
+        "https://www.fs.usda.gov/sites/nfs/files/r09/huron-manistee/publication/Nordhouse%20Dunes%20Wilderness%20Area;%20R904-14-09.pdf"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Lakeshore Trail in Pictured Rocks",
+      "It is the North Country Trail, and on the map as a part of its eastern Upper Peninsula"
+    ],
+    [
+      "Trap Hills",
+      "Part of the North Country Trail in the western Upper Peninsula"
+    ],
+    [
+      "Iron Belle Trail",
+      "The hiking route is mostly the North Country Trail, and the rest is a bicycle route"
+    ],
+    [
+      "Midland to Mackinaw Trail",
+      "A trail of the Scouts. OpenStreetMap has about 50 miles of it, in pieces far apart"
+    ],
+    [
+      "Great Lake-to-Lake Trails",
+      "Bicycle routes"
+    ],
+    [
+      "White Pine Trail, Pere Marquette Rail-Trail and other rail trails",
+      "Rail trails for bicycles"
+    ],
+    [
+      "Border-to-Border Trail",
+      "A paved path through towns"
+    ],
+    [
+      "South Manitou Island",
+      "Camping only at three campgrounds, and about 10 miles or less of walking. North Manitou is the island for backpackers"
+    ],
+    [
+      "Hoist Lakes Foot Travel Area",
+      "Huron National Forest. The names of its paths in OpenStreetMap and its rules were not looked up. It would fit the map"
+    ],
+    [
+      "Mason Tract Pathway",
+      "Shorter, and its rules were not looked up"
+    ]
+  ],
+  "to_check": [
+    "North Country Trail: OpenStreetMap has it from end to end, about 1,164 miles, without a hole. By that line the pieces are about 276, 280, 234, 216 and 159 miles. No official miles for these pieces were found.",
+    "The builder keeps only routes for hiking, foot and walking. Shore-to-Shore (13778933) is a horse route and one of the two of the High Country Pathway (2438894) a bicycle route, so extracts.py has to keep these too, or both trails fail.",
+    "High Country Pathway: the hiking route in OpenStreetMap has a hole of about 17 miles, which the bicycle route fills. Together they are 73 miles, and the DNR says 82.",
+    "High Country Pathway, Potawatomi, Jordan River, Fife Lake, Feldtmann and Manistee River are loops, but have stops in place of loop, because their lines do not close (gaps of 8 yards to 0.8 miles at roads and parking lots) or because they use a part of a longer route. Say on the map that they are loops.",
+    "Manistee River: the link between the two trails at the footbridge near Hodenpyl Dam was not verified in OpenStreetMap.",
+    "Porcupine Mountains: the names of its trails were seen in OpenStreetMap, but not that they meet at Mirror Lake. If the loop does not close, look there.",
+    "Shore-to-Shore: OpenStreetMap has holes of about 1.1 miles east of Kalkaska, and of 0.3 and 0.2 miles west of it.",
+    "Fox River, Bay de Noc and Waterloo-Pinckney have small holes in OpenStreetMap, of 0.15 miles or less.",
+    "Minong Ridge: OpenStreetMap has 26 miles. The Park Service says 32, with the spurs and the way to the campgrounds.",
+    "The pages of the Forest Service refuse automatic reading. What is from them comes from what a search showed.",
+    "Colors of the blazes were found only for the North Country Trail and Bay de Noc (its tags). OpenStreetMap says red for the Fife Lake Trail, but only for its own part of that loop.",
+    "Camping on the commercial forest land west and north of Marquette is allowed according to the trail's Marquette chapter. No official page about it was read.",
+    "North Manitou, Grand Island and Nordhouse Dunes have no route in OpenStreetMap. The pattern takes every path or track with a name inside the box, and the loop is the outside of them. Only a few names were seen (Potholes Trail; Center Road and East Road; Arrowhead Trail Shoreline and Nordhouse Dunes M9-4), so look at the lines.",
+    "High Country Pathway: the state closed some land in T32N R2E and T33N R2E, sections 27, 28, 33 and 34, and 3 and 4, to camping outside of campgrounds. It seems to be near Clear Lake State Park, but that was not checked on a map.",
+    "The docks of North Manitou were to be ready in 2027. Look again before the summer of 2027."
+  ]
+}

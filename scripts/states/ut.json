@@ -1,0 +1,965 @@
+{
+  "state": "UT",
+  "checked": "2026-12-30",
+  "trails": {
+    "uinta-highline": {
+      "name": "Uinta Highline Trail",
+      "where": "Along the crest of the Uinta Mountains, from Hayden Pass on the Mirror Lake Highway to McKee Draw near US 191",
+      "link": null,
+      "rel": [
+        13716825
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Over eight passes higher than 11,200 feet. In late summer there can be 20 miles without water in the east",
+      "miles": 104,
+      "miles_from": "https://en.wikipedia.org/wiki/Uinta_Highline_Trail",
+      "wikipedia": "Uinta Highline Trail",
+      "camp": "In the High Uintas Wilderness camp 200 feet or more from trails, water and the camps of others. Where the land does not allow that, camp as far away as you can. Groups may have at most 14 people. Campfires are not allowed within a quarter mile of many lakes. The Forest Service’s fire order has a map of them. Nobody has checked the rules east of the wilderness for this map yet.",
+      "allow": {
+        "Ashley National Forest": "yes",
+        "Uinta-Wasatch-Cache National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "High Uintas Wilderness, rules of 2026",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use"
+        ],
+        [
+          "High Uintas Wilderness, lakes without campfires",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/13716825",
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure",
+        "https://www.wilderness.net/toolboxes/documents/signsPosters/high%20uintas%20th%20standard%20sign.pdf",
+        "https://en.wikipedia.org/wiki/Uinta_Highline_Trail"
+      ]
+    },
+    "hayduke-ut": {
+      "name": "Hayduke Trail (Bryce Canyon to Arizona)",
+      "where": "From Willis Creek through Bryce Canyon National Park and Buckskin Gulch to the Arizona line at the Stateline Trailhead",
+      "link": "http://www.hayduketrail.org/",
+      "rel": [
+        8307485
+      ],
+      "stops": [
+        [
+          -112.0967,
+          37.4828
+        ],
+        [
+          -112.0351,
+          37.0012
+        ]
+      ],
+      "blaze": "",
+      "note": "Section 9 of 14. Mostly without a path, signs or blazes, and only for experts",
+      "miles": 66.3,
+      "miles_from": "http://www.hayduketrail.org/TheRoute.html",
+      "wikipedia": null,
+      "camp": "In Bryce Canyon you need a permit from the visitor center. Camp there only at its campsites, with a bear canister and without a campfire. In Buckskin Gulch you need an overnight permit, bought online before the trip: only 20 people a day may start. The Grand Staircase-Escalante National Monument asks for a free permit. Nobody has checked the rules of the other public land for this map yet.",
+      "allow": {
+        "Bryce Canyon National Park": "limited",
+        "Paria Canyon": "limited"
+      },
+      "camp_links": [
+        [
+          "Bryce Canyon, backcountry",
+          "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm"
+        ],
+        [
+          "Paria Canyon and Buckskin Gulch, permits",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon"
+        ],
+        [
+          "Grand Staircase-Escalante, plan your visit",
+          "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/plan"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "http://www.hayduketrail.org/TheRoute.html",
+        "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm",
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon",
+        "https://www.openstreetmap.org/relation/8307485",
+        "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/plan"
+      ]
+    },
+    "hayduke-az": {
+      "name": "Hayduke Trail (Arizona)",
+      "where": "From the Utah line over the Kaibab Plateau and through the Grand Canyon to Hack Canyon",
+      "link": "http://www.hayduketrail.org/",
+      "rel": [
+        8289504,
+        8290142,
+        8288581
+      ],
+      "stops": [
+        [
+          -112.0351,
+          37.0012
+        ],
+        [
+          -112.8433,
+          36.6188
+        ]
+      ],
+      "states": [
+        "AZ",
+        "UT"
+      ],
+      "blaze": "",
+      "note": "Closed in the Grand Canyon since the flood of August 2026: the North Kaibab Trail and the bridges over the Colorado",
+      "miles": 230.1,
+      "miles_from": "http://www.hayduketrail.org/TheRoute.html",
+      "wikipedia": null,
+      "camp": "In Grand Canyon National Park you need a backcountry permit for every night outside the campgrounds. Most are given out months ahead, first in a lottery on Recreation.gov. The North Kaibab Trail, its campgrounds and the bridges over the Colorado are closed since the flood of August 29, 2026, without a date for opening. Nobody has checked the rules of the Kaibab National Forest and the Arizona Strip for this map yet.",
+      "allow": {
+        "Grand Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Grand Canyon, backcountry permit",
+          "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+        ],
+        [
+          "Grand Canyon, closed trails",
+          "https://www.nps.gov/grca/planyourvisit/key-messages.htm"
+        ],
+        [
+          "Grand Canyon, trails and use areas",
+          "https://www.nps.gov/grca/planyourvisit/campsite-information.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "http://www.hayduketrail.org/TheRoute.html",
+        "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+        "https://www.nps.gov/grca/planyourvisit/campsite-information.htm",
+        "https://www.openstreetmap.org/relation/8284463"
+      ]
+    },
+    "zion-traverse": {
+      "name": "Zion Traverse",
+      "where": "Zion National Park, from Lee Pass in the Kolob Canyons to The Grotto in Zion Canyon",
+      "link": "https://www.nps.gov/zion/planyourvisit/traildescriptions.htm",
+      "ways": [
+        "^(la verkin creek|hop valley|connector|wildcat canyon|west rim) trail|^walter.?s wiggles",
+        [
+          37.25,
+          -113.21,
+          37.47,
+          -112.93
+        ]
+      ],
+      "stops": [
+        [
+          -113.1914,
+          37.4521
+        ],
+        [
+          -112.9515,
+          37.26
+        ]
+      ],
+      "blaze": "",
+      "note": "La Verkin Creek, Hop Valley, Connector, Wildcat Canyon and West Rim Trails. The way on over the East Rim is closed by a rockfall",
+      "miles": 36.2,
+      "miles_from": "https://www.nps.gov/zion/planyourvisit/traildescriptions.htm",
+      "wikipedia": null,
+      "camp": "You need a permit for every night, picked up in person at the visitor center in Zion Canyon the day of the trip or the day before. Camp only at the numbered sites, but near Wildcat Canyon you may choose a place in the permit’s area, not within a quarter mile of a spring. No campfires. Carry out human waste. Groups may have at most 12 people. Do not drink from the creeks: the poison of their algae cannot be filtered out.",
+      "allow": {
+        "Zion National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Zion, permits for backpacking",
+          "https://www.nps.gov/zion/planyourvisit/backpackinginfo.htm"
+        ],
+        [
+          "Zion, wilderness rules",
+          "https://www.nps.gov/zion/planyourvisit/wilderness-regulations.htm"
+        ],
+        [
+          "Zion, water",
+          "https://www.nps.gov/zion/planyourvisit/watersources.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/zion/planyourvisit/traildescriptions.htm",
+        "https://www.nps.gov/zion/planyourvisit/backpackinginfo.htm",
+        "https://www.nps.gov/zion/planyourvisit/wilderness-regulations.htm",
+        "https://www.nps.gov/zion/planyourvisit/watersources.htm"
+      ]
+    },
+    "zion-narrows": {
+      "name": "The Narrows (Top-Down)",
+      "where": "Zion National Park, down the North Fork of the Virgin River from Chamberlain’s Ranch to the Temple of Sinawava",
+      "link": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+      "rel": [
+        13331651
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "The river is the trail. Closed when it runs high, often in spring, and after flash flood warnings",
+      "miles": 16,
+      "miles_from": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+      "wikipedia": "The Narrows (Zion National Park)",
+      "camp": "Going down the whole canyon needs a permit, even in one day. Camp for one night only, at the one of the 12 campsites on your permit, and start at Chamberlain’s Ranch. Pick the permit up at the visitor center the day of the trip or the day before. None are given out when the river runs above 120 cubic feet a second. No campfires, and carry out human waste. Do not drink the river water: its algae can be poisonous, and filters do not help.",
+      "allow": {
+        "Zion National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "The Narrows from the top down",
+          "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm"
+        ],
+        [
+          "The Narrows, rules",
+          "https://www.nps.gov/zion/planyourvisit/narrowsregulations.htm"
+        ],
+        [
+          "Zion, permits for backpacking",
+          "https://www.nps.gov/zion/planyourvisit/backpackinginfo.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+        "https://www.nps.gov/zion/planyourvisit/narrowsregulations.htm",
+        "https://www.nps.gov/zion/planyourvisit/backpackinginfo.htm",
+        "https://www.nps.gov/zion/planyourvisit/watersources.htm",
+        "https://www.nps.gov/zion/planyourvisit/wilderness-regulations.htm"
+      ]
+    },
+    "under-the-rim": {
+      "name": "Under-the-Rim Trail",
+      "where": "Bryce Canyon National Park, from Bryce Point to Rainbow Point",
+      "link": "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm",
+      "rel": [
+        7609549
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": 22.9,
+      "miles_from": "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm",
+      "wikipedia": "Under-the-Rim Trail",
+      "camp": "You need a permit for every night: $10, and $5 for each person. From March to November it is on Recreation.gov up to three months ahead. Then check in at the visitor center. Camp only at the seven campsites, on their tent pads. A bear canister is required, and the park lends them for free. No campfires and no hammocks. Water is not certain: ask at the visitor center.",
+      "allow": {
+        "Bryce Canyon National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Bryce Canyon, backcountry",
+          "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/brca/planyourvisit/backcountryinfo.htm"
+      ]
+    },
+    "coyote-gulch": {
+      "name": "Coyote Gulch",
+      "where": "Glen Canyon National Recreation Area, near Escalante, from the Hole-in-the-Rock Road to the Escalante River",
+      "link": "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm",
+      "ways": [
+        "(coyote gulch|hurricane wash|crack in the wall|jacob hamblin)",
+        [
+          37.35,
+          -111.2,
+          37.47,
+          -110.95
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Mostly in the stream, past two arches and a natural bridge",
+      "miles": 12.3,
+      "miles_from": "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm",
+      "wikipedia": "Coyote Gulch",
+      "camp": "You need a permit for every night, from the visitor center in Escalante or at the trailhead. Groups may have at most 12 people. No campfires and no pets. Carry out all human waste, in a bag that is made for it, and all toilet paper. Look at the weather first: the canyon can flood.",
+      "allow": {
+        "Glen Canyon National Recreation Area": "yes"
+      },
+      "camp_links": [
+        [
+          "Coyote Gulch, Glen Canyon",
+          "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm",
+        "https://www.openstreetmap.org/relation/17920443"
+      ]
+    },
+    "paria-canyon": {
+      "name": "Paria Canyon",
+      "where": "Paria Canyon-Vermilion Cliffs Wilderness, from the White House Trailhead in Utah to Lees Ferry in Arizona",
+      "link": "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon",
+      "ways": [
+        "paria",
+        [
+          36.85,
+          -112.0,
+          37.09,
+          -111.58
+        ]
+      ],
+      "go": "north",
+      "states": [
+        "UT",
+        "AZ"
+      ],
+      "blaze": "",
+      "note": "Down the river between high walls. Look at the weather first, because of flash floods",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You have to buy a permit online before you spend a night here. Only 20 people a day may start, from all four trailheads together. Groups may have at most 10 people. Camp at places that were used before, 200 feet or more from water, and not in Wrather Canyon or near ruins. No campfires. Carry out all trash and human waste, in bags for it.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Paria Canyon, permits and rules",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon",
+        "https://www.blm.gov/visit/paria-canyon-vermilion-cliffs-wilderness"
+      ]
+    },
+    "buckskin-gulch": {
+      "name": "Buckskin Gulch",
+      "where": "Paria Canyon-Vermilion Cliffs Wilderness, from Wire Pass to the White House Trailhead",
+      "link": "https://www.blm.gov/visit/buckskin-gulch",
+      "ways": [
+        "(buckskin gulch|wire pass|white house)",
+        [
+          36.98,
+          -112.05,
+          37.09,
+          -111.86
+        ]
+      ],
+      "go": "west",
+      "states": [
+        "UT",
+        "AZ"
+      ],
+      "blaze": "",
+      "note": "One of the longest slot canyons in the world. Look at the weather first, because of flash floods",
+      "miles": null,
+      "wikipedia": "Buckskin Gulch",
+      "camp": "You have to buy a permit online before you spend a night here. Only 20 people a day may start, from all four trailheads together. Groups may have at most 10 people. Camp at places that were used before, 200 feet or more from water, and not near ruins. No campfires. Carry out all trash and human waste, in bags for it.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Paria Canyon and Buckskin Gulch, permits and rules",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon"
+        ],
+        [
+          "Buckskin Gulch",
+          "https://www.blm.gov/visit/buckskin-gulch"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon",
+        "https://www.blm.gov/visit/buckskin-gulch"
+      ]
+    },
+    "needles-loop": {
+      "name": "Needles Loop",
+      "where": "The Needles, Canyonlands National Park, around Big Spring, Elephant, Lost and Wooden Shoe Canyons and Chesler Park",
+      "link": "https://www.nps.gov/cany/planyourvisit/hiking.htm",
+      "ways": [
+        "(big spring|elephant canyon|chesler park|druid arch|lost canyon|wooden ?shoe|squaw canyon|joint trail|devil.?s pocket|peekaboo)",
+        [
+          38.06,
+          -109.92,
+          38.18,
+          -109.74
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "A net of trails over bare rock, marked with cairns. Ladders at some passes",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need a permit for every night, and they go fast in spring and fall. It costs $36, and $5 for each person and night. Camp at the campsite or in the zone on your permit. Most here are campsites, and there you have to carry out human waste in a bag that is made for it. No campfires. Water is not certain, so carry what you need.",
+      "allow": {
+        "Canyonlands National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Canyonlands, permits",
+          "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm"
+        ],
+        [
+          "Canyonlands, rules of the backcountry",
+          "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+        ],
+        [
+          "Canyonlands, backpacking",
+          "https://www.nps.gov/cany/planyourvisit/backpacking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/cany/planyourvisit/hiking.htm",
+        "https://www.nps.gov/cany/planyourvisit/backpacking.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+      ]
+    },
+    "salt-creek-canyon": {
+      "name": "Salt Creek Canyon",
+      "where": "The Needles, Canyonlands National Park, from Cathedral Butte to Peekaboo",
+      "link": "https://www.nps.gov/cany/planyourvisit/saltcreek.htm",
+      "ways": [
+        "salt creek",
+        [
+          37.9,
+          -109.82,
+          38.13,
+          -109.66
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Dense brush hides the path in places",
+      "miles": 22.5,
+      "miles_from": "https://www.nps.gov/cany/planyourvisit/saltcreek.htm",
+      "wikipedia": null,
+      "camp": "You need a permit for every night: $36, and $5 for each person and night. Camp at the campsite on your permit, or in the Salt and Horse Zone if it is on it, 300 feet or more from water and old sites. From March 15 to November 30 a hard-sided bear canister is required, and the park lends them. No campfires. Carry out human waste from the campsites. Water is not certain.",
+      "allow": {
+        "Canyonlands National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Salt Creek Canyon",
+          "https://www.nps.gov/cany/planyourvisit/saltcreek.htm"
+        ],
+        [
+          "Canyonlands, permits",
+          "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm"
+        ],
+        [
+          "Canyonlands, rules of the backcountry",
+          "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+        ],
+        [
+          "Canyonlands, backpacking",
+          "https://www.nps.gov/cany/planyourvisit/backpacking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/cany/planyourvisit/saltcreek.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+      ]
+    },
+    "syncline-loop": {
+      "name": "Syncline Loop",
+      "where": "Island in the Sky, Canyonlands National Park, around Upheaval Dome",
+      "link": "https://www.nps.gov/cany/planyourvisit/hiking.htm",
+      "ways": [
+        "syncline",
+        [
+          38.4,
+          -109.98,
+          38.47,
+          -109.89
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Steep and rocky, with little shade. Most rescues of the park are here",
+      "miles": 8.1,
+      "miles_from": "https://www.nps.gov/cany/planyourvisit/hiking.htm",
+      "wikipedia": null,
+      "camp": "You need a permit for every night: $36, and $5 for each person and night. On this trail camp at its one campsite. Carry out human waste in a bag that is made for it. No campfires. Bring all your water: there is no source to rely on.",
+      "allow": {
+        "Canyonlands National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Canyonlands, permits",
+          "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm"
+        ],
+        [
+          "Canyonlands, rules of the backcountry",
+          "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+        ],
+        [
+          "Canyonlands, backpacking",
+          "https://www.nps.gov/cany/planyourvisit/backpacking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/cany/planyourvisit/hiking.htm",
+        "https://www.nps.gov/cany/planyourvisit/backpacking.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountrypermits.htm",
+        "https://www.nps.gov/cany/planyourvisit/backcountryregulations.htm"
+      ]
+    },
+    "grand-gulch": {
+      "name": "Grand Gulch (Kane Gulch to Bullet Canyon)",
+      "where": "Cedar Mesa, Bears Ears National Monument, from the Kane Gulch Ranger Station to the Bullet Canyon Trailhead",
+      "link": "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa",
+      "ways": [
+        "(kane gulch|grand gulch|bullet canyon)",
+        [
+          37.38,
+          -110.02,
+          37.55,
+          -109.86
+        ]
+      ],
+      "stops": [
+        [
+          -109.8958,
+          37.5244
+        ],
+        [
+          -109.9494,
+          37.4309
+        ]
+      ],
+      "blaze": "",
+      "note": "Past old houses in the cliffs. Without signs or a built trail",
+      "miles": 22.8,
+      "miles_from": "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs",
+      "wikipedia": null,
+      "camp": "You need a permit for every night, $15 for each person and trip, from Recreation.gov up to 90 days ahead. Only 20 people a day may start at each trailhead, and groups may have at most 12. Camp at places that are well used already, and never in alcoves or near old houses. No campfires and no dogs. Carry out toilet paper. Water is not certain: look at the BLM’s report first.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Cedar Mesa, permits",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa"
+        ],
+        [
+          "Cedar Mesa, rules on Recreation.gov",
+          "https://www.recreation.gov/permits/445861"
+        ],
+        [
+          "Cedar Mesa, questions and answers",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa",
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs",
+        "https://www.recreation.gov/permits/445861",
+        "https://www.blm.gov/visit/bullet-canyon",
+        "https://www.blm.gov/visit/kane-gulch-ranger-station"
+      ]
+    },
+    "owl-fish-loop": {
+      "name": "Owl and Fish Canyons Loop",
+      "where": "Cedar Mesa, Bears Ears National Monument",
+      "link": "https://www.blm.gov/visit/fish-and-owl-canyons",
+      "ways": [
+        "(owl (creek|canyon)|fish (creek|canyon)|fish (and|&) owl|owl (and|&) fish)",
+        [
+          37.4,
+          -109.9,
+          37.52,
+          -109.72
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "With a climb of 15 feet through a crack at the rim",
+      "miles": 17,
+      "miles_from": "https://www.blm.gov/visit/fish-and-owl-canyons",
+      "wikipedia": null,
+      "camp": "You need a permit for every night, $15 for each person and trip, from Recreation.gov up to 90 days ahead. Only 20 people a day may start at each trailhead, and groups may have at most 12. Camp at places that are well used already, and never in alcoves or near old houses. No campfires. Carry out toilet paper. Water is not certain: look at the BLM’s report first.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Cedar Mesa, permits",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa"
+        ],
+        [
+          "Cedar Mesa, rules on Recreation.gov",
+          "https://www.recreation.gov/permits/445861"
+        ],
+        [
+          "Cedar Mesa, questions and answers",
+          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa",
+        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs",
+        "https://www.recreation.gov/permits/445861",
+        "https://www.blm.gov/visit/fish-and-owl-canyons"
+      ]
+    },
+    "lower-muley-twist": {
+      "name": "Lower Muley Twist Canyon",
+      "where": "Capitol Reef National Park, from the Burr Trail Road to The Post",
+      "link": "https://www.nps.gov/care/planyourvisit/lowermuley.htm",
+      "ways": [
+        "(muley twist|post cut)",
+        [
+          37.65,
+          -111.08,
+          37.87,
+          -110.94
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "A route without much of a path, with cairns on the cutoff",
+      "miles": 15.4,
+      "miles_from": "https://www.nps.gov/care/planyourvisit/lowermuley.htm",
+      "wikipedia": null,
+      "camp": "You need a free permit for every night, from a visitor center. Camp half a mile or more from roads and trailheads, out of sight of the trail, and 300 feet or more from water, old sites and trail junctions. At most 3 nights at one place, and 12 people in a group. No campfires and no pets. Water is not certain. Ask about floods first.",
+      "allow": {
+        "Capitol Reef National Park": "yes"
+      },
+      "camp_links": [
+        [
+          "Capitol Reef, backpacking",
+          "https://www.nps.gov/care/planyourvisit/backpacking.htm"
+        ],
+        [
+          "Lower Muley Twist Canyon",
+          "https://www.nps.gov/care/planyourvisit/lowermuley.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/care/planyourvisit/backpacking.htm",
+        "https://www.nps.gov/care/planyourvisit/lowermuley.htm"
+      ]
+    },
+    "henrys-fork": {
+      "name": "Henrys Fork Trail (Kings Peak)",
+      "where": "High Uintas Wilderness, from the Henrys Fork Trailhead toward Kings Peak, the highest mountain in Utah",
+      "link": null,
+      "rel": [
+        17801181
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "The usual way to Kings Peak",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the High Uintas Wilderness camp 200 feet or more from trails, water and the camps of others. Where the land does not allow that, camp as far away as you can. Groups may have at most 14 people. Campfires are not allowed within a quarter mile of many lakes. The Forest Service’s fire order has a map of them.",
+      "allow": {
+        "Ashley National Forest": "yes",
+        "Uinta-Wasatch-Cache National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "High Uintas Wilderness, rules of 2026",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use"
+        ],
+        [
+          "High Uintas Wilderness, lakes without campfires",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/17801181",
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure",
+        "https://www.wilderness.net/toolboxes/documents/signsPosters/high%20uintas%20th%20standard%20sign.pdf"
+      ]
+    },
+    "red-castle": {
+      "name": "Red Castle",
+      "where": "High Uintas Wilderness, from China Meadows up the East Fork of Smiths Fork to the Red Castle Lakes",
+      "link": null,
+      "ways": [
+        "(east fork (of )?smith.?s fork|smith.?s fork trail|red castle|china meadows)",
+        [
+          40.75,
+          -110.56,
+          40.96,
+          -110.33
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the High Uintas Wilderness camp 200 feet or more from trails, water and the camps of others. Where the land does not allow that, camp as far away as you can. Groups may have at most 14 people. Campfires are not allowed within a quarter mile of many lakes. The Forest Service’s fire order has a map of them.",
+      "allow": {
+        "Uinta-Wasatch-Cache National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "High Uintas Wilderness, rules of 2026",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use"
+        ],
+        [
+          "High Uintas Wilderness, lakes without campfires",
+          "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure",
+        "https://www.wilderness.net/toolboxes/documents/signsPosters/high%20uintas%20th%20standard%20sign.pdf"
+      ]
+    },
+    "dark-canyon-loop": {
+      "name": "Dark Canyon Loop",
+      "where": "Dark Canyon Wilderness, Bears Ears National Monument, through Woodenshoe, Dark and Peavine Canyons",
+      "link": null,
+      "ways": [
+        "(wooden ?shoe|dark canyon|peavine)",
+        [
+          37.6,
+          -110.15,
+          37.9,
+          -109.7
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "With a stretch of forest road between the two trailheads",
+      "miles": 40,
+      "miles_from": "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness-loop",
+      "wikipedia": null,
+      "camp": "No permit is needed in the Dark Canyon Wilderness of the national forest at this time. Campfires are never allowed in the lower part of the canyon, which belongs to the BLM. Water is scarce, and Peavine Canyon dries up early in summer. Nobody has checked the other rules of the forest for this map yet.",
+      "allow": {
+        "Manti-La Sal National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Dark Canyon Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness"
+        ],
+        [
+          "Dark Canyon Wilderness Loop, from the Forest Service",
+          "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness-loop"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness-loop",
+        "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness",
+        "https://www.visitutah.com/things-to-do/backpacking/canyon-country-southern-utah/dark-canyon-wilderness"
+      ]
+    },
+    "great-western-boulder": {
+      "name": "Great Western Trail (Boulder Mountain to Johns Valley)",
+      "where": "Dixie National Forest, over the Escalante Mountains and Boulder Mountain, from Johns Valley near Bryce Canyon to Highway 12 south of Torrey",
+      "link": null,
+      "rel": [
+        7337351
+      ],
+      "stops": [
+        [
+          -112.0943,
+          37.7303
+        ],
+        [
+          -111.3828,
+          38.2305
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The longest part of the trail in Utah that is mostly a real path",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Dixie National Forest you may camp away from the campgrounds. In some busy places only at marked sites. Its wilderness areas need no permit for the night. Nobody has checked the rules for this trail itself for this map yet.",
+      "allow": {
+        "Dixie National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Dixie National Forest, camping",
+          "https://www.fs.usda.gov/r04/dixie/recreation/camping-cabins"
+        ],
+        [
+          "Dixie National Forest, questions and answers",
+          "https://www.fs.usda.gov/r04/dixie/about-area/faqs"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/7337351",
+        "https://www.fs.usda.gov/r04/dixie/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r04/dixie/about-area/faqs",
+        "https://www.fs.usda.gov/media/253779"
+      ]
+    },
+    "pine-valley-summit": {
+      "name": "Summit Trail (Pine Valley Mountains)",
+      "where": "Pine Valley Mountain Wilderness, Dixie National Forest, north of St. George",
+      "link": null,
+      "rel": [
+        11132526
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Dixie National Forest you may camp away from the campgrounds. In some busy places only at marked sites. Its wilderness areas need no permit for the night. Nobody has checked for this map yet whether the Pine Valley district’s order about camping and fires is for this trail.",
+      "allow": {
+        "Dixie National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Dixie National Forest, camping",
+          "https://www.fs.usda.gov/r04/dixie/recreation/camping-cabins"
+        ],
+        [
+          "Dixie National Forest, questions and answers",
+          "https://www.fs.usda.gov/r04/dixie/about-area/faqs"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/11132526",
+        "https://www.fs.usda.gov/r04/dixie/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r04/dixie/about-area/faqs",
+        "https://fs.usda.gov/r04/dixie/alerts/pine-valley-camping-and-fire-restriction-order-0407-22-05"
+      ]
+    },
+    "mount-naomi": {
+      "name": "Mount Naomi National Recreation Trail",
+      "where": "Mount Naomi Wilderness, Bear River Range near Logan, between High Creek and Green Canyon",
+      "link": null,
+      "rel": [
+        15334491
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": null,
+      "sources": [
+        "https://www.openstreetmap.org/relation/15334491",
+        "https://www.fs.usda.gov/r04/uinta-wasatch-cache/recreation/trails/mt-naomi-peak-national-recreation-trail-005"
+      ]
+    },
+    "boulder-mail-trail": {
+      "name": "Boulder Mail Trail",
+      "where": "Grand Staircase-Escalante country, over the slickrock from Boulder to Escalante, through Death Hollow",
+      "link": null,
+      "ways": [
+        "boulder mail",
+        [
+          37.75,
+          -111.65,
+          37.92,
+          -111.38
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "An old mail route, mostly over bare rock",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need a free permit for every night in the Grand Staircase-Escalante National Monument, from a visitor center or the trailhead. The monument was made smaller in July 2026, and nobody has checked for this map yet whether this trail is still in it: ask in Escalante, also about campfires.",
+      "allow": {
+        "Grand Staircase-Escalante National Monument": "yes"
+      },
+      "camp_links": [
+        [
+          "Grand Staircase-Escalante, plan your visit",
+          "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/plan"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument/plan",
+        "https://www.visitutah.com/places-to-go/parks-outdoors/grand-staircase-escalante/hiking/boulder-mail-death-hollow",
+        "https://www.blm.gov/programs/national-conservation-lands/utah/grand-staircase-escalante-national-monument"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "The rest of the Hayduke Trail",
+      "OpenStreetMap has only its sections 9 to 13 and a short piece in Zion. The eight sections from Arches to Willis Creek, about 440 miles, are not in it"
+    ],
+    [
+      "East Rim Trail, Zion",
+      "The way between it and Zion Canyon is closed by a rockfall for an unknown time, so it leads nowhere for a longer trip"
+    ],
+    [
+      "Arizona Trail",
+      "It only touches the Utah line. It is in the file of Arizona"
+    ],
+    [
+      "American Discovery Trail in Utah",
+      "Almost all on roads"
+    ],
+    [
+      "Kokopelli’s Trail",
+      "A route for bicycles, mostly on dirt roads"
+    ],
+    [
+      "Bonneville Shoreline Trail",
+      "A trail for days along the edge of the cities"
+    ],
+    [
+      "Devils Garden and other trails in Arches",
+      "Short trails for a day"
+    ],
+    [
+      "The Subway and The Wave",
+      "Only for the day"
+    ],
+    [
+      "The rest of the Great Western Trail in Utah",
+      "OpenStreetMap has it for about 765 miles, but more than half is on roads and jeep tracks, such as 100 miles of Skyline Drive. Its paths in the Wasatch Range are close to Salt Lake City and ski areas, where the forest limits camping"
+    ],
+    [
+      "Mount Timpanogos",
+      "Mostly climbed in a day"
+    ],
+    [
+      "Halls Creek Narrows, Capitol Reef",
+      "A walk of 22 miles there and back in a wash. The park says that it is not an official, maintained trail"
+    ],
+    [
+      "Four Lakes Basin and Naturalist Basin",
+      "Short trips that begin on the Uinta Highline Trail, which is on the map"
+    ]
+  ],
+  "to_check": [
+    "The names of the paths of these trails in OpenStreetMap are not verified, because they have no relation: Paria Canyon, Buckskin Gulch, Coyote Gulch, Needles Loop, Salt Creek Canyon, Syncline Loop, Grand Gulch, Owl and Fish Canyons, Lower Muley Twist, Dark Canyon Loop, Boulder Mail Trail, Red Castle. In the Zion Traverse, only Hop Valley Trail and Connector Trail are not verified.",
+    "Coyote Gulch has a relation (17920443), but its ways are drawn as a stream without a highway tag, so the builder would find nothing in it. The same may be true for the bottoms of Buckskin Gulch, Paria Canyon, Salt Creek and Grand Gulch. If no path is found, these have to be left out.",
+    "Hayduke Trail: the parts in Bullrush Hollow, Park Wash, Buckskin Gulch, Saddle Canyon, Kanab Creek and along the Colorado are streams in OpenStreetMap too, so the map will have holes there. From the end of Willis Creek Road to the Under-the-Rim Trail nothing is mapped (about 5 miles), and none from the mouth of Nankoweap Creek to the Little Colorado.",
+    "Uinta Highline Trail: no page of the Forest Service about the whole trail was found. The 104 miles are from Wikipedia. The site of the Forest Service refuses this script, so all its rules here are from what a search showed.",
+    "The Wikipedia articles of The Narrows, Buckskin Gulch and Coyote Gulch are about the canyon, which is the trail there.",
+    "Mount Naomi: no rules for camping were found.",
+    "Dixie National Forest: how many days one may stay (order 0407-25-01), and where the Pine Valley order 0407-22-05 is for, were not found.",
+    "Grand Gulch: the coordinates of the Bullet Canyon Trailhead are those of the page of the BLM, and may be a mile or more off.",
+    "Lower Muley Twist and Dark Canyon are loops only with a wash or a piece of road, so the builder may not find a closed loop.",
+    "Hayduke Trail in Arizona: ask again when the North Kaibab Trail and the bridges open, and take the words about the closure out of its note and its rules then.",
+    "The Grand Staircase-Escalante National Monument was made smaller in July 2026. Whether its free permit is still needed on the Boulder Mail Trail and this part of the Hayduke Trail was not found."
+  ]
+}

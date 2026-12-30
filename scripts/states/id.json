@@ -1,0 +1,887 @@
+{
+  "state": "ID",
+  "checked": "2026-12-30",
+  "trails": {
+    "idaho-centennial-salmon": {
+      "name": "Idaho Centennial Trail (Stanley to the Salmon River)",
+      "where": "From Marsh Creek, northwest of Stanley, down the Middle Fork of the Salmon and through Chamberlain Basin to the bridge at Campbell's Ferry",
+      "link": "https://idahotrailsassociation.org/ict-resources/",
+      "rel": [
+        10758965
+      ],
+      "stops": [
+        [
+          -115.08906,
+          44.31627
+        ],
+        [
+          -115.33415,
+          45.48629
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Big Creek has no bridge on this line, and is dangerous in high water. The state is moving the trail to a bridge",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Frank Church Wilderness, groups may have at most 20 people, and nobody may camp longer than 14 days within five miles of one place. Along the Middle Fork of the Salmon, make fires only in a fire pan, and carry out everything, also ashes and human waste. In the Payette and Salmon-Challis National Forests around it, 14 days is the most at one place.",
+      "allow": {
+        "Frank Church": "yes",
+        "Payette National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Frank Church Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness"
+        ],
+        [
+          "Middle Fork Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r04/salmon-challis/recreation/trails/middle-fork-trail-4001"
+        ],
+        [
+          "Questions and answers of the Payette National Forest",
+          "https://www.fs.usda.gov/r04/payette/recreation/recreation-faqs"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://idahotrailsassociation.org/ict-resources/",
+        "https://parksandrecreation.idaho.gov/wp-content/uploads/activities/hiking/Centennial-guide.pdf",
+        "https://parksandrecreation.idaho.gov/pressrelease/idaho-parks-and-recreation-board-approves-safer-route-for-idaho-centennial-trail/",
+        "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness",
+        "https://www.fs.usda.gov/r04/salmon-challis/recreation/trails/middle-fork-trail-4001",
+        "https://www.fs.usda.gov/r04/payette/recreation/recreation-faqs",
+        "https://www.fs.usda.gov/r04/salmon-challis/alerts/14-day-stay-limit-occupancy-and-use"
+      ]
+    },
+    "idaho-centennial-selway": {
+      "name": "Idaho Centennial Trail (Salmon River to Kelly Creek)",
+      "where": "From the bridge at Campbell's Ferry through the Selway-Bitterroot Wilderness and over the Lochsa River to the Montana line at the head of Kelly Creek",
+      "link": "https://idahotrailsassociation.org/ict-resources/",
+      "rel": [
+        10758965
+      ],
+      "stops": [
+        [
+          -115.33415,
+          45.48629
+        ],
+        [
+          -114.81314,
+          46.77679
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "High ridges with little water, and trails that are not cleared every year",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Frank Church Wilderness, groups may have at most 20 people, and nobody may camp longer than 14 days within five miles of one place. In the Selway-Bitterroot Wilderness you need no permit. Groups may have at most 20 people there, and 16 days is the most at one place. Nobody has checked the rules of the Nez Perce-Clearwater National Forests for this map yet.",
+      "allow": {
+        "Frank Church": "yes",
+        "Selway-Bitterroot": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Frank Church Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness"
+        ],
+        [
+          "Selway-Bitterroot Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/bitterroot/wilderness/selway-bitterroot-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://idahotrailsassociation.org/ict-resources/",
+        "https://parksandrecreation.idaho.gov/wp-content/uploads/activities/hiking/Centennial-guide.pdf",
+        "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness",
+        "https://www.fs.usda.gov/r01/bitterroot/wilderness/selway-bitterroot-wilderness"
+      ]
+    },
+    "idaho-centennial-west": {
+      "name": "Idaho Centennial Trail West (Salmon River to the Lochsa River)",
+      "where": "From the Wind River bridge on the Salmon River around the Gospel Hump Wilderness, down Meadow Creek and over to the Lochsa River at Highway 12",
+      "link": "https://idahotrailsassociation.org/ict-resources/",
+      "rel": [
+        10758083
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The state's other way, west of the big wildernesses. Many miles are on forest roads, and motorcycles may use some of it",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the national forests of northern Idaho you may stay at one place for at most 14 days. Nobody has checked the other rules of the Nez Perce-Clearwater National Forests for this map yet.",
+      "allow": {
+        "Nez Perce": "yes"
+      },
+      "camp_links": [
+        [
+          "Limits for camping in the Northern Region, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://idahotrailsassociation.org/ict-resources/",
+        "https://parksandrecreation.idaho.gov/wp-content/uploads/activities/hiking/Centennial-guide.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "pacific-northwest-id": {
+      "name": "Pacific Northwest Trail (Idaho)",
+      "where": "From the Montana line through the Purcell Mountains and the Kootenai Valley, over the Selkirk Crest and past Upper Priest Lake to the Washington line",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/",
+      "rel": [
+        11225403
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Roads through the Kootenai Valley, and a rough part without a trail on the Selkirk Crest",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the national forest you may camp along the trail for free, for at most 14 days at one place. Food must be kept from bears there. On land of the state of Idaho, also 14 days at most, and a campfire has to be in a ring no wider than 3 feet. Camping in Priest Lake State Park costs a fee. Ask before you camp on private land. Grizzly bears live here.",
+      "allow": {
+        "Kaniksu National Forest": "yes",
+        "Idaho Panhandle": "yes",
+        "Priest Lake State Forest": "yes",
+        "Priest Lake State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Selkirk Mountains, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/"
+        ],
+        [
+          "Rules for land of the state of Idaho",
+          "https://adminrules.idaho.gov/rules/current/20/200501.pdf"
+        ],
+        [
+          "Food storage order of the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-24-001%20IPNF%20Food%20Storage%20Order.pdf"
+        ],
+        [
+          "Camping in the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/",
+        "https://www.pnt.org/pnta/know-before-you-go/purcell-mountains/",
+        "https://adminrules.idaho.gov/rules/current/20/200501.pdf",
+        "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-24-001%20IPNF%20Food%20Storage%20Order.pdf",
+        "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf"
+      ]
+    },
+    "snake-river-hells-canyon-id": {
+      "name": "Snake River Trail (Hells Canyon, Idaho side)",
+      "where": "Along the Idaho side of the Snake River in Hells Canyon, from Pittsburg Landing upriver past Kirkwood Ranch and Granite Creek",
+      "link": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "rel": [
+        12045607
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Very hot in summer. South of Granite Creek the trail is hard to find, and high water covers a part before it",
+      "miles": 30,
+      "miles_from": "https://www.oregonhikers.org/field_guide/Idaho_Snake_River_Trail_Hike",
+      "wikipedia": null,
+      "camp": "From June 1 to September 30, no fires within a quarter mile of the Snake River. Ask the Forest Service if a gas stove is allowed then. Kirby Creek Lodge is private, and Sheep Creek Ranch is leased: do not camp there. Groups in the Hells Canyon Wilderness, above the trail, may have at most 8 people. Nobody has checked the other rules for this map yet.",
+      "camp_links": [
+        [
+          "Fires along the Snake River, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/snake-river-fire-restrictions-06-01-09-30"
+        ],
+        [
+          "Rules of the Hells Canyon Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/hells-canyon-wilderness-occupancy-and-use"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.oregonhikers.org/field_guide/Idaho_Snake_River_Trail_Hike",
+        "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/trails/snake-river-national-recreation-trail-102",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/snake-river-fire-restrictions-06-01-09-30",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/hells-canyon-wilderness-occupancy-and-use"
+      ]
+    },
+    "seven-devils-loop": {
+      "name": "Seven Devils Loop",
+      "where": "Around the Seven Devils Mountains above Hells Canyon, from Windy Saddle south of Riggins",
+      "link": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "ways": [
+        "",
+        [
+          45.21,
+          -116.62,
+          45.36,
+          -116.43
+        ]
+      ],
+      "blaze": "",
+      "note": "The lakes are on short side trails. No water for some miles on the west side",
+      "miles": 24,
+      "miles_from": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "wikipedia": null,
+      "camp": "Groups in the Hells Canyon Wilderness may have at most 8 people. Nobody has checked the other rules for this map yet.",
+      "camp_links": [
+        [
+          "Rules of the Hells Canyon Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/hells-canyon-wilderness-occupancy-and-use"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+        "https://hikingfromhere.com/hikes/02/seven_devils_loop.html",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/alerts/hells-canyon-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r06/wallowa-whitman/recreation/hells-canyon-wilderness"
+      ],
+      "stops": [
+        [
+          -116.5113,
+          45.35
+        ],
+        [
+          -116.5785,
+          45.3448
+        ],
+        [
+          -116.5738,
+          45.2739
+        ],
+        [
+          -116.5018,
+          45.3249
+        ],
+        [
+          -116.5113,
+          45.35
+        ]
+      ],
+      "part": true
+    },
+    "alice-toxaway": {
+      "name": "Alice-Toxaway Loop",
+      "where": "Sawtooth Wilderness, from Pettit Lake past Alice Lake, over Snowyside Pass and back past Toxaway Lake",
+      "link": "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+      "ways": [
+        "",
+        [
+          43.925,
+          -115.0,
+          44.01,
+          -114.84
+        ]
+      ],
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Fill in the free permit where you enter the Sawtooth Wilderness. A group of 8 or more gets it at a Forest Service office; 12 is the most in summer. Camp 100 feet or more from water and trails, and not in meadows. No campfires at all along this loop. Dogs must be on a leash on the trail from July 1 to Labor Day. Keep your food from bears.",
+      "allow": {
+        "Sawtooth": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Sawtooth Wilderness, from Discover Sawtooth",
+          "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths"
+        ],
+        [
+          "Rules of the Sawtooth Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+        "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations",
+        "https://www.fs.usda.gov/r04/sawtooth/alerts/sawtooth-wilderness-area-occupancy-and-use",
+        "https://wilderness.net/toolboxes/documents/education/Sawtooth%20Campfire%20Brochure.pdf",
+        "https://www.greyotteroutventures.com/backpacking-the-alice-toxaway-lakes-loop/"
+      ],
+      "stops": [
+        [
+          -114.8719,
+          43.9844
+        ],
+        [
+          -114.9546,
+          43.939
+        ],
+        [
+          -114.974,
+          43.9633
+        ],
+        [
+          -114.8934,
+          43.9956
+        ],
+        [
+          -114.8875,
+          43.9957
+        ],
+        [
+          -114.8719,
+          43.9844
+        ]
+      ],
+      "part": true
+    },
+    "redfish-baron-creek": {
+      "name": "Redfish Lake to Grandjean",
+      "where": "Sawtooth Wilderness, from Redfish Lake up Redfish Creek, over Baron Divide past the Baron Lakes and down Baron Creek to Grandjean",
+      "link": "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+      "rel": [
+        8522495
+      ],
+      "go": "east",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Fill in the free permit where you enter the Sawtooth Wilderness. A group of 8 or more gets it at a Forest Service office; 12 is the most in summer. Camp 100 feet or more from water and trails, and not in meadows. Fires only on a fire pan or fire blanket, and none within 200 yards of Alpine Lake and the Saddleback Lakes. Dogs must be on a leash on the trail from July 1 to Labor Day. Keep your food from bears.",
+      "allow": {
+        "Sawtooth": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Sawtooth Wilderness, from Discover Sawtooth",
+          "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths"
+        ],
+        [
+          "Rules of the Sawtooth Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+        "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations",
+        "https://www.fs.usda.gov/r04/sawtooth/alerts/sawtooth-wilderness-area-occupancy-and-use"
+      ]
+    },
+    "queens-river-loop": {
+      "name": "Queens River Loop",
+      "where": "Southwest side of the Sawtooth Wilderness, near Atlanta: up the Queens River, over to Johnson Creek and back down the Little Queens River",
+      "link": "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+      "ways": [
+        "",
+        [
+          43.8,
+          -115.25,
+          44.0,
+          -115.02
+        ]
+      ],
+      "blaze": "",
+      "note": "Few people, and the part near Johnson Creek can be overgrown",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Fill in the free permit where you enter the Sawtooth Wilderness. A group of 8 or more gets it at a Forest Service office; 12 is the most in summer. Camp 100 feet or more from water and trails, and not in meadows. Fires only on a fire pan or fire blanket, and none within 200 yards of the Scenic Lakes. Dogs must be on a leash on the trail from July 1 to Labor Day. Keep your food from bears.",
+      "allow": {
+        "Sawtooth": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Sawtooth Wilderness, from Discover Sawtooth",
+          "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths"
+        ],
+        [
+          "Rules of the Sawtooth Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+        "https://www.fs.usda.gov/r04/sawtooth/wilderness/sawtooth-wilderness-regulations",
+        "https://www.fs.usda.gov/r04/sawtooth/alerts/sawtooth-wilderness-area-occupancy-and-use",
+        "https://ultrawilderness.com/wiec/queens-river-loop/"
+      ],
+      "stops": [
+        [
+          -115.1847,
+          43.8433
+        ],
+        [
+          -115.1002,
+          43.9618
+        ],
+        [
+          -115.1496,
+          43.9677
+        ],
+        [
+          -115.1538,
+          43.9426
+        ],
+        [
+          -115.1847,
+          43.8433
+        ]
+      ],
+      "part": true
+    },
+    "white-clouds-castle-divide": {
+      "name": "White Clouds: Fourth of July Creek to Livingston Mill",
+      "where": "Cecil D. Andrus-White Clouds Wilderness, past Washington Lake, through Chamberlain Basin and over Castle Divide under Castle Peak",
+      "link": "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+      "ways": [
+        "^(livingston mill|washington lake)",
+        [
+          43.96,
+          -114.7,
+          44.17,
+          -114.44
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "The well-known White Clouds Loop starts here too, but leaves the trails for some miles",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need no permit, but sign in at the trailhead. Groups may have at most 12 people. Camp 100 feet or more from water and trails, and not in meadows. No campfires above 8,800 feet, except within 200 yards of the Upper and Lower Chamberlain Lakes and a few others. Burn only dead wood from the ground. Bury human waste 100 feet or more from water.",
+      "allow": {
+        "White Clouds": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the White Clouds Wilderness, from Discover Sawtooth",
+          "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths"
+        ],
+        [
+          "Rules of the White Clouds Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/sawtooth/wilderness/cecil-d-andrus-white-clouds-wilderness-regulations"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://discoversawtooth.org/leave-no-trace-in-the-sawtooths",
+        "https://www.fs.usda.gov/r04/sawtooth/wilderness/cecil-d-andrus-white-clouds-wilderness-regulations",
+        "https://www.fs.usda.gov/r04/sawtooth/recreation/cecil-d-andrus-white-clouds-wilderness",
+        "https://www.greyotteroutventures.com/backpacking-the-white-clouds-loop/",
+        "https://stanleycc.org/blog/posts/whitecloudsloop/"
+      ]
+    },
+    "middle-fork-salmon": {
+      "name": "Middle Fork of the Salmon Trail",
+      "where": "Frank Church-River of No Return Wilderness, along the Middle Fork of the Salmon River from Boundary Creek to Big Creek",
+      "link": null,
+      "ways": [
+        "^middle fork (of the )?(salmon )?(river )?trail",
+        [
+          44.53,
+          -115.33,
+          45.12,
+          -114.72
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The trail ends at Big Creek, far from any road. Many fly in or out, or go with a raft trip",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Along the river, make fires only in a fire pan, and carry out everything, also ashes and human waste. These rules are for everybody within a quarter mile of the river. Groups on rafts get camps assigned to them. Nobody has checked the other rules of the river for this map yet.",
+      "allow": {
+        "Frank Church": "yes"
+      },
+      "camp_links": [
+        [
+          "Middle Fork Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r04/salmon-challis/recreation/trails/middle-fork-trail-4001"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/salmon-challis/recreation/trails/middle-fork-trail-4001",
+        "https://www.fs.usda.gov/r04/salmon-challis/alerts/middle-fork-salmon-wild-and-scenic-river",
+        "https://www.recreation.gov/permits/234623",
+        "https://www.visitsalmonvalley.com/hiking-the-middle-fork-river-trail/"
+      ]
+    },
+    "big-creek-frank-church": {
+      "name": "Big Creek Trail",
+      "where": "Frank Church-River of No Return Wilderness, along Big Creek from the trailhead at the Big Creek airstrip to the Middle Fork of the Salmon River",
+      "link": "https://idahotrailsassociation.org/2024/07/trail-spotlight-big-creek/",
+      "ways": [
+        "^big creek trail",
+        [
+          45.07,
+          -115.36,
+          45.18,
+          -114.71
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Very remote. Many people fly in, and streams are hard to cross in spring",
+      "miles": 34.2,
+      "miles_from": "https://www.fs.usda.gov/r04/payette/recreation/trails/big-creek-trail-196",
+      "wikipedia": null,
+      "camp": "In the Frank Church Wilderness, groups may have at most 20 people, and nobody may camp longer than 14 days within five miles of one place. You may not come back to the same place for 45 days after that.",
+      "allow": {
+        "Frank Church": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Frank Church Wilderness, from the Payette National Forest",
+          "https://www.fs.usda.gov/r04/payette/alerts/frank-church-wilderness-occupancy-and-use"
+        ],
+        [
+          "Rules of the Frank Church Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/payette/recreation/trails/big-creek-trail-196",
+        "https://www.fs.usda.gov/r04/payette/alerts/frank-church-wilderness-occupancy-and-use",
+        "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness",
+        "https://idahotrailsassociation.org/2024/07/trail-spotlight-big-creek/"
+      ]
+    },
+    "selway-river": {
+      "name": "Selway River Trail",
+      "where": "Selway-Bitterroot Wilderness, along the Selway River from Race Creek past Moose Creek Ranger Station to Paradise",
+      "link": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "ways": [
+        "^selway river (national recreation )?trail",
+        [
+          45.83,
+          -115.32,
+          46.14,
+          -114.7
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "25 miles to Moose Creek Ranger Station. Rattlesnakes, and hot in summer",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need no permit to camp in the Selway-Bitterroot Wilderness. Groups may have at most 20 people, and 16 days is the most at one place. Nobody has checked the rules for food and fires there for this map yet.",
+      "allow": {
+        "Selway-Bitterroot": "yes"
+      },
+      "camp_links": [
+        [
+          "Selway-Bitterroot Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/bitterroot/wilderness/selway-bitterroot-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+        "https://www.fs.usda.gov/r01/bitterroot/wilderness/selway-bitterroot-wilderness"
+      ]
+    },
+    "lochsa-river-historic": {
+      "name": "Lochsa River Historic Trail",
+      "where": "Nez Perce-Clearwater National Forests, above the Lochsa River from Sherman Creek to Split Creek",
+      "link": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "rel": [
+        10779190
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Easy, with little climbing",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the national forests of northern Idaho you may stay at one place for at most 14 days. Nobody has checked the other rules for camping here for this map yet.",
+      "allow": {
+        "Clearwater National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Limits for camping in the Northern Region, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "meadow-creek-selway": {
+      "name": "Meadow Creek Trail",
+      "where": "Nez Perce-Clearwater National Forests, up Meadow Creek from Slims Camp near Selway Falls, through a forest of cedars and firs",
+      "link": "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+      "rel": [
+        12048458
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Bicycles and motorcycles may use the first three miles",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the national forests of northern Idaho you may stay at one place for at most 14 days. Nobody has checked the other rules for camping here for this map yet.",
+      "allow": {
+        "Nez Perce": "yes"
+      },
+      "camp_links": [
+        [
+          "Limits for camping in the Northern Region, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.lochsalodge.com/wp-content/uploads/2024/12/PopularHikingGuide-NezPerceClearwaterNtlForests.pdf",
+        "https://www.fs.usda.gov/r01/alerts/r1-2025-01-camping-stay-limits-prohibitions-pallets-and-refuse-use-target-shooting"
+      ]
+    },
+    "long-canyon-parker-ridge": {
+      "name": "Long Canyon and Parker Ridge",
+      "where": "Selkirk Mountains near Bonners Ferry: up Long Canyon through old forest, and back over Parker Ridge",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/",
+      "ways": [
+        "",
+        [
+          48.78,
+          -116.68,
+          48.97,
+          -116.48
+        ]
+      ],
+      "stops": [
+        [
+          -116.5453,
+          48.9557
+        ],
+        [
+          -116.6369,
+          48.8372
+        ],
+        [
+          -116.6166,
+          48.8198
+        ],
+        [
+          -116.4939,
+          48.9189
+        ]
+      ],
+      "blaze": "",
+      "note": "Almost a loop: the two trailheads are a few miles apart on Westside Road. Hardly any water on Parker Ridge",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may stay at one place in the Idaho Panhandle National Forests for at most 14 days in 30. Food and everything that smells must be kept from bears. Grizzly bears live here.",
+      "allow": {
+        "Kaniksu National Forest": "yes",
+        "Idaho Panhandle": "yes"
+      },
+      "camp_links": [
+        [
+          "Food storage order of the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-24-001%20IPNF%20Food%20Storage%20Order.pdf"
+        ],
+        [
+          "Camping in the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/sites/nfs/files/r01/idahopanhandle/publication/alerts/01-04-00-24-001%20IPNF%20Food%20Storage%20Order.pdf",
+        "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf",
+        "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/",
+        "https://www.fs.usda.gov/r01/idahopanhandle/recreation/trails/parker-ridge-trail-221",
+        "https://naughtyhiker.wordpress.com/2017/09/01/long-canyon-parker-ridge-loop/"
+      ],
+      "part": true,
+      "usgs": [
+        "Canyon Creek NRT",
+        "Pyramid",
+        "Parker Ridge"
+      ]
+    },
+    "state-line-bitterroot": {
+      "name": "State Line Trail (Bitterroot Divide)",
+      "where": "Along the crest of the Bitterroot Mountains on the line of Idaho and Montana, from the Great Burn past Hoodoo Pass toward Lookout Pass",
+      "link": "https://parksandrecreation.idaho.gov/wp-content/uploads/activities/hiking/Centennial-guide.pdf",
+      "ways": [
+        "^(idaho.montana )?state ?line (national recreation )?trail",
+        [
+          46.55,
+          -115.8,
+          47.47,
+          -114.6
+        ]
+      ],
+      "go": "south",
+      "states": [
+        "ID",
+        "MT"
+      ],
+      "blaze": "",
+      "note": "Part of the Idaho Centennial Trail. Forest roads cross it in the north, and it is easy to lose there",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "On the Idaho side north of Hoodoo Pass, in the Idaho Panhandle National Forests, you may stay at one place for at most 14 days in 30, and from April to December food must be kept from bears. Nobody has checked the rules of the Lolo and Clearwater National Forests for this map yet.",
+      "allow": {
+        "St. Joe National Forest": "yes",
+        "Idaho Panhandle": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf"
+        ],
+        [
+          "Food storage in season, from the Idaho Panhandle National Forests",
+          "https://www.fs.usda.gov/r01/idahopanhandle/alerts/idaho-panhandle-seasonal-food-storage-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://parksandrecreation.idaho.gov/wp-content/uploads/activities/hiking/Centennial-guide.pdf",
+        "https://www.fs.usda.gov/r01/idahopanhandle/alerts/occupancy-and-use-order-camping-ipnf",
+        "https://www.fs.usda.gov/r01/idahopanhandle/alerts/idaho-panhandle-seasonal-food-storage-order",
+        "https://www.hike-mineral-county.com/index.php/the-trails/state-line-trail-738-hoodoo"
+      ]
+    },
+    "palisades-creek": {
+      "name": "Palisades Creek Trail",
+      "where": "Snake River Range near Swan Valley, up Palisades Creek to Lower Palisades Lake and on toward the upper lake",
+      "link": "https://idahotrailsassociation.org/2026/01/trail-spotlight-upper-palisades-lake-trail/",
+      "ways": [
+        "^(lower palisades creek|upper lake) trail",
+        [
+          43.35,
+          -111.24,
+          43.48,
+          -111.03
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "The upper lake is about 7 miles from the trailhead, by a side trail up Waterfall Canyon",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Food and trash must be stored the way the Forest Service allows, out of reach of bears. Do not camp within 100 yards of your stored food. You may stay at one place in the Caribou-Targhee National Forest for at most 14 days.",
+      "allow": {
+        "Targhee National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Food storage order of the Caribou-Targhee National Forest",
+          "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-217-food-storage-order"
+        ],
+        [
+          "Limit of 14 days in the Caribou-Targhee National Forest",
+          "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-200-forest-14-day-stay-limit-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://idahotrailsassociation.org/2026/01/trail-spotlight-upper-palisades-lake-trail/",
+        "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-217-food-storage-order",
+        "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-200-forest-14-day-stay-limit-order"
+      ]
+    },
+    "bighorn-crags": {
+      "name": "Bighorn Crags (Ship Island Lake)",
+      "where": "Frank Church-River of No Return Wilderness, from Crags Campground west of Salmon through the Bighorn Crags to Ship Island Lake",
+      "link": null,
+      "ways": [
+        "",
+        [
+          45.09,
+          -114.66,
+          45.2,
+          -114.5
+        ]
+      ],
+      "blaze": "",
+      "note": "A long, rough road to the trailhead at 8,400 feet",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Frank Church Wilderness, groups may have at most 20 people, and nobody may camp longer than 14 days within five miles of one place. Nobody has checked the rules for campfires for this map yet.",
+      "allow": {
+        "Frank Church": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Frank Church Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r01/alerts/northern-and-intermountain-regions-frank-church-river-no-return-wilderness",
+        "https://www.fs.usda.gov/r04/salmon-challis/recreation/bighorn-crags-campground",
+        "https://www.theoutbound.com/idaho/hiking/ship-island-lake-trail"
+      ],
+      "stops": [
+        [
+          -114.5244,
+          45.1042
+        ],
+        [
+          -114.5858,
+          45.1529
+        ],
+        [
+          -114.6194,
+          45.1622
+        ]
+      ],
+      "part": true
+    }
+  },
+  "left_out": [
+    [
+      "Mallard-Larkins Pioneer Area",
+      "Only 9 miles to Heart Lake one way, and the names of its paths in OpenStreetMap are not verified. A good one to add later"
+    ],
+    [
+      "Continental Divide Trail along the Idaho line",
+      "It is on the map with Montana's trails"
+    ],
+    [
+      "Idaho Centennial Trail from Nevada to Stanley, and from Hoodoo Pass to Canada",
+      "OpenStreetMap has no route for these parts. The south is mostly dirt roads through the desert. The State Line Trail and the Pacific Northwest Trail cover some of the north"
+    ],
+    [
+      "White Clouds Loop",
+      "The loop leaves the trails for some miles over boulders. The trails around it are on the map"
+    ],
+    [
+      "Lick Creek and Loon Lake near McCall",
+      "No official page with the trail and its miles was found"
+    ],
+    [
+      "Teton Crest and Alaska Basin",
+      "They are in Wyoming, although the roads to them start in Idaho"
+    ],
+    [
+      "Nez Perce and Lewis and Clark National Historic Trails",
+      "In Idaho they mostly follow roads"
+    ],
+    [
+      "Trail of the Coeur d'Alenes, Weiser River Trail and Ashton-Tetonia Trail",
+      "Rail trails for bicycles"
+    ]
+  ],
+  "to_check": [
+    "The website of the Forest Service refused to be read, so its rules are from what a search showed of its pages (camp_read: search). Somebody should open the orders themselves",
+    "Seven Devils Loop, Queens River Loop, White Clouds, State Line Trail, Palisades Creek, Bighorn Crags, and Long Canyon: the names of the paths in OpenStreetMap are not verified",
+    "Selway River, Middle Fork, Big Creek and the Alice-Toxaway trails: the names are verified on the part that is in a relation. The way back to Pettit Lake, the Pettit Creek Cutoff Trail, is not verified, and without it the Alice-Toxaway Loop does not close",
+    "Seven Devils and Snake River: the rules for the distance of camps from lakes and streams, and for campfires at the lakes, were not found. If gas stoves are allowed along the Snake River in summer was not found either",
+    "Length of the Selway River Trail: the Forest Service says 50 miles in one place and 41.2 in another",
+    "Snake River Trail: the Forest Service says 21 miles to Brush Creek, Oregon Hikers 28 to Granite Creek and about 30 to the end. OpenStreetMap has 31",
+    "Seven Devils Loop: the guide of the Forest Service from 2014 says 24 miles, and hikers say 27",
+    "Rules of the Nez Perce-Clearwater and Lolo National Forests and of the Idaho part of the Bitterroot National Forest, also for food storage. The food order of the Bitterroot forest is only for Montana",
+    "Lochsa River Historic Trail: the guide of the Forest Service says 12 miles, OpenStreetMap has 17. Meadow Creek: 15 miles in the guide, 26 in OpenStreetMap, which goes on up to Spook Creek",
+    "The order with the rules of the Frank Church Wilderness runs out on February 8, 2027",
+    "Idaho Centennial Trail: the state board voted in September 2026 for a new way by Milk Creek and Monumental Creek, about 9 miles longer. OpenStreetMap still had the old way over Lookout Mountain. If the change is final was not found",
+    "Food rule in the Sawtooth Wilderness: Discover Sawtooth recommends safe storage there, and the order that requires it is for the recreation area outside the wildernesses",
+    "The end of the Long Canyon Trail at the road is from a hiker's page"
+  ]
+}

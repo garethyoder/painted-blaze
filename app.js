@@ -5,10 +5,9 @@
   const { sides } = window.SIDE_DATA;
   const { paint, say, swatch, list } = window.blazes;
   const { spotAt, mileAt, heightAt, between, away } = window.measure;
-  const { trips } = window;
+  const { trips, details } = window;
   const $ = (id) => document.getElementById(id);
   const phone = matchMedia("(max-width: 900px), (pointer: coarse)");
-  const HOME = [[-84.6, 38.1], [-71.8, 44.5]]; // Pennsylvania and the states around it
   const isIn = (t, id) => (t.states ?? ["PA"]).includes(id);
   // The state that this device was in the last time, so that the map can start there at once, also without service.
   const lately = [window.store.read("where", "")].find((id) => trails.some((t) => isIn(t, id))) ?? "";
@@ -21,7 +20,7 @@
   const fonts = Promise.all([600, 700].map((weight) => document.fonts.load(`${weight} 16px ${FONT}`))).catch(() => {});
 
   // What the pages beside the map (phone.js) want to be told or asked.
-  const hooks = { letGo() {}, turning: () => false, goal: () => null, trip: () => null, mine() {}, chartHome: () => null, onSelect() {}, onTurn() {}, cover: () => null };
+  const hooks = { letGo() {}, onMore() {}, turning: () => false, goal: () => null, trip: () => null, mine() {}, chartHome: () => null, onSelect() {}, onTurn() {}, cover: () => null };
 
   const state = { shown: new Set(trails.map((t) => t.id)), selected: null, stretch: null, is3d: false, orbiting: false };
 
@@ -31,6 +30,7 @@
     t.paint = paint(t.blaze) ?? { line: "#7f9492", ink: "#455a59", pale: false, second: "" }; // gray, as side trails without a known color
     t.bounds = boundsOf(t.lines);
   });
+  const HOME = boundsOf([trails.flatMap((t) => t.bounds)]); // all the trails
   const BLAZED_FROM = 10, blazed = () => Boolean(state.selected) || map.getZoom() >= BLAZED_FROM;
   const byId = new Map(trails.map((t) => [t.id, t]));
 
@@ -127,6 +127,10 @@
     return shape("MultiLineString", s.lines, { i, of: `|${s.meets.map(([id]) => id).join("|")}|`, ...look });
   };
 
+  // Only the main route. What else belongs to a trail is among the side trails.
+  const trailData = () => collection(trails.map((t) => shape("MultiLineString", t.lines.slice(0, t.legs.length), { id: t.id, own: t.color, ...t.paint })));
+  const sideData = () => collection(sides.map(sideShape));
+
   let map, ready = false;
   const whenReady = (what) => { if (ready) what(); else map.once("style.load", what); };
   try {
@@ -141,10 +145,9 @@
           states: { type: "geojson", data: shape("MultiLineString", window.STATE_LINES) },
           trails: {
             type: "geojson", attribution: "© OpenStreetMap contributors, USGS, state agencies and trail clubs",
-            // Only the main route. What else belongs to a trail is among the side trails.
-            data: collection(trails.map((t) => shape("MultiLineString", t.lines.slice(0, t.legs.length), { id: t.id, own: t.color, ...t.paint }))),
+            data: trailData(),
           },
-          sides: { type: "geojson", data: collection(sides.map(sideShape)) },
+          sides: { type: "geojson", data: sideData() },
           picked: { type: "geojson", data: collection() },
           section: { type: "geojson", data: collection() },
           roadwalks: { type: "geojson", data: collection() },
@@ -215,9 +218,9 @@
     for (const [id, p] of Object.entries(ICONS)) map.addImage(id, drawIcon(p).getContext("2d").getImageData(0, 0, ICON, ICON), { pixelRatio: 2 });
     ready = true;
     paintLook();
-    map.getSource("roadwalks").setData(collection(trails.flatMap(({ id }) => page.roadsOf(id).map(({ from, to }) => shape("MultiLineString", between(page.routeOf(id), from, to), { id, pale: byId.get(id).paint.pale })))));
-    redraw(); drawMiles(); drawChosen();
+    drawRoads(); redraw(); drawMiles(); drawChosen(); lookCloser();
   });
+  const drawRoads = () => map.getSource("roadwalks").setData(collection(trails.flatMap(({ id }) => page.roadsOf(id).map(({ from, to }) => shape("MultiLineString", between(page.routeOf(id), from, to), { id, pale: byId.get(id).paint.pale })))));
   // Mile markers, arrowheads and the names of side trails are drawn when the map first needs them.
   map.on("styleimagemissing", ({ id }) => {
     const [what, color, ...words] = id.split(" "), text = words.join(" ");
@@ -303,7 +306,7 @@
       el.style.visibility = best ? "visible" : "hidden";
     }
   }
-  map.on("moveend", () => { if (!flight.playing && !hooks.turning()) placeLabels(); });
+  map.on("moveend", () => { if (!flight.playing && !hooks.turning()) placeLabels(); lookCloser(); });
   const showHint = () => {
     const zoom = map.getZoom();
     $("zoom-hint").hidden = zoom >= 12;
@@ -584,15 +587,16 @@
   }
 
   // ---------- trail list and trail page ----------
-  // The most popular trail comes first. A trail without a number goes last: data/popularity.js.
-  const { views } = window.POPULARITY, ranked = [...trails].sort((a, b) => (views[b.id] ?? -1) - (views[a.id] ?? -1));
+  // The most popular trail comes first. A trail without a number goes last: data/popularity.js and data/people.js.
+  const { readers, estimated } = window.ask, ranked = [...trails].sort((a, b) => (readers(b.id) ?? -1) - (readers(a.id) ?? -1));
   const popularity = ({ id }) => window.ask.facts().get(id).popular?.toFixed(1) ?? null;
+  const popularFrom = ({ id }) => (estimated(id) ? "estimated from how many people recorded plants and animals along it on iNaturalist" : "for how many people read about it on Wikipedia");
   // What hikers gave a trail, once enough of them have rated it. Until then, how popular it is, if that is known. Both are stars in a
-  // box, which is filled if they are from hikers.
+  // box, which is filled if they are from hikers, and dashed if they are an estimate.
   function rating(trail) {
     const { el } = window, one = window.reviews.of(trail.id), popular = popularity(trail);
-    if (one?.enough) return el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, el.score(one.average, true));
-    return popular ? el("small", { className: "rank", title: `${popular} of 5, from how many people read about it on Wikipedia` }, el.score(popular)) : "";
+    if (one?.enough) return el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, el.score(one.average, "rated"));
+    return popular ? el("small", { className: "rank", title: `${popular} of 5, ${popularFrom(trail)}` }, el.score(popular, estimated(trail.id) ? "guess" : "")) : "";
   }
   // What someone has chosen in the filters: filters.js. `home` is the state that the map opens on. It is no filter:
   // the list has all the trails, and only the view starts there.
@@ -736,7 +740,40 @@
     },
   });
 
+  // ---------- the details of the trails in other states ----------
+  // join.js has only a rough line of them until someone opens one, comes close to it on the map, or has something of their own there.
+  const meets = ([[west, south], [east, north]], [[a, b], [c, d]]) => a < east && c > west && b < north && d > south;
+  const want = (some) => details.need(some.map(({ id }) => id)).then(() => $("getting").replaceChildren(), () => {
+    if (state.selected && !details.has(state.selected)) $("getting").replaceChildren("The details of this trail are not on this device yet, and there is no connection to get them. ", window.el.button("Try again", () => select(state.selected), "link"));
+  });
+  function lookCloser() {
+    if (map.getZoom() < DOTS_FROM) return;
+    const view = map.getBounds().toArray();
+    want(trails.filter((t) => state.shown.has(t.id) && !details.has(t.id) && meets(view, t.bounds)));
+  }
+  // Trips have goals and notes along a trail, and a favorite place is one of the places there.
+  function wantMine() {
+    const has = new Set([...trips.all(), ...window.offline.packs()].map(({ trail }) => trail)), spots = trips.favorites().places.map(({ at }) => [at.map((v) => v - 0.02), at.map((v) => v + 0.02)]);
+    want(trails.filter((t) => !details.has(t.id) && (has.has(t.id) || spots.some((spot) => meets(spot, t.bounds)))));
+  }
+  details.watch((ids) => {
+    for (const id of ids) byId.get(id).bounds = boundsOf(byId.get(id).lines);
+    page.forget(ids);
+    trips.morePlaces();
+    if (ready) {
+      map.getSource("trails").setData(trailData());
+      map.getSource("sides").setData(sideData());
+      drawRoads(); drawMiles();
+      redraw();
+    }
+    if (ids.includes(state.selected)) { page.show(state.selected); drawChosen(); hooks.onSelect(state.selected); }
+    hooks.onMore();
+  });
+  trips.watch((typing) => { if (!typing) wantMine(); });
+  addEventListener("online", () => { if (state.selected) want([byId.get(state.selected)]); lookCloser(); wantMine(); });
+
   function select(id, zoom = false) {
+    if (id) want([byId.get(id)]);
     if (id && phone.matches) setPanel(true);
     if (id !== state.selected) { flight.end(); state.stretch = null; here.remove(); closePopup(); }
     state.selected = id;
@@ -936,7 +973,7 @@
   function stateNear({ country, region, at }) {
     if (country === "US" && trails.some((t) => isIn(t, region))) return region;
     let best = "", least = FAR;
-    if (Array.isArray(at) && at.length === 2 && at.every(Number.isFinite)) for (const t of trails) for (const line of t.lines) for (let i = 0; i < line.length; i += 20) {
+    if (Array.isArray(at) && at.length === 2 && at.every(Number.isFinite)) for (const t of trails) for (const line of t.lines) for (let i = 0; i < line.length; i += line.length > 400 ? 20 : 1) {
       const metres = window.measure.metresBetween(line[i], at);
       if (metres < least) { least = metres; best = (t.states ?? ["PA"])[0]; }
     }
@@ -1080,5 +1117,6 @@
 
   setPanel(!phone.matches);
   drawList();
-  window.app = { openFilters, popularity, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
+  wantMine();
+  window.app = { openFilters, popularity, popularFrom, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
 }

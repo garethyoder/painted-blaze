@@ -4,7 +4,7 @@ const { open } = require("./helpers.js");
 
 test("the list starts with the most popular trail, and shows how popular each one is as a number until hikers have rated it", async ({ page }, info) => {
   const errors = await open(page, { id: null }), rows = page.locator("#list li"), names = () => page.locator("#list .open b span").allTextContents();
-  const wanted = await page.evaluate(() => { const { views } = POPULARITY; return [...TRAIL_DATA.trails].sort((a, b) => (views[b.id] ?? -1) - (views[a.id] ?? -1)).map((t) => t.name); });
+  const wanted = await page.evaluate(() => [...TRAIL_DATA.trails].sort((a, b) => ask.readers(b.id) - ask.readers(a.id)).map((t) => t.name));
   if (await page.locator("#tabs").isVisible()) await page.locator("#tabs [data-tab=trails]").click(); // on a phone the list starts closed
   expect(await names()).toEqual(wanted);
   expect(wanted[0]).toBe("Appalachian Trail");
@@ -13,7 +13,16 @@ test("the list starts with the most popular trail, and shows how popular each on
   expect(numbers).toEqual([...numbers].sort((a, b) => b - a)); // never a higher one further down
   expect(numbers.length).toBeGreaterThan(30);
   expect(numbers.at(-1)).toBeLessThan(2);
-  await expect(rows.last().locator(".rank")).toHaveCount(0); // nobody knows
+  expect(numbers.length).toBe(wanted.length); // every trail has one
+  // An estimate has a dashed box, and the trail's page says in words what it is.
+  const box = (name) => rows.filter({ has: page.getByText(name, { exact: true }) }).locator(".score b"), edge = (name) => box(name).evaluate((b) => getComputedStyle(b).borderTopStyle);
+  expect([await edge("Mid State Trail"), await edge("Raccoon Loop")]).toEqual(["solid", "dashed"]);
+  for (const [id, words] of [["raccoon", "estimated from how many people recorded plants and animals along it on iNaturalist"], ["mid-state", "for how many people read about it on Wikipedia"]]) {
+    await page.evaluate((one) => app.select(one), id);
+    await expect(page.locator("#trail-rating")).toHaveText(new RegExp(`^[1-5]\\.\\d Stars ${words}$`));
+  }
+  await page.evaluate(() => app.select(null));
+  if (await page.locator("#tabs").isVisible()) await page.locator("#tabs [data-tab=trails]").click();
   await expect(page.locator("#panel")).not.toContainText(/[★☆]|Most popular first/);
   // The number stands under the miles, at the same right edge.
   for (const [miles, rank] of await rows.filter({ has: page.locator(".rank") }).evaluateAll((all) => all.map((li) => [".mi", ".rank"].map((one) => { const words = document.createRange(); words.selectNodeContents(li.querySelector(one)); const { top, right, bottom } = words.getBoundingClientRect(); return { top, right, bottom }; })))) {

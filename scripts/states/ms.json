@@ -1,0 +1,209 @@
+{
+  "state": "MS",
+  "checked": "2026-12-30",
+  "trails": {
+    "black-creek-ms": {
+      "name": "Black Creek National Recreation Trail",
+      "where": "De Soto National Forest, along Black Creek and through its wilderness, south of Hattiesburg",
+      "link": "https://www.fs.usda.gov/r08/mississippi/recreation/trails/black-creek-hiking-trail",
+      "rel": [
+        13353118
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 39,
+      "miles_from": "https://www.fs.usda.gov/r08/mississippi/recreation/trails/black-creek-hiking-trail",
+      "wikipedia": null,
+      "camp": "You may camp along the trail with no permit or fee, 150 feet or more from it. Camping overnight at the boat landings was not allowed when this was checked. You may stay 14 days in any 30. The Forest Service says that there is no drinking water along the trail, so bring a filter.",
+      "allow": {
+        "De Soto": "yes"
+      },
+      "camp_links": [
+        [
+          "Black Creek Hiking Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r08/mississippi/recreation/trails/black-creek-hiking-trail"
+        ],
+        [
+          "Questions and answers, National Forests in Mississippi",
+          "https://www.fs.usda.gov/r08/mississippi/about-area/faqs"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/mississippi/recreation/trails/black-creek-hiking-trail",
+        "https://www.fs.usda.gov/r08/mississippi/about-area/faqs",
+        "https://www.fs.usda.gov/r08/mississippi/recreation/camping-cabins"
+      ]
+    },
+    "natchez-trace-rocky-springs": {
+      "name": "Natchez Trace National Scenic Trail (Rocky Springs)",
+      "where": "Near Port Gibson, from Owens Creek at milepost 52.4 to Fisher Ferry Road at milepost 59",
+      "link": "https://www.nps.gov/thingstodo/rockyspringssection.htm",
+      "ways": [
+        "^(natchez trace (national )?(scenic )?trail|rocky springs (trail|section))",
+        [
+          32.04,
+          -90.86,
+          32.16,
+          -90.72
+        ]
+      ],
+      "go": "south",
+      "blaze": "white",
+      "miles": 6,
+      "miles_from": "https://www.nps.gov/thingstodo/rockyspringssection.htm",
+      "wikipedia": null,
+      "camp": "You may not camp on the trail or at its trailheads. Rocky Springs Campground at milepost 54.8 is very close to the trail. It has 22 places, is free, and is first come, first served. You may stay 14 days a year. No other camping is allowed on Parkway land.",
+      "allow": {
+        "Natchez Trace": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping along the Natchez Trace Parkway, from the National Park Service",
+          "https://www.nps.gov/natr/planyourvisit/camping.htm"
+        ],
+        [
+          "Rocky Springs Section, from the National Park Service",
+          "https://www.nps.gov/thingstodo/rockyspringssection.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/rockyspringssection.htm",
+        "https://www.nps.gov/natr/planyourvisit/camping.htm",
+        "https://www.nps.gov/natt/planyourvisit/hiking.htm",
+        "https://www.nps.gov/natt/planyourvisit/conditions.htm",
+        "https://www.nps.gov/places/rocky-springs-campground-milepost-54-8.htm",
+        "https://www.nps.gov/natr/learn/management/closure-of-rocky-springs-section-of-the-national-scenic-trail-nst.htm"
+      ],
+      "note": "Closed from Rocky Springs Campground north to milepost 59 until further notice",
+      "usgs": "^pg (national scenic|rocky springs) trail"
+    },
+    "natchez-trace-yockanookany": {
+      "name": "Natchez Trace National Scenic Trail (Yockanookany)",
+      "where": "North of Jackson, from the West Florida Boundary at milepost 108 to milepost 130.9, along the Ross Barnett Reservoir",
+      "link": "https://www.nps.gov/thingstodo/yockanookanysection.htm",
+      "ways": [
+        "^(natchez trace (national )?(scenic )?trail|yockanookany)",
+        [
+          32.42,
+          -90.1,
+          32.72,
+          -89.68
+        ]
+      ],
+      "go": "south",
+      "blaze": "white",
+      "miles": 26,
+      "miles_from": "https://www.nps.gov/thingstodo/yockanookanysection.htm",
+      "wikipedia": null,
+      "camp": "You may not camp on the trail or at its trailheads, unless the Park Service gave you a special use permit in advance. Everybody else has to sleep in a campground. The Park Service runs three free campgrounds on the whole Parkway, first come, first served: Rocky Springs at milepost 54.8, Jeff Busby at 193.1 and Meriwether Lewis at 385.9.",
+      "allow": {
+        "Natchez Trace": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping along the Natchez Trace Parkway, from the National Park Service",
+          "https://www.nps.gov/natr/planyourvisit/camping.htm"
+        ],
+        [
+          "Yockanookany Section, from the National Park Service",
+          "https://www.nps.gov/thingstodo/yockanookanysection.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/yockanookanysection.htm",
+        "https://www.nps.gov/natr/planyourvisit/camping.htm",
+        "https://www.nps.gov/natt/planyourvisit/hiking.htm",
+        "https://www.nps.gov/natt/planyourvisit/conditions.htm"
+      ],
+      "usgs": "national scenic trail"
+    },
+    "tuxachanie": {
+      "name": "Tuxachanie Trail",
+      "where": "De Soto National Forest north of Gulfport, from US 49 near Saucier past Airey Lake to P.O.W. Lake",
+      "link": null,
+      "rel": [
+        16137546
+      ],
+      "go": "west",
+      "blaze": "",
+      "miles": 13.2,
+      "miles_from": "https://www.nrtapplication.org/trails/tuxachanie-hiking-trail",
+      "wikipedia": null,
+      "camp": "Primitive camping is allowed in the national forest, except where signs or an order forbid it, for 14 days in any 30. Airey Lake, halfway along the trail, was open only by day and closed to camping when this was checked. Ask the De Soto Ranger District how far from the trail your tent has to be, and what holds in deer season. Nobody has checked the rules of P.O.W. Lake for this map yet.",
+      "allow": {
+        "De Soto": "yes"
+      },
+      "camp_links": [
+        [
+          "Airey Lake, from the Forest Service",
+          "https://www.fs.usda.gov/r08/mississippi/recreation/airey-lake"
+        ],
+        [
+          "Questions and answers, National Forests in Mississippi",
+          "https://www.fs.usda.gov/r08/mississippi/about-area/faqs"
+        ],
+        [
+          "National forests in Mississippi, from the state's hunting guide",
+          "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests",
+        "https://www.fs.usda.gov/r08/mississippi/about-area/faqs",
+        "https://www.fs.usda.gov/r08/mississippi/recreation/airey-lake",
+        "https://www.nrtapplication.org/trails/tuxachanie-hiking-trail",
+        "https://msgulfcoastheritage.ms.gov/natural/greenways/tuxachanie-trail/"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Longleaf Horse Trail",
+      "About 21 miles of horse loops in the Chickasawhay district of De Soto National Forest, and OpenStreetMap has less than 6 of them"
+    ],
+    [
+      "Clear Springs and Richardson Creek trails",
+      "Homochitto National Forest. About 10 miles as a loop, mostly for a day, without a route in OpenStreetMap. Part of it was reported closed"
+    ],
+    [
+      "Noxubee Hills and Shockaloe trails",
+      "Not researched. Neither has a route in OpenStreetMap or a trail of that name in the map of USGS"
+    ],
+    [
+      "Tishomingo State Park",
+      "Not researched. Its trails have no route in OpenStreetMap"
+    ],
+    [
+      "Longleaf Trace",
+      "A rail trail"
+    ],
+    [
+      "Tanglefoot Trail",
+      "A rail trail"
+    ],
+    [
+      "Natchez Trace Parkway and the Mississippi River Trail",
+      "Bicycle routes on roads"
+    ],
+    [
+      "Natchez Trace National Scenic Trail (Potkopinu)",
+      "Only 3 miles, and no camping"
+    ],
+    [
+      "Natchez Trace National Scenic Trail (Blackland Prairie)",
+      "Only 4 of its 6 miles are on a public map, and no camping"
+    ]
+  ],
+  "to_check": [
+    "Natchez Trace, Rocky Springs, Yockanookany and Highland Rim: OpenStreetMap has almost nothing of them. Its own note says that they still have to be mapped. Relation 18963599 for the Highland Rim has 0.3 of 20 miles. So the names in ways are not verified and may match nothing.",
+    "Blackland Prairie: OpenStreetMap has 3.8 of 6 miles. The part from about 34.302 north to the visitor center near 34.330 is missing.",
+    "Rocky Springs: the Park Service says 6 miles in all, but also 8 miles north and 2.5 miles south of the campground. USGS has 8.6. The trail north of the campground is closed until further notice.",
+    "Blackland Prairie: the closure south of Chickasaw Village began on 2026-10-13, with no end given. Take the note out when it opens again.",
+    "Black Creek: the Forest Service says 39 miles, and OpenStreetMap has 40.8 in one piece. The page of the Forest Service refused to open, so its rules are from a search. Nobody found the color of the blazes, or which landings are closed to camping and until when.",
+    "Tuxachanie: no page of the Forest Service could be opened. Other pages say to camp 100 feet from the trail, and that a permit is needed in deer season, but nothing official was found for that. The Airey Lake closure is dated 2025-01-29 and may be over."
+  ]
+}

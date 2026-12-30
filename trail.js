@@ -58,7 +58,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       stops: points.flatMap((p) => p.near.filter(([t, , mile]) => t === id && mile !== null).map(([, metres, mile]) => ({ p, metres, mile: mileOn(id, mile, back) }))).sort((a, b) => a.mile - b.mile),
       land: stretches(id, back, land, (usual, name) => {
         const own = allow["*"] ?? (names[name] ? allow[Object.keys(allow).find((k) => names[name].startsWith(k))] : allow.private);
-        return { name: names[name], camp: own ?? usual };
+        return { name: names[name] ?? "", camp: own ?? usual };
       }),
       // The side trails, in the order they are met. A few official ones are not joined to the trail in the map data.
       sides: sides.flatMap((s) => s.meets.filter(([t]) => t === id).map(([, ...at]) => ({ s, at: at.map((mile) => mileOn(id, mile, back)).sort((a, b) => a - b) }))).sort((a, b) => (a.at[0] ?? Infinity) - (b.at[0] ?? Infinity)),
@@ -153,7 +153,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       dry(use, "any clean water on the map"),
       bad > 0 && h("p", { className: "alert" }, `${count(bad, "stream or river is", "streams or rivers are")} listed by the state as polluted by chemicals or metals. A filter does not remove those, so they are left out here.`),
       now.trail.states && h("p", { className: "alert" }, "This map has no list of polluted streams for this state. Mines and farms can spoil water in ways that a filter does not remove."),
-      h("p", { className: "small" }, "The ratings are estimates from USGS stream maps, the area of land each stream drains and years of stream gauge records in Pennsylvania. Nobody has checked every stream, and in a drought even a reliable one can stop. Treat all water."));
+      h("p", { className: "small" }, `The ratings are estimates from USGS stream maps, the area of land each stream drains${now.trail.states ? ", how much water runs in it and ten years of stream gauge records" : " and years of stream gauge records in Pennsylvania"}. Nobody has checked every stream, and in a drought even a reliable one can stop. Treat all water.`));
   }
 
   // The usual rule for each kind of land in Pennsylvania, from state and federal regulations.
@@ -586,6 +586,8 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
     show(id) {
       $("trail").hidden = $("profile").hidden = !id;
       if (!id) { now = null; at = null; return; }
+      const rough = !window.details.has(id); // its heights and places are still on the way: join.js
+      $("trail").classList.toggle("rough", rough);
       if (now?.trail.id === id) return;
       now = load(id);
       at = null;
@@ -593,6 +595,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       closeChart(false);
       $("trail-name").replaceChildren(swatch(now.guide.blaze, true), now.trail.name);
       $("trail-where").textContent = now.trail.where;
+      if (rough) { $("getting").textContent = "Getting the details…"; $("profile").hidden = true; }
       showSection();
       $("trail").scrollTop = $("trail-body").scrollTop = 0;
     },
@@ -602,6 +605,8 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
     follow(mile) { if (now && plot && !chart.matches(mouse.matches ? ":hover, :focus-visible" : ":focus-visible")) point(clamp(mile, now.from, now.to)); },
     // What is worth calling out on a flight over the stretch that is shown.
     highlights: (pace) => window.highlights.find({ route: now.route, from: now.from, to: now.to, pace, water: clean(now.stops).filter((s) => s.p.rate !== 1).map((s) => s.mile), roads: roadWalks(), stops: of("vista", "waterfall", "landmark") }),
+    // More is known about these trails now, so what was worked out before does not count.
+    forget(ids) { for (const id of ids) { routes.delete(`${id} true`); routes.delete(`${id} false`); if (now?.trail.id === id) now = null; } },
     routeOf, mileOn, roadsOf, about, campAt, turnMile,
     turn: () => now && turnAround(),
     redraw: draw,

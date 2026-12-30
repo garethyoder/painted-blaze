@@ -149,7 +149,7 @@ window.planner = function ({ app, say, others, onChange }) {
     h.put($("trail-heart"), trail && app.heart(trail));
     h.put($("trail-walked"), walks.length > 0 && button(`✓ Walked ${walks.length > 1 ? `${walks.length} times, last on ` : ""}${written(walks[0].finished.date)}`, () => show(walks[0].id), "link walked"), walks[0]?.review && ` ${rated(walks[0])}`);
     const one = trail && reviews.of(trail.id);
-    if (trail) $("trail-rating").replaceChildren(...(one?.enough ? [h.score(one.average, true), ` by hikers, from ${one.from}`] : app.popularity(trail) ? [h.score(app.popularity(trail)), " for how many people read about it on Wikipedia"] : []));
+    if (trail) $("trail-rating").replaceChildren(...(one?.enough ? [h.score(one.average, "rated"), ` by hikers, from ${one.from}`] : app.popularity(trail) ? [h.score(app.popularity(trail), ask.estimated(trail.id) ? "guess" : ""), ` ${app.popularFrom(trail)}`] : []));
   }
 
   // ---------- on the map ----------

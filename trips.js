@@ -78,6 +78,8 @@ window.trips = (() => {
     }
     return found.get(id);
   }
+  // Places of another state come later than the map: join.js.
+  const morePlaces = () => { byKey = null; for (const [id, p] of found) if (!p) found.delete(id); };
   const likesPlace = (p) => favorites().places.some((one) => placeOf(one) === p);
   function likePlace(p, yes) {
     const { trails, places } = favorites(), { layer, kind, name = "", at } = p;
@@ -90,5 +92,5 @@ window.trips = (() => {
     return (!n.added || keep("favorites", { trails: [...trails, ...more.trails], places: [...places, ...more.places] })) && n;
   }
 
-  return { make, fromOld, all, get, save, remove, take, replace, planned, completed, current, choose, again, favorites, likesTrail, likeTrail, likesPlace, likePlace, placeOf, forget, takeFavorites, tell, watch: (what) => watchers.add(what) };
+  return { make, fromOld, all, get, save, remove, take, replace, planned, completed, current, choose, again, favorites, likesTrail, likeTrail, likesPlace, likePlace, placeOf, morePlaces, forget, takeFavorites, tell, watch: (what) => watchers.add(what) };
 })();

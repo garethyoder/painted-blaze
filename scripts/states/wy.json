@@ -1,0 +1,905 @@
+{
+  "state": "WY",
+  "checked": "2026-12-30",
+  "trails": {
+    "continental-divide-wy-basin": {
+      "name": "Continental Divide Trail (Colorado to South Pass City)",
+      "where": "From the Colorado line over the Sierra Madre, through Rawlins and the Great Divide Basin to South Pass City",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+      "rel": [
+        19113147
+      ],
+      "stops": [
+        [
+          -106.8613,
+          41.0026
+        ],
+        [
+          -108.8029,
+          42.4684
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "In the Great Divide Basin water is far apart",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You may camp in the Medicine Bow National Forest. In the Huston Park Wilderness, camp and make fires 100 feet or more from lakes, streams and trails. On land of the Bureau of Land Management you may generally camp for 14 days. Around Rawlins private land lies between the public land, so stay on the trail there. Nobody has checked the rules of private and state land for this map yet.",
+      "allow": {
+        "Medicine Bow National Forest": "yes",
+        "Huston Park Wilderness": "yes",
+        "Bureau of Land Management": "yes"
+      },
+      "camp_links": [
+        [
+          "Huston Park Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/mbrtb/recreation/huston-park-wilderness"
+        ],
+        [
+          "Wildernesses of the Medicine Bow National Forest",
+          "https://www.fs.usda.gov/r02/mbrtb/wilderness"
+        ],
+        [
+          "Camping on public lands, from the BLM",
+          "https://www.blm.gov/programs/recreation/camping"
+        ],
+        [
+          "Before you go, from the Forest Service",
+          "https://www.fs.usda.gov/trails/continental-divide-nst/plan-visit/know-before-go"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/huston-park-wilderness",
+        "https://www.fs.usda.gov/r02/mbrtb/wilderness",
+        "https://www.blm.gov/programs/recreation/camping",
+        "https://www.fs.usda.gov/trails/continental-divide-nst/plan-visit/know-before-go"
+      ]
+    },
+    "continental-divide-wy-winds": {
+      "name": "Continental Divide Trail (South Pass City to Togwotee Pass)",
+      "where": "From South Pass City through the Wind River Range and past Green River Lakes to Highway 26 near Togwotee Pass",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+      "rel": [
+        19113147
+      ],
+      "stops": [
+        [
+          -108.8029,
+          42.4684
+        ],
+        [
+          -110.0131,
+          43.7189
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Snow can lie on the passes into July",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Bridger Wilderness, camp 200 feet or more from lakes and marked trails, and 100 feet from streams. Make no fire in those places or above the tree line. Clubs and other organized groups need a permit. Food has to be stored safe from bears north of Boulder Creek, and farther south the Forest Service asks for it. Elsewhere in the forest you may camp for 14 days. Nobody has checked the rules around South Pass for this map yet.",
+      "allow": {
+        "Bridger Wilderness": "yes",
+        "Bridger-Teton National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Bridger Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district"
+        ],
+        [
+          "Wildernesses of the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/wilderness"
+        ],
+        [
+          "Food storage, from the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+        ],
+        [
+          "Camping in the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district",
+        "https://www.fs.usda.gov/r04/bridger-teton/wilderness",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger",
+        "https://www.fs.usda.gov/r04/bridger-teton/recreation/camping-cabins"
+      ]
+    },
+    "continental-divide-wy-yellowstone": {
+      "name": "Continental Divide Trail (Togwotee Pass to Idaho)",
+      "where": "From Highway 26 through the Teton Wilderness and past Heart Lake, Shoshone Lake and Old Faithful to the Idaho line",
+      "link": "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+      "rel": [
+        19113147
+      ],
+      "stops": [
+        [
+          -110.0131,
+          43.7189
+        ],
+        [
+          -111.0493,
+          44.4083
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Goes on at the Idaho line as a trail of its own on this map",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In Yellowstone, camp only at the sites on your permit: 5 dollars a person and night, and 10 for the reservation. Hang food on the pole at the site or use a hard bear canister. The Heart Lake area is closed from April 1 to June 30. In the Teton Wilderness, camp 200 feet or more from lakes and marked trails, 14 days at most, and store food safe from bears. Groups there have 20 people at most.",
+      "allow": {
+        "Yellowstone National Park": "limited",
+        "Teton Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in Yellowstone, from the park",
+          "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+        ],
+        [
+          "Closed areas for bears, in the park's rules",
+          "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+        ],
+        [
+          "Rules of the Teton Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/teton-wilderness-blackrock-ranger-district"
+        ],
+        [
+          "Food storage, from the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://cdtcoalition.org/explore-the-trail/gateway-communities/wyoming/",
+        "https://cdtcoalition.org/explore-the-trail/thruhiking/",
+        "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm",
+        "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/teton-wilderness-blackrock-ranger-district",
+        "https://www.fs.usda.gov/r04/bridger-teton/wilderness",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger",
+        "https://www.fs.usda.gov/r04/bridger-teton/recreation/camping-cabins"
+      ]
+    },
+    "teton-crest": {
+      "name": "Teton Crest Trail",
+      "where": "Grand Teton National Park and the Jedediah Smith Wilderness, from Phillips Pass to String Lake",
+      "link": "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm",
+      "rel": [
+        3895101
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 39,
+      "miles_from": "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm",
+      "wikipedia": "Teton Crest Trail",
+      "camp": "In the park, camp only in the zones on your permit, which costs 20 dollars and 7 a person and night. A bear canister is required, and hanging food and fires are forbidden. Camp 200 feet or more from lakes and streams. The Jedediah Smith Wilderness needs no permit. Camp 200 feet from lakes and 100 feet from streams there. Fires are banned in Alaska Basin and around Fox Creek Pass.",
+      "allow": {
+        "Grand Teton National Park": "limited",
+        "Jedediah Smith Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Permits, from Grand Teton National Park",
+          "https://www.nps.gov/grte/planyourvisit/bcres.htm"
+        ],
+        [
+          "Zones and sites, from the park",
+          "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm"
+        ],
+        [
+          "Food storage, from the park",
+          "https://www.nps.gov/grte/planyourvisit/on-the-trail.htm"
+        ],
+        [
+          "Camping in the Jedediah Smith Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-202-wilderness-camping-grazing"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm",
+        "https://www.nps.gov/grte/planyourvisit/bcres.htm",
+        "https://www.nps.gov/grte/planyourvisit/on-the-trail.htm",
+        "https://www.nps.gov/grte/planyourvisit/back.htm",
+        "https://www.fs.usda.gov/r04/caribou-targhee/alerts/04-15-23-202-wilderness-camping-grazing",
+        "https://www.fs.usda.gov/r04/caribou-targhee/wilderness"
+      ]
+    },
+    "paintbrush-cascade-loop": {
+      "name": "Paintbrush Canyon–Cascade Canyon Loop",
+      "where": "Grand Teton National Park, from String Lake over Paintbrush Divide and past Lake Solitude",
+      "link": "https://www.nps.gov/thingstodo/paintbrushcascade.htm",
+      "ways": [
+        "paintbrush canyon|cascade canyon|string lake|jenny lake|horse trail",
+        [
+          43.75,
+          -110.86,
+          43.81,
+          -110.71
+        ]
+      ],
+      "stops": [
+        [
+          -110.728,
+          43.785
+        ],
+        [
+          -110.8164,
+          43.793
+        ],
+        [
+          -110.8169,
+          43.7645
+        ],
+        [
+          -110.7543,
+          43.7671
+        ],
+        [
+          -110.728,
+          43.785
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Snow often lies on Paintbrush Divide until the middle of July",
+      "miles": 19.9,
+      "miles_from": "https://www.nps.gov/thingstodo/paintbrushcascade.htm",
+      "wikipedia": null,
+      "camp": "Camp only in the zones on your permit, which costs 20 dollars and 7 a person and night. About a third of the permits can be reserved from January on. The others are given out in the park a day ahead. Camp 200 feet or more from lakes and streams. A bear canister is required, and the park lends one for free. Hanging food and fires are forbidden.",
+      "allow": {
+        "Grand Teton National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits, from Grand Teton National Park",
+          "https://www.nps.gov/grte/planyourvisit/bcres.htm"
+        ],
+        [
+          "Zones and sites, from the park",
+          "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm"
+        ],
+        [
+          "Food storage, from the park",
+          "https://www.nps.gov/grte/planyourvisit/on-the-trail.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/paintbrushcascade.htm",
+        "https://www.nps.gov/grte/planyourvisit/backcountryroutesandzones.htm",
+        "https://www.nps.gov/grte/planyourvisit/bcres.htm",
+        "https://www.nps.gov/grte/planyourvisit/on-the-trail.htm",
+        "https://www.nps.gov/grte/planyourvisit/back.htm"
+      ]
+    },
+    "highline-wind-river": {
+      "name": "Highline Trail (Wind River Range)",
+      "where": "Bridger Wilderness, from Big Sandy on the Fremont and Highline trails to Green River Lakes",
+      "link": null,
+      "rel": [
+        17944296,
+        19113147
+      ],
+      "stops": [
+        [
+          -109.2709,
+          42.6883
+        ],
+        [
+          -109.6013,
+          43.0224
+        ],
+        [
+          -109.8831,
+          43.4673
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Most of it is the Continental Divide Trail too",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Bridger Wilderness, camp 200 feet or more from lakes and marked trails, and 100 feet from streams. Make no fire in those places or above the tree line. Clubs and other organized groups need a permit. Food has to be stored safe from bears north of Boulder Creek, and farther south the Forest Service asks for it. It rents bear canisters.",
+      "allow": {
+        "Bridger Wilderness": "yes",
+        "Bridger-Teton National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Bridger Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district"
+        ],
+        [
+          "Wildernesses of the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/wilderness"
+        ],
+        [
+          "Food storage, from the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district",
+        "https://www.fs.usda.gov/r04/bridger-teton/wilderness",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+      ]
+    },
+    "titcomb-basin": {
+      "name": "Titcomb Basin",
+      "where": "Bridger Wilderness, from Elkhart Park past Seneca Lake and Island Lake into the basin",
+      "link": null,
+      "ways": [
+        "pole creek|seneca lake|highline|indian (pass|basin)|titcomb",
+        [
+          42.99,
+          -109.77,
+          43.15,
+          -109.58
+        ]
+      ],
+      "stops": [
+        [
+          -109.7517,
+          43.0041
+        ],
+        [
+          -109.6459,
+          43.0709
+        ],
+        [
+          -109.6386,
+          43.133
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "In and back out the same way",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Bridger Wilderness, camp 200 feet or more from lakes and marked trails, and 100 feet from streams. Make no fire in those places or above the tree line. Clubs and other organized groups need a permit. Food has to be stored safe from bears north of Boulder Creek, which takes in this trail. The Forest Service rents bear canisters.",
+      "allow": {
+        "Bridger Wilderness": "yes",
+        "Bridger-Teton National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Bridger Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district"
+        ],
+        [
+          "Wildernesses of the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/wilderness"
+        ],
+        [
+          "Food storage, from the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district",
+        "https://www.fs.usda.gov/r04/bridger-teton/wilderness",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+      ]
+    },
+    "cirque-of-the-towers": {
+      "name": "Cirque of the Towers Loop",
+      "where": "Wind River Range, from Big Sandy over Jackass Pass and Texas Pass and back past Shadow Lake",
+      "link": "https://www.fs.usda.gov/r02/shoshone/recreation/popo-agie-wilderness",
+      "rel": [
+        22232394,
+        8094418,
+        17944296,
+        19113147
+      ],
+      "stops": [
+        [
+          -109.2709,
+          42.6883
+        ],
+        [
+          -109.2111,
+          42.7694
+        ],
+        [
+          -109.2459,
+          42.7914
+        ],
+        [
+          -109.3033,
+          42.7952
+        ],
+        [
+          -109.2709,
+          42.6883
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camping and fires are forbidden within a quarter mile of Lonesome Lake. Elsewhere, camp 200 feet or more from lakes and marked trails, and 100 feet from streams in the Bridger Wilderness, 200 feet in the Popo Agie Wilderness. In the Bridger Wilderness, make no fire above the tree line. The Shoshone National Forest, around Lonesome Lake, requires food to be stored safe from bears from March 1 to December 1.",
+      "allow": {
+        "Bridger Wilderness": "yes",
+        "Popo Agie Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Bridger Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district"
+        ],
+        [
+          "Popo Agie Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/shoshone/recreation/popo-agie-wilderness"
+        ],
+        [
+          "Lonesome Lake, from the visitors council",
+          "https://windriver.org/blog/lizard-head-peak/"
+        ],
+        [
+          "Food storage, from the Shoshone National Forest",
+          "https://www.fs.usda.gov/r02/shoshone/alerts/restrictions-camping-food-and-attractant-storage"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/bridger-wilderness-pinedale-ranger-district",
+        "https://www.fs.usda.gov/r04/bridger-teton/wilderness",
+        "https://www.fs.usda.gov/r02/shoshone/recreation/popo-agie-wilderness",
+        "https://windriver.org/blog/lizard-head-peak/",
+        "https://www.fs.usda.gov/r02/shoshone/alerts/restrictions-camping-food-and-attractant-storage",
+        "https://www.fs.usda.gov/r02/shoshone/safety-ethics/enjoy-outdoors"
+      ]
+    },
+    "glacier-trail-wy": {
+      "name": "Glacier Trail (Wind River Range)",
+      "where": "Fitzpatrick Wilderness, from Trail Lake near Dubois to Dinwoody Glacier below Gannett Peak",
+      "link": "https://www.fs.usda.gov/r02/shoshone/recreation/fitzpatrick-wilderness",
+      "ways": [
+        "^glacier trail",
+        [
+          43.17,
+          -109.66,
+          43.45,
+          -109.54
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "In and back out the same way",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "The Shoshone National Forest requires food to be stored safe from bears from March 1 to December 1. Groups in the Fitzpatrick Wilderness have 20 people at most. Nobody has checked the other rules of the wilderness for this map yet. A guide says that camping is forbidden near Dinwoody Glacier, so ask the Forest Service.",
+      "allow": {
+        "Fitzpatrick Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Fitzpatrick Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/shoshone/recreation/fitzpatrick-wilderness"
+        ],
+        [
+          "Food storage, from the Shoshone National Forest",
+          "https://www.fs.usda.gov/r02/shoshone/alerts/restrictions-camping-food-and-attractant-storage"
+        ],
+        [
+          "Rules of the wildernesses around Yellowstone",
+          "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/shoshone/recreation/fitzpatrick-wilderness",
+        "https://www.fs.usda.gov/r02/shoshone/alerts/restrictions-camping-food-and-attractant-storage",
+        "https://www.fs.usda.gov/r02/shoshone/safety-ethics/enjoy-outdoors",
+        "https://www.fs.usda.gov/r01/custergallatin/alerts/greater-yellowstone-area-wilderness-restrictions-order",
+        "https://www.gaiagps.com/hike/united-states/wyoming/fitzpatrick-wilderness/"
+      ]
+    },
+    "solitude-loop": {
+      "name": "Solitude Loop Trail",
+      "where": "Cloud Peak Wilderness, Bighorn National Forest, around Cloud Peak",
+      "link": "https://www.fs.usda.gov/r02/bighorn/recreation/trails/solitude-loop-trail-038",
+      "ways": [
+        "solitude",
+        [
+          44.3,
+          -107.35,
+          44.55,
+          -107.0
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Eight miles on the east side are open to small motor vehicles",
+      "miles": 55.2,
+      "miles_from": "https://www.fs.usda.gov/r02/bighorn/recreation/trails/solitude-loop-trail-038",
+      "wikipedia": null,
+      "camp": "Fill in the free registration before you go in. Camp 100 feet or more from water. Make no fire above 9,200 feet, or within 300 feet of water or a trail. Lower down it has to be in a fire pan, on a fire blanket or in a closed stove. Groups have 10 people at most. Keep food in a bear-resistant container, or hang it 10 feet up and 4 feet from the trunk.",
+      "allow": {
+        "Cloud Peak Wilderness": "yes",
+        "Bighorn National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Cloud Peak Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-26-01-cloud-peak-wilderness-regulations"
+        ],
+        [
+          "Camping and food storage, from the Bighorn National Forest",
+          "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-24-02-occupancy-and-use-camping-regulations"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/bighorn/recreation/trails/solitude-loop-trail-038",
+        "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-26-01-cloud-peak-wilderness-regulations",
+        "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-24-02-occupancy-and-use-camping-regulations"
+      ]
+    },
+    "bucking-mule-falls": {
+      "name": "Bucking Mule Falls Trail",
+      "where": "Bighorn National Forest, from the falls through Devil Canyon to the Jaws Trailhead",
+      "link": "https://www.fs.usda.gov/r02/bighorn/recreation/trails/bucking-mule-falls-trail-053",
+      "ways": [
+        "bucking mule",
+        [
+          44.8,
+          -107.98,
+          44.92,
+          -107.83
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "A National Recreation Trail",
+      "miles": 17.2,
+      "miles_from": "https://www.fs.usda.gov/r02/bighorn/recreation/trails/bucking-mule-falls-trail-053",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest for 14 days. Keep food in a bear-resistant container, or hang it 10 feet up and 4 feet from the trunk. Nobody has checked how far from water and trail you have to camp here for this map yet.",
+      "allow": {
+        "Bighorn National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping and food storage, from the Bighorn National Forest",
+          "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-24-02-occupancy-and-use-camping-regulations"
+        ],
+        [
+          "Bucking Mule Falls Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r02/bighorn/recreation/trails/bucking-mule-falls-trail-053"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/bighorn/recreation/trails/bucking-mule-falls-trail-053",
+        "https://www.fs.usda.gov/r02/bighorn/alerts/forest-special-order-02-02-24-02-occupancy-and-use-camping-regulations",
+        "https://www.fs.usda.gov/r02/bighorn/newsroom/stories/traditional-skills-are-alive"
+      ],
+      "usgs": [
+        "Bucking Mule Falls"
+      ]
+    },
+    "bechler-river": {
+      "name": "Bechler River Trail",
+      "where": "Yellowstone National Park, from the Bechler Ranger Station through the canyon and past Lone Star Geyser to Old Faithful",
+      "link": "https://www.nps.gov/places/000/bechler-ranger-station-trailhead-9k1.htm",
+      "ways": [
+        "bechler river|shos[hb]one lake|lone star",
+        [
+          44.13,
+          -111.06,
+          44.47,
+          -110.79
+        ]
+      ],
+      "stops": [
+        [
+          -111.0447,
+          44.1505
+        ],
+        [
+          -110.8188,
+          44.3751
+        ],
+        [
+          -110.829,
+          44.4533
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at the sites on your permit, which costs 5 dollars a person and night and 10 for the reservation. Hang food on the pole at the site, with 35 feet of rope, or use a hard bear canister. Soft bear bags are not allowed. Fires only in the rings, at sites that allow them. You may reserve three days ahead or more, or get a permit in the park up to two days ahead.",
+      "allow": {
+        "Yellowstone National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in Yellowstone, from the park",
+          "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/places/000/bechler-ranger-station-trailhead-9k1.htm",
+        "https://www.nps.gov/places/000/lone-star-trailhead-ok1.htm",
+        "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+      ]
+    },
+    "thorofare": {
+      "name": "Thorofare Trail",
+      "where": "Yellowstone National Park, from Nine Mile Trailhead along Yellowstone Lake and the river to the south line of the park",
+      "link": "https://www.nps.gov/places/000/nine-mile-trailhead-5k5.htm",
+      "ways": [
+        "thorofare trail",
+        [
+          44.12,
+          -110.32,
+          44.53,
+          -110.05
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Creeks have to be waded",
+      "miles": 33.1,
+      "miles_from": "https://www.nps.gov/places/000/nine-mile-trailhead-5k5.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the sites on your permit, which costs 5 dollars a person and night and 10 for the reservation. Hang food on the pole at the site, with 35 feet of rope, or use a hard bear canister. Soft bear bags are not allowed. Fires only in the rings, at sites that allow them. Because of bears, only site 5H1 is open north of Park Point from April 1 to August 10, and only some sites from there to Beaverdam Creek from April 1 to July 14.",
+      "allow": {
+        "Yellowstone National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in Yellowstone, from the park",
+          "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+        ],
+        [
+          "Closed areas for bears, in the park's rules",
+          "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/places/000/nine-mile-trailhead-5k5.htm",
+        "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm",
+        "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+      ]
+    },
+    "heart-lake": {
+      "name": "Heart Lake Trail",
+      "where": "Yellowstone National Park, from the South Entrance Road past Heart Lake to the South Boundary Trail",
+      "link": "https://www.nps.gov/places/000/heart-lake-trailhead-8n1.htm",
+      "ways": [
+        "heart lake trail",
+        [
+          44.16,
+          -110.61,
+          44.33,
+          -110.44
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Closed from April 1 to June 30 because of bears",
+      "miles": 17.4,
+      "miles_from": "https://www.nps.gov/places/000/heart-lake-trailhead-8n1.htm",
+      "wikipedia": null,
+      "camp": "The Heart Lake area is closed from April 1 to June 30 because of bears. Camp only at the sites on your permit, which costs 5 dollars a person and night and 10 for the reservation. Hang food on the pole at the site, with 35 feet of rope, or use a hard bear canister. Soft bear bags are not allowed. Fires only in the rings, at sites that allow them.",
+      "allow": {
+        "Yellowstone National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in Yellowstone, from the park",
+          "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+        ],
+        [
+          "Closed areas for bears, in the park's rules",
+          "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/places/000/heart-lake-trailhead-8n1.htm",
+        "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm",
+        "https://home.nps.gov/yell/learn/management/upload/20260917_Superintendent-s-Compendium-Yellowstone-National-Park.pdf"
+      ]
+    },
+    "black-canyon-yellowstone": {
+      "name": "Black Canyon of the Yellowstone",
+      "where": "Yellowstone National Park, along the Yellowstone River from Hellroaring Trailhead to Blacktail Deer Creek Trailhead",
+      "link": "https://www.nps.gov/places/000/blacktail-deer-creek-trailhead-1n5.htm",
+      "ways": [
+        "hellroaring|yellowstone river trail|blacktail deer",
+        [
+          44.94,
+          -110.61,
+          45.02,
+          -110.42
+        ]
+      ],
+      "stops": [
+        [
+          -110.4505,
+          44.949
+        ],
+        [
+          -110.4559,
+          44.9728
+        ],
+        [
+          -110.5743,
+          44.9981
+        ],
+        [
+          -110.5938,
+          44.9556
+        ]
+      ],
+      "part": true,
+      "states": [
+        "WY",
+        "MT"
+      ],
+      "blaze": "",
+      "note": "The trail goes on to Gardiner, but a flood damaged it there in 2022. Ask the park first",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at the sites on your permit, which costs 5 dollars a person and night and 10 for the reservation. Hang food on the pole at the site, with 35 feet of rope, or use a hard bear canister. Soft bear bags are not allowed. Fires only in the rings, at sites that allow them. You may reserve three days ahead or more, or get a permit in the park up to two days ahead.",
+      "allow": {
+        "Yellowstone National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in Yellowstone, from the park",
+          "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/places/000/blacktail-deer-creek-trailhead-1n5.htm",
+        "https://www.nps.gov/places/000/hellroaring-trailhead-2k8.htm",
+        "https://www.nps.gov/yell/planyourvisit/backcountryhiking.htm",
+        "https://www.nps.gov/yell/planyourvisit/situationreport.htm"
+      ]
+    },
+    "wyoming-range": {
+      "name": "Wyoming Range National Recreation Trail",
+      "where": "Bridger-Teton National Forest, from Snider Basin to Bryan Flat in the Hoback Canyon",
+      "link": "https://www.nrtapplication.org/trails/wyoming-range",
+      "rel": [
+        13395352
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 70,
+      "miles_from": "https://www.nrtapplication.org/trails/wyoming-range",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest for 14 days in any 30 days. In most of the forest, food has to be stored safe from bears from March 1 to December 1, and in one part until January 15: in a bear-resistant container, or hung 10 feet up and 4 feet from the trunk. Nobody has checked for this map yet where on the trail this begins.",
+      "allow": {
+        "Bridger-Teton National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/recreation/camping-cabins"
+        ],
+        [
+          "Food storage, from the Bridger-Teton National Forest",
+          "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.nrtapplication.org/trails/wyoming-range",
+        "https://www.fs.usda.gov/r04/bridger-teton/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r04/bridger-teton/alerts/food-storage-blackrock-jackson-pinedale-greys-river-big-piney-ranger",
+        "https://www.fs.usda.gov/r04/bridger-teton/safety-ethics/be-bear-wise-keep-bears-wild-people-safe"
+      ]
+    },
+    "encampment-river": {
+      "name": "Encampment River Trail",
+      "where": "Encampment River Wilderness, Medicine Bow National Forest, from near the Colorado line toward the town of Encampment",
+      "link": "https://www.fs.usda.gov/r02/mbrtb/recreation/encampment-trailhead",
+      "rel": [
+        17355779
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the wildernesses of the Medicine Bow National Forest, camp and make fires 100 feet or more from lakes, streams and trails. On land of the Bureau of Land Management you may generally camp for 14 days. Nobody has checked the rules of the campground at the north end for this map yet.",
+      "allow": {
+        "Medicine Bow National Forest": "yes",
+        "Encampment River Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Wildernesses of the Medicine Bow National Forest",
+          "https://www.fs.usda.gov/r02/mbrtb/wilderness"
+        ],
+        [
+          "Camping on public lands, from the BLM",
+          "https://www.blm.gov/programs/recreation/camping"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/mbrtb/wilderness",
+        "https://www.fs.usda.gov/r02/mbrtb/recreation/encampment-trailhead",
+        "https://www.fs.usda.gov/recarea/mbr/recreation/recarea/?recid=22554&actid=50",
+        "https://www.blm.gov/programs/recreation/camping"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Gallatin Skyline (Sky Rim Trail)",
+      "It belongs to Montana’s file: its trailheads and most of the ridge are north of the state line"
+    ],
+    [
+      "Wind River High Route",
+      "It has no path for long stretches"
+    ],
+    [
+      "Beartooth High Lakes Trail and Beartooth Loop",
+      "No page of the Forest Service with a length or rules was found"
+    ],
+    [
+      "Shoshone Lake Trail",
+      "Its south shore is on the map as part of the Continental Divide Trail"
+    ],
+    [
+      "Sheridan–Two Ocean–Togwotee and other alternates of the Continental Divide Trail",
+      "Other ways of a trail that is on the map"
+    ],
+    [
+      "Great Divide Mountain Bike Route",
+      "A bicycle route"
+    ],
+    [
+      "Medicine Bow Rail Trail",
+      "A rail trail for bicycles"
+    ],
+    [
+      "Valley Trail (Grand Teton) and Howard Eaton Trail (Yellowstone)",
+      "Known for day walks near the roads"
+    ]
+  ],
+  "to_check": [
+    "The Forest Service’s site refused the request, so its rules, and the links to it, are from what the search showed of its pages. Nobody opened them",
+    "Continental Divide Trail: the relation has no hole. It has 502.8 miles from the Colorado line to the Idaho line: about 221, 165 and 117 in the three pieces. The coalition says nearly 550 miles, the Forest Service 510",
+    "Continental Divide Trail: the coalition’s own page still has the old price of 3 dollars for Yellowstone. The park’s page says 5",
+    "Continental Divide Trail and Highline Trail: between Rawlins and South Pass City the line follows roads and tracks for long stretches. Which land there is private was not checked",
+    "Shoshone National Forest: the text of its order for the wildernesses (R2-2005-01 or a newer one, and SHO-98-002) was not found. The quarter mile at Lonesome Lake and the 200 feet in the Popo Agie Wilderness are from the visitors council. The Forest Service’s page only says that there is an additional distance. The forest’s order about food ends on December 31, 2026, so look for the next one",
+    "Glacier Trail: that camping is forbidden between Dinwoody Glacier and Knoll Lake Creek is only from Gaia GPS. The way beyond Floyd Wilson Meadows was not checked",
+    "Teton Crest Trail: the order of the Caribou-Targhee National Forest also limits something in upper Alaska Basin near Sunset Lake. The search did not make clear whether it is all camping or only camping with horses. Fires are banned there for sure",
+    "Bridger Wilderness: food storage is required north of Boulder Creek by the forest’s page about wildernesses. The map of the order of 2023 was not seen, and may go farther south",
+    "Titcomb Basin, Glacier Trail, Solitude Loop, Bucking Mule Falls, Bechler River, Thorofare, Heart Lake, Black Canyon and Paintbrush–Cascade: the names of the paths in OpenStreetMap were not all checked. They are taken from the trail map of USGS. In OpenStreetMap, Pole Creek, Seneca Lake, Highline, Indian Pass, Paintbrush Canyon, North Fork Cascade Canyon, Heart Lake and Shoshone Lake are right",
+    "Paintbrush–Cascade: the west shore of Jenny Lake between Cascade Canyon and String Lake may have other names. The park says 19.0 miles on one page and 19.9 on another",
+    "Bucking Mule Falls: the Forest Service says 17.2 miles, the trail map of USGS has 13.4 under this name. The south end may have the name of another trail",
+    "Bechler River: the park says about 30 miles to Lone Star Geyser. The line goes on about 3 miles to Old Faithful on the Howard Eaton Trail",
+    "Black Canyon: the park’s report said in September 2026 that the bridge over Blacktail Creek was failing, and that west of campsite 1Y1 there is a flagged way around the washout. Only the search showed this, because the page has no conditions in winter. Whether the Blacktail area, closed for bears from March 10 to June 30, touches the trail was not found. The trail’s end at Gardiner is said to be closed by the owners of the land",
+    "Cirque of the Towers: the relations of the Fremont Trail and the Continental Divide Trail are only for the way back and a short link. The loop has about 24 miles",
+    "Wyoming Range: 70 miles is from the application of 1979. The relation has about 77. The visitor center says 75",
+    "Encampment River: no official length was found. The relation has 15.6 miles. Where the wilderness ends and BLM land begins was not checked",
+    "Yellowstone: which sites allow fires is only on the park’s map"
+  ]
+}

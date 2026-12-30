@@ -1,0 +1,303 @@
+{
+  "state": "IL",
+  "checked": "2026-12-30",
+  "trails": {
+    "river-to-river": {
+      "name": "River to River Trail",
+      "where": "Shawnee National Forest, from Elizabethtown on the Ohio River to Grand Tower on the Mississippi",
+      "link": "https://rivertorivertrail.net/",
+      "rel": [
+        4649821,
+        4652049,
+        4652055,
+        4652099,
+        4652115,
+        4652149,
+        4652182
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Marked with a blue i on a white diamond. More than a quarter of it is on roads",
+      "miles": 157.1,
+      "miles_from": "https://rivertorivertrail.net/r2r_trail_guide_v5-5_202404",
+      "wikipedia": "River to River Trail",
+      "camp": "In Shawnee National Forest you may camp without a permit, 150 feet or more from lakes, streams and trails, for up to 14 days. Not in its natural areas, which have yellow posts, and not within a quarter mile of its campgrounds and picnic areas. In Giant City and Ferne Clyffe state parks only at their campsites, for a fee. No camping on the land of Crab Orchard refuge.",
+      "allow": {
+        "Shawnee National Forest": "yes",
+        "Giant City": "limited",
+        "Ferne Clyffe": "limited",
+        "Crab Orchard": "no"
+      },
+      "camp_links": [
+        [
+          "River to River Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r09/shawnee/recreation/trails/river-river-trail"
+        ],
+        [
+          "Camping in Shawnee National Forest",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20General%20Camping%20and%20Picnicking.pdf"
+        ],
+        [
+          "Backpacking at Crab Orchard National Wildlife Refuge",
+          "https://www.fws.gov/refuge/crab-orchard/visit-us/activities/backpacking"
+        ],
+        [
+          "Camping in Giant City State Park",
+          "https://dnr.illinois.gov/parks/camp/park.giantcity.html"
+        ],
+        [
+          "Camping in Ferne Clyffe State Park",
+          "https://dnr.illinois.gov/parks/camp/park.ferneclyffe.html"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://rivertorivertrail.net/",
+        "https://rivertorivertrail.net/r2r_trail_guide_v5-5_202404",
+        "https://www.fs.usda.gov/r09/shawnee/recreation/trails/river-river-trail",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20General%20Camping%20and%20Picnicking.pdf",
+        "https://www.fs.usda.gov/r09/shawnee/alerts/conditions-occupancy-and-use",
+        "https://www.fws.gov/refuge/crab-orchard/visit-us/activities/backpacking",
+        "https://dnr.illinois.gov/parks/camp/park.giantcity.html",
+        "https://dnr.illinois.gov/parks/camp/park.ferneclyffe.html",
+        "https://www.openstreetmap.org/relation/4649821"
+      ]
+    },
+    "river-ridge-backpack": {
+      "name": "River Ridge Backpack Trail",
+      "where": "Forest Glen Preserve, near Westville and the Vermilion River",
+      "link": "https://vccd.org/wp-content/uploads/2022/06/RRBPT-trail-rules-effective-01012022.pdf",
+      "rel": [
+        8819658
+      ],
+      "loop": true,
+      "blaze": "red",
+      "note": "Red and white blazes, or red arrows. They may be hard to see if you walk it counterclockwise",
+      "miles": 10.3,
+      "miles_from": "https://vccd.org/wp-content/uploads/2022/06/RRBPT-trail-rules-effective-01012022.pdf",
+      "wikipedia": null,
+      "camp": "You may camp only at Group Camp and East Camp. Send in the registration form at least a week before. Hiking and camping is $25 for up to 6 people, and $50 for more. A walk without camping is $5 a person. Fires only at the places for them in the campsites. Neither camp has drinking water: treat water from the river, or carry it.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the trail, from the Vermilion County Conservation District",
+          "https://vccd.org/wp-content/uploads/2022/06/RRBPT-trail-rules-effective-01012022.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://vccd.org/wp-content/uploads/2022/06/RRBPT-trail-rules-effective-01012022.pdf",
+        "https://www.openstreetmap.org/relation/8819658"
+      ]
+    },
+    "red-cedar-giant-city": {
+      "name": "Red Cedar Trail",
+      "where": "Giant City State Park, near Makanda",
+      "link": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/giantcityredcedartrail.pdf",
+      "ways": [
+        "^red cedar|^$|^river to river",
+        [
+          37.55,
+          -89.24,
+          37.65,
+          -89.14
+        ]
+      ],
+      "blaze": "red",
+      "note": "A red spot on white. Closed during the shotgun deer seasons",
+      "miles": 12,
+      "miles_from": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/giantcityredcedartrail.pdf",
+      "wikipedia": null,
+      "camp": "You may camp only at the Red Cedar campsite, 6 miles along the trail, or in the park's campground where it starts. Register first at the visitor center or with the camp host, and put the permit in your car. Fires only on the fire pads. Carry your water: the streams may be dry.",
+      "allow": {
+        "Giant City": "limited"
+      },
+      "camp_links": [
+        [
+          "Red Cedar Trail, from the Illinois DNR",
+          "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/giantcityredcedartrail.pdf"
+        ],
+        [
+          "Camping in Giant City State Park",
+          "https://dnr.illinois.gov/parks/camp/park.giantcity.html"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/giantcityredcedartrail.pdf",
+        "https://dnr.illinois.gov/parks/camp/park.giantcity.html",
+        "https://dnr.illinois.gov/parks/activity/park.giantcity.html"
+      ],
+      "stops": [
+        [
+          -89.1786,
+          37.5925
+        ],
+        [
+          -89.1769,
+          37.583
+        ],
+        [
+          -89.2102,
+          37.5873
+        ],
+        [
+          -89.2053,
+          37.6056
+        ],
+        [
+          -89.1916,
+          37.6126
+        ],
+        [
+          -89.1705,
+          37.6023
+        ],
+        [
+          -89.1731,
+          37.5964
+        ],
+        [
+          -89.1786,
+          37.5925
+        ]
+      ],
+      "part": true
+    },
+    "kinkaid-lake": {
+      "name": "Kinkaid Lake Trail",
+      "where": "Shawnee National Forest, near Murphysboro, from Johnson Creek to Crisenberry Dam",
+      "link": null,
+      "ways": [
+        "^kinkaid",
+        [
+          37.74,
+          -89.57,
+          37.88,
+          -89.38
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "miles": 15.7,
+      "miles_from": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20Kinkaid%20Lake%20Trail%20ROG%20and%20Map_508.pdf",
+      "wikipedia": null,
+      "camp": "In Shawnee National Forest you may camp without a permit, 150 feet or more from Kinkaid Lake, streams and trails, for up to 14 days. Not in its natural areas, which have yellow posts, and not within a quarter mile of its campgrounds and picnic areas. Nobody has checked the rules of the state land at the lake for this map yet.",
+      "allow": {
+        "Shawnee National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Kinkaid Lake Trail, from the Forest Service",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20Kinkaid%20Lake%20Trail%20ROG%20and%20Map_508.pdf"
+        ],
+        [
+          "Camping in Shawnee National Forest",
+          "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20General%20Camping%20and%20Picnicking.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20Kinkaid%20Lake%20Trail%20ROG%20and%20Map_508.pdf",
+        "https://www.fs.usda.gov/r09/shawnee/recreation/trails/kinkaid-lake-trail-system",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shawnee/2016%20General%20Camping%20and%20Picnicking.pdf",
+        "https://www.fs.usda.gov/r09/shawnee/alerts/conditions-occupancy-and-use"
+      ]
+    },
+    "chief-illini": {
+      "name": "Chief Illini Trail",
+      "where": "West shore of Lake Shelbyville, from Lone Point to Eagle Creek State Park",
+      "link": null,
+      "ways": [
+        "^(chief )?illini",
+        [
+          39.42,
+          -88.8,
+          39.56,
+          -88.65
+        ]
+      ],
+      "go": "south",
+      "blaze": "white",
+      "note": "Sometimes closed for repairs: ask before you go",
+      "miles": 11,
+      "miles_from": "https://www.nrtapplication.org/trails/chief-illini-trail",
+      "wikipedia": null,
+      "camp": "There is a campground at each end. Lone Point has to be booked ahead. Eagle Creek State Park has sites that you can book, and some without electricity that you cannot. Nobody has checked the rules of the land between them for this map yet.",
+      "allow": {
+        "Eagle Creek": "limited"
+      },
+      "camp_links": [
+        [
+          "Lone Point Campground",
+          "https://www.recreation.gov/camping/campgrounds/233541"
+        ],
+        [
+          "Camping in Eagle Creek State Park",
+          "https://dnr.illinois.gov/parks/camp/park.eaglecreek.html"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nrtapplication.org/trails/chief-illini-trail",
+        "https://www.recreation.gov/camping/campgrounds/233541",
+        "https://dnr.illinois.gov/parks/camp/park.eaglecreek.html",
+        "https://dnr.illinois.gov/parks/activity/park.eaglecreek.html"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "River to River Trail, Battery Rock leg",
+      "The old start of the trail, 23 miles. Its club no longer recommends it: about half is on roads, and it has often been without markers. It is relation 4652234"
+    ],
+    [
+      "American Discovery Trail in Illinois",
+      "The southern route uses the River to River Trail, which is on the map, and otherwise mostly levees and roads. The northern route was not looked at"
+    ],
+    [
+      "Garden of the Gods and Lusk Creek Wilderness",
+      "Many short trails that hikers put together as they like. No loop with one name was found. The River to River Trail goes through both"
+    ],
+    [
+      "Pere Marquette State Park",
+      "About 12 miles of trails, open from sunrise to sunset only, and camping only in the campgrounds"
+    ],
+    [
+      "Siloam Springs State Park",
+      "Has hike-in campsites, but its 15 miles are many short trails"
+    ],
+    [
+      "Red Hills State Park",
+      "Has tent camping, but no long trail was found"
+    ],
+    [
+      "Hennepin Canal, Illinois and Michigan Canal, Rock Island Trail and Tunnel Hill",
+      "Bicycle trails on canal paths and old railroads"
+    ],
+    [
+      "Outerbelt around Chicago",
+      "A route through the city and its suburbs"
+    ],
+    [
+      "Sand Ridge Yellow Trail",
+      "Its line is not on a public map"
+    ],
+    [
+      "Prairie Lake Trail",
+      "No public map says which paths are this trail"
+    ]
+  ],
+  "to_check": [
+    "River to River Trail: OpenStreetMap has it from end to end, about 160 miles, with one hole of about a third of a mile, from -88.3378, 37.6014 to -88.3440, 37.6009, between High Knob and Garden of the Gods",
+    "The Forest Service refused automated reading. Its rules are from what searches showed of its pages. The 150 feet and the quarter mile are partly from sheets of 2016. Another page of it says 14 days in any 21",
+    "The path names of the Yellow Trail at Sand Ridge, Kinkaid Lake Trail, Prairie Lake Trail and Chief Illini Trail in OpenStreetMap are not verified. Of the Red Cedar Trail only one path with that name was seen",
+    "The boxes of Kinkaid Lake Trail, Prairie Lake Trail and Chief Illini Trail are drawn around the lake or area, not around known paths",
+    "Kinkaid Lake Trail: the length is from a sheet of 2016. The rules of the state's land there were not found",
+    "Prairie Lake Trail: the state calls it 17 miles of trail around Prairie Lake, without a name or markers. That it is one loop is taken from the word around",
+    "Chief Illini Trail: the Army Corps refused automated reading, so it is not known if one may camp between the two ends. The white blazes and the 11 miles are from its entry as a National Recreation Trail of 1990. The state says 12 miles",
+    "River Ridge Backpack Trail: the rules and fees are those of 2022. The same sheet says about 11 miles at one place and 10.3 at another, and names orange plates and bands as markers too"
+  ]
+}

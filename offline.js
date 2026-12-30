@@ -9,7 +9,7 @@ window.offline = (() => {
     satellite: { url: (z, x, y) => `${USGS}USGSImageryOnly/MapServer/tile/${z}/${y}/${x}`, last: 16, kb: { 14: 22, 15: 26, 16: 27 }, usual: 16 },
     terrain: { url: (z, x, y) => `https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${z}/${x}/${y}.png`, last: 12, kb: {}, usual: 120 },
   };
-  const FIRST = 5, STATE = [-80.6, 39.65, -74.6, 42.35], STATE_LAST = 7; // the whole state, seen from far away
+  const FIRST = 5, STATE = [-80.6, 39.65, -74.6, 42.35], STATE_LAST = 7; // all of Pennsylvania, seen from far away. A trail elsewhere has the land around it instead
   // Metres to each side of the trail. The closest tiles are many and small, so of those a narrower strip is enough.
   const wide = (z) => (z >= 16 ? 800 : 1600);
   const AT_ONCE = 6, BATCH = 24, TRIES = 4;
@@ -28,8 +28,10 @@ window.offline = (() => {
       const a = line[n - 1] ?? b, parts = Math.max(1, Math.ceil(Math.max(Math.abs(b[0] - a[0]) * 84000, Math.abs(b[1] - a[1]) * 111100) / 300));
       return Array.from({ length: parts }, (_, i) => [0, 1].map((d) => a[d] + ((b[d] - a[d]) * (i + 1)) / parts));
     }));
+    const [west, south, east, north] = STATE, xs = spots.map(([x]) => x), ys = spots.map(([, y]) => y), edges = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+    const around = edges[0] > west && edges[1] > south && edges[2] < east && edges[3] < north ? STATE : [edges[0] - 1.5, edges[1] - 1, edges[2] + 1.5, edges[3] + 1];
     for (const map of maps) {
-      for (let z = FIRST; z <= STATE_LAST; z++) block(found, map, z, ...STATE);
+      for (let z = FIRST; z <= STATE_LAST; z++) block(found, map, z, ...around);
       for (let z = STATE_LAST + 1; z <= MAPS[map].last; z++) {
         const dy = wide(z) / 111100;
         let before = null;
