@@ -2,7 +2,7 @@
 
 **Plan your trip. Follow the blaze.** A trip planner and trail map, built for backpackers.
 
-An interactive map of @ALL@ backpacking trails in the lower 48 states: a flat map and a 3D terrain
+An interactive map of 338 backpacking trails in 34 states: a flat map and a 3D terrain
 view, with satellite, topo, road and hill-shading layers you can switch on and off. It also works as a free app on
 an iPhone or Android phone, with a walking mode and maps for places without service.
 
@@ -66,6 +66,7 @@ trail where its data is from, and [DATA.md](DATA.md) how to refresh it.
 - **Dark mode** follows your device until you switch it on or off in the settings.
 - **Hide** and **Trail list**, in the upper left on a computer, close and open the list of trails. On a phone, swipe
   down to close the list, *Walk*, *Trips* or *Offline*, and tap its button at the bottom to open it again.
+- **About** says who made the site and why, with pictures, and how to support it. It is under the list of trails and in the settings.
 - **Terms and conditions** and the **privacy policy** are under the list of trails, and on a phone in the settings.
 - **Report a problem** is in the settings, on every trail's page and on every place you click. It opens a
   GitHub issue with the trail, mile and position already filled in. Without a GitHub account you can copy the
@@ -154,7 +155,9 @@ between the ratings were set with the daily records of 224 stream gauges in Penn
 In the other states the rule is stricter, because much of the West is dry: a wash can drain 500 square miles and have water for
 a week in the year. There it also counts how much water USGS worked out for a stream, and whether its map calls it steady. A
 stream that the map calls intermittent is always *Often dry*, and one that runs only after rain is left out. In river basins where even
-the large streams dry up, everything gets one rating less. @GAUGES@
+the large streams dry up, everything gets one rating less. Of 2,994 streams with a gauge
+in the 133 river basins of these trails, those rated river had a day without water in 0.6% of the summers, reliable ones in 6%, small ones in
+15%, and the rest in 45%.
 
 They are estimates. Nobody has checked every stream, and in a drought even a reliable one can stop.
 Most springs, taps and wells have no rating, because no source says how reliable they are.
@@ -162,7 +165,7 @@ Most springs, taps and wells have no rating, because no source says how reliable
 ### How far to trust the blaze colors
 
 No color is guessed. In Pennsylvania the map shows 713 side trails, and a source tells the blazes of 253 of them. In the
-other states it shows @SIDES@, with the colors that OpenStreetMap has. Sources can be
+other states it shows 8,211, and the blazes of 1,346, with the colors that OpenStreetMap has. Sources can be
 out of date, and trails do get new blazes, so trust the ones on the trees. A few official connectors are missing
 or have gaps, because no public map has them: the East Fork Trail and the South Link Trail near the Susquehannock
 Trail System, for example.

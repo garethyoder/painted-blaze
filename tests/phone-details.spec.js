@@ -97,9 +97,9 @@ test("a state that someone looked at opens with no service, without anyone savin
 });
 
 test("the page says where a part of the trail is not on the map, in both directions", async ({ page }, info) => {
-  const errors = await open(page, { id: "long-path" }), holes = page.locator("#trail-body .holes");
-  await page.waitForFunction(() => window.details.has("long-path"));
-  const { gaps, total } = await page.evaluate(() => { const t = app.byId.get("long-path"), all = t.between.filter(([size, outside]) => !outside && size >= 0.1); return { gaps: all.length, total: t.mapped }; });
+  const errors = await open(page, { id: "palmetto-upstate" }), holes = page.locator("#trail-body .holes");
+  await page.waitForFunction(() => window.details.has("palmetto-upstate"));
+  const { gaps, total } = await page.evaluate(() => { const t = app.byId.get("palmetto-upstate"), all = t.between.filter(([size, outside]) => !outside && size >= 0.1); return { gaps: all.length, total: t.mapped }; });
   expect(gaps).toBeGreaterThan(2);
   await expect(holes).toContainText("Not all of it is on this map");
   await expect(holes.locator("button")).toHaveCount(gaps);

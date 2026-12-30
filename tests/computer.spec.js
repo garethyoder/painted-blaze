@@ -103,13 +103,13 @@ test("the chart can be closed, and comes back from the trail's page or with anot
   expect(errors).toEqual([]);
 });
 
-test("the terms and the privacy policy open from under the list", async ({ page }) => {
+test("the About page, the terms and the privacy policy open from under the list", async ({ page }) => {
   const errors = await open(page, { id: null });
   const [policy, version] = [await page.locator("#browse footer").getByRole("button", { name: "Privacy policy" }).boundingBox(), page.locator("#browse footer .version")];
   await expect(version).toHaveText(/^Version \d+\.\d+\.\d+$/);
   expect((await version.boundingBox()).x).toBeGreaterThan(policy.x + policy.width);
   expect(Math.abs((await version.boundingBox()).y - policy.y)).toBeLessThan(policy.height);
-  for (const [name, id] of [["Terms and conditions", "terms"], ["Privacy policy", "privacy"]]) {
+  for (const [name, id] of [["About", "about"], ["Terms and conditions", "terms"], ["Privacy policy", "privacy"]]) {
     await page.locator("#browse footer").getByRole("button", { name }).click();
     await expect(page.locator(`#${id}`)).toBeVisible();
     await page.locator(`#${id} .shut`).click();

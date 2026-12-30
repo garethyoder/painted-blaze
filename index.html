@@ -19,12 +19,12 @@
   }
 </script>
 <title>Painted Blaze: Backpacking Trip Planner and Trail Maps</title>
-<meta name="description" content="Built for backpackers. Plan overnight trips in the lower 48 states, with trail maps, water, campsites, elevation and offline maps.">
+<meta name="description" content="Built for backpackers. Plan overnight trips in 34 states, with trail maps, water, campsites, elevation and offline maps.">
 <link rel="canonical" href="https://paintedblaze.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Painted Blaze">
 <meta property="og:title" content="Painted Blaze: Backpacking Trip Planner and Trail Maps">
-<meta property="og:description" content="Built for backpackers. Plan overnight trips in the lower 48 states, with trail maps, water, campsites, elevation and offline maps.">
+<meta property="og:description" content="Built for backpackers. Plan overnight trips in 34 states, with trail maps, water, campsites, elevation and offline maps.">
 <meta property="og:url" content="https://paintedblaze.com/">
 <meta property="og:image" content="https://paintedblaze.com/icons/share.png">
 <meta property="og:image:width" content="1200">
@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-tab="trails">
+<div id="splash" aria-hidden="true"><i></i><i></i><b></b></div>
 <button id="toggle-panel" aria-expanded="true" aria-controls="panel"></button>
 <aside id="panel" aria-label="Trails and trips">
   <nav id="views" aria-label="Lists"><button data-tab="trails" aria-current="page">Trails</button> <button data-tab="plan">My trips</button></nav>
@@ -59,7 +60,7 @@
     <footer>Routes, places and heights from © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, USGS,
       the state of Pennsylvania, the National Park Service and the trail clubs.
       For planning only. Carry a current official map.
-      <span class="legal"><button class="link" data-opens="terms">Terms and conditions</button> <button class="link" data-opens="privacy">Privacy policy</button> <span class="version"></span></span></footer>
+      <span class="legal"><button class="link" data-opens="about">About</button> <button class="link" data-opens="terms">Terms and conditions</button> <button class="link" data-opens="privacy">Privacy policy</button> <span class="version"></span></span></footer>
   </div>
   <article id="trail" aria-labelledby="trail-name" hidden>
     <header>
@@ -115,7 +116,7 @@
       </details>
       <details id="points" open><summary>Points of interest</summary>
         <p id="zoom-hint">Zoom in to see these.</p></details>
-      <p class="tell"><button id="wish-open" class="link">Request a feature</button> <button id="report-map" class="link">Report a problem</button></p>
+      <p class="tell"><button id="wish-open" class="link">Request a feature</button> <button id="report-map" class="link">Report a problem</button> <button class="link" data-opens="about">About Painted Blaze</button></p>
       <p class="legal"><button class="link" data-opens="terms">Terms and conditions</button> <button class="link" data-opens="privacy">Privacy policy</button> <span class="version"></span></p>
     </section>
     <section id="flight" aria-label="Flyover" hidden>
@@ -176,6 +177,25 @@
   <p class="small">To keep it on your phone: on an iPhone, open it in Safari, tap Share, then “Add to Home Screen”. On Android, open it in Chrome and choose “Install app” or “Add to Home screen” in the menu.</p>
   <p id="send-said" role="status"></p>
   <div class="row"><button id="send-copy">Copy link</button> <button id="send-close" class="link">Close</button></div>
+</dialog>
+<dialog id="about" class="text" aria-labelledby="about-title">
+  <h2 id="about-title" tabindex="-1" autofocus>About Painted Blaze</h2>
+  <figure><img src="photos/allegheny-front.jpg" width="1100" height="495" loading="lazy" alt="Smiling beside the trailhead sign of the Allegheny Front Trail in Moshannon State Forest."><figcaption>Allegheny Front Trail, Pennsylvania</figcaption></figure>
+  <p>Backpacking is a favorite hobby of mine, and I have hiked many of Pennsylvania’s multi-day trails. I created this site as a resource to help other backpackers discover, plan, hike new trails, and lower the anxiety of trying something new. Plan your trip, get outside and follow the blaze.</p>
+  <h3>Feedback and ideas</h3>
+  <p>Please let me know your feedback. I welcome new feature requests.</p>
+  <div class="acts"><button id="about-wish">Request a feature</button> <button id="about-report">Report a problem</button></div>
+  <h3>Support the site</h3>
+  <p>If you would like to support the site, feel free to contribute information, or buy me a coffee on Venmo at <b>@garethyoder</b>.</p>
+  <div class="acts"><a href="https://venmo.com/u/garethyoder" target="_blank" rel="noopener">Buy me a coffee</a></div>
+  <h3>From the trail</h3>
+  <div class="photos">
+    <figure class="tall"><img src="photos/black-forest-vista.jpg" width="800" height="1646" loading="lazy" alt="A backpacker from behind on a rock ledge, arms raised, above a green valley."><figcaption>Black Forest Trail, Pennsylvania</figcaption></figure>
+    <figure><img src="photos/black-forest-meadow.jpg" width="1100" height="535" loading="lazy" alt="With a backpack and trekking poles in a meadow. Fog rises from the forest behind."><figcaption>Black Forest Trail, Pennsylvania</figcaption></figure>
+    <figure><img src="photos/dolly-sods.jpg" width="1280" height="721" loading="lazy" alt="On gray rocks with snow between them, with both thumbs up. Behind are wooded mountains under a clear sky."><figcaption>Dolly Sods, West Virginia</figcaption></figure>
+    <figure><img src="photos/winter-vista.jpg" width="1100" height="495" loading="lazy" alt="In a warm hat and jacket, with bare trees and a long ridge behind."><figcaption>December in Pennsylvania</figcaption></figure>
+  </div>
+  <div class="row"><button class="shut">Close</button></div>
 </dialog>
 <dialog id="terms" class="text" aria-labelledby="terms-title">
   <h2 id="terms-title" tabindex="-1" autofocus>Terms and conditions</h2>

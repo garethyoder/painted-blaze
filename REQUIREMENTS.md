@@ -4,7 +4,7 @@ What Painted Blaze has to do, for whom, and how far along each part is. This is 
 or changed requirement goes in here as it comes up. [README.md](README.md) explains how to use the map, and
 [AGENTS.md](AGENTS.md) how to work on it.
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## The problem
 
@@ -85,9 +85,9 @@ The wording follows the original requests. M1 is the first version of the map, f
 | T3 | The backpacking trails of the states around Pennsylvania are on the map too, with their side trails and connectors | Built | 2026-12-28 |
 | T4 | Trails that branch off a side trail or connector are on the map as well, so that people can put together shorter routes | Built | 2026-12-28 |
 | T5 | The map opens on the state that someone is in, or on the closest one that has trails. That is no filter: the list has all the trails | Built | 2026-12-29 |
-| T6 | The backpacking trails of New England and the rest of the East are on the map too, with their side trails and connectors | Planned | 2026-12-29 |
-| T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | Planned | 2026-12-29 |
-| T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | Planned | 2026-12-29 |
+| T6 | The backpacking trails of New England and the rest of the East are on the map too, with their side trails and connectors | Built | 2026-12-29 |
+| T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | In part: the Appalachian Trail is, others wait for states | 2026-12-29 |
+| T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | In part: 34 of 48 | 2026-12-29 |
 
 ### Phone app
 
@@ -157,6 +157,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | S8 | On a phone, the list of trails, *Walk*, *Trips* and *Offline* close with a swipe down | Check on a phone | 2026-12-27 |
 | S9 | On a phone, the tab with offline maps, hikes and markers is called "Offline" | Built | 2026-12-28 |
 | S10 | People can request a feature from the settings menu, above *Report a problem*, and the request goes to GitHub | Built | 2026-12-28 |
+| S11 | An About page tells who made the site and why, with the owner's own pictures from the trails. It asks for feedback, leads to feature requests, and says how to support the site, by contributing information or with Venmo | Built | 2026-12-30 |
 
 ### Home screen shortcut
 
@@ -183,7 +184,8 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D11 | What search engines show makes clear that it is built for backpackers | Built | 2026-12-29 |
 | D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering. While the list is closed on a computer, the logo is on the button that opens it | Check on a phone | 2026-12-29 |
 | D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
-| D14 | A page in the project says for every trail where its data is from, so that it can be refreshed | Planned | 2026-12-29 |
+| D14 | A page in the project says for every trail where its data is from, so that it can be refreshed | Built | 2026-12-29 |
+| D15 | When the map opens, an animation of one to two seconds paints the logo | Built | 2026-12-30 |
 
 ## Done when
 
@@ -215,6 +217,7 @@ Open `index.html` and go through this before a change counts as done:
 | M9 | Switch on *Dark mode* and open the map again | It is still dark |
 | M10 | Report a problem from a trail and from a place, up to the page on GitHub | Trail, mile and position are filled in |
 | S10 | Press *Settings*, then *Request a feature*, fill it in and go on to the page on GitHub | The title starts with "Feature request", and the idea is filled in |
+| S11 | Press *About* under the list of trails, and then *Buy me a coffee* | The page has five pictures, and Venmo opens on the owner's profile |
 | G1, G4 | Pick a trail, press *Plan a trip*, right-click the map and choose *Set as goal* twice. Then make a second trip on the same trail | *My trips* has both, each with its own goals, days and miles, also after opening the map again |
 | A5 | Mark one of them as completed, correct its miles, press *Undo*, complete it once more and press *Walk it again* | It moves to *Completed* and into the total, the trail shows *Walked*, and the new trip has the same goals |
 | A9, A10 | On a completed trip, choose four stars and write a comment, then open the map again | Both are still there, and *My trips* and the trail's page say 4.0 |
@@ -310,6 +313,10 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - The QR code opens the main map, not the trail that is on the screen (S2).
 - A feature request opens a filled-in issue on GitHub, as a problem report does. Its title starts with "Feature request",
   because a link cannot set a label for people who do not own the project. The version of the map goes along (S10).
+- The logo is painted each time the page loads, but not for people whose device is set to less motion. The map loads behind it (D15).
+- The pictures of the About page load when someone opens it, and are not kept on the phone, so they slow nothing down. Without service it has
+  only its words. Where a picture was taken is not in its file, and a caption names only the trail or the state. Mirrored ones are turned
+  around, so that signs can be read (S11).
 - *Share* sends the link to the main map, with no trail or position in it. Where a browser has no share menu, it copies the
   link (S7).
 - The swipe starts anywhere on the page, except on the chart, sliders and larger text boxes. If the page is scrolled down,
@@ -398,7 +405,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 ## Limits
 
-- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of @ASK@ of them are not checked.
+- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 55 of them are not checked.
   Their pages say so. DATA.md lists what is missing (T3).
 - Only Pennsylvania's list of polluted streams is on the map (T3).
 - The map shows the shorter routes, but it cannot add up a loop over several trails for you (T4).
@@ -406,7 +413,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
   rating, because no source has one (M13).
 - The search knows only what the map knows. It cannot answer questions about dogs, swimming, crowds or permits (M19).
 - Popularity shows interest, not footsteps. For a trail through several states it counts readers of the whole trail (M21).
-- The popularity of @GUESS@ trails is an estimate. It puts trails in nearly the same order as the readers on Wikipedia do, but one trail can be off by two
+- The popularity of 242 trails is an estimate. It puts trails in nearly the same order as the readers on Wikipedia do, but one trail can be off by two
   stars, and trails in busy parks near cities come out too high (M24).
 - Outside Pennsylvania, a trail that nobody has opened on this device before has only a rough line and no page without service (T6).
 - Points of interest are only as complete as the public maps. Nobody has mapped the Warrior Trail's shelters, or parking
@@ -496,3 +503,6 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-29 | D12 changed: the button that opens the list had two arrows, and now has the logo |
 | 2026-12-29 | T6 and M24 added: New England and the rest of the East, and stars for the trails without an article on Wikipedia. "Not part of it" was everything beyond the six states around Pennsylvania |
 | 2026-12-29 | T7, T8 and D14 added: long trails from end to end, all 48 connected states, and a page about the sources. "Not part of it" was everything west of Ohio and in Florida |
+| 2026-12-30 | S11 added: an About page |
+| 2026-12-30 | T6 and D14 built. T7 and T8 are built in part: 14 states in the West and Midwest are still to come |
+| 2026-12-30 | D15 added: the logo gets painted when the map opens |

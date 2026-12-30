@@ -6,7 +6,7 @@
 const { execFile } = require("node:child_process"), { promisify } = require("node:util"), { createHash } = require("node:crypto"), fs = require("node:fs"), os = require("node:os"), path = require("node:path");
 const address = require("./address.js");
 const ROOT = path.join(__dirname, ".."), REGION = "us-east-1";
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".woff2": "font/woff2" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".webmanifest": "application/manifest+json", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".woff2": "font/woff2" };
 // Browsers ask every time whether a file is still the newest. CloudFront keeps its copy until the next publish.
 const KEEP = "public, max-age=0, s-maxage=31536000, must-revalidate";
 // These two come last. A phone that sees a new sw.js loads everything again, so by then all of it has to be the new one.
@@ -20,7 +20,7 @@ function collect(env, to, cloud) {
   const files = new Map(), add = (name) => { typeOf(name); files.set(name, fs.readFileSync(path.join(ROOT, name))); };
   for (const name of fs.readdirSync(ROOT)) if (name.endsWith(".js") && name !== "playwright.config.js") add(name);
   for (const name of ["index.html", "style.css", "manifest.webmanifest", "favicon.ico"]) add(name);
-  for (const dir of ["data", "icons", "vendor"]) for (const one of fs.readdirSync(path.join(ROOT, dir), { recursive: true, withFileTypes: true })) if (one.isFile()) add(path.relative(ROOT, path.join(one.parentPath, one.name)).replaceAll("\\", "/"));
+  for (const dir of ["data", "icons", "photos", "vendor"]) for (const one of fs.readdirSync(path.join(ROOT, dir), { recursive: true, withFileTypes: true })) if (one.isFile()) add(path.relative(ROOT, path.join(one.parentPath, one.name)).replaceAll("\\", "/"));
   const edit = (name, change) => { const before = files.get(name).toString(), after = change(before); if (after === before) throw new Error(`${name} is not what server/publish.js expects.`); files.set(name, Buffer.from(after)); };
   if (env === "test") {
     // The same map, but nobody should take it for the real one, or find it by searching the web.

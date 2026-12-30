@@ -17,9 +17,10 @@ test("a question in the search box lists the trails that fit, says why, and leav
   await box.fill("a loop for my dog near Scranton");
   await expect(page.locator("#answer")).toContainText("The map does not know about: dog.");
   await box.fill("");
-  await expect(rows).toHaveCount(29);
+  const here = await page.evaluate(() => TRAIL_DATA.trails.filter((t) => (t.states ?? ["PA"]).includes("PA")).length);
+  await expect(rows).toHaveCount(here);
   await expect(page.locator("#answer")).toBeHidden();
-  await expect.poll(shown).toBe(28); // the one that was taken off before stays off
+  await expect.poll(shown).toBe(here - 1); // the one that was taken off before stays off
   expect(errors).toEqual([]);
 });
 

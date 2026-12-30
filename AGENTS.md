@@ -93,6 +93,8 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
   marks, not for words or buttons.
 - **The logo** is two blazes, the upper one to the right, as hikers know it for a right turn. Never mirror, tilt or stretch it. It is
   in `icons/`, and for the sign-in page in `server/logo.svg` and, as text, in `server/template.yaml`.
+- **Photos** of the About page are in `photos/`, less than 300 KB each, and without what a phone writes into them, such as the place. They load when
+  someone opens the page, so they are not in `sw.js`. The originals are not in the project.
 - **Fonts** are in `vendor/` with their licenses, and never come from someone else's server.
 - **Names from map data** go into the page as text, with `el.js`, and never as HTML.
 - **If the address of the map changes,** run `node server/address.js` with the new one. It changes the link, the QR code

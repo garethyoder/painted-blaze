@@ -96,7 +96,7 @@ window.ask = (() => {
     // "Portland, Oregon" and "Portland, Maine" are two towns. Someone can also write "Portland ME".
     towns ??= new Map(Object.entries(window.TOWNS).flatMap(([name, at]) => {
       const [town, state] = name.toLowerCase().split(", "), code = state && Object.keys(window.STATES ?? {}).find((id) => window.STATES[id].toLowerCase() === state);
-      return [state ? `${town} ${state}` : town, code && !/^(OR|IN|ME|OK|HI)$/.test(code) && `${town} ${code.toLowerCase()}`].filter(Boolean).map((key) => [key, { name, at }]);
+      return [state ? `${town} ${state}` : town, code && !/^(OR|IN|OK|HI)$/.test(code) && `${town} ${code.toLowerCase()}`].filter(Boolean).map((key) => [key, { name, at }]);
     }));
     const parts = words.split(/\s+/).filter(Boolean);
     for (let some = Math.min(4, parts.length); some; some--) {

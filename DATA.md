@@ -83,7 +83,8 @@ country the streams that it calls *always has water* had a dry day in 15% of the
 - In the river basins in `scripts/parched.json` everything gets one level less, because the gauges there show more dry summers than the rule expects.
 
 `python scripts/gauges.py` compares the rule with the daily records of all gauges in the river basins that the map uses, and writes that file. Run it
-after new basins came in and before you build a state. @GAUGES@ It cannot see springs, or a stream without a gauge.
+after new basins came in and before you build a state. The last time, on December 30, 2026, it had 2,994 gauges in 119 of the 133
+basins: a dry day in 0.6% of the summers for rivers, 5.6% for reliable, 15.2% for small streams and 44.9% for the lowest rating. 19 basins get one level less. It cannot see springs, or a stream without a gauge.
 
 ## The trails
 
@@ -96,11 +97,13 @@ The list of its 29 trails is in `scripts/build_trails.py`. 335 paths that branch
 
 ## What is missing, and why
 
+- **Arizona, Arkansas, Colorado, Idaho, Minnesota, Missouri, Montana, Nevada, New Mexico, Oklahoma, Utah, Washington, Wisconsin and Wyoming.** Their trails are listed in `scripts/states/`, but not built yet. The test of `tests/neighbors.test.js` names them too.
 - **Alaska and Hawaii.** Nobody has looked at those yet.
 - **Sunapee-Ragged-Kearsarge Greenway (New Hampshire).** Its club does not allow camping anywhere on it.
 - **Walks near cities and rail trails,** such as the Bay Circuit Trail near Boston. They are long, but run from town to town.
 - **Pieces of the long trails that OpenStreetMap does not have.** `python scripts/whole.py` compares each long trail with its whole route there, and
-  says what is missing by state. @WHOLE@
+  says what is missing by state. It has not been run for this version yet, because 14 states are still missing.
+- **Streams on Isle Royale (Michigan).** The stream maps of USGS for Lake Superior have none on the island, only lakes. The Greenstone Ridge Trail and the Feldtmann Loop show those.
 - **Harriman's many trails.** Two are main trails here. The others are side trails.
 - **Finger Lakes Trail.** It is in OpenStreetMap by region, and so it is here.
 - **Polluted streams.** Only Pennsylvania's list is used. The pages of the other states say that there is none.
