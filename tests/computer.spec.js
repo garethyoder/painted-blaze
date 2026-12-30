@@ -46,7 +46,8 @@ test("the buttons on the map have the same space around their words", async ({ p
   await page.click("#toggle-panel");
   for (const id of [null, "loyalsock"]) {
     if (id) await page.evaluate((id) => app.select(id), id);
-    await expect(page.locator("#toggle-panel")).toHaveText(id ? "» Trail details" : "» Trail list");
+    await expect(page.locator("#toggle-panel")).toHaveText(id ? "Trail details" : "Trail list");
+    await expect(page.locator("#toggle-panel .blazes")).toBeVisible();
     await page.waitForTimeout(300); // the button grows to its new words
     const seen = await page.evaluate(() => ["toggle-panel", "mode", "settings-open"].map((id) => {
       const button = document.getElementById(id), words = document.createRange(), b = button.getBoundingClientRect();
@@ -230,7 +231,7 @@ test("the button for the list says what it opens, and a trail on the map leads b
   const errors = await open(page, { id: null });
   await tab(page, "My trips");
   await page.click("#toggle-panel");
-  await expect(page.locator("#toggle-panel")).toHaveText("» My trips");
+  await expect(page.locator("#toggle-panel")).toHaveText("My trips");
   await page.click("#toggle-panel");
   await expect(page.locator("#plan")).toBeVisible();
   await page.evaluate(() => app.select("loyalsock"));

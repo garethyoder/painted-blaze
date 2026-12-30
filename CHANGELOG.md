@@ -9,6 +9,11 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.20.2 - 2026-12-29
+
+### Changed
+- On a computer, the button that opens the list again has the two blazes of the logo in place of the arrows
+
 ## 0.20.1 - 2026-12-29
 
 ### Changed

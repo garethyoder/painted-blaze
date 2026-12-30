@@ -7,14 +7,14 @@
   color-scheme: light;
   --text: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif; --title: "Radio Canada Big", system-ui, -apple-system, "Segoe UI", sans-serif;
   --ink: #0c2b2e; --soft: #48605f; --paper: #f2f5f4; --field: #fff; --line: #cfdad8; --hair: #e2e9e7; --edge: #9db0ae;
-  --on: #0f4b50; --fill: #0f4b50; --fill-ink: #fff; --accent: #dc4c18; --warn: #fff0cf; --halo: #fff; --ground: #d8e3e0;
+  --on: #0f4b50; --fill: #0f4b50; --fill-ink: #fff; --accent: #dc4c18; --mark: #0f4b50; --warn: #fff0cf; --halo: #fff; --ground: #d8e3e0;
   --w4: #0b3a75; --w3: #1f66b5; --w2: #4a8fd8; --w1: #7fb2e8; --shelter: #8a4310; --camp: #2f9160; --road: #4f6362; --bad: #5d6d6c;
   --yes: #2e8b57; --limited: #d9a21b; --no: #a3341f; --ask: #b3bfbd; --plain: #7f9492; --star: #b06f00; --heart: #c2255c;
 }
 :root[data-look=dark] {
   color-scheme: dark;
   --ink: #eef4f2; --soft: #a6bab8; --paper: #0b1e20; --field: #142d2f; --line: #29484a; --hair: #1c3739; --edge: #5a7674;
-  --on: #86d2ca; --fill: #86d2ca; --fill-ink: #07282b; --accent: #ff8f45; --warn: #46380f; --halo: #071517; --ground: #102629;
+  --on: #86d2ca; --fill: #86d2ca; --fill-ink: #07282b; --accent: #ff8f45; --mark: #fff; --warn: #46380f; --halo: #071517; --ground: #102629;
   --w4: #cfe3fb; --w3: #8fbdf0; --w2: #5b97dc; --w1: #4273ad; --shelter: #d98a4e; --camp: #4fb884; --road: #99acaa; --bad: #a6bab8;
   --yes: #3a9d67; --limited: #d9a21b; --no: #e0705a; --ask: #748a88; --plain: #8ca19f; --star: #f0b63c; --heart: #ff7d9c;
 }
@@ -342,6 +342,8 @@ main { display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 100dvh; }
 .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--field); }
 .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--field); }
 /* The map library draws its own buttons in black on white. */
+.blazes { height: 24px; margin: -8px 9px -8px 0; vertical-align: 0.5px; fill: var(--mark); }
+.blazes path + path { fill: var(--accent); }
 [data-look=dark] :is(#layers, #status, #flight, .list-closed #toggle-panel, #settings, #settings-open, .tip, .maplibregl-popup-content, .maplibregl-ctrl-group) { box-shadow: 0 0 0 1px var(--line), 0 1px 8px #000a; }
 [data-look=dark] .maplibregl-ctrl-group { background: var(--field); }
 [data-look=dark] .maplibregl-ctrl-group button + button { border-top-color: var(--line); }

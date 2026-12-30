@@ -177,7 +177,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D9 | Notes in a file say where the trail data comes from and how to refresh it | Built | 2026-12-28 |
 | D10 | It is called "Painted Blaze", with the slogan "Plan your trip. Follow the blaze." | Built | 2026-12-29 |
 | D11 | What search engines show makes clear that it is built for backpackers | Built | 2026-12-29 |
-| D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering | Check on a phone | 2026-12-29 |
+| D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering. While the list is closed on a computer, the logo is on the button that opens it | Check on a phone | 2026-12-29 |
 | D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
 
 ## Done when
@@ -355,6 +355,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
   less that sees them (P7).
 - Shared links show the same title and description as search engines, with the logo (D11, D12).
 - The fonts are part of the map, so they work without service and no one else learns who opens it (D12).
+- The button for the list has only the two blazes of the logo, beside its words, so that it stays small (D12).
 - Orange is only for the logo and small marks, because on the map it is the color of many blazes (D12).
 - On a phone, messages are at the top of the map, because an open page would cover them further down (P1).
 - People sign in on AWS's own page, so the map never gets to see a password. If a phone does not come back to the app after
@@ -475,3 +476,4 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-29 | P7 changed: it did not say that saved trips can stay behind |
 | 2026-12-29 | P7 and D13 added: an address of its own, which was the free one from AWS only (P4), and the new repository, which was `backpacking-mapper` |
 | 2026-12-29 | T5 changed: the state was also a filter at the start, with a button, and the list had only its trails |
+| 2026-12-29 | D12 changed: the button that opens the list had two arrows, and now has the logo |

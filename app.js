@@ -756,7 +756,9 @@
     const button = $("toggle-panel"), what = document.body.dataset.tab === "plan" ? "My trips" : state.selected ? "Trail details" : "Trail list", words = document.createRange();
     button.setAttribute("aria-expanded", listOpen);
     button.setAttribute("aria-label", listOpen ? `Hide ${what.toLowerCase()}` : what);
-    button.textContent = listOpen ? "« Hide" : `» ${what}`;
+    button.textContent = listOpen ? "« Hide" : what;
+    // The two blazes of the logo, as in icons/logo.svg. The name is not on the screen while the list is closed.
+    if (!listOpen) button.insertAdjacentHTML("afterbegin", '<svg class="blazes" viewBox="4 4 42 102" aria-hidden="true"><path d="M16 58H26.5A1.5 1.5 0 0 1 28 59.5V104.5A1.5 1.5 0 0 1 26.5 106H5.5A1.5 1.5 0 0 1 4 104.5V70A12 12 0 0 1 16 58Z"/><path d="M23.5 4H44.5A1.5 1.5 0 0 1 46 5.5V40A12 12 0 0 1 34 52H23.5A1.5 1.5 0 0 1 22 50.5V5.5A1.5 1.5 0 0 1 23.5 4Z"/></svg>');
     words.selectNodeContents(button);
     const wide = words.getBoundingClientRect().width;
     if (listOpen || !wide) return; // a phone does not show the button
