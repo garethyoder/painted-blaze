@@ -162,10 +162,11 @@ def beyond(new, base, reach, shortest):
     return [p for p in lines(new.difference(base.buffer(reach))) if p.length > shortest]
 
 
-def walk(parts, stops):
+def walk(parts, stops, touch=0):
     """Follow the lines through the stops, in order, by the shortest way.
 
-    Returns the points walked, the positions in them that a break comes before, and the lines not used.
+    With `touch`, a loose end also joins a line that it already belongs to further on, if that is so many metres away: two
+    surveys of a junction often miss each other by a foot. Returns the points walked, the positions in them that a break comes before, and the lines not used.
     """
     runs = [np.array(p.segmentize(STEP).coords)[:, :2].round(1) for p in parts]
     points, index = np.unique(np.vstack(runs), axis=0, return_inverse=True)
@@ -184,6 +185,13 @@ def walk(parts, stops):
         others = np.flatnonzero(piece != piece[e])
         if len(others):
             joins.append((e, others[np.argmin(np.hypot(*(points[others] - points[e]).T))]))
+    if touch:
+        mapped = csr_matrix((np.maximum(size(pairs), 0.01), pairs.T), shape=(n, n))
+        for e, along in zip(ends, dijkstra(mapped, directed=False, indices=ends, limit=5 * touch) if len(ends) else ()):
+            away = np.hypot(*(points - points[e]).T)
+            close = np.flatnonzero((away < touch) & np.isinf(along))
+            if len(close):
+                joins.append((e, close[np.argmin(away[close])]))
     joins = np.sort(np.array(joins, dtype=int).reshape(-1, 2), axis=1)
     both, first = np.unique(np.vstack([pairs, joins]), axis=0, return_index=True)
     cost = np.r_[size(pairs), 10 * size(joins)][first]

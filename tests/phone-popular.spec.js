@@ -9,7 +9,7 @@ test("the list starts with the most popular trail, and shows how popular each on
   expect(await names()).toEqual(wanted);
   expect(wanted[0]).toBe("Appalachian Trail");
   await expect(rows.first().locator(".rank")).toHaveText("5.0 Stars");
-  const said = await page.locator("#list .rank").allTextContents(), numbers = said.map((one) => Number(one.match(/^([1-5]\.\d) Stars$/)[1]));
+  const said = await page.locator("#list .rank").allTextContents(), numbers = said.map((one) => Number(one.match(/^(1\.0(?= Star$)|[1-5]\.\d(?= Stars$))/)[1]));
   expect(numbers).toEqual([...numbers].sort((a, b) => b - a)); // never a higher one further down
   expect(numbers.length).toBeGreaterThan(30);
   expect(numbers.at(-1)).toBeLessThan(2);
@@ -21,8 +21,8 @@ test("the list starts with the most popular trail, and shows how popular each on
     await page.evaluate((one) => app.select(one), id);
     await expect(page.locator("#trail-rating")).toHaveText(new RegExp(`^[1-5]\\.\\d Stars ${words}$`));
   }
-  await page.evaluate(() => app.select(null));
-  if (await page.locator("#tabs").isVisible()) await page.locator("#tabs [data-tab=trails]").click();
+  await page.evaluate(() => app.select(null)); // the list is open again
+  await expect(page.locator("#filters-open")).toBeVisible();
   await expect(page.locator("#panel")).not.toContainText(/[★☆]|Most popular first/);
   // The number stands under the miles, at the same right edge.
   for (const [miles, rank] of await rows.filter({ has: page.locator(".rank") }).evaluateAll((all) => all.map((li) => [".mi", ".rank"].map((one) => { const words = document.createRange(); words.selectNodeContents(li.querySelector(one)); const { top, right, bottom } = words.getBoundingClientRect(); return { top, right, bottom }; })))) {

@@ -918,45 +918,6 @@
         "https://www.openstreetmap.org/relation/13778933"
       ]
     },
-    "north-manitou": {
-      "name": "North Manitou Island Loop",
-      "where": "Sleeping Bear Dunes National Lakeshore, on an island in Lake Michigan",
-      "link": "https://www.nps.gov/slbe/planyourvisit/northmanitouisland.htm",
-      "ways": [
-        ".",
-        [
-          45.06,
-          -86.08,
-          45.165,
-          -85.95
-        ]
-      ],
-      "loop": true,
-      "blaze": "",
-      "note": "No ferry in 2026, because the docks are being moved. The Park Service expects the island to open again in 2027",
-      "miles": null,
-      "wikipedia": null,
-      "camp": "You need a backcountry permit, which you buy before you go. Camp almost anywhere, but not on a trail, and 300 feet or more from Lake Michigan, lakes, streams, buildings and other camps. The Village Campground has eight sites. Fires only in its two fire rings, so bring a stove. No more than 10 people together. Keep food in a hard container or hang it up. No pets.",
-      "allow": {
-        "Sleeping Bear Dunes": "limited"
-      },
-      "camp_links": [
-        [
-          "Camping on North Manitou Island, from the National Park Service",
-          "https://www.nps.gov/slbe/planyourvisit/nmicamping.htm"
-        ],
-        [
-          "Backcountry camping at Sleeping Bear Dunes, from the National Park Service",
-          "https://www.nps.gov/slbe/planyourvisit/backcountrycamping.htm"
-        ]
-      ],
-      "camp_read": "page",
-      "sources": [
-        "https://www.nps.gov/slbe/planyourvisit/nmicamping.htm",
-        "https://www.nps.gov/slbe/planyourvisit/backcountrycamping.htm",
-        "https://www.nps.gov/slbe/planyourvisit/northmanitouisland.htm"
-      ]
-    },
     "grand-island": {
       "name": "Grand Island Loop",
       "where": "Hiawatha National Forest, around an island in Lake Superior near Munising",
@@ -1072,6 +1033,10 @@
     [
       "Mason Tract Pathway",
       "Shorter, and its rules were not looked up"
+    ],
+    [
+      "North Manitou Island Loop",
+      "OpenStreetMap names only 5 miles of its paths, in pieces, and the USGS trail map has none. No ferry in 2026 either"
     ]
   ],
   "to_check": [

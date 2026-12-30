@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent / "states"
 STATES = set("AL AR AZ CA CO CT DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY".split())
-KEYS = {"name", "where", "link", "rel", "ways", "loop", "go", "stops", "part", "states", "blaze", "note", "miles", "miles_from", "wikipedia", "camp", "allow", "camp_links", "camp_read", "sources", "limited", "usgs"}
+KEYS = {"name", "where", "link", "rel", "ways", "loop", "go", "stops", "part", "states", "blaze", "note", "miles", "miles_from", "wikipedia", "camp", "allow", "camp_links", "camp_read", "sources", "limited", "usgs", "ferries"}
 COLORS = {"", "white", "blue", "yellow", "red", "orange", "green", "purple", "pink", "brown", "black", "teal", "gray", "gold", "silver", "lime"}
 
 

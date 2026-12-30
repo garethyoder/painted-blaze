@@ -194,7 +194,6 @@
           -102.8
         ]
       ],
-      "loop": true,
       "blaze": "",
       "note": "No shade and no water. The park says that this hike can kill from April to September",
       "miles": 14,
@@ -230,7 +229,38 @@
         "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm",
         "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm",
         "https://www.nps.gov/thingstodo/backpacking-big-bend.htm"
-      ]
+      ],
+      "stops": [
+        [
+          -102.933,
+          29.21
+        ],
+        [
+          -102.926,
+          29.2249
+        ],
+        [
+          -102.9169,
+          29.2357
+        ],
+        [
+          -102.9063,
+          29.2544
+        ],
+        [
+          -102.8873,
+          29.2439
+        ],
+        [
+          -102.9003,
+          29.2419
+        ],
+        [
+          -102.9169,
+          29.2357
+        ]
+      ],
+      "part": true
     },
     "tejas": {
       "name": "Tejas Trail",
@@ -456,45 +486,6 @@
         "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Camping/Undevareas.shtml"
       ]
     },
-    "cross-timbers": {
-      "name": "Cross Timbers Hiking Trail",
-      "where": "Along the south shore of Lake Texoma, west from Juniper Point",
-      "link": "https://www.swt.usace.army.mil/Portals/41/docs/lakes/texoma/cross_timbers.pdf",
-      "ways": [
-        "^cross timbers",
-        [
-          33.78,
-          -96.99,
-          33.93,
-          -96.74
-        ]
-      ],
-      "go": "east",
-      "blaze": "",
-      "miles": 15,
-      "miles_from": "https://www.swt.usace.army.mil/Portals/41/docs/lakes/texoma/cross_timbers.pdf",
-      "wikipedia": null,
-      "camp": "Camp at the wilderness camps along the trail, or in the campgrounds of the recreation areas. Camping anywhere else at the lake is not allowed. Bring everything to the wilderness camps, water too: along the trail it is only in the developed parks.",
-      "allow": {
-        "*": "limited"
-      },
-      "camp_links": [
-        [
-          "Cross Timbers Hiking Trail, from the Corps of Engineers",
-          "https://www.swt.usace.army.mil/Portals/41/docs/lakes/texoma/cross_timbers.pdf"
-        ],
-        [
-          "Map of Lake Texoma, from the Corps of Engineers",
-          "https://www.swt.usace.army.mil/portals/41/docs/lakes/texoma/texlbmap.pdf"
-        ]
-      ],
-      "camp_read": "search",
-      "sources": [
-        "https://www.swt.usace.army.mil/Portals/41/docs/lakes/texoma/cross_timbers.pdf",
-        "https://www.swt.usace.army.mil/portals/41/docs/lakes/texoma/texlbmap.pdf",
-        "https://www.recreation.gov/camping/campgrounds/233527"
-      ]
-    },
     "caprock-canyons-trailway": {
       "name": "Caprock Canyons Trailway",
       "where": "An old railroad from South Plains on the Caprock through Quitaque and Turkey to Estelline",
@@ -614,7 +605,7 @@
       "where": "Lost Maples State Natural Area, around the canyons of the Sabinal River",
       "link": "https://tpwd.texas.gov/state-parks/lost-maples",
       "ways": [
-        "^(east|west|east[- ]west) trail",
+        "",
         [
           29.8,
           -99.62,
@@ -622,7 +613,6 @@
           -99.555
         ]
       ],
-      "loop": true,
       "blaze": "",
       "note": "A short loop, but one that the state parks name for a first night out",
       "miles": 6.7,
@@ -645,7 +635,46 @@
         "https://tpwd.texas.gov/state-parks/parks/things-to-do/hiking-in-state-parks",
         "https://tpwd.texas.gov/spdest/parkinfo/maps/gis/kmz/lost_maples_sna_trails.kmz",
         "https://tpwd.texas.gov/publications/pwdpubs/media/park_maps/pwd_mp_p4507_0074g.pdf"
-      ]
+      ],
+      "stops": [
+        [
+          -99.5861,
+          29.8269
+        ],
+        [
+          -99.5735,
+          29.831
+        ],
+        [
+          -99.5658,
+          29.8256
+        ],
+        [
+          -99.5708,
+          29.8166
+        ],
+        [
+          -99.5764,
+          29.8166
+        ],
+        [
+          -99.581,
+          29.8197
+        ],
+        [
+          -99.6023,
+          29.8228
+        ],
+        [
+          -99.595,
+          29.83
+        ],
+        [
+          -99.5861,
+          29.8269
+        ]
+      ],
+      "part": true
     }
   },
   "left_out": [
@@ -688,6 +717,10 @@
     [
       "Eagle Rock Loop",
       "It is in Arkansas"
+    ],
+    [
+      "Cross Timbers Hiking Trail",
+      "Its line is not on a public map"
     ]
   ],
   "to_check": [

@@ -871,31 +871,36 @@
     },
     "florida-trail-blackwater": {
       "name": "Florida Trail (Blackwater side trail)",
-      "where": "Side trail from Eglin through Blackwater River State Forest to the Alabama line. The Eastern Continental Trail goes this way",
+      "where": "Side trail through Blackwater River State Forest, from the Juniper Creek Trail by the Jackson Red Ground and Wiregrass Trails to the Alabama line. The Eastern Continental Trail goes this way",
       "link": "https://floridatrail.org/the-florida-trail-by-region/",
-      "rel": [
-        14480287
-      ],
       "stops": [
         [
-          -86.8548,
-          30.6328
+          -86.8821,
+          30.7049
         ],
         [
-          -86.8881,
-          30.6618
+          -86.8918,
+          30.7304
         ],
         [
-          -86.8822,
-          30.712
+          -86.863,
+          30.8013
         ],
         [
-          -86.8839,
-          30.7854
+          -86.789,
+          30.85
         ],
         [
-          -86.7,
-          30.9051
+          -86.7268,
+          30.8798
+        ],
+        [
+          -86.6988,
+          30.9047
+        ],
+        [
+          -86.7376,
+          30.9333
         ],
         [
           -86.776,
@@ -904,8 +909,6 @@
       ],
       "part": true,
       "blaze": "blue",
-      "miles": 45.9,
-      "miles_from": "https://floridatrail.org/wp-content/uploads/2024/09/Data-Book-Intro-Red-Website.docx",
       "wikipedia": null,
       "camp": "In Blackwater River State Forest and on the Hutton land camp only at the marked campsites, all year.",
       "allow": {
@@ -934,7 +937,17 @@
         "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006",
         "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Blackwater-River-State-Forest",
         "https://floridatrail.org/trail-closures-and-notices/"
-      ]
+      ],
+      "ways": [
+        "^(florida trail|juniper creek trail|jackson red ground|wiregrass trail)",
+        [
+          30.6,
+          -86.95,
+          31.01,
+          -86.6
+        ]
+      ],
+      "miles": null
     },
     "eastern-continental-trail-keys": {
       "name": "Eastern Continental Trail (Key West to Big Cypress)",
@@ -1036,7 +1049,7 @@
       "where": "Four loops in the Citrus Tract of Withlacoochee State Forest, near Inverness",
       "link": "https://suncoast.floridatrail.org/web/citrus_hiking_trail.php",
       "ways": [
-        "citrus.*(trail|loop)|^loop [a-d]\\b|^florida (national scenic )?trail",
+        "^citrus (hiking )?trail",
         [
           28.68,
           -82.5,
@@ -1044,7 +1057,6 @@
           -82.32
         ]
       ],
-      "loop": true,
       "miles": 40.6,
       "miles_from": "https://floridatrail.org/the-florida-trail-by-region/",
       "camp": "Camp only in the camp zones on Loops B, C and D, inside the trees with yellow bands. The first to come gets the place. Make only a small fire to cook. Carry out your trash.",
@@ -1069,7 +1081,68 @@
         "https://floridatrail.org/the-florida-trail-by-region/",
         "https://ccmedia.fdacs.gov/content/download/82291/file/Citrus%20Hiking%20Trails%20Revised%2003-2018.pdf",
         "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
-      ]
+      ],
+      "usgs": [
+        "Withlacoochee - Citrus Tract",
+        "B Trail",
+        "C Trail",
+        "Trail A",
+        "C Trail / D Trail",
+        "B Trail / C Trail",
+        "Citrus A Trail / Citrus B Trail"
+      ],
+      "stops": [
+        [
+          -82.4067,
+          28.8243
+        ],
+        [
+          -82.4452,
+          28.8349
+        ],
+        [
+          -82.4482,
+          28.7852
+        ],
+        [
+          -82.4313,
+          28.7477
+        ],
+        [
+          -82.3877,
+          28.7426
+        ],
+        [
+          -82.3811,
+          28.7587
+        ],
+        [
+          -82.4111,
+          28.7712
+        ],
+        [
+          -82.4258,
+          28.7958
+        ],
+        [
+          -82.3937,
+          28.805
+        ],
+        [
+          -82.3878,
+          28.8171
+        ],
+        [
+          -82.3794,
+          28.8299
+        ],
+        [
+          -82.4067,
+          28.8243
+        ]
+      ],
+      "part": true,
+      "note": "The map leads around the outside of its four loops, which are about 40 miles in all"
     },
     "richloam-withlacoochee": {
       "name": "Richloam Hiking Trail",
@@ -1108,46 +1181,6 @@
         "https://suncoast.floridatrail.org/web/richloam_hiking_trail.php",
         "https://floridatrail.org/the-florida-trail-by-region/",
         "https://ccmedia.fdacs.gov/content/download/82304/file/RichloamHikingTrailBrochure-032020.pdf",
-        "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
-      ]
-    },
-    "croom-withlacoochee": {
-      "name": "Croom Hiking Trail",
-      "where": "Three loops in the Croom Tract of Withlacoochee State Forest, near Brooksville",
-      "link": "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Withlacoochee-State-Forest",
-      "ways": [
-        "croom.*(trail|loop)|^loop [a-c]\\b|^florida (national scenic )?trail",
-        [
-          28.53,
-          -82.36,
-          28.64,
-          -82.18
-        ]
-      ],
-      "loop": true,
-      "blaze": "yellow",
-      "miles": 20.1,
-      "miles_from": "https://floridatrail.org/the-florida-trail-by-region/",
-      "camp": "Camp only in the two primitive camp zones, West and East, inside the trees with yellow bands. Make only a small fire to cook.",
-      "allow": {
-        "*": "limited"
-      },
-      "camp_links": [
-        [
-          "The Florida Forest Service’s leaflet for the trail",
-          "https://ccmedia.fdacs.gov/content/download/115593/file/croom-hiking-trail-brochure.pdf"
-        ],
-        [
-          "Florida’s rule for camping in state forests",
-          "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
-        ]
-      ],
-      "camp_read": "page",
-      "wikipedia": null,
-      "sources": [
-        "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Withlacoochee-State-Forest",
-        "https://floridatrail.org/the-florida-trail-by-region/",
-        "https://ccmedia.fdacs.gov/content/download/115593/file/croom-hiking-trail-brochure.pdf",
         "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
       ]
     },
@@ -1279,6 +1312,10 @@
       "sources": [
         "https://www.fdacs.gov/Forest-Wildfire/Our-Forests/State-Forests/Lake-Wales-Ridge-State-Forest",
         "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5I-4-006"
+      ],
+      "usgs": [
+        "Lake Wales Ridge State Forest Trail",
+        "Arbukle Tract Trail"
       ]
     },
     "coastal-prairie": {
@@ -1347,6 +1384,10 @@
     [
       "Florida Coast-to-Coast Trail, Withlacoochee State Trail, Palatka-Lake Butler State Trail",
       "Paved bicycle and rail trails. The Florida Trail uses parts of some"
+    ],
+    [
+      "Croom Hiking Trail",
+      "Public maps have only pieces of its three loops"
     ]
   ],
   "to_check": [

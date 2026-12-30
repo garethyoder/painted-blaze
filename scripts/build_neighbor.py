@@ -18,7 +18,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from itertools import accumulate
+from itertools import accumulate, combinations
 from pathlib import Path
 
 import geopandas as gpd
@@ -139,6 +139,9 @@ def ring(parts, start=None):
     ends = [shapely.Point(p.coords[i]) for p in parts for i in (0, -1)]
     links = [shapely.shortest_line(e, shapely.union_all([p for p in parts if p.distance(e) > 1])) for e in ends if any(1 < p.distance(e) < 200 for p in parts)] if len(parts) > 1 else []
     faces = list(shapely.polygonize([shapely.node(shapely.union_all([net, *links]))]).geoms)
+    if not faces:  # one line that goes all the way around, but whose ends do not quite meet
+        links = [shapely.LineString([a, b]) for a, b in combinations(ends, 2) if 1 < a.distance(b) < 200]
+        faces = list(shapely.polygonize([shapely.node(shapely.union_all([net, *links]))]).geoms)
     assert faces, "no loop found"
     whole = shapely.union_all(faces)
     whole = max(shapely.get_parts(whole), key=lambda g: g.area)
@@ -198,7 +201,7 @@ def route(state, tid, t, osm, out, roads, told, shapes):
         stops = [np.array(p.coords[0]) for p in gpd.GeoSeries([shapely.Point(s) for s in t["stops"]], crs=4326).to_crs(METRIC)]
     else:
         stops = far_ends(inland, t["go"])
-    way, breaks, rest = follow(parts, stops)
+    way, breaks, rest = follow(parts, stops, touch=40)
     rest = [] if t.get("part") else rest
     # A trail along the line steps across it again and again. Less than half a mile on the other side does not cut it.
     steps = [p for p in lines(shapely.LineString(way).difference(area)) if p.length < 0.5 * MILE]
@@ -216,7 +219,11 @@ def route(state, tid, t, osm, out, roads, told, shapes):
     near = osm.ways(ways.total_bounds + [-0.001, -0.001, 0.001, 0.001], close=geoms.buffer(30).to_crs(4326).values)
     near = near[near.highway.isin(ROADS) | near.id.isin(ways.id)].to_crs(METRIC)
     near = near.iloc[near.sindex.query(shapes[tid], predicate="dwithin", distance=25)]
-    called = lambda w: None if w.highway in PATHS else w.name or json.loads(w.tags).get("ref") or "Road without a name"
+    def called(w):
+        """The name of the road that this is, or None for a path. One that is closed for repairs says elsewhere what it was."""
+        tags = json.loads(w.tags)
+        return None if tags.get("construction" if w.highway == "construction" else "highway") in PATHS else w.name or tags.get("ref") or "Road without a name"
+
     named = gpd.GeoDataFrame({"road": [called(w) for w in near.itertuples(index=False)]}, geometry=near.geometry.values, crs=METRIC)
     drawn = [p.simplify(4) for p in main_line + side]
     coords = [[[round(x, 5), round(y, 5)] for x, y in np.array(g.coords)[:, :2]] for g in wgs(drawn)]
@@ -232,7 +239,7 @@ def route(state, tid, t, osm, out, roads, told, shapes):
     back = total > 2 and math.dist(main_line[0].coords[0][:2], main_line[-1].coords[-1][:2]) < 300
     out.append(dict(id=tid, name=t["name"], miles=f"{total:.1f}" if total < 100 else f"{total:.0f}", kind="Loop" if t.get("loop") or back else "Point to point", where=t["where"], note=t.get("note", ""),
                     link=t.get("link"), limited=t.get("limited", False), states=t.get("states", [state]), mapped=round(total, 1), side=round(sum(p.length for p in side) / MILE, 1), partial=sum(missing) >= 0.25,
-                    legs=[round(m, 3) for m in legs], between=between, sources=["OpenStreetMap"], roads=followed, lines=coords))
+                    legs=[round(m, 3) for m in legs], between=between, **({"ferries": True} if t.get("ferries") else {}), sources=["OpenStreetMap"], roads=followed, lines=coords))
     print(f"{t['name']:50}{total:7.1f} mi  side {out[-1]['side']:5.1f}  on roads {sum(b - a for a, b, _ in followed):5.1f}  gaps {between}", flush=True)
 
 

@@ -395,7 +395,6 @@
           -106.84
         ]
       ],
-      "go": "north",
       "blaze": "",
       "note": "To hot springs, and back the same way",
       "miles": 8.5,
@@ -420,6 +419,16 @@
         "https://www.fs.usda.gov/r02/whiteriver/recreation/trails/conundrum-creek-trailhead-1981",
         "https://www.recreation.gov/permits/4675333",
         "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness"
+      ],
+      "stops": [
+        [
+          -106.8561,
+          39.1192
+        ],
+        [
+          -106.8914,
+          39.0117
+        ]
       ]
     },
     "lost-creek-loop": {
@@ -552,7 +561,7 @@
       "where": "Indian Peaks Wilderness near Nederland, over Pawnee Pass and Buchanan Pass",
       "link": "https://www.fs.usda.gov/r02/arp/recreation/indian-peaks-wilderness",
       "ways": [
-        "pawnee pass|buchann?an pass|cascade creek|beaver creek|mitchell|long lake|brainard",
+        "",
         [
           40.055,
           -105.72,
@@ -560,7 +569,6 @@
           -105.55
         ]
       ],
-      "loop": true,
       "blaze": "",
       "miles": null,
       "wikipedia": null,
@@ -582,7 +590,46 @@
       "sources": [
         "https://www.recreation.gov/permits/4675318",
         "https://www.fs.usda.gov/r02/arp/recreation/indian-peaks-wilderness"
-      ]
+      ],
+      "stops": [
+        [
+          -105.5846,
+          40.0779
+        ],
+        [
+          -105.631,
+          40.0741
+        ],
+        [
+          -105.6611,
+          40.0888
+        ],
+        [
+          -105.6973,
+          40.1096
+        ],
+        [
+          -105.6448,
+          40.1281
+        ],
+        [
+          -105.6045,
+          40.133
+        ],
+        [
+          -105.5772,
+          40.1304
+        ],
+        [
+          -105.5812,
+          40.0836
+        ],
+        [
+          -105.5846,
+          40.0779
+        ]
+      ],
+      "part": true
     },
     "zirkel-circle": {
       "name": "Zirkel Circle",
@@ -666,12 +713,6 @@
       "name": "Rainbow Trail",
       "where": "San Isabel National Forest, along the east foot of the Sangre de Cristo Mountains and west past Salida toward Marshall Pass",
       "link": "https://www.fs.usda.gov/r02/psicc/recreation/trails/rainbow-trail-1336-san-carlos-ranger-district",
-      "rel": [
-        1627010,
-        6623518,
-        6632398
-      ],
-      "go": "south",
       "blaze": "",
       "note": "Motorcycles and bicycles may use it too",
       "miles": 105,
@@ -703,6 +744,25 @@
         "https://www.fs.usda.gov/r02/psicc/alerts/food-storage-prohibitions-pike-san-isabel-national-forests",
         "https://www.fs.usda.gov/r02/psicc/wilderness",
         "https://www.fs.usda.gov/r02/psicc/alerts/psicc-occupancy-and-use-restrictions"
+      ],
+      "ways": [
+        "^rainbow (trail|- 1336|\\(crest)",
+        [
+          37.85,
+          -106.25,
+          38.55,
+          -105.4
+        ]
+      ],
+      "stops": [
+        [
+          -105.4375,
+          37.8961
+        ],
+        [
+          -106.1751,
+          38.365
+        ]
       ]
     },
     "chinese-wall-loop": {

@@ -41,6 +41,8 @@ test.describe("on the way", () => {
     await page.evaluate(() => app.select("old-loggers", true));
     await expect(page.locator("#trail-body")).toContainText("feet up");
     await page.evaluate(() => app.select("dolly-sods", true));
+    await expect(page.locator("#getting")).toContainText("no connection to get them");
+    await page.waitForFunction(() => !app.map.isMoving()); // where the map stops, it looks for the details by itself
     off = false;
     await page.locator("#getting").getByRole("button", { name: "Try again" }).click();
     await expect(page.locator("#trail-body")).toContainText("feet up");
@@ -48,10 +50,10 @@ test.describe("on the way", () => {
 
   test("coming close on the map gets the details of the trails there", async ({ page }) => {
     const errors = await open(page, { id: null });
-    await page.evaluate(() => app.map.jumpTo({ center: [-77.47, 39.65], zoom: 6 }));
+    await page.evaluate(() => { app.map.jumpTo({ center: [-77.47, 39.65], zoom: 6 }); });
     await page.waitForTimeout(300);
     expect(await has(page, "catoctin")).toBe(false);
-    await page.evaluate(() => app.map.jumpTo({ center: [-77.47, 39.65], zoom: 11 }));
+    await page.evaluate(() => { app.map.jumpTo({ center: [-77.47, 39.65], zoom: 11 }); });
     await expect.poll(() => has(page, "catoctin")).toBe(true);
     expect(await has(page, "devils-path")).toBe(false);
     // Its places and side trails are on the map as well.
@@ -91,5 +93,30 @@ test("a state that someone looked at opens with no service, without anyone savin
   await expect(page.locator("#trail-body")).toContainText("feet up");
   await page.evaluate(() => app.select("devils-path"));
   await expect(page.locator("#getting")).toContainText("no connection to get them");
+  expect(errors).toEqual([]);
+});
+
+test("the page says where a part of the trail is not on the map, in both directions", async ({ page }, info) => {
+  const errors = await open(page, { id: "long-path" }), holes = page.locator("#trail-body .holes");
+  await page.waitForFunction(() => window.details.has("long-path"));
+  const { gaps, total } = await page.evaluate(() => { const t = app.byId.get("long-path"), all = t.between.filter(([size, outside]) => !outside && size >= 0.1); return { gaps: all.length, total: t.mapped }; });
+  expect(gaps).toBeGreaterThan(2);
+  await expect(holes).toContainText("Not all of it is on this map");
+  await expect(holes.locator("button")).toHaveCount(gaps);
+  const sizes = async () => [...(await holes.innerText()).matchAll(/mile ([\d.]+) \(([\d.]+) miles?\)/g)].map(([, mile, size]) => [Number(mile), Number(size)]);
+  const there = await sizes();
+  await holes.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: info.outputPath("holes.png") });
+  await page.locator("#turn").click();
+  const back = await sizes();
+  expect(back.map(([, size]) => size)).toEqual(there.map(([, size]) => size).reverse());
+  for (const [i, [mile]] of back.entries()) expect(Math.abs(mile + there.at(-1 - i)[0] - total)).toBeLessThan(0.5);
+  // A click shows the trail around the hole.
+  await holes.locator("button").first().click();
+  await expect(page.locator("#trail-body")).toContainText(/Mile [\d.]+ to [\d.]+/);
+  // A trail without one says nothing.
+  await page.evaluate(() => app.select("catoctin"));
+  await expect(page.locator("#trail-name")).toHaveText("Catoctin Trail");
+  await expect(holes).toHaveCount(0);
   expect(errors).toEqual([]);
 });

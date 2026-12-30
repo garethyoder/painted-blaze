@@ -393,6 +393,8 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - Side trails go two steps out from a main trail, and up to 5 miles from it (T4).
 - Where nobody has checked a new trail's camping rules, its page says so and tells people to ask (T3).
 - The list has a choice of state, and the map starts with all of them (T3).
+- Where the line of a trail has a hole, its page says at which mile, how wide the hole is, and that the miles do not count it (T7). A ferry is called
+  a ferry.
 
 ## Limits
 

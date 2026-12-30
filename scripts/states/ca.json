@@ -849,7 +849,6 @@
       "rel": [
         16490843
       ],
-      "loop": true,
       "blaze": "",
       "miles": 48.2,
       "miles_from": "https://www.nps.gov/yose/planyourvisit/tuolumne-meadows-backpacking-trails.htm",
@@ -874,6 +873,28 @@
         "https://www.nps.gov/yose/planyourvisit/wildregs.htm",
         "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
         "https://www.openstreetmap.org/relation/16490843"
+      ],
+      "stops": [
+        [
+          -119.471,
+          37.8254
+        ],
+        [
+          -119.4391,
+          37.7534
+        ],
+        [
+          -119.3427,
+          37.8004
+        ],
+        [
+          -119.412,
+          37.9016
+        ],
+        [
+          -119.471,
+          37.8255
+        ]
       ]
     },
     "grand-canyon-tuolumne": {
@@ -917,7 +938,6 @@
       "rel": [
         15402289
       ],
-      "go": "north",
       "blaze": "",
       "note": "The two ends are some miles apart by road",
       "miles": null,
@@ -949,6 +969,28 @@
         "https://www.nps.gov/seki/planyourvisit/minimum-impact-restrictions.htm",
         "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits",
         "https://www.openstreetmap.org/relation/15402289"
+      ],
+      "stops": [
+        [
+          -118.5659,
+          37.1694
+        ],
+        [
+          -118.6053,
+          37.1129
+        ],
+        [
+          -118.7122,
+          37.1735
+        ],
+        [
+          -118.8041,
+          37.2538
+        ],
+        [
+          -118.6275,
+          37.2274
+        ]
       ]
     },
     "ohlone-wilderness": {

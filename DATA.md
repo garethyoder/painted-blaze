@@ -140,6 +140,16 @@ To add one, read the agency's own page, put the rule and the link into `CAMPING`
   Fork Mountain* is about the mountain, and *Mohawk Trail* is about an old route in Massachusetts and not the trail in Connecticut.
 - GBIF refuses a shape with many more than 140 corners with *400*, and too many requests with *429*. `build_people.py` does two at a time.
 - The site of the Pinhoti Trail Alliance has been taken over by advertising for gambling. Do not link to it.
+- **A trail that is closed for repairs** has `highway=construction` in OpenStreetMap, and what it was in `construction`. It is not a road. The tag can
+  also be months behind: in December 2026 the stairs at the footbridge of Harpers Ferry still had it, though they opened on
+  [November 20](https://www.nps.gov/choh/planyourvisit/byron-bridge.htm). So look at the page of the park before you write a note, as for the
+  North Kaibab Trail, which really was closed.
+- **The trail map of USGS** answers a search for a name with *403*. Ask it for an area and look for the name yourself, as `national` in
+  `scripts/build_neighbor.py` does.
+- **A point in `stops` that is beside the path** makes a trail too short, and nothing says so: the route starts at the nearest spot. That cost
+  the Appalachian Trail 12 miles at Bly Gap and one at Damascus. `python scripts/check_stops.py` finds such points.
+- **Loops whose paths have other names in OpenStreetMap** need `stops` at each junction, `ways` with an empty pattern, and `part`. Then the script takes
+  the shortest mapped way from one stop to the next. Compare the miles with the official ones, because it can take a shortcut.
 
 ### The estimated stars
 

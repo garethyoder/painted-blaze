@@ -52,6 +52,34 @@
           37.4828
         ],
         [
+          -112.2082,
+          37.5108
+        ],
+        [
+          -112.2058,
+          37.4417
+        ],
+        [
+          -112.1545,
+          37.3654
+        ],
+        [
+          -112.1401,
+          37.3278
+        ],
+        [
+          -112.1379,
+          37.2811
+        ],
+        [
+          -112.0888,
+          37.1314
+        ],
+        [
+          -112.0034,
+          37.0733
+        ],
+        [
           -112.0351,
           37.0012
         ]
@@ -278,7 +306,6 @@
           -110.95
         ]
       ],
-      "go": "west",
       "blaze": "",
       "note": "Mostly in the stream, past two arches and a natural bridge",
       "miles": 12.3,
@@ -298,6 +325,24 @@
       "sources": [
         "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm",
         "https://www.openstreetmap.org/relation/17920443"
+      ],
+      "stops": [
+        [
+          -111.1463,
+          37.43
+        ],
+        [
+          -111.0582,
+          37.4204
+        ],
+        [
+          -111.0276,
+          37.4164
+        ],
+        [
+          -110.9856,
+          37.4195
+        ]
       ]
     },
     "paria-canyon": {
@@ -572,57 +617,12 @@
         "https://www.blm.gov/visit/kane-gulch-ranger-station"
       ]
     },
-    "owl-fish-loop": {
-      "name": "Owl and Fish Canyons Loop",
-      "where": "Cedar Mesa, Bears Ears National Monument",
-      "link": "https://www.blm.gov/visit/fish-and-owl-canyons",
-      "ways": [
-        "(owl (creek|canyon)|fish (creek|canyon)|fish (and|&) owl|owl (and|&) fish)",
-        [
-          37.4,
-          -109.9,
-          37.52,
-          -109.72
-        ]
-      ],
-      "loop": true,
-      "blaze": "",
-      "note": "With a climb of 15 feet through a crack at the rim",
-      "miles": 17,
-      "miles_from": "https://www.blm.gov/visit/fish-and-owl-canyons",
-      "wikipedia": null,
-      "camp": "You need a permit for every night, $15 for each person and trip, from Recreation.gov up to 90 days ahead. Only 20 people a day may start at each trailhead, and groups may have at most 12. Camp at places that are well used already, and never in alcoves or near old houses. No campfires. Carry out toilet paper. Water is not certain: look at the BLM’s report first.",
-      "allow": {
-        "*": "limited"
-      },
-      "camp_links": [
-        [
-          "Cedar Mesa, permits",
-          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa"
-        ],
-        [
-          "Cedar Mesa, rules on Recreation.gov",
-          "https://www.recreation.gov/permits/445861"
-        ],
-        [
-          "Cedar Mesa, questions and answers",
-          "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs"
-        ]
-      ],
-      "camp_read": "page",
-      "sources": [
-        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedarmesa",
-        "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/utah/cedar-mesa/faqs",
-        "https://www.recreation.gov/permits/445861",
-        "https://www.blm.gov/visit/fish-and-owl-canyons"
-      ]
-    },
     "lower-muley-twist": {
       "name": "Lower Muley Twist Canyon",
       "where": "Capitol Reef National Park, from the Burr Trail Road to The Post",
       "link": "https://www.nps.gov/care/planyourvisit/lowermuley.htm",
       "ways": [
-        "(muley twist|post cut)",
+        "(muley twist|post cut|grand gulch trail)",
         [
           37.65,
           -111.08,
@@ -630,7 +630,6 @@
           -110.94
         ]
       ],
-      "loop": true,
       "blaze": "",
       "note": "A route without much of a path, with cairns on the cutoff",
       "miles": 15.4,
@@ -654,7 +653,26 @@
       "sources": [
         "https://www.nps.gov/care/planyourvisit/backpacking.htm",
         "https://www.nps.gov/care/planyourvisit/lowermuley.htm"
-      ]
+      ],
+      "stops": [
+        [
+          -110.9783,
+          37.8263
+        ],
+        [
+          -111.0017,
+          37.8196
+        ],
+        [
+          -110.9657,
+          37.7651
+        ],
+        [
+          -110.9783,
+          37.8263
+        ]
+      ],
+      "part": true
     },
     "henrys-fork": {
       "name": "Henrys Fork Trail (Kings Peak)",
@@ -704,7 +722,6 @@
           -110.33
         ]
       ],
-      "go": "north",
       "blaze": "",
       "miles": null,
       "wikipedia": null,
@@ -727,6 +744,24 @@
         "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-occupancy-and-use",
         "https://www.fs.usda.gov/r04/ashley/alerts/high-uintas-wilderness-campfire-closure",
         "https://www.wilderness.net/toolboxes/documents/signsPosters/high%20uintas%20th%20standard%20sign.pdf"
+      ],
+      "stops": [
+        [
+          -110.4012,
+          40.9286
+        ],
+        [
+          -110.4046,
+          40.923
+        ],
+        [
+          -110.4662,
+          40.822
+        ],
+        [
+          -110.4426,
+          40.78
+        ]
       ]
     },
     "dark-canyon-loop": {
@@ -734,7 +769,7 @@
       "where": "Dark Canyon Wilderness, Bears Ears National Monument, through Woodenshoe, Dark and Peavine Canyons",
       "link": null,
       "ways": [
-        "(wooden ?shoe|dark canyon|peavine)",
+        "",
         [
           37.6,
           -110.15,
@@ -742,7 +777,6 @@
           -109.7
         ]
       ],
-      "loop": true,
       "blaze": "",
       "note": "With a stretch of forest road between the two trailheads",
       "miles": 40,
@@ -767,7 +801,38 @@
         "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness-loop",
         "https://www.fs.usda.gov/r04/manti-lasal/recreation/dark-canyon-wilderness",
         "https://www.visitutah.com/things-to-do/backpacking/canyon-country-southern-utah/dark-canyon-wilderness"
-      ]
+      ],
+      "stops": [
+        [
+          -109.919,
+          37.6696
+        ],
+        [
+          -110.019,
+          37.834
+        ],
+        [
+          -110.0008,
+          37.8286
+        ],
+        [
+          -109.8683,
+          37.7989
+        ],
+        [
+          -109.8464,
+          37.7193
+        ],
+        [
+          -109.8822,
+          37.66
+        ],
+        [
+          -109.919,
+          37.6696
+        ]
+      ],
+      "part": true
     },
     "great-western-boulder": {
       "name": "Great Western Trail (Boulder Mountain to Johns Valley)",
@@ -947,6 +1012,10 @@
     [
       "Four Lakes Basin and Naturalist Basin",
       "Short trips that begin on the Uinta Highline Trail, which is on the map"
+    ],
+    [
+      "Owl and Fish Canyons Loop",
+      "Only the Owl Canyon half is on a public map"
     ]
   ],
   "to_check": [

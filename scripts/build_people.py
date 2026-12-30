@@ -40,12 +40,15 @@ def shapes(trail):
     east = 111_320 * math.cos(math.radians(trail.get("north", 41)))
 
     def cut(part):
-        shape = part.simplify(40).buffer(REACH, quad_segs=1).simplify(10)
-        if len(shape.exterior.coords) > CORNERS:
-            for a, b in ((0, 0.5), (0.5, 1)):
-                yield from cut(shapely.ops.substring(part, a, b, normalized=True))
-        else:
-            yield "POLYGON((" + ",".join(f"{x / east:.5f} {y / north:.5f}" for x, y in shapely.geometry.polygon.orient(shapely.Polygon(shape.exterior), 1.0).exterior.coords) + "))"
+        shape = part.simplify(40).buffer(REACH, quad_segs=1)
+        # GBIF refuses a shape that crosses itself, and a simpler outline sometimes does.
+        for tidy in (shape.simplify(10), shape):
+            text = "POLYGON((" + ",".join(f"{x / east:.5f} {y / north:.5f}" for x, y in shapely.geometry.polygon.orient(shapely.Polygon(tidy.exterior), 1.0).exterior.coords) + "))"
+            if len(tidy.exterior.coords) <= CORNERS and shapely.from_wkt(text).is_valid:
+                yield text
+                return
+        for a, b in ((0, 0.5), (0.5, 1)):
+            yield from cut(shapely.ops.substring(part, a, b, normalized=True))
     for line in trail["lines"][:len(trail["legs"])]:
         whole = shapely.LineString([(x * east, y * north) for x, y in line])
         count = max(1, round(whole.length / PIECE))

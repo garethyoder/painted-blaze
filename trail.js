@@ -111,6 +111,20 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
         whole() && days[1] > 1 && now.guide.allow?.["*"] !== "no" ? `, or ${days[0] === days[1] ? days[0] : `${days[0]} to ${days[1]}`} days at 8 to 12 miles a day.` : "."));
   }
 
+  // Where the line has a hole, because the map that it is made from has nothing there. The miles do not count those.
+  function holes() {
+    const { trail: t, route: { legs } } = now, back = turned.has(t.id);
+    const found = legs.slice(0, -1).map((leg, i) => ({ mile: leg.to, size: t.between?.[back ? legs.length - 2 - i : i] ?? [0, true] }))
+      .filter(({ mile, size: [long, outside] }) => !outside && long >= 0.1 && mile >= now.from && mile <= now.to);
+    if (!found.length) return null;
+    const total = found.reduce((sum, { size }) => sum + size[0], 0), shown = found.slice(0, 8);
+    const where = shown.flatMap(({ mile, size }, i) => [i ? ", " : "", jump(`mile ${mi(mile)}`, Math.max(0, mile - 1), Math.min(now.route.miles, mile + 1)), ` (${miles(size[0])})`]);
+    const rest = found.length > shown.length ? ` and ${count(found.length - shown.length, "more place")}` : "";
+    return h("section", { className: "holes" }, h("h3", {}, t.ferries ? "Ferries" : "Not all of it is on this map"),
+      t.ferries ? h("p", {}, "The trail goes on by ferry at ", where, rest, ". Look up the timetable first. The miles above do not count the ferries.")
+        : h("p", {}, `About ${miles(total)} are missing, in a straight line, and the miles above do not count them. That is at `, where, rest, ". The trail may well go on there, so get the official map or ask the club before you walk it."));
+  }
+
   function flyover() {
     const go = h("button", { id: "fly" }, `Fly over ${whole() ? "the trail" : "this stretch"} in 3D`);
     go.addEventListener("click", () => onFly(now.from, now.to));
@@ -348,7 +362,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       saveBox(now.trail.id, whole() ? null : [now.from, now.to].map((mile) => Math.round(turnMile(now.trail.id, mile) * 100) / 100).sort((a, b) => a - b)),
       g.alerts && h("section", { className: "alert" }, h("h3", {}, "Notices"), g.alerts.map((a) => h("p", {}, h("b", {}, `${a.when}. `), note(a.text), " ", link("Source", a.link))), h("p", { className: "small" }, `Read on ${read}. Check for newer ones before you go.`)),
       t.limited && !now.guide.allow?.["*"] && h("p", { className: "alert" }, "Few legal places to camp. Plan each night before you go."),
-      direction(), numbers(), facts(), ratings(now.trail.id), water(), camping(), beds(), parking(), food(), roads(), connections(), sideTrails(), branches(), sights(), planning(), byMile(),
+      direction(), numbers(), holes(), facts(), ratings(now.trail.id), water(), camping(), beds(), parking(), food(), roads(), connections(), sideTrails(), branches(), sights(), planning(), byMile(),
       h("p", { className: "small" }, `Miles are measured along the line on this map, so they can differ from guidebooks and trail signs. ${t.states ? "Nobody has read this trail’s own rules and notices for this map yet, so look at its page first." : `Trail notes are from the trails’ own pages, read on ${read}.`} For planning only: carry a current official map.`),
     ].flat().filter(Boolean));
   }

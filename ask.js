@@ -146,6 +146,8 @@ window.ask = (() => {
   place("(?:near(?:by)?(?: to)?|close to|around|not far from|by|outside(?: of)?|closest to|nearest(?: to)?|from|driving distance (?:of|from|to))", (town) => nearTown(town, NEAR, `near ${town.name}`));
 
   rule("near(?:by)? (?:me|here|my (?:home|house|place))|close to (?:me|home|here)|around (?:me|here)|nearby", ([found]) => ({ unknown: found }));
+  // Some notes have the word, such as for the dogs that guard sheep. That says nothing about bringing one, and most rules are not known.
+  rule("(dogs?|pupp(?:y|ies)|pets?)(?:[- ]friendly)?", ([, one]) => ({ unknown: one }));
 
   // Feet, days and miles.
   rule(`(${LESS}|${MORE}) ${NUM} ?(?:feet|foot|ft|')(?: (?:of|in))?(?: (?:climb(?:ing)?|elevation(?: gain)?|gain|ascent|up))?`, ([, way, feet]) => {

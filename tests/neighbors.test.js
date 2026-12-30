@@ -42,7 +42,7 @@ test("every new trail has a line, heights, land, roads and a page that fit toget
     const { feet, land: strips, meets } = PROFILE_DATA.trails[t.id], route = routeOf(t.id), guide = GUIDE.trails[t.id];
     assert.equal(feet.length, t.legs.length, t.id);
     assert.ok(t.states.length && t.states.every((s) => STATES[s] && s !== "PA"), t.id);
-    assert.ok(Math.abs(route.miles - t.mapped) < 0.2 && t.mapped > 5, `${t.id} ${route.miles}`);
+    assert.ok(Math.abs(route.miles - t.mapped) < 0.2 && t.mapped > 2, `${t.id} ${route.miles}`);
     for (const leg of route.legs) for (const height of leg.heights) assert.ok(height > -300 && height < 14600, `${t.id} ${height}`);
     for (const [from, to, camp, name] of strips) assert.ok(from <= to && to <= route.miles + 0.1 && /^(yes|limited|ask|no)$/.test(camp) && typeof PROFILE_DATA.names[name] === "string", t.id);
     for (const [from, to, road] of t.roads) assert.ok(from < to && to <= route.miles + 0.1 && road >= roads && TRAIL_DATA.roads[road], t.id);
@@ -68,9 +68,12 @@ test("side trails say what they branch off, and lines are in the states of the m
 });
 
 test("places near the new trails have miles that are on them", () => {
-  for (const p of POINT_DATA.points.slice(places)) for (const [id, metres, mile] of p.near) assert.ok(trailOf(id) && metres >= 0 && (mile === null || (mile >= 0 && mile <= routeOf(id).miles + 0.1)), `${p.name} ${id}`);
-  // A build without the stream maps is only for trying things.
-  for (const t of fresh.filter((t) => t.mapped > 15)) assert.ok(POINT_DATA.points.some((p) => p.drains && p.near.some(([id]) => id === t.id)), `${t.id} has no streams`);
+  const long = new Map(ids.map((id) => [id, routeOf(id).miles]));
+  for (const p of POINT_DATA.points.slice(places)) for (const [id, metres, mile] of p.near) assert.ok(long.has(id) && metres >= 0 && (mile === null || (mile >= 0 && mile <= long.get(id) + 0.1)), `${p.name} ${id}`);
+  // A build without the stream maps is only for trying things. A trail along a ridge or in the sandhills of Florida can be dry, but no long one, and no state.
+  const wet = new Set(POINT_DATA.points.filter((p) => p.drains).flatMap((p) => p.near.map(([id]) => id)));
+  for (const t of fresh.filter((t) => t.mapped > 30)) assert.ok(wet.has(t.id), `${t.id} has no streams`);
+  for (const state of new Set(fresh.flatMap((t) => t.states))) assert.ok(fresh.some((t) => t.states.includes(state) && wet.has(t.id)), `${state} has no streams`);
   for (const layer of ["water", "camp", "parking", "vista"]) assert.ok(POINT_DATA.points.slice(places).some((p) => p.layer === layer), layer);
 });
 

@@ -767,6 +767,18 @@
           43.7612
         ],
         [
+          -122.0508,
+          43.7538
+        ],
+        [
+          -122.0625,
+          43.7094
+        ],
+        [
+          -122.0319,
+          43.6957
+        ],
+        [
           -122.0035,
           43.7569
         ]
@@ -794,7 +806,8 @@
         "https://www.fs.usda.gov/r06/willamette/recreation/trails/jim-weaver-loop-trail-waldo-lake-trail-3590",
         "https://www.fs.usda.gov/r06/willamette/recreation/waldo-lake-area",
         "https://www.fs.usda.gov/r06/willamette/permits/central-cascades-wilderness-permits"
-      ]
+      ],
+      "part": true
     },
     "rogue-umpqua-divide": {
       "name": "Rogue-Umpqua Divide Trail",

@@ -192,7 +192,7 @@ test("a trip is planned on a computer, with a right-click and from the list of c
   await page.mouse.move(x, y); await page.mouse.down({ button: "right" }); await page.mouse.move(x + 60, y, { steps: 5 }); await page.mouse.up({ button: "right" });
   await expect(box).toHaveCount(0);
   expect(await page.evaluate(() => Math.abs(app.map.getBearing()))).toBeGreaterThan(5);
-  await page.evaluate(() => app.map.jumpTo({ bearing: 0 }));
+  await page.evaluate(() => { app.map.jumpTo({ bearing: 0 }); });
   // The trail's page is behind the other tab, just as it was left.
   await tab(page, "Trails");
   await page.locator("summary", { hasText: "Shelters and campsites" }).click();

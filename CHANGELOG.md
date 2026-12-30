@@ -15,7 +15,7 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 - @NEW@ backpacking trails, so that the map now has some in all of the lower 48 states. They have their side trails and connectors, water,
   camps, shelters, parking, vistas and heights, like the others
 - The long trails from end to end, in pieces: the Appalachian, the North Country, the Pacific Crest, the Continental Divide and many more.
-  Where a part is missing on the map that this one is made from, the trail's page says so
+  Where a part is missing on the map that this one is made from, the trail's page says at which mile, and how much
 - Every trail has *Stars* for its popularity. Where Wikipedia has no page about a trail, they are an estimate from how many people recorded
   plants and animals along it. Those stand in a dashed box
 - A question can name a town in the new states, such as "a loop near Asheville" or "near Boise". Where two states have a town with

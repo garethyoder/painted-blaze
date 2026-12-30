@@ -1,7 +1,7 @@
 # One file for each state
 
 `xx.json` says which backpacking trails of a state are on the map, and where every fact about them is from. `neighbors.py` reads these files, and
-has the states that came first. `python scripts/check_state.py xx` checks a file.
+has the states that came first. `python scripts/check_state.py xx` checks a file, and `python scripts/check_stops.py XX` whether the points in `stops` are on the paths.
 
 ```json
 {
@@ -36,11 +36,13 @@ has the states that came first. `python scripts/check_state.py xx` checks a file
 | `where` | One line about the area and, if it is a line, its two ends |
 | `link` | The page of the club or agency that looks after it, which somebody opened. `null` if there is none |
 | `rel` | The relations in OpenStreetMap that make up its line, or |
-| `ways` | for a trail without a relation: `["^berryman trail", [south, west, north, east]]`, a pattern for the names of its paths and a box around it in degrees |
+| `ways` | for a trail without a relation: `["^berryman trail", [south, west, north, east]]`, a pattern for the names of its paths and a box around it in degrees. An empty pattern, `""`, takes every path in the box, and needs `stops` and `part` |
 | `loop` | `true`: it ends where it starts |
 | `go` | Not for a loop: the end that comes first, `south`, `north`, `east` or `west`. Take the one that the club's guide starts with, or `south` or `west` |
-| `stops` | In place of `go`, if the ends are not the points farthest apart, or for a piece of a relation: `[[west, north], [west, north]]`, start and end, in degrees as longitude and latitude |
-| `part` | `true` with `stops`: only the piece between them. The rest of the relation is another trail on the map |
+| `stops` | In place of `go`, if the ends are not the points farthest apart, or for a piece of a relation: `[[west, north], [west, north]]`, start and end, in degrees as longitude and latitude. There can be more in between: the route passes them in this order. For a loop out of several trails, the last is the same as the first |
+| `part` | `true` with `stops`: the shortest way on mapped paths from one to the next, and nothing else. Also for a piece of a relation whose rest is another trail on the map |
+| `usgs` | Only if OpenStreetMap has holes: a pattern, or a list of exact names, for lines from the USGS trail map that fill them. It needs `ways`, for its box |
+| `ferries` | `true` if the holes in its line are rides on a ferry, so that its page says so |
 | `states` | All states that it is mapped in, if there are more than this one: `["CO", "NM"]` |
 | `blaze` | A color only if a source says so. `""` if none does |
 | `note` | One short line for the list, if there is something to know |

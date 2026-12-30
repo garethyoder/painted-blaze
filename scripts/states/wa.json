@@ -6,10 +6,19 @@
       "name": "Pacific Crest Trail (southern Washington)",
       "where": "From the Bridge of the Gods past Mount Adams, the Goat Rocks and Mount Rainier to Snoqualmie Pass",
       "link": "https://www.pcta.org/discover-the-trail/",
-      "rel": [1285294, 1285818],
+      "rel": [
+        1285294,
+        1285818
+      ],
       "stops": [
-        [-121.9029, 45.66265],
-        [-121.4153, 47.42713]
+        [
+          -121.9029,
+          45.66265
+        ],
+        [
+          -121.4153,
+          47.42713
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -56,8 +65,14 @@
         1322978
       ],
       "stops": [
-        [-121.4153, 47.42713],
-        [-120.80008, 49.00002]
+        [
+          -121.4153,
+          47.42713
+        ],
+        [
+          -120.80008,
+          49.00002
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -99,10 +114,19 @@
       "name": "Pacific Northwest Trail (northeastern Washington)",
       "where": "From the line of Idaho through the Selkirks, Northport and the Kettle River Range to Sweat Creek, west of Republic",
       "link": "https://www.pnt.org/pnta/know-before-you-go/kettle-river-range/",
-      "rel": [3718820, 20310625],
+      "rel": [
+        3718820,
+        20310625
+      ],
       "stops": [
-        [-117.0322, 48.9459],
-        [-118.93073, 48.61793]
+        [
+          -117.0322,
+          48.9459
+        ],
+        [
+          -118.93073,
+          48.61793
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -145,8 +169,14 @@
         3718820
       ],
       "stops": [
-        [-118.93073, 48.61793],
-        [-121.01834, 48.83706]
+        [
+          -118.93073,
+          48.61793
+        ],
+        [
+          -121.01834,
+          48.83706
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -196,8 +226,14 @@
         3718820
       ],
       "stops": [
-        [-121.01834, 48.83706],
-        [-122.67272, 48.15913]
+        [
+          -121.01834,
+          48.83706
+        ],
+        [
+          -122.67272,
+          48.15913
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -251,8 +287,14 @@
         3718820
       ],
       "stops": [
-        [-122.75945, 48.11099],
-        [-124.73168, 48.16073]
+        [
+          -122.75945,
+          48.11099
+        ],
+        [
+          -124.73168,
+          48.16073
+        ]
       ],
       "part": true,
       "blaze": "",
@@ -592,8 +634,14 @@
         4829792
       ],
       "stops": [
-        [-120.8208, 47.5278],
-        [-120.7097, 47.5442]
+        [
+          -120.8208,
+          47.5278
+        ],
+        [
+          -120.7097,
+          47.5442
+        ]
       ],
       "note": "Aasgard Pass rises 1,900 feet in less than a mile",
       "miles_from": "https://www.wta.org/go-hiking/hikes/enchantment-lakes",
@@ -627,12 +675,31 @@
       "blaze": "",
       "wikipedia": null,
       "miles": 34,
-      "rel": [
-        14422311
-      ],
       "stops": [
-        [-120.8349, 48.0829],
-        [-120.8509, 48.0721]
+        [
+          -120.8349,
+          48.0829
+        ],
+        [
+          -120.8764,
+          48.1611
+        ],
+        [
+          -120.8824,
+          48.1697
+        ],
+        [
+          -120.9092,
+          48.1981
+        ],
+        [
+          -120.9784,
+          48.1707
+        ],
+        [
+          -120.8509,
+          48.0721
+        ]
       ],
       "note": "Over a steep snowfield without a trail at Spider Gap. The road closes the loop",
       "miles_from": "https://www.wta.org/go-hiking/hikes/spider-gap-buck-creek-pass-loop",
@@ -657,7 +724,17 @@
         "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/trails/buck-creek-trail",
         "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide",
         "https://www.wta.org/go-hiking/hikes/spider-gap-buck-creek-pass-loop"
-      ]
+      ],
+      "ways": [
+        "",
+        [
+          48.05,
+          -121.04,
+          48.27,
+          -120.79
+        ]
+      ],
+      "part": true
     },
     "ross-lake-east-bank": {
       "name": "East Bank Trail",
@@ -915,7 +992,10 @@
       "blaze": "",
       "wikipedia": null,
       "miles": 44.6,
-      "rel": [18623355, 20310625],
+      "rel": [
+        18623355,
+        20310625
+      ],
       "go": "south",
       "note": "The Pacific Northwest Trail follows a part of it",
       "miles_from": "https://www.fs.usda.gov/recarea/colville/recarea/?recid=67870",

@@ -4,15 +4,17 @@ USGS also answers questions about them on its server, but that is often slow, an
 maps, NHDPlus HR, and have the same names for everything. The first run gets the basins that the trails cross, 40 to 900 MB each, and
 keeps the layers that count in scripts/cache/rivers/, 30 to 150 MB for each basin. Delete the folder to get new ones.
 """
+import contextlib
 import json
 import math
 import re
 import shutil
+import time
 import urllib.parse
 import urllib.request
 import warnings
 import zipfile
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
 
 import geopandas as gpd
 import numpy as np
@@ -51,17 +53,42 @@ def read(where, layer, fields, **more):
     return pyogrio.read_dataframe(where, layer=layer, columns=[real[name] for name in fields if name in real], **more).rename(columns=str.lower)
 
 
+@contextlib.contextmanager
+def alone(name):
+    """Two states can be built at the same time. What is in here is done by one of them, and the other waits."""
+    lock = CACHE / f"river-{name}.lock"
+    while True:
+        try:
+            lock.mkdir(parents=True)
+            break
+        except FileExistsError:
+            with contextlib.suppress(FileNotFoundError):  # the other one can be done at any moment
+                if time.time() - lock.stat().st_mtime > 2400:
+                    lock.rmdir()  # left behind by a run that was stopped
+            time.sleep(5)
+    try:
+        yield
+    finally:
+        lock.rmdir()
+
+
 def fetch(basin):
     """The folder with the maps of a basin, one file for each layer that counts."""
     home = HERE / basin
-    if not (home / "gauges.parquet").exists():
+    if (home / "gauges.parquet").exists():
+        return home
+    with alone(basin):
+        if (home / "gauges.parquet").exists():
+            return home
         if not (home / "done").exists():
             download(basin, home)
-        condense(next(home.glob("*.gdb")), home)
+        with alone("sorting"):  # this needs a lot of memory for a moment
+            condense(next(home.glob("*.gdb")), home)
         for old in home.glob("*.gdb"):
             shutil.rmtree(old)
-        for old in [p for p in home.iterdir() if p.is_file() and p.suffix != ".parquet"]:
+        for old in [p for p in home.iterdir() if p.is_file() and p.suffix != ".parquet" and p.name != "gauges"]:
             old.unlink()
+        (home / "gauges").rename(home / "gauges.parquet")  # last, because this file says that the basin is ready
     return home
 
 
@@ -97,7 +124,7 @@ def condense(where, home):
         some.iloc[some.hilbert_distance().argsort()].to_parquet(home / f"{number}.parquet", write_covering_bbox=True, row_group_size=5000)
     known = {n.lower(): n for n, _ in pyogrio.list_layers(where)}
     at = read(where, known["nhdpluseromqama"], ["nhdplusid", "gageid", "gageref"], read_geometry=False) if "nhdpluseromqama" in known else pd.DataFrame(dict(nhdplusid=[], gageid=[], gageref=[]))
-    at.to_parquet(home / "gauges.parquet")
+    at.to_parquet(home / "gauges")
 
 
 class Rivers:
