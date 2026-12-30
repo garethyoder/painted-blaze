@@ -1,6 +1,8 @@
-# Backpacking Mapper
+# <picture><source media="(prefers-color-scheme: dark)" srcset="icons/logo-dark.svg"><img src="icons/logo.svg" width="360" alt="Painted Blaze"></picture>
 
-An interactive map of 29 Pennsylvania backpacking trails: a flat state map and a 3D terrain
+**Plan your trip. Follow the blaze.** A trip planner and trail map, built for backpackers.
+
+An interactive map of 29 backpacking trails in Pennsylvania and 49 in the states around it: a flat map and a 3D terrain
 view, with satellite, topo, road and hill-shading layers you can switch on and off. It also works as a free app on
 an iPhone or Android phone, with a walking mode and maps for places without service.
 
@@ -11,6 +13,9 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   shelters and campsites, parking, food and lodging, connecting trails, notices and phone numbers.
   Drag across the chart, or type two miles, and everything on the page is worked out again for that
   stretch.
+- **Pick a state** under *Filters* to see only its trails. You can also ask for "a loop in West Virginia".
+- **For a shorter route,** open *Side trails and connectors* and *Paths off the side trails* on a trail's page. The second list has
+  paths that do not touch the main trail, but one of its side trails. The map shows them, but it does not add up a loop for you.
 - **The main trail stands out, in the color of its blazes.** Pick a trail and it is drawn wide, with a dark edge.
   Its side trails, connectors and alternates are thin lines in the color of their own blazes. A dashed gray line
   is a side trail without blazes, or one whose color no source tells. Click one for its name, length, blazes and
@@ -19,8 +24,16 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   trip", "near Scranton with waterfalls". The list and the map keep only the trails that fit, and the list says why. It
   understands miles, days, loops, difficulty, climbing, water, camping, road walks, sights, towns and parts of the state,
   and it works without service. It is a set of rules, not an AI service, and your questions stay on your device.
-- **The most popular trail is first in the list,** and each one has up to five stars for its popularity. Nobody counts the
-  hikers, so the stars say how often people read about a trail on Wikipedia. They do not say how good it is.
+- **The most popular trail is first in the list.** Nobody counts the hikers, so this goes by how often people read about a
+  trail on Wikipedia. The *Stars* in the box, from 1 to 5, show it. They do not say how good the trail is.
+- **Ratings** from hikers, in a filled box, take the place of these stars once five people have rated a trail. Their comments are
+  on the trail's page from the first one on. They need the accounts, so a copy of the map without those has no ratings.
+- **The map opens on your state,** or the closest one that has trails. The list still has all the trails. It does not ask for
+  your location, but goes by where your internet connection comes from, so it can be off.
+- **Filters**, under the search box, sort the list and leave out what you do not want: by state, length, shape, climbing, the drive from
+  a town, camping, water, road walks, what is on the way and to see, popularity, difficulty, your favorites and what you have not walked.
+  Each button says how many trails it leaves, and the map follows at once. What is on stands under the search box, to take off one by one
+  or with *Reset all*.
 - **Every trail has a direction**: the way most people walk it, or the one its club or a guidebook
   describes. *Reverse* turns the trail around, and then its miles, climb, chart and markers all count from
   the other end.
@@ -41,7 +54,9 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
 - **Mark a trip as completed** when you are back. The map fills in the day and the miles, and you can correct them. *My
   trips* adds up your miles, and the trail shows when you walked it. *Undo* takes it back, and *Walk it again* makes a new
   trip with the same goals.
-- **A star** makes a trail or a place a favorite. *Favorites only*, above the list, leaves the other trails off the map.
+- **Rate the trail** with one to five stars once a trip is completed, and write some comments. They are saved with the trip.
+  With an account, *Post for other hikers* shows them to everyone, without your name. *Stop showing it* takes them back.
+- **A heart** makes a trail or a place a favorite. *Favorites*, in the *Filters*, leaves the other trails off the map.
 - **Settings**, in the upper right, has the map layers, points of interest, and dark mode. On a computer it also has *Send
   to phone*, which shows a QR code to scan. On a phone it has *Share* instead, which sends the map's link to someone.
 - **Dark mode** follows your device until you switch it on or off in the settings.
@@ -51,7 +66,7 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
 - **Report a problem** is in the settings, on every trail's page and on every place you click. It opens a
   GitHub issue with the trail, mile and position already filled in. Without a GitHub account you can copy the
   text and send it another way.
-- **Request a feature** is beside it in the settings. It opens a GitHub issue in the same way, with your idea filled in.
+- **Request a feature** is above it in the settings. It opens a GitHub issue in the same way, with your idea filled in.
 
 ## Open it
 
@@ -63,7 +78,7 @@ internet connection is needed for map tiles.
 ## On a phone
 
 On a computer, choose *Settings*, then *Send to phone*, and scan the code. Or open
-**https://d3gvwlv945bvuv.cloudfront.net/** on the phone. Then put it on your home screen. It is free, and
+**https://paintedblaze.com/** on the phone. Then put it on your home screen. It is free, and
 it is not in any app store.
 
 Up to version 0.6.0 the map was at garethyoder.github.io/backpacking-mapper. That address now leads to the new one. If
@@ -102,20 +117,22 @@ Things to know:
 
 | What | Source |
 | --- | --- |
-| Trail routes | OpenStreetMap (ODbL), Pennsylvania DCNR, North Country Trail Association, Rachel Carson Trails Conservancy |
+| Trail routes | OpenStreetMap (ODbL). In Pennsylvania also DCNR, North Country Trail Association, Rachel Carson Trails Conservancy |
 | Side trails and their blazes | OpenStreetMap, National Park Service and Appalachian Trail Conservancy, Pennsylvania DCNR, Mid State Trail Association, North Country Trail Association. Colors that only a club's, park's or forest's page tells are copied by hand into `scripts/blazes.py` |
 | Road walks | OpenStreetMap, by way of Overture Maps |
 | Heights | USGS 3D Elevation Program |
 | Streams, rivers and lakes | USGS NHDPlus High Resolution. Polluted ones: Pennsylvania DEP |
 | Other points of interest | OpenStreetMap, National Park Service and Appalachian Trail Conservancy, North Country Trail Association, Rachel Carson Trails Conservancy, Pennsylvania DCNR and Game Commission, USGS |
-| Whose land it is | Pennsylvania DCNR and Game Commission, US Forest Service, National Park Service |
+| Whose land it is | Pennsylvania DCNR and Game Commission, US Forest Service, National Park Service. In the other states, USGS PAD-US |
+| State borders | US Census Bureau |
 | Trail notes, rules and notices | The trails' and agencies' own pages, copied by hand into `data/guide.js` |
 | Popularity | Wikimedia page views (CC0): reads of each trail's English Wikipedia article in 12 months, without robots |
 | Preferred direction | Trail clubs, agencies and guidebooks. The trail's page links to the one used |
 | Satellite, topo, roads | USGS The National Map |
 | 3D terrain, hill shading | Terrain Tiles on AWS |
 
-No route is drawn by hand. Only the Pennsylvania parts of multi-state trails are mapped. Miles are
+No route is drawn by hand. A trail through several states has an entry for each state or region. Virginia, Massachusetts and
+other states farther away are not mapped. Miles are
 measured along the line on this map, so they can differ from guidebooks and trail signs.
 
 ### How far to trust the water ratings
@@ -135,10 +152,17 @@ Most springs, taps and wells have no rating, because no source says how reliable
 
 ### How far to trust the blaze colors
 
-No color is guessed. The map shows 713 side trails, and a source tells the blazes of 253 of them. Sources can be
+No color is guessed. In Pennsylvania the map shows 713 side trails, and a source tells the blazes of 253 of them. In the
+other states it shows 1285, with the colors that OpenStreetMap has. Sources can be
 out of date, and trails do get new blazes, so trust the ones on the trees. A few official connectors are missing
 or have gaps, because no public map has them: the East Fork Trail and the South Link Trail near the Susquehannock
 Trail System, for example.
+
+### The states around Pennsylvania
+
+Their trails are newer on this map, and less is known about them. Nobody has read their notices, phone numbers or best direction
+yet, and their pages say where the camping rules have not been checked. The map has no list of polluted streams for these
+states, and the water ratings were set with Pennsylvania’s gauges. [DATA.md](DATA.md) lists what is missing.
 
 ### Everything else
 
@@ -163,7 +187,8 @@ there, and [AGENTS.md](AGENTS.md) says how to change it.
 
 ## Update the data
 
-Run these in order. The first two and the last one need the extra packages.
+[DATA.md](DATA.md) is the guide to this: what to run for each state, the sources, what is missing, and the traps. For
+Pennsylvania, run these in order. The first two and the last one need the extra packages.
 
     pip install geopandas pyarrow pyogrio scipy shapely
     python scripts/fetch_sources.py

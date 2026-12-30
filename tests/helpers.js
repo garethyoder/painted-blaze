@@ -19,6 +19,8 @@ async function open(page, { id = "old-loggers", path = "./" } = {}) {
     window.noService = localStorage.getItem("no-service") === "1";
     window.fetch = async (to, set) => {
       const url = String(to?.url ?? to);
+      // Where the connection comes from. A test can say it, and otherwise nobody knows.
+      if (/(^|\/)where$/.test(url)) return window.whereFrom ? Response.json(window.whereFrom) : new Response("", { status: 404 });
       if (!/nationalmap\.gov|amazonaws\.com/.test(url) || /cognito/.test(url)) return real(to, set);
       await new Promise((done) => setTimeout(done, 5));
       set?.signal?.throwIfAborted();

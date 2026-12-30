@@ -9,6 +9,83 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.20.2 - 2026-12-29
+
+### Changed
+- On a computer, the button that opens the list again has the two blazes of the logo in place of the arrows
+
+## 0.20.1 - 2026-12-29
+
+### Changed
+- The state that you are in is no longer a filter at the start. The map opens on it, and the list has all the trails
+
+## 0.20.0 - 2026-12-29
+
+### Added
+- The accounts are open: *Settings*, *Sign in or sign up*. With one, your trips, favorites and markers are on all your devices, and you
+  can rate the trails that you walked and read what others think of them
+- The map has an address of its own, paintedblaze.com. The old one goes on working
+
+## 0.19.0 - 2026-12-29
+
+### Added
+- The list and the map start with the state that you are in, or with the closest one that has trails. The map does not ask for your
+  location: it goes by where your internet connection comes from, which can be off. A button under the
+  search box says which state it is, and its × shows all states. A search still finds trails everywhere
+- Many more *Filters*: length with a slider, loop or point to point, climbing, the drive from a town, camping, water, road walks,
+  shelters and what else is on the way, vistas and what else there is to see, popularity, difficulty, favorites, and what you have
+  not walked yet. Each says how many trails it leaves, and the map follows at once
+- The list can be sorted by length, climbing, name, or how close a trail is to your town
+- *Reset all* takes off all filters at once, and the × on one takes off only that
+
+### Changed
+- The popularity of a trail is a number of stars such as 4.9 in a box, and no longer five drawn stars, in the list and on its page. Once five hikers have rated a
+  trail, their rating takes its place, as before
+- The line about the stars above the list is gone
+- *Request a feature* is above *Report a problem* in the settings
+- The map has an address of its own: paintedblaze.com
+
+## 0.18.0 - 2026-12-29
+
+### Changed
+- The map has a name: **Painted Blaze**. Plan your trip. Follow the blaze. It was "PA Trails" on the home screen. Your trips,
+  favorites and saved maps stay as they are
+- A new look: the logo is two painted blazes, the upper one to the right, which tells hikers that the trail turns right. The icon,
+  the colors, the letters, the sign-in page and the emails match it, in light and dark. If the map is on your home screen, the
+  new icon can take a few days to show
+- Search engines, and previews of a shared link, say that it is built for backpackers and what is in it
+- Problem reports, feature requests and questions go to the map's new page on GitHub, `painted-blaze`
+
+## 0.17.0 - 2026-12-29
+
+### Added
+- Rate a trail with one to five stars after you mark a trip as completed. Then you can write comments
+- With an account, you can post both for other hikers. They see them without your name, and you can take them back
+- Once five hikers have rated a trail, the list and its page show their rating, as a number such as 4.3. Until then they show the
+  stars for its popularity. The page also has the hikers' comments, and you can report one
+
+### Changed
+- *Filters*, under the search box, opens *Overnight trails only*, *Favorites only*, *Show all* and *Hide all*
+- 3D view starts with a height of 2.5, as the flyover does
+- Favorites are hearts now, in the list, on a trail's page, at a place and on the map
+
+## 0.16.0 - 2026-12-29
+
+### Added
+- 49 backpacking trails in New York, New Jersey, Delaware, Maryland, West Virginia and Ohio, with heights, water, camps,
+  parking, road walks and side trails. Pennsylvania's trails and your trips stay as they were
+- Paths that branch off the side trails, in Pennsylvania too, so that you can work out shorter loops. Each says which side
+  trail it leaves from
+- *State*, above the list and in *Filters* since 0.17.0, shows the trails of one state. You can also ask for "a loop in West Virginia"
+- Pages say so where nobody has checked the camping rules yet, or where the map has no list of polluted streams
+
+### Changed
+- The map starts with all of these states
+- The compass is corrected for the whole area, and not just for Pennsylvania
+
+### Fixed
+- On a first visit, the map could offer an update although it was the newest
+
 ## 0.15.0 - 2026-12-28
 
 ### Added

@@ -7,6 +7,7 @@ test("the QR code on the page is the one for the link below it", () => {
   const page = read("index.html"), link = address.of(page);
   assert.match(link, /^https:\/\/.+\/$/);
   assert.ok(page.includes(address.svg(link)), `Run: node server/address.js ${link}`);
+  for (const one of [`rel="canonical" href="${link}"`, `property="og:url" content="${link}"`, `property="og:image" content="${link}icons/`]) assert.ok(page.includes(one), one);
   assert.ok(read("README.md").includes(`**${link}**`), "the README names another address");
 });
 
@@ -30,7 +31,7 @@ test("publishing takes everything the map needs, and nothing else", () => {
   const { files, version } = collect("prod"), names = [...files.keys()];
   const kept = [...read("sw.js").match(/const FILES = \[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
   for (const name of kept) if (name !== "./") assert.ok(files.has(name), `${name} is not published`);
-  assert.deepEqual(names.filter((name) => !/^(data|icons|vendor)\/[\w.-]+$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest)$/.test(name)), []);
+  assert.deepEqual(names.filter((name) => !/^(data|icons|vendor)\/[\w.-]+$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest|favicon\.ico)$/.test(name)), []);
   assert.ok(!files.has("playwright.config.js"));
   assert.match(version, /^[0-9a-f]{12}$/);
   assert.ok(files.get("sw.js").toString().includes(`const VERSION = "${version}";`));
@@ -42,8 +43,10 @@ test("publishing takes everything the map needs, and nothing else", () => {
 test("the copy in test says that it is one, and leads to itself", () => {
   const cloud = { signIn: "https://people.example", client: "abc" }, real = collect("prod"), { files, version } = collect("test", TEST, cloud), page = files.get("index.html").toString(), app = JSON.parse(files.get("manifest.webmanifest"));
   assert.notEqual(version, real.version);
-  assert.equal(app.short_name, "PA Trails test");
-  assert.ok(page.includes('content="PA Trails test"') && address.of(page) === TEST);
+  assert.equal(app.short_name, "Blaze test");
+  assert.ok(page.includes('content="Blaze test"') && address.of(page) === TEST);
+  // No other address is left in what search engines and shared links read.
+  assert.ok(!page.includes(address.of(read("index.html"))));
   assert.match(files.get("robots.txt").toString(), /Disallow: \/$/m);
   const window = {};
   new Function("window", files.get("cloud.js").toString())(window);
@@ -54,4 +57,11 @@ test("the copy in test says that it is one, and leads to itself", () => {
 test("the sign-in page has the logo and the icon of the map", () => {
   const sent = [...read("server/template.yaml").matchAll(/Extension: SVG, Bytes: (\S+) \}/g)].map((m) => Buffer.from(m[1], "base64").toString().trim());
   assert.deepEqual(sent, ["server/logo.svg", "icons/icon.svg"].map((name) => read(name).replaceAll("\r\n", "\n").trim()));
+});
+
+test("the map learns roughly where its visitor is, and nothing more", () => {
+  const code = read("server/template.yaml").replaceAll("\r\n", "\n").match(/FunctionCode: \|\n((?: {8}.*\n)+)/)[1], ask = new Function(`${code}; return handler;`)();
+  const from = (headers) => { const { statusCode, body } = ask({ request: { headers: Object.fromEntries(Object.entries(headers).map(([k, value]) => [k, { value }])) } }); assert.equal(statusCode, 200); return JSON.parse(body.data); };
+  assert.deepEqual(from({ "cloudfront-viewer-country": "US", "cloudfront-viewer-country-region": "PA", "cloudfront-viewer-latitude": "40.94321", "cloudfront-viewer-longitude": "-77.21987", "cloudfront-viewer-city": "Somewhere" }), { country: "US", region: "PA", at: [-77.2, 40.9] });
+  assert.deepEqual(from({}), { country: "", region: "", at: null });
 });

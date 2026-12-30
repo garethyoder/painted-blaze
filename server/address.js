@@ -104,7 +104,7 @@ const of = (html) => html.match(LINK)[2];
 function put(html, address) {
   if (!/^https:\/\/[a-z0-9.-]+\/[\w/-]*$/.test(address)) throw new Error(`Not an address for this map: ${address}`);
   if (!LINK.test(html) || !CODE.test(html)) throw new Error("The link or the QR code is missing on the page.");
-  return html.replace(LINK, (_, open, old, rest, close) => `${open}${address}${rest}${address.replace(/^https:\/\/|\/$/g, "")}${close}`).replace(CODE, () => svg(address));
+  return html.replaceAll(of(html), address).replace(LINK, (_, open, old, rest, close) => `${open}${address}${rest}${address.replace(/^https:\/\/|\/$/g, "")}${close}`).replace(CODE, () => svg(address));
 }
 module.exports = { of, put, svg, draw };
 

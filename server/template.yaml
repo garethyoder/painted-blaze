@@ -12,10 +12,11 @@ Parameters:
     NoEcho: true
     AllowedPattern: "[^@\\s]+@[^@\\s]+[.][^@\\s]+"
     Description: Where warnings go. Given on the first deploy only. The repository is public, so it is not in any file.
-  PublishedFrom:
+  Domain:
     Type: String
-    Default: repo:garethyoder@7002077/backpacking-mapper@1511393388:ref:refs/heads/claude/project-thread-qrl43k
-    Description: The only branch that may publish to prod, the way GitHub names it when it signs in to AWS.
+    Default: ""
+    AllowedPattern: "([a-z0-9-]+[.])+[a-z]+|"
+    Description: The map's own address, such as map.example.com. AWS remembers it. Empty means only the address that AWS gives.
 
 Globals:
   Function:
@@ -26,6 +27,7 @@ Globals:
 
 Conditions:
   IsProd: !Equals [!Ref Environment, prod]
+  HasDomain: !Not [!Equals [!Ref Domain, ""]]
 
 Resources:
   # ---------- the map ----------
@@ -64,8 +66,17 @@ Resources:
         SigningBehavior: always
         SigningProtocol: sigv4
 
-  # The address of the map. It belongs to this one distribution: if this is ever deleted, the address is gone for good, and
-  # so are the QR code, the shared links and the copies on people's phones.
+  # Lets browsers trust our own address. It is free, and AWS renews it for as long as the record that proves whose address it is
+  # stays with the company that has the domain. The first deploy with an address waits until that record is there.
+  Certificate:
+    Type: AWS::CertificateManager::Certificate
+    Condition: HasDomain
+    Properties:
+      DomainName: !Ref Domain
+      ValidationMethod: DNS
+
+  # The address that AWS gives the map belongs to this one distribution: if this is ever deleted, it is gone for good, and so
+  # are older QR codes, shared links and copies on people's phones. It goes on working next to an address of our own.
   Site:
     Type: AWS::CloudFront::Distribution
     Properties:
@@ -76,6 +87,8 @@ Resources:
         HttpVersion: http2and3
         IPV6Enabled: true
         WebACLId: !GetAtt Firewall.Arn
+        Aliases: !If [HasDomain, [!Ref Domain], !Ref AWS::NoValue]
+        ViewerCertificate: !If [HasDomain, { AcmCertificateArn: !Ref Certificate, SslSupportMethod: sni-only, MinimumProtocolVersion: TLSv1.2_2021 }, !Ref AWS::NoValue]
         Origins:
           - Id: site
             DomainName: !GetAtt SiteBucket.RegionalDomainName
@@ -90,6 +103,36 @@ Resources:
           # The free plan allows only AWS's own policies. These are CachingOptimized and SecurityHeadersPolicy.
           CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
           ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03
+        # Only this one address gets to know where the visitor is, and answers by itself. The policies are AWS's CachingDisabled and
+        # AllViewerAndCloudFrontHeaders.
+        CacheBehaviors:
+          - PathPattern: /where
+            TargetOriginId: site
+            ViewerProtocolPolicy: redirect-to-https
+            AllowedMethods: [GET, HEAD]
+            CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+            OriginRequestPolicyId: 33f36d7e-f396-46d9-90e0-52428a34d9dc
+            ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03
+            FunctionAssociations: [{ EventType: viewer-request, FunctionARN: !GetAtt Where.FunctionARN }]
+
+  # Tells the map roughly where its visitor is: the country, the state, and a point to about 7 miles. AWS works that out from the
+  # internet address, and it can be wrong. Nothing about it is written down. The free plan includes it.
+  Where:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub "${AWS::StackName}-where"
+      AutoPublish: true
+      FunctionConfig: { Comment: Tells the map which state its visitor is in, Runtime: cloudfront-js-2.0 }
+      FunctionCode: |
+        function handler(event) {
+          const said = (name) => { const one = event.request.headers["cloudfront-viewer-" + name]; return one ? one.value : ""; };
+          const at = said("longitude") && said("latitude") ? [said("longitude"), said("latitude")].map((one) => Math.round(Number(one) * 10) / 10) : null;
+          return {
+            statusCode: 200, statusDescription: "OK",
+            headers: { "content-type": { value: "application/json" }, "cache-control": { value: "no-store" } },
+            body: { encoding: "text", data: JSON.stringify({ country: said("country"), region: said("country-region"), at }) },
+          };
+        }
 
   # The free plan needs a firewall. This one stops an address that asks for far more than a visitor does: a first visit takes
   # about 65 requests. It keeps no samples, so that nothing about visitors is stored.
@@ -135,20 +178,31 @@ Resources:
       UsernameConfiguration: { CaseSensitive: false }
       AutoVerifiedAttributes: [email]
       # For a new account and for a new password alike, so the words have to fit both. The sender is Amazon's: one of our own
-      # would need a domain.
+      # would need a domain. The symbol is made of table cells, because many mail programs do not load pictures.
       VerificationMessageTemplate:
         DefaultEmailOption: CONFIRM_WITH_CODE
-        EmailSubject: Your code for PA Trails
-        EmailMessage: !Sub |-
-          <div style="font-family: sans-serif; font-size: 16px; line-height: 1.5; color: #1d2a24;">
-          <p style="font-size: 20px; font-weight: bold; color: #1f5a41;">PA Trails</p>
-          <p>Your code is <b style="font-size: 24px;">{####}</b></p>
-          <p>Enter it on the page that asked for it, to confirm your email address or to choose a new password.</p>
-          <p>This email is from the Pennsylvania backpacking map, <a href="https://${Site.DomainName}/">https://${Site.DomainName}/</a>. Amazon sends it for us, and nobody reads replies. If you did not ask for a code, you can ignore it. Never give the code to anyone.</p>
-          </div>
+        EmailSubject: Your code for Painted Blaze
+        EmailMessage: !Sub
+          - |-
+            <div style="font-family: sans-serif; font-size: 16px; line-height: 1.5; color: #0c2b2e;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 12px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="font-size: 0; line-height: 0;">
+            <tr><td width="9" height="24"></td><td colspan="2" width="12" height="24" bgcolor="#dc4c18" style="border-radius: 1px 1px 6px 1px;"></td></tr>
+            <tr><td width="9" height="3"></td><td width="3" height="3"></td><td width="9" height="3"></td></tr>
+            <tr><td colspan="2" width="12" height="24" bgcolor="#0f4b50" style="border-radius: 6px 1px 1px 1px;"></td><td width="9" height="24"></td></tr>
+            </table></td><td style="font-size: 24px; font-weight: bold; color: #0c2b2e;">Painted Blaze</td></tr></table>
+            <p>Your code is <b style="font-size: 24px;">{####}</b></p>
+            <p>Enter it on the page that asked for it, to confirm your email address or to choose a new password.</p>
+            <p>This email is from Painted Blaze, the trip planner for backpackers, <a href="https://${Host}/">https://${Host}/</a>. Amazon sends it for us, and nobody reads replies. If you did not ask for a code, you can ignore it. Never give the code to anyone.</p>
+            </div>
+          - { Host: !If [HasDomain, !Ref Domain, !GetAtt Site.DomainName] }
       AccountRecoverySetting: { RecoveryMechanisms: [{ Name: verified_email, Priority: 1 }] }
       # A long password is better than one with odd characters in it.
       Policies: { PasswordPolicy: { MinimumLength: 10, RequireLowercase: false, RequireUppercase: false, RequireNumbers: false, RequireSymbols: false } }
+  # Who may remove a comment. The owner's account is put in here by hand, because it is nobody's business who that is.
+  Owner:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: { UserPoolId: !Ref People, GroupName: owner, Description: May remove ratings and comments }
   # The map itself, as the one that asks people to sign in. It is public, so it has no secret. It proves with PKCE that the
   # sign-in is its own.
   Map:
@@ -169,9 +223,15 @@ Resources:
       AccessTokenValidity: 60
       IdTokenValidity: 60
       TokenValidityUnits: { RefreshToken: days, AccessToken: minutes, IdToken: minutes }
-      # Where people may come back to. The second one is the server of the tests, on a developer's computer.
-      CallbackURLs: !If [IsProd, [!Sub "https://${Site.DomainName}/"], [!Sub "https://${Site.DomainName}/", "http://localhost:8124/"]]
-      LogoutURLs: !If [IsProd, [!Sub "https://${Site.DomainName}/"], [!Sub "https://${Site.DomainName}/", "http://localhost:8124/"]]
+      # Where people may come back to. The last one is the server of the tests, on a developer's computer.
+      CallbackURLs:
+        - !Sub "https://${Site.DomainName}/"
+        - !If [HasDomain, !Sub "https://${Domain}/", !Ref AWS::NoValue]
+        - !If [IsProd, !Ref AWS::NoValue, "http://localhost:8124/"]
+      LogoutURLs:
+        - !Sub "https://${Site.DomainName}/"
+        - !If [HasDomain, !Sub "https://${Domain}/", !Ref AWS::NoValue]
+        - !If [IsProd, !Ref AWS::NoValue, "http://localhost:8124/"]
   SignInAddress:
     Type: AWS::Cognito::UserPoolDomain
     Properties:
@@ -187,20 +247,20 @@ Resources:
       # AWS lets us change colors and pictures, but none of the words. So the name of the map is in the logo. The pictures are
       # server/logo.svg and icons/icon.svg. npm test says so if they are not the same any more.
       Assets:
-        - { Category: FORM_LOGO, ColorMode: LIGHT, Extension: SVG, Bytes: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMTIgODAiIHdpZHRoPSIzMTIiIGhlaWdodD0iODAiPjxjbGlwUGF0aCBpZD0icm91bmQiPjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iOTYiLz48L2NsaXBQYXRoPjxzdmcgeD0iNCIgeT0iNiIgd2lkdGg9IjY4IiBoZWlnaHQ9IjY4IiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PGcgY2xpcC1wYXRoPSJ1cmwoI3JvdW5kKSI+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIGZpbGw9IiMxZjVhNDEiLz4KICA8cGF0aCBkPSJNNjAgMzcyIDE5MCAxNjhsNjYgOTIgNDYtNTggMTUwIDE3MHoiIGZpbGw9IiM4NGNmYTgiLz4KICA8cGF0aCBkPSJNMTkwIDE2OGwtMzQgNTMgMzAgMTggMjItMjAgMjQgN3oiIGZpbGw9IiNmYmZhZjUiLz4KICA8cGF0aCBkPSJNMTUwIDQyMGM2MC00NiAxNTAgNiAxOTAtNDAgMzAtMzYtNjAtNTItNDAtOTIgMTAtMjAgMzAtMjYgNDQtMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmNWE0MSIgc3Ryb2tlLXdpZHRoPSIzNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTE1MCA0MjBjNjAtNDYgMTUwIDYgMTkwLTQwIDMwLTM2LTYwLTUyLTQwLTkyIDEwLTIwIDMwLTI2IDQ0LTM0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmZhZjUiIHN0cm9rZS13aWR0aD0iMTYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMzQgMjYiLz4KPC9nPjwvc3ZnPjxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+PHRleHQgeD0iODYiIHk9IjM4IiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMWY1YTQxIj5QQSBUcmFpbHM8L3RleHQ+PHRleHQgeD0iODYiIHk9IjYxIiBmb250LXNpemU9IjE1IiBmaWxsPSIjNTg2NzVmIj5QZW5uc3lsdmFuaWEgYmFja3BhY2tpbmcgdHJhaWxzPC90ZXh0PjwvZz48L3N2Zz4K }
-        - { Category: FAVICON_SVG, ColorMode: LIGHT, Extension: SVG, Bytes: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzFmNWE0MSIvPgogIDxwYXRoIGQ9Ik02MCAzNzIgMTkwIDE2OGw2NiA5MiA0Ni01OCAxNTAgMTcweiIgZmlsbD0iIzg0Y2ZhOCIvPgogIDxwYXRoIGQ9Ik0xOTAgMTY4bC0zNCA1MyAzMCAxOCAyMi0yMCAyNCA3eiIgZmlsbD0iI2ZiZmFmNSIvPgogIDxwYXRoIGQ9Ik0xNTAgNDIwYzYwLTQ2IDE1MCA2IDE5MC00MCAzMC0zNi02MC01Mi00MC05MiAxMC0yMCAzMC0yNiA0NC0zNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWY1YTQxIiBzdHJva2Utd2lkdGg9IjM0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTUwIDQyMGM2MC00NiAxNTAgNiAxOTAtNDAgMzAtMzYtNjAtNTItNDAtOTIgMTAtMjAgMzAtMjYgNDQtMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZiZmFmNSIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIzNCAyNiIvPgo8L3N2Zz4K }
+        - { Category: FORM_LOGO, ColorMode: LIGHT, Extension: SVG, Bytes: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MTMuMzQgMzAxLjg1IiB3aWR0aD0iMjQ4IiBoZWlnaHQ9IjE4MSI+PHBhdGggZmlsbD0iIzBmNGI1MCIgZD0iTTE5Mi4yNyA5Mi40SDIwOS4wN0EyLjQgMi40IDAgMCAxIDIxMS40NyA5NC44VjE2Ni44QTIuNCAyLjQgMCAwIDEgMjA5LjA3IDE2OS4ySDE3NS40N0EyLjQgMi40IDAgMCAxIDE3My4wNyAxNjYuOFYxMTEuNkExOS4yIDE5LjIgMCAwIDEgMTkyLjI3IDkyLjRaIi8+PHBhdGggZmlsbD0iI2RjNGMxOCIgZD0iTTIwNC4yNyA2SDIzNy44N0EyLjQgMi40IDAgMCAxIDI0MC4yNyA4LjRWNjMuNkExOS4yIDE5LjIgMCAwIDEgMjIxLjA3IDgyLjhIMjA0LjI3QTIuNCAyLjQgMCAwIDEgMjAxLjg3IDgwLjRWOC40QTIuNCAyLjQgMCAwIDEgMjA0LjI3IDZaIi8+PHBhdGggZmlsbD0iIzBjMmIyZSIgZD0iTTEwLjM1IDIzOC4xM1YyMjguODVIMjMuMjhRMjcuNDQgMjI4Ljg1IDI5LjI2IDIyNy4zMVEzMS4wOSAyMjUuNzggMzEuMDkgMjIyLjgzUTMxLjA5IDIxOS45NSAyOS4yNiAyMTguNDJRMjcuNDQgMjE2Ljg4IDIzLjI4IDIxNi44OEgxMC4zNVYyMDcuNkgyMy44NlEyOS41NSAyMDcuNiAzMy40MiAyMDkuNDlRMzcuMyAyMTEuMzggMzkuMjUgMjE0LjhRNDEuMiAyMTguMjIgNDEuMiAyMjIuODNRNDEuMiAyMjcuNDQgMzkuMjUgMjMwLjlRMzcuMyAyMzQuMzUgMzMuNDIgMjM2LjI0UTI5LjU1IDIzOC4xMyAyMy44NiAyMzguMTNaTTYgMjUxLjc2VjIwNy42SDE1LjkyVjI1MS43NlpNNjUuNTggMjUxLjc2UTY1LjIgMjUwLjEgNjQuOTggMjQ4LjM3UTY0Ljc1IDI0Ni42NCA2NC43NSAyNDQuOThWMjMwLjY0UTY0Ljc1IDIyNy4zMSA2My4yMiAyMjUuOTdRNjEuNjggMjI0LjYyIDU5LjU3IDIyNC42MlE1Ny41MiAyMjQuNjIgNTYuMDIgMjI1Ljc4UTU0LjUxIDIyNi45MyA1My45NCAyMjkuNTVMNDQuNzggMjI3LjU3UTQ2LjEzIDIyMi4yNiA1MC4xNiAyMTkuNlE1NC4xOSAyMTYuOTQgNjAuMTQgMjE2Ljk0UTY2LjY3IDIxNi45NCA3MC40OCAyMjAuMzdRNzQuMjkgMjIzLjc5IDc0LjI5IDIyOS44N1YyNDQuMjFRNzQuMjkgMjQ3Ljk4IDc1LjI1IDI1MS43NlpNNTQuNDUgMjUyLjY2UTQ5LjQ2IDI1Mi42NiA0Ni44NiAyNTAuMDNRNDQuMjcgMjQ3LjQxIDQ0LjI3IDI0My4xMlE0NC4yNyAyMzkuMzQgNDYuOCAyMzYuNDNRNDkuMzMgMjMzLjUyIDU0LjY0IDIzMi42OUw2Ny41IDIzMC41OFYyMzYuNTlMNTguMSAyMzguNThRNTUuNjYgMjM5LjA5IDU0Ljc3IDI0MC4xMVE1My44NyAyNDEuMTQgNTMuODcgMjQyLjI5UTUzLjg3IDI0My41IDU0LjY3IDI0NC4zUTU1LjQ3IDI0NS4xIDU3LjA3IDI0NS4xUTU4LjkzIDI0NS4xIDYwLjY5IDI0NC4yN1E2Mi40NSAyNDMuNDQgNjMuNiAyNDEuNzRRNjQuNzUgMjQwLjA1IDY0Ljc1IDIzNy42Mkg2Ni45M1E2Ni45MyAyNDIuMjIgNjUuMyAyNDUuNjJRNjMuNjYgMjQ5LjAxIDYwLjg1IDI1MC44M1E1OC4wMyAyNTIuNjYgNTQuNDUgMjUyLjY2Wk04MS43MSAyNTEuNzZWMjE3Ljg0SDkxLjI1VjI1MS43NlpNODYuNTEgMjE0LjEzUTg0LjQgMjE0LjEzIDgzLjAyIDIxMi43OFE4MS42NSAyMTEuNDQgODEuNjUgMjA5LjI2UTgxLjY1IDIwNy4wMiA4My4wMiAyMDUuNzhRODQuNCAyMDQuNTMgODYuNTEgMjA0LjUzUTg4LjU2IDIwNC41MyA4OS45NyAyMDUuNzhROTEuMzggMjA3LjAyIDkxLjM4IDIwOS4yNlE5MS4zOCAyMTEuNDQgODkuOTcgMjEyLjc4UTg4LjU2IDIxNC4xMyA4Ni41MSAyMTQuMTNaTTExOS42NiAyNTEuNzZWMjMyLjNRMTE5LjY2IDIyOC45MSAxMTguMDMgMjI3LjE1UTExNi40IDIyNS4zOSAxMTMuODQgMjI1LjM5UTExMS4yOCAyMjUuMzkgMTA5LjY1IDIyNy4xNVExMDguMDIgMjI4LjkxIDEwOC4wMiAyMzIuM0gxMDYuMzVRMTA2LjM1IDIyNy4zOCAxMDcuNzYgMjIzLjk1UTEwOS4xNyAyMjAuNTMgMTExLjc2IDIxOC43NFExMTQuMzUgMjE2Ljk0IDExNy44NyAyMTYuOTRRMTIxLjIgMjE2Ljk0IDEyMy43NiAyMTguNTRRMTI2LjMyIDIyMC4xNCAxMjcuNzYgMjIzLjE1UTEyOS4yIDIyNi4xNiAxMjkuMiAyMzAuMzhWMjUxLjc2Wk05OC40OCAyNTEuNzZWMjE3Ljg0SDEwOC4wMlYyNTEuNzZaTTE1MC4xMyAyNTIuNjZRMTQ0LjU2IDI1Mi42NiAxNDEuMzMgMjQ5LjQ2UTEzOC4xIDI0Ni4yNiAxMzguMSAyMzkuODZWMjEwLjhMMTQ3LjYzIDIwOC45NFYyMzguNzdRMTQ3LjYzIDI0MS4zMyAxNDguOTggMjQyLjY0UTE1MC4zMiAyNDMuOTUgMTUyLjc1IDI0My45NVExNTMuOSAyNDMuOTUgMTU0LjkgMjQzLjczUTE1NS44OSAyNDMuNSAxNTYuOTEgMjQzLjI1VjI1MS43NlExNTUuNDQgMjUyLjIxIDE1My44MSAyNTIuNDNRMTUyLjE4IDI1Mi42NiAxNTAuMTMgMjUyLjY2Wk0xMzMuODcgMjI1LjcxVjIxNy44NEgxNTYuNTlWMjI1LjcxWk0xNzYuNjkgMjUyLjY2UTE3MS45NSAyNTIuNjYgMTY4LjI3IDI1MC40MlExNjQuNTkgMjQ4LjE4IDE2Mi41NCAyNDQuMTRRMTYwLjUgMjQwLjExIDE2MC41IDIzNC44UTE2MC41IDIyOS40MiAxNjIuNTggMjI1LjM5UTE2NC42NiAyMjEuMzYgMTY4LjM3IDIxOS4xNVExNzIuMDggMjE2Ljk0IDE3Ni44MiAyMTYuOTRRMTgxLjYyIDIxNi45NCAxODUuMyAyMTkuMTVRMTg4Ljk4IDIyMS4zNiAxOTEuMDYgMjI1LjM2UTE5My4xNCAyMjkuMzYgMTkzLjE0IDIzNC44UTE5My4xNCAyMzUuNSAxOTMuMSAyMzYuMTRRMTkzLjA3IDIzNi43OCAxOTMuMDcgMjM3LjQ5SDE2NS44MVYyMzEuMDlIMTg2LjAzTDE4My40MSAyMzQuOFExODMuNDEgMjI5LjQyIDE4MS43MSAyMjcuMThRMTgwLjAyIDIyNC45NCAxNzYuODIgMjI0Ljk0UTE3My44NyAyMjQuOTQgMTcyLjA4IDIyNy4yMlExNzAuMjkgMjI5LjQ5IDE3MC4yOSAyMzQuOFExNzAuMjkgMjM5Ljc5IDE3Mi4xNCAyNDIuMTZRMTc0IDI0NC41MyAxNzcuMjYgMjQ0LjUzUTE3OS4zOCAyNDQuNTMgMTgwLjk0IDI0My41NFExODIuNTEgMjQyLjU0IDE4My4xNSAyNDAuNUwxOTIuMjQgMjQyLjhRMTkxLjAyIDI0Ny4yMiAxODcuMDYgMjQ5Ljk0UTE4My4wOSAyNTIuNjYgMTc2LjY5IDI1Mi42NlpNMjEwLjYxIDI1Mi42NlEyMDYuNyAyNTIuNjYgMjAzLjc5IDI1MC41MVEyMDAuODggMjQ4LjM3IDE5OS4yOCAyNDQuMzdRMTk3LjY4IDI0MC4zNyAxOTcuNjggMjM0LjhRMTk3LjY4IDIyOS4xNyAxOTkuMjggMjI1LjJRMjAwLjg4IDIyMS4yMyAyMDMuNzkgMjE5LjA5UTIwNi43IDIxNi45NCAyMTAuNjEgMjE2Ljk0UTIxNS43MyAyMTYuOTQgMjE4LjgzIDIyMC45MVEyMjEuOTQgMjI0Ljg4IDIyMS45NCAyMzIuM1YyMzcuM1EyMjEuOTQgMjQ0LjY2IDIxOC44MyAyNDguNjZRMjE1LjczIDI1Mi42NiAyMTAuNjEgMjUyLjY2Wk0yMTQuMTkgMjQ0LjA4UTIxNy4yNiAyNDQuMDggMjE5LjA5IDI0MS43NFEyMjAuOTEgMjM5LjQxIDIyMC45MSAyMzQuOFEyMjAuOTEgMjMwLjE5IDIxOS4wOSAyMjcuODZRMjE3LjI2IDIyNS41MiAyMTQuMTkgMjI1LjUyUTIxMS4xMiAyMjUuNTIgMjA5LjMgMjI3Ljg2UTIwNy40NyAyMzAuMTkgMjA3LjQ3IDIzNC44UTIwNy40NyAyMzkuNDEgMjA5LjMgMjQxLjc0UTIxMS4xMiAyNDQuMDggMjE0LjE5IDI0NC4wOFpNMjIwLjI3IDI1MS43NlYyNDIuODZMMjIxLjQ5IDIzNC44TDIyMC4yNyAyMjcuMjVWMjA2SDIyOS44MVYyNTEuNzZaTTI1NC4wNiAyNTEuNzZWMjQyLjU0SDI2OC43OFEyNzEuODYgMjQyLjU0IDI3My4yIDI0MS4zM1EyNzQuNTQgMjQwLjExIDI3NC41NCAyMzcuOTRRMjc0LjU0IDIzNS44MiAyNzMuMiAyMzQuNjFRMjcxLjg2IDIzMy4zOSAyNjguNzggMjMzLjM5SDI1NC4wNlYyMjcuNDRIMjcwLjUxUTI3Ny40MiAyMjcuNDQgMjgxLjA0IDIzMC43N1EyODQuNjYgMjM0LjEgMjg0LjY2IDIzOS4yMlEyODQuNjYgMjQ0LjcyIDI4MC43NSAyNDguMjRRMjc2Ljg1IDI1MS43NiAyNjkuNDIgMjUxLjc2Wk0yNDkuNzEgMjUxLjc2VjIwNy42SDI1OS42M1YyNTEuNzZaTTI1NC4wNiAyMjkuNDJWMjI1LjI2SDI2Ny4yNVEyNzAuMjYgMjI1LjI2IDI3MS42IDIyNC4xNFEyNzIuOTQgMjIzLjAyIDI3Mi45NCAyMjEuMDRRMjcyLjk0IDIxOS4wNiAyNzEuNiAyMTcuOTRRMjcwLjI2IDIxNi44MiAyNjcuMjUgMjE2LjgySDI1NC4wNlYyMDcuNkgyNjcuOTVRMjcyLjg4IDIwNy42IDI3Ni4yNCAyMDkuMDRRMjc5LjYgMjEwLjQ4IDI4MS4zMyAyMTMuMDRRMjgzLjA2IDIxNS42IDI4My4wNiAyMTkuMDZRMjgzLjA2IDIyMy42IDI3OS4xOCAyMjYuNTFRMjc1LjMxIDIyOS40MiAyNjcuODkgMjI5LjQyWk0yOTAuNjEgMjUxLjc2VjIwNkgzMDAuMTRWMjUxLjc2Wk0zMjcuMjggMjUxLjc2UTMyNi45IDI1MC4xIDMyNi42NyAyNDguMzdRMzI2LjQ1IDI0Ni42NCAzMjYuNDUgMjQ0Ljk4VjIzMC42NFEzMjYuNDUgMjI3LjMxIDMyNC45MSAyMjUuOTdRMzIzLjM4IDIyNC42MiAzMjEuMjYgMjI0LjYyUTMxOS4yMiAyMjQuNjIgMzE3LjcxIDIyNS43OFEzMTYuMjEgMjI2LjkzIDMxNS42MyAyMjkuNTVMMzA2LjQ4IDIyNy41N1EzMDcuODIgMjIyLjI2IDMxMS44NiAyMTkuNlEzMTUuODkgMjE2Ljk0IDMyMS44NCAyMTYuOTRRMzI4LjM3IDIxNi45NCAzMzIuMTggMjIwLjM3UTMzNS45OCAyMjMuNzkgMzM1Ljk4IDIyOS44N1YyNDQuMjFRMzM1Ljk4IDI0Ny45OCAzMzYuOTQgMjUxLjc2Wk0zMTYuMTQgMjUyLjY2UTMxMS4xNSAyNTIuNjYgMzA4LjU2IDI1MC4wM1EzMDUuOTcgMjQ3LjQxIDMwNS45NyAyNDMuMTJRMzA1Ljk3IDIzOS4zNCAzMDguNSAyMzYuNDNRMzExLjAyIDIzMy41MiAzMTYuMzQgMjMyLjY5TDMyOS4yIDIzMC41OFYyMzYuNTlMMzE5Ljc5IDIzOC41OFEzMTcuMzYgMjM5LjA5IDMxNi40NiAyNDAuMTFRMzE1LjU3IDI0MS4xNCAzMTUuNTcgMjQyLjI5UTMxNS41NyAyNDMuNSAzMTYuMzcgMjQ0LjNRMzE3LjE3IDI0NS4xIDMxOC43NyAyNDUuMVEzMjAuNjIgMjQ1LjEgMzIyLjM4IDI0NC4yN1EzMjQuMTQgMjQzLjQ0IDMyNS4zIDI0MS43NFEzMjYuNDUgMjQwLjA1IDMyNi40NSAyMzcuNjJIMzI4LjYyUTMyOC42MiAyNDIuMjIgMzI2Ljk5IDI0NS42MlEzMjUuMzYgMjQ5LjAxIDMyMi41NCAyNTAuODNRMzE5LjczIDI1Mi42NiAzMTYuMTQgMjUyLjY2Wk0zNDEuOTQgMjUxLjc2VjI0NS41NUwzNTcuMTcgMjI1LjcxSDM0Mi41OFYyMTcuODRIMzY5LjY1VjIyNC4wNUwzNTQuNDIgMjQzLjg5SDM3MC4yOVYyNTEuNzZaTTM5MC45IDI1Mi42NlEzODYuMTYgMjUyLjY2IDM4Mi40OCAyNTAuNDJRMzc4LjggMjQ4LjE4IDM3Ni43NSAyNDQuMTRRMzc0LjcgMjQwLjExIDM3NC43IDIzNC44UTM3NC43IDIyOS40MiAzNzYuNzggMjI1LjM5UTM3OC44NiAyMjEuMzYgMzgyLjU4IDIxOS4xNVEzODYuMjkgMjE2Ljk0IDM5MS4wMiAyMTYuOTRRMzk1LjgyIDIxNi45NCAzOTkuNSAyMTkuMTVRNDAzLjE4IDIyMS4zNiA0MDUuMjYgMjI1LjM2UTQwNy4zNCAyMjkuMzYgNDA3LjM0IDIzNC44UTQwNy4zNCAyMzUuNSA0MDcuMzEgMjM2LjE0UTQwNy4yOCAyMzYuNzggNDA3LjI4IDIzNy40OUgzODAuMDJWMjMxLjA5SDQwMC4yNEwzOTcuNjIgMjM0LjhRMzk3LjYyIDIyOS40MiAzOTUuOTIgMjI3LjE4UTM5NC4yMiAyMjQuOTQgMzkxLjAyIDIyNC45NFEzODguMDggMjI0Ljk0IDM4Ni4yOSAyMjcuMjJRMzg0LjUgMjI5LjQ5IDM4NC41IDIzNC44UTM4NC41IDIzOS43OSAzODYuMzUgMjQyLjE2UTM4OC4yMSAyNDQuNTMgMzkxLjQ3IDI0NC41M1EzOTMuNTggMjQ0LjUzIDM5NS4xNSAyNDMuNTRRMzk2LjcyIDI0Mi41NCAzOTcuMzYgMjQwLjVMNDA2LjQ1IDI0Mi44UTQwNS4yMyAyNDcuMjIgNDAxLjI2IDI0OS45NFEzOTcuMyAyNTIuNjYgMzkwLjkgMjUyLjY2WiIvPjxwYXRoIGZpbGw9IiM0ODYwNWYiIGQ9Ik02IDI5MS4zNFYyNzIuNzZIMTMuNTlRMTUuNiAyNzIuNzYgMTcuMjEgMjczLjM3UTE4LjgyIDI3My45OCAxOS43NiAyNzUuMjhRMjAuNjkgMjc2LjU3IDIwLjY5IDI3OC42M1EyMC42OSAyODAuNjkgMTkuNzYgMjgxLjk4UTE4LjgyIDI4My4yOCAxNy4yMSAyODMuODlRMTUuNiAyODQuNSAxMy41OSAyODQuNUg5LjYyVjI5MS4zNFpNOS42MiAyODEuNDFIMTMuNDhRMTQuOTkgMjgxLjQxIDE1Ljk2IDI4MC43OVExNi45MyAyODAuMTYgMTYuOTMgMjc4LjYzUTE2LjkzIDI3Ny4xIDE1Ljk2IDI3Ni40N1ExNC45OSAyNzUuODUgMTMuNDggMjc1Ljg1SDkuNjJaTTI2Ljk1IDI5MS4zNFEyNS40NSAyOTEuMzQgMjQuNTYgMjkxLjA1UTIzLjY3IDI5MC43NiAyMy4zIDI4OS45OFEyMi45NCAyODkuMiAyMi45NCAyODcuNzNWMjcxLjY1SDI2LjM0VjI4Ni45OFEyNi4zNCAyODcuODkgMjYuNjcgMjg4LjJRMjcgMjg4LjUxIDI4LjA2IDI4OC41MUgyOS4xNVYyOTEuMzRaTTM1LjUyIDI5MS42OFEzNC4yMSAyOTEuNjggMzMuMTIgMjkxLjE5UTMyLjA0IDI5MC43IDMxLjM4IDI4OS44MVEzMC43MyAyODguOTIgMzAuNzMgMjg3LjY3UTMwLjczIDI4Ni4wMyAzMS44OSAyODUuMDNRMzMuMDQgMjg0LjAzIDM1LjE1IDI4My40OFEzNy4yNyAyODIuOTQgNDAuMTMgMjgyLjY5VjI4Mi4zM1E0MC4xMyAyODEuMDUgMzkuNDQgMjgwLjM1UTM4Ljc0IDI3OS42NiAzNy4zNSAyNzkuNjZRMzYuMzIgMjc5LjY2IDM1LjYgMjgwLjEzUTM0Ljg4IDI4MC42IDM0LjY1IDI4MS41MkwzMS42NSAyODAuNDlRMzIuMjkgMjc5LjAyIDMzLjgxIDI3OC4xM1EzNS4zMiAyNzcuMjQgMzcuNDQgMjc3LjI0UTQwLjM4IDI3Ny4yNCA0MS44NyAyNzguNTdRNDMuMzYgMjc5LjkxIDQzLjM2IDI4Mi45MVYyODYuMDNRNDMuMzYgMjg3LjAzIDQzLjQzIDI4OC4wMlE0My41IDI4OS4wMSA0My42MSAyODkuODVRNDMuNzIgMjkwLjcgNDMuODYgMjkxLjM0SDQwLjcyTDQwLjE5IDI4OS41OVEzOS40OSAyOTAuNjUgMzguMzMgMjkxLjE2UTM3LjE2IDI5MS42OCAzNS41MiAyOTEuNjhaTTM2LjY2IDI4OS4yM1EzNy42MyAyODkuMjMgMzguNDEgMjg4LjkxUTM5LjE5IDI4OC41OSAzOS42NiAyODcuODFRNDAuMTMgMjg3LjAzIDQwLjEzIDI4NS42N1YyODQuOTJRMzcuMzggMjg1LjE0IDM1Ljg2IDI4NS43MVEzNC4zNSAyODYuMjggMzQuMzUgMjg3LjQ4UTM0LjM1IDI4OC4yNiAzNC45NyAyODguNzRRMzUuNiAyODkuMjMgMzYuNjYgMjg5LjIzWk00Ni44NCAyOTEuMzRWMjc3LjU0SDQ5LjY4TDUwLjI2IDI3OS40OVE1MC41OSAyNzguOTEgNTEuMTkgMjc4LjM5UTUxLjc5IDI3Ny44OCA1Mi42NCAyNzcuNTZRNTMuNDkgMjc3LjI0IDU0LjYgMjc3LjI0UTU2LjMyIDI3Ny4yNCA1Ny4zMyAyNzcuOTFRNTguMzMgMjc4LjU3IDU4Ljc2IDI3OS44MVE1OS4xOSAyODEuMDUgNTkuMTkgMjgyLjhWMjkxLjM0SDU1LjhWMjgzLjY5UTU1LjggMjgyLjY5IDU1LjY0IDI4MS44NFE1NS40OSAyODAuOTkgNTQuOTYgMjgwLjQ4UTU0LjQzIDI3OS45NyA1My4yOSAyNzkuOTdRNTEuNzkgMjc5Ljk3IDUxLjAyIDI4MS4wMVE1MC4yNiAyODIuMDUgNTAuMjYgMjg0LjA4VjI5MS4zNFpNNzAuNTEgMjk1Ljg1VjI5My4yM0g3MS41N1E3Mi40IDI5My4yMyA3Mi44NiAyOTMuMTRRNzMuMzIgMjkzLjA0IDczLjYxIDI5Mi43MVE3My45MSAyOTIuMzcgNzQuMTMgMjkxLjdMNzQuMjcgMjkxLjMyTDY5LjEyIDI3Ny41NEg3Mi43OUw3NS44NSAyODdMNzguNzcgMjc3LjU0SDgyLjQ1TDc3LjM2IDI5MS42MlE3Ni45MSAyOTIuODUgNzYuNDcgMjkzLjY3UTc2LjAyIDI5NC40OSA3NS40NSAyOTQuOTZRNzQuODggMjk1LjQzIDc0LjA1IDI5NS42NFE3My4yMSAyOTUuODUgNzEuOTkgMjk1Ljg1Wk05MC4yMSAyOTEuNjhRODguODcgMjkxLjY4IDg3LjYyIDI5MS4yNVE4Ni4zNyAyOTAuODEgODUuMzcgMjg5Ljk0UTg0LjM3IDI4OS4wNiA4My43NyAyODcuNjhRODMuMTcgMjg2LjMxIDgzLjE3IDI4NC40NFE4My4xNyAyODIuNTggODMuNzcgMjgxLjIyUTg0LjM3IDI3OS44NSA4NS4zNyAyNzguOTZRODYuMzcgMjc4LjA3IDg3LjYyIDI3Ny42NlE4OC44NyAyNzcuMjQgOTAuMjEgMjc3LjI0UTkxLjU0IDI3Ny4yNCA5Mi43OCAyNzcuNjZROTQuMDIgMjc4LjA3IDk1LjAyIDI3OC45NlE5Ni4wMiAyNzkuODUgOTYuNjIgMjgxLjIyUTk3LjIyIDI4Mi41OCA5Ny4yMiAyODQuNDRROTcuMjIgMjg2LjMxIDk2LjYyIDI4Ny42OFE5Ni4wMiAyODkuMDYgOTUuMDIgMjg5Ljk0UTk0LjAyIDI5MC44MSA5Mi43OCAyOTEuMjVROTEuNTQgMjkxLjY4IDkwLjIxIDI5MS42OFpNOTAuMjEgMjg4LjkyUTkxLjEzIDI4OC45MiA5MS45MiAyODguNDhROTIuNzEgMjg4LjAzIDkzLjIgMjg3LjA1UTkzLjY5IDI4Ni4wNiA5My42OSAyODQuNDRROTMuNjkgMjgyLjg2IDkzLjIgMjgxLjg3UTkyLjcxIDI4MC44OCA5MS45MiAyODAuNDJROTEuMTMgMjc5Ljk3IDkwLjIxIDI3OS45N1E4OS4yOSAyNzkuOTcgODguNDggMjgwLjQyUTg3LjY4IDI4MC44OCA4Ny4xOSAyODEuODdRODYuNyAyODIuODYgODYuNyAyODQuNDRRODYuNyAyODYuMDYgODcuMTkgMjg3LjA1UTg3LjY4IDI4OC4wMyA4OC40OCAyODguNDhRODkuMjkgMjg4LjkyIDkwLjIxIDI4OC45MlpNMTA0LjM3IDI5MS42OFExMDIuNjIgMjkxLjY4IDEwMS42IDI5MVExMDAuNTggMjkwLjMxIDEwMC4xNSAyODkuMDVROTkuNzIgMjg3Ljc4IDk5LjcyIDI4Ni4wNlYyNzcuNTRIMTAzLjE0VjI4NS4xN1ExMDMuMTQgMjg2LjE3IDEwMy4yOCAyODcuMDNRMTAzLjQyIDI4Ny44OSAxMDMuOTQgMjg4LjQxUTEwNC40NSAyODguOTIgMTA1LjU5IDI4OC45MlExMDcuMDcgMjg4LjkyIDEwNy43OCAyODcuOTVRMTA4LjQ5IDI4Ni45OCAxMDguNDkgMjg0Ljk0VjI3Ny41NEgxMTEuOTFWMjkxLjM0SDEwOS4wN0wxMDguNDkgMjg5LjM3UTEwNy45IDI5MC40IDEwNi45NSAyOTEuMDRRMTA2LjAxIDI5MS42OCAxMDQuMzcgMjkxLjY4Wk0xMTUuMzMgMjkxLjM0VjI3Ny41NEgxMTcuOTdMMTE4LjcyIDI4MC4wOFExMTkuMTcgMjc5LjEgMTE5Ljg0IDI3OC40NlExMjAuNSAyNzcuODIgMTIxLjM5IDI3Ny41UTEyMi4yOCAyNzcuMTggMTIzLjM3IDI3Ny4yNFYyODAuNjZRMTIxLjc1IDI4MC41NSAxMjAuNzMgMjgwLjk4UTExOS43IDI4MS40MSAxMTkuMjIgMjgyLjM3UTExOC43NSAyODMuMzMgMTE4Ljc1IDI4NC44M1YyOTEuMzRaTTEzOC40NSAyOTEuMzRRMTM2LjkyIDI5MS4zNCAxMzYuMDQgMjkxLjA2UTEzNS4xNiAyOTAuNzkgMTM0LjggMjg5Ljk4UTEzNC40NCAyODkuMTcgMTM0LjQ0IDI4Ny42NFYyODAuMTlIMTMyLjEzVjI3Ny41NEgxMzQuNDRWMjc0LjFIMTM3Ljg2VjI3Ny41NEgxNDAuNzhWMjgwLjE5SDEzNy44NlYyODYuODRRMTM3Ljg2IDI4Ny44OSAxMzguMTggMjg4LjJRMTM4LjUgMjg4LjUxIDEzOS40OCAyODguNTFIMTQwLjc4VjI5MS4zNFpNMTQzLjQ1IDI5MS4zNFYyNzcuNTRIMTQ2LjFMMTQ2Ljg1IDI4MC4wOFExNDcuMjkgMjc5LjEgMTQ3Ljk2IDI3OC40NlExNDguNjMgMjc3LjgyIDE0OS41MiAyNzcuNVExNTAuNDEgMjc3LjE4IDE1MS40OSAyNzcuMjRWMjgwLjY2UTE0OS44OCAyODAuNTUgMTQ4Ljg1IDI4MC45OFExNDcuODIgMjgxLjQxIDE0Ny4zNSAyODIuMzdRMTQ2Ljg4IDI4My4zMyAxNDYuODggMjg0LjgzVjI5MS4zNFpNMTU1LjM5IDI5MS4zNFYyODAuMTZIMTUzLjI1VjI3Ny41NEgxNTguODFWMjkxLjM0Wk0xNTYuODkgMjc1LjEyUTE1NiAyNzUuMTIgMTU1LjM2IDI3NC40OFExNTQuNzIgMjczLjg0IDE1NC43MiAyNzIuOTVRMTU0LjcyIDI3Mi4wNCAxNTUuMzYgMjcxLjQxUTE1NiAyNzAuNzggMTU2Ljg2IDI3MC43OFExNTcuNzggMjcwLjc4IDE1OC40MSAyNzEuNDFRMTU5LjAzIDI3Mi4wNCAxNTkuMDMgMjcyLjk1UTE1OS4wMyAyNzMuODQgMTU4LjQxIDI3NC40OFExNTcuNzggMjc1LjEyIDE1Ni44OSAyNzUuMTJaTTE2Mi4yNiAyOTUuODVWMjc3LjU0SDE2NS4wN0wxNjUuNjggMjc5LjU1UTE2Ni4xIDI3OC44IDE2Ni43OCAyNzguMjhRMTY3LjQ2IDI3Ny43NyAxNjguMjggMjc3LjVRMTY5LjEgMjc3LjI0IDE2OS45OSAyNzcuMjRRMTcxLjY5IDI3Ny4yNCAxNzMuMDUgMjc4LjFRMTc0LjQyIDI3OC45NiAxNzUuMjEgMjgwLjU4UTE3NiAyODIuMTkgMTc2IDI4NC40N1ExNzYgMjg2LjczIDE3NS4yMSAyODguMzRRMTc0LjQyIDI4OS45NSAxNzMuMDUgMjkwLjgxUTE3MS42OSAyOTEuNjggMTY5Ljk5IDI5MS42OFExNjkuMSAyOTEuNjggMTY4LjI4IDI5MS40UTE2Ny40NiAyOTEuMTIgMTY2Ljc4IDI5MC41OVExNjYuMSAyOTAuMDYgMTY1LjY4IDI4OS4zMVYyOTUuODVaTTE2OC45NiAyODguOTVRMTcwLjQ0IDI4OC45NSAxNzEuNDEgMjg3LjhRMTcyLjM5IDI4Ni42NCAxNzIuMzkgMjg0LjQ3UTE3Mi4zOSAyODIuMzMgMTcxLjQxIDI4MS4xNVExNzAuNDQgMjc5Ljk3IDE2OC45NiAyNzkuOTdRMTY3LjQ5IDI3OS45NyAxNjYuNTIgMjgxLjA1UTE2NS41NCAyODIuMTMgMTY1LjU0IDI4NC40MlExNjUuNTQgMjg2LjY3IDE2Ni41MiAyODcuODFRMTY3LjQ5IDI4OC45NSAxNjguOTYgMjg4Ljk1Wk0xODAuMTUgMjkxLjY4UTE3OS4xNyAyOTEuNjggMTc4LjQ5IDI5MVExNzcuODEgMjkwLjMxIDE3Ny44MSAyODkuMzRRMTc3LjgxIDI4OC4zOSAxNzguNDkgMjg3LjcxUTE3OS4xNyAyODcuMDMgMTgwLjE1IDI4Ny4wM1ExODEuMDkgMjg3LjAzIDE4MS43NyAyODcuNzFRMTgyLjQ2IDI4OC4zOSAxODIuNDYgMjg5LjM0UTE4Mi40NiAyOTAuMzEgMTgxLjc3IDI5MVExODEuMDkgMjkxLjY4IDE4MC4xNSAyOTEuNjhaTTE5My45MiAyOTEuMzRWMjcyLjc2SDIwNi42NlYyNzUuOTNIMTk3LjUzVjI4MC42OUgyMDYuNTVWMjgzLjgzSDE5Ny41M1YyOTEuMzRaTTIxNS42MiAyOTEuNjhRMjE0LjI4IDI5MS42OCAyMTMuMDMgMjkxLjI1UTIxMS43OCAyOTAuODEgMjEwLjc4IDI4OS45NFEyMDkuNzcgMjg5LjA2IDIwOS4xOCAyODcuNjhRMjA4LjU4IDI4Ni4zMSAyMDguNTggMjg0LjQ0UTIwOC41OCAyODIuNTggMjA5LjE4IDI4MS4yMlEyMDkuNzcgMjc5Ljg1IDIxMC43OCAyNzguOTZRMjExLjc4IDI3OC4wNyAyMTMuMDMgMjc3LjY2UTIxNC4yOCAyNzcuMjQgMjE1LjYyIDI3Ny4yNFEyMTYuOTUgMjc3LjI0IDIxOC4xOSAyNzcuNjZRMjE5LjQzIDI3OC4wNyAyMjAuNDMgMjc4Ljk2UTIyMS40MyAyNzkuODUgMjIyLjAzIDI4MS4yMlEyMjIuNjMgMjgyLjU4IDIyMi42MyAyODQuNDRRMjIyLjYzIDI4Ni4zMSAyMjIuMDMgMjg3LjY4UTIyMS40MyAyODkuMDYgMjIwLjQzIDI4OS45NFEyMTkuNDMgMjkwLjgxIDIxOC4xOSAyOTEuMjVRMjE2Ljk1IDI5MS42OCAyMTUuNjIgMjkxLjY4Wk0yMTUuNjIgMjg4LjkyUTIxNi41MyAyODguOTIgMjE3LjMzIDI4OC40OFEyMTguMTIgMjg4LjAzIDIxOC42MSAyODcuMDVRMjE5LjA5IDI4Ni4wNiAyMTkuMDkgMjg0LjQ0UTIxOS4wOSAyODIuODYgMjE4LjYxIDI4MS44N1EyMTguMTIgMjgwLjg4IDIxNy4zMyAyODAuNDJRMjE2LjUzIDI3OS45NyAyMTUuNjIgMjc5Ljk3UTIxNC43IDI3OS45NyAyMTMuODkgMjgwLjQyUTIxMy4wOCAyODAuODggMjEyLjYgMjgxLjg3UTIxMi4xMSAyODIuODYgMjEyLjExIDI4NC40NFEyMTIuMTEgMjg2LjA2IDIxMi42IDI4Ny4wNVEyMTMuMDggMjg4LjAzIDIxMy44OSAyODguNDhRMjE0LjcgMjg4LjkyIDIxNS42MiAyODguOTJaTTIyOS4xMSAyOTEuMzRRMjI3LjYxIDI5MS4zNCAyMjYuNzIgMjkxLjA1UTIyNS44MyAyOTAuNzYgMjI1LjQ2IDI4OS45OFEyMjUuMSAyODkuMiAyMjUuMSAyODcuNzNWMjcxLjY1SDIyOC41VjI4Ni45OFEyMjguNSAyODcuODkgMjI4LjgzIDI4OC4yUTIyOS4xNiAyODguNTEgMjMwLjIyIDI4OC41MUgyMzEuMzFWMjkxLjM0Wk0yMzcuMjYgMjkxLjM0UTIzNS43NiAyOTEuMzQgMjM0Ljg3IDI5MS4wNVEyMzMuOTggMjkwLjc2IDIzMy42MSAyODkuOThRMjMzLjI1IDI4OS4yIDIzMy4yNSAyODcuNzNWMjcxLjY1SDIzNi42NVYyODYuOThRMjM2LjY1IDI4Ny44OSAyMzYuOTggMjg4LjJRMjM3LjMxIDI4OC41MSAyMzguMzcgMjg4LjUxSDIzOS40NlYyOTEuMzRaTTI0Ny42MSAyOTEuNjhRMjQ2LjI3IDI5MS42OCAyNDUuMDIgMjkxLjI1UTI0My43NyAyOTAuODEgMjQyLjc3IDI4OS45NFEyNDEuNzcgMjg5LjA2IDI0MS4xNyAyODcuNjhRMjQwLjU3IDI4Ni4zMSAyNDAuNTcgMjg0LjQ0UTI0MC41NyAyODIuNTggMjQxLjE3IDI4MS4yMlEyNDEuNzcgMjc5Ljg1IDI0Mi43NyAyNzguOTZRMjQzLjc3IDI3OC4wNyAyNDUuMDIgMjc3LjY2UTI0Ni4yNyAyNzcuMjQgMjQ3LjYxIDI3Ny4yNFEyNDguOTQgMjc3LjI0IDI1MC4xOCAyNzcuNjZRMjUxLjQyIDI3OC4wNyAyNTIuNDIgMjc4Ljk2UTI1My40MiAyNzkuODUgMjU0LjAyIDI4MS4yMlEyNTQuNjIgMjgyLjU4IDI1NC42MiAyODQuNDRRMjU0LjYyIDI4Ni4zMSAyNTQuMDIgMjg3LjY4UTI1My40MiAyODkuMDYgMjUyLjQyIDI4OS45NFEyNTEuNDIgMjkwLjgxIDI1MC4xOCAyOTEuMjVRMjQ4Ljk0IDI5MS42OCAyNDcuNjEgMjkxLjY4Wk0yNDcuNjEgMjg4LjkyUTI0OC41MyAyODguOTIgMjQ5LjMyIDI4OC40OFEyNTAuMTEgMjg4LjAzIDI1MC42IDI4Ny4wNVEyNTEuMDggMjg2LjA2IDI1MS4wOCAyODQuNDRRMjUxLjA4IDI4Mi44NiAyNTAuNiAyODEuODdRMjUwLjExIDI4MC44OCAyNDkuMzIgMjgwLjQyUTI0OC41MyAyNzkuOTcgMjQ3LjYxIDI3OS45N1EyNDYuNjkgMjc5Ljk3IDI0NS44OCAyODAuNDJRMjQ1LjA4IDI4MC44OCAyNDQuNTkgMjgxLjg3UTI0NC4xIDI4Mi44NiAyNDQuMSAyODQuNDRRMjQ0LjEgMjg2LjA2IDI0NC41OSAyODcuMDVRMjQ1LjA4IDI4OC4wMyAyNDUuODggMjg4LjQ4UTI0Ni42OSAyODguOTIgMjQ3LjYxIDI4OC45MlpNMjU5LjE1IDI5MS4zNCAyNTUuNDggMjc3LjU0SDI1OC45M0wyNjEuMjcgMjg3LjI4TDI2My40NiAyNzcuNTRIMjY2Ljc3TDI2OC45NyAyODcuMjhMMjcxLjMxIDI3Ny41NEgyNzQuNzZMMjcxLjA5IDI5MS4zNEgyNjcuNTVMMjY1LjExIDI4MC45MUwyNjIuNjkgMjkxLjM0Wk0yODkuODYgMjkxLjM0UTI4OC4zMyAyOTEuMzQgMjg3LjQ2IDI5MS4wNlEyODYuNTggMjkwLjc5IDI4Ni4yMiAyODkuOThRMjg1Ljg2IDI4OS4xNyAyODUuODYgMjg3LjY0VjI4MC4xOUgyODMuNTVWMjc3LjU0SDI4NS44NlYyNzQuMUgyODkuMjhWMjc3LjU0SDI5Mi4yVjI4MC4xOUgyODkuMjhWMjg2Ljg0UTI4OS4yOCAyODcuODkgMjg5LjYgMjg4LjJRMjg5LjkyIDI4OC41MSAyOTAuODkgMjg4LjUxSDI5Mi4yVjI5MS4zNFpNMjk0Ljg3IDI5MS4zNFYyNzEuNjVIMjk4LjI5VjI3OS40OVEyOTguNjMgMjc4LjkxIDI5OS4yMyAyNzguMzlRMjk5LjgyIDI3Ny44OCAzMDAuNjcgMjc3LjU2UTMwMS41MiAyNzcuMjQgMzAyLjYzIDI3Ny4yNFEzMDQuMzYgMjc3LjI0IDMwNS4zNiAyNzcuOTFRMzA2LjM2IDI3OC41NyAzMDYuNzkgMjc5LjgxUTMwNy4yMiAyODEuMDUgMzA3LjIyIDI4Mi44VjI5MS4zNEgzMDMuODNWMjgzLjY5UTMwMy44MyAyODIuNjkgMzAzLjY4IDI4MS44NFEzMDMuNTIgMjgwLjk5IDMwMyAyODAuNDhRMzAyLjQ3IDI3OS45NyAzMDEuMzMgMjc5Ljk3UTI5OS44MiAyNzkuOTcgMjk5LjA2IDI4MS4wMVEyOTguMjkgMjgyLjA1IDI5OC4yOSAyODQuMDhWMjkxLjM0Wk0zMTYuOTkgMjkxLjY4UTMxNC43OSAyOTEuNjggMzEzLjE2IDI5MC43NlEzMTEuNTQgMjg5Ljg0IDMxMC42NSAyODguMjFRMzA5Ljc2IDI4Ni41OSAzMDkuNzYgMjg0LjQyUTMwOS43NiAyODIuMjIgMzEwLjczIDI4MC42UTMxMS43IDI3OC45OSAzMTMuMyAyNzguMTJRMzE0LjkgMjc3LjI0IDMxNi44OCAyNzcuMjRRMzE4LjU1IDI3Ny4yNCAzMTkuODUgMjc3Ljg2UTMyMS4xNiAyNzguNDkgMzIyLjA1IDI3OS42UTMyMi45NCAyODAuNzIgMzIzLjM2IDI4Mi4xOVEzMjMuNzggMjgzLjY3IDMyMy42NiAyODUuMzZIMzEzLjE4UTMxMy4zMiAyODYuMzYgMzEzLjY5IDI4Ny4wNlEzMTQuMDcgMjg3Ljc1IDMxNC42IDI4OC4xNlEzMTUuMTIgMjg4LjU2IDMxNS43NCAyODguNzRRMzE2LjM1IDI4OC45MiAzMTYuOTMgMjg4LjkyUTMxNy45OSAyODguOTIgMzE4LjczIDI4OC42UTMxOS40NiAyODguMjggMzE5LjkxIDI4Ny43NUwzMjIuNzcgMjg4LjczUTMyMS44MyAyOTAuMTUgMzIwLjMxIDI5MC45MVEzMTguOCAyOTEuNjggMzE2Ljk5IDI5MS42OFpNMzEzLjE4IDI4My4wOEgzMjAuMzVRMzIwLjMzIDI4Mi4xNiAzMTkuODggMjgxLjQ0UTMxOS40NCAyODAuNzIgMzE4LjY5IDI4MC4zUTMxNy45MyAyNzkuODggMzE2LjkzIDI3OS44OFEzMTYuMSAyNzkuODggMzE1LjMxIDI4MC4xOVEzMTQuNTEgMjgwLjQ5IDMxMy45NCAyODEuMTlRMzEzLjM3IDI4MS44OCAzMTMuMTggMjgzLjA4Wk0zNDIuMTkgMjkxLjY4UTM0MS4zIDI5MS42OCAzNDAuNDggMjkxLjQxUTMzOS42NiAyOTEuMTUgMzM4Ljk4IDI5MC42M1EzMzguMyAyOTAuMTIgMzM3Ljg4IDI4OS40TDMzNy4zIDI5MS4zNEgzMzQuNDZWMjcxLjY1SDMzNy44OFYyNzkuNTVRMzM4LjMgMjc4LjggMzM4Ljk4IDI3OC4yOFEzMzkuNjYgMjc3Ljc3IDM0MC40OCAyNzcuNVEzNDEuMyAyNzcuMjQgMzQyLjE5IDI3Ny4yNFEzNDMuODkgMjc3LjI0IDM0NS4yNSAyNzguMDlRMzQ2LjYyIDI3OC45NCAzNDcuNDEgMjgwLjU0UTM0OC4yIDI4Mi4xMyAzNDguMiAyODQuNDJRMzQ4LjIgMjg2LjY3IDM0Ny40MSAyODguM1EzNDYuNjIgMjg5LjkyIDM0NS4yNSAyOTAuOFEzNDMuODkgMjkxLjY4IDM0Mi4xOSAyOTEuNjhaTTM0MS4xNiAyODguOTVRMzQyLjY0IDI4OC45NSAzNDMuNjEgMjg3Ljc1UTM0NC41OCAyODYuNTYgMzQ0LjU4IDI4NC40MlEzNDQuNTggMjgyLjI1IDM0My42MSAyODEuMTFRMzQyLjY0IDI3OS45NyAzNDEuMTYgMjc5Ljk3UTMzOS42OSAyNzkuOTcgMzM4LjcxIDI4MS4wOFEzMzcuNzQgMjgyLjE5IDMzNy43NCAyODQuNDRRMzM3Ljc0IDI4NS45NyAzMzguMTkgMjg2Ljk4UTMzOC42MyAyODcuOTggMzM5LjQxIDI4OC40NlEzNDAuMTkgMjg4Ljk1IDM0MS4xNiAyODguOTVaTTM1NC43MSAyOTEuMzRRMzUzLjIxIDI5MS4zNCAzNTIuMzIgMjkxLjA1UTM1MS40MyAyOTAuNzYgMzUxLjA3IDI4OS45OFEzNTAuNyAyODkuMiAzNTAuNyAyODcuNzNWMjcxLjY1SDM1NC4xVjI4Ni45OFEzNTQuMSAyODcuODkgMzU0LjQzIDI4OC4yUTM1NC43NyAyODguNTEgMzU1LjgyIDI4OC41MUgzNTYuOTFWMjkxLjM0Wk0zNjMuMjggMjkxLjY4UTM2MS45NyAyOTEuNjggMzYwLjg5IDI5MS4xOVEzNTkuOCAyOTAuNyAzNTkuMTUgMjg5LjgxUTM1OC40OSAyODguOTIgMzU4LjQ5IDI4Ny42N1EzNTguNDkgMjg2LjAzIDM1OS42NSAyODUuMDNRMzYwLjggMjg0LjAzIDM2Mi45MiAyODMuNDhRMzY1LjAzIDI4Mi45NCAzNjcuOSAyODIuNjlWMjgyLjMzUTM2Ny45IDI4MS4wNSAzNjcuMiAyODAuMzVRMzY2LjUxIDI3OS42NiAzNjUuMTEgMjc5LjY2UTM2NC4wOSAyNzkuNjYgMzYzLjM2IDI4MC4xM1EzNjIuNjQgMjgwLjYgMzYyLjQyIDI4MS41MkwzNTkuNDEgMjgwLjQ5UTM2MC4wNSAyNzkuMDIgMzYxLjU3IDI3OC4xM1EzNjMuMDggMjc3LjI0IDM2NS4yIDI3Ny4yNFEzNjguMTUgMjc3LjI0IDM2OS42NCAyNzguNTdRMzcxLjEyIDI3OS45MSAzNzEuMTIgMjgyLjkxVjI4Ni4wM1EzNzEuMTIgMjg3LjAzIDM3MS4xOSAyODguMDJRMzcxLjI2IDI4OS4wMSAzNzEuMzcgMjg5Ljg1UTM3MS40OSAyOTAuNyAzNzEuNjIgMjkxLjM0SDM2OC40OEwzNjcuOTUgMjg5LjU5UTM2Ny4yNiAyOTAuNjUgMzY2LjA5IDI5MS4xNlEzNjQuOTIgMjkxLjY4IDM2My4yOCAyOTEuNjhaTTM2NC40MiAyODkuMjNRMzY1LjM5IDI4OS4yMyAzNjYuMTcgMjg4LjkxUTM2Ni45NSAyODguNTkgMzY3LjQyIDI4Ny44MVEzNjcuOSAyODcuMDMgMzY3LjkgMjg1LjY3VjI4NC45MlEzNjUuMTQgMjg1LjE0IDM2My42MyAyODUuNzFRMzYyLjExIDI4Ni4yOCAzNjIuMTEgMjg3LjQ4UTM2Mi4xMSAyODguMjYgMzYyLjc0IDI4OC43NFEzNjMuMzYgMjg5LjIzIDM2NC40MiAyODkuMjNaTTM3My44NSAyOTEuMzRWMjg4LjU2TDM4MS4yOCAyODAuMzNIMzc0LjE4VjI3Ny41NEgzODUuNTZWMjgwLjMzTDM3OC4xMyAyODguNTZIMzg1LjlWMjkxLjM0Wk0zOTQuMjQgMjkxLjY4UTM5Mi4wNCAyOTEuNjggMzkwLjQyIDI5MC43NlEzODguNzkgMjg5Ljg0IDM4Ny45IDI4OC4yMVEzODcuMDEgMjg2LjU5IDM4Ny4wMSAyODQuNDJRMzg3LjAxIDI4Mi4yMiAzODcuOTggMjgwLjZRMzg4Ljk2IDI3OC45OSAzOTAuNTYgMjc4LjEyUTM5Mi4xNSAyNzcuMjQgMzk0LjEzIDI3Ny4yNFEzOTUuOCAyNzcuMjQgMzk3LjExIDI3Ny44NlEzOTguNDEgMjc4LjQ5IDM5OS4zIDI3OS42UTQwMC4xOSAyODAuNzIgNDAwLjYxIDI4Mi4xOVE0MDEuMDMgMjgzLjY3IDQwMC45MiAyODUuMzZIMzkwLjQzUTM5MC41NyAyODYuMzYgMzkwLjk0IDI4Ny4wNlEzOTEuMzIgMjg3Ljc1IDM5MS44NSAyODguMTZRMzkyLjM4IDI4OC41NiAzOTIuOTkgMjg4Ljc0UTM5My42IDI4OC45MiAzOTQuMTkgMjg4LjkyUTM5NS4yNCAyODguOTIgMzk1Ljk4IDI4OC42UTM5Ni43MiAyODguMjggMzk3LjE2IDI4Ny43NUw0MDAuMDMgMjg4LjczUTM5OS4wOCAyOTAuMTUgMzk3LjU3IDI5MC45MVEzOTYuMDUgMjkxLjY4IDM5NC4yNCAyOTEuNjhaTTM5MC40MyAyODMuMDhIMzk3LjYxUTM5Ny41OCAyODIuMTYgMzk3LjEzIDI4MS40NFEzOTYuNjkgMjgwLjcyIDM5NS45NCAyODAuM1EzOTUuMTkgMjc5Ljg4IDM5NC4xOSAyNzkuODhRMzkzLjM1IDI3OS44OCAzOTIuNTYgMjgwLjE5UTM5MS43NyAyODAuNDkgMzkxLjIgMjgxLjE5UTM5MC42MiAyODEuODggMzkwLjQzIDI4My4wOFpNNDA1LjA0IDI5MS42OFE0MDQuMDYgMjkxLjY4IDQwMy4zOCAyOTFRNDAyLjcgMjkwLjMxIDQwMi43IDI4OS4zNFE0MDIuNyAyODguMzkgNDAzLjM4IDI4Ny43MVE0MDQuMDYgMjg3LjAzIDQwNS4wNCAyODcuMDNRNDA1Ljk4IDI4Ny4wMyA0MDYuNjYgMjg3LjcxUTQwNy4zNCAyODguMzkgNDA3LjM0IDI4OS4zNFE0MDcuMzQgMjkwLjMxIDQwNi42NiAyOTFRNDA1Ljk4IDI5MS42OCA0MDUuMDQgMjkxLjY4WiIvPjwvc3ZnPg== }
+        - { Category: FAVICON_SVG, ColorMode: LIGHT, Extension: SVG, Bytes: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzBmNGI1MCIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yMjQgMjY3SDI2MkE1IDUgMCAwIDEgMjY3IDI3MlY0MzRBNSA1IDAgMCAxIDI2MiA0MzlIMTg2QTUgNSAwIDAgMSAxODEgNDM0VjMxMEE0MyA0MyAwIDAgMSAyMjQgMjY3WiIvPjxwYXRoIGZpbGw9IiNmZjhmNDUiIGQ9Ik0yNTAgNzNIMzI2QTUgNSAwIDAgMSAzMzEgNzhWMjAyQTQzIDQzIDAgMCAxIDI4OCAyNDVIMjUwQTUgNSAwIDAgMSAyNDUgMjQwVjc4QTUgNSAwIDAgMSAyNTAgNzNaIi8+PC9zdmc+ }
       Settings:
         components:
           form: { logo: { enabled: true, location: CENTER, position: TOP, formInclusion: IN } }
-          pageBackground: { image: { enabled: false }, lightMode: { color: dfe5daff } }
+          pageBackground: { image: { enabled: false }, lightMode: { color: f2f5f4ff } }
           primaryButton:
             lightMode:
-              defaults: { backgroundColor: 1f5a41ff, textColor: ffffffff }
-              hover: { backgroundColor: 28704fff, textColor: ffffffff }
-              active: { backgroundColor: 174432ff, textColor: ffffffff }
+              defaults: { backgroundColor: 0f4b50ff, textColor: ffffffff }
+              hover: { backgroundColor: 1a646aff, textColor: ffffffff }
+              active: { backgroundColor: 0a3539ff, textColor: ffffffff }
         componentClasses:
-          link: { lightMode: { defaults: { textColor: 1f5a41ff }, hover: { textColor: 174432ff } } }
-          focusState: { lightMode: { borderColor: 1f5a41ff } }
+          link: { lightMode: { defaults: { textColor: 0f4b50ff }, hover: { textColor: 0a3539ff } } }
+          focusState: { lightMode: { borderColor: 0f4b50ff } }
 
   # Everyone's trips, favorites and markers. The capacity is fixed and within the free 25 reads and 25 writes a second that an
   # AWS account has, so a rush makes it slow and not expensive. Backups cost by size, a few cents a year for prod.
@@ -209,10 +269,16 @@ Resources:
     DeletionPolicy: !If [IsProd, Retain, Delete]
     UpdateReplacePolicy: !If [IsProd, Retain, Delete]
     Properties:
-      AttributeDefinitions: [{ AttributeName: pk, AttributeType: S }, { AttributeName: sk, AttributeType: S }]
+      AttributeDefinitions: [{ AttributeName: pk, AttributeType: S }, { AttributeName: sk, AttributeType: S }, { AttributeName: trail, AttributeType: S }, { AttributeName: posted, AttributeType: N }]
       KeySchema: [{ AttributeName: pk, KeyType: HASH }, { AttributeName: sk, KeyType: RANGE }]
       BillingMode: PROVISIONED
-      ProvisionedThroughput: { ReadCapacityUnits: !If [IsProd, 20, 5], WriteCapacityUnits: !If [IsProd, 20, 5] }
+      ProvisionedThroughput: { ReadCapacityUnits: !If [IsProd, 14, 3], WriteCapacityUnits: !If [IsProd, 14, 3] }
+      # The ratings and comments that everyone can see, by trail. Both environments together stay within the free 25.
+      GlobalSecondaryIndexes:
+        - IndexName: Reviews
+          KeySchema: [{ AttributeName: trail, KeyType: HASH }, { AttributeName: posted, KeyType: RANGE }]
+          Projection: { ProjectionType: ALL }
+          ProvisionedThroughput: { ReadCapacityUnits: !If [IsProd, 6, 2], WriteCapacityUnits: !If [IsProd, 6, 2] }
       TimeToLiveSpecification: { AttributeName: expires, Enabled: true }
       DeletionProtectionEnabled: !If [IsProd, true, false]
       PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: !If [IsProd, true, false] }
@@ -229,12 +295,13 @@ Resources:
       Environment: { Variables: { TABLE: !Ref Table, POOL: !Ref People, CLIENT: !Ref Map } }
       Policies:
         - Statement:
-            - { Effect: Allow, Action: ["dynamodb:Query", "dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:DeleteItem", "dynamodb:BatchWriteItem"], Resource: !GetAtt Table.Arn }
+            - { Effect: Allow, Action: ["dynamodb:Query", "dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem", "dynamodb:DeleteItem", "dynamodb:BatchWriteItem"], Resource: !GetAtt Table.Arn }
+            - { Effect: Allow, Action: ["dynamodb:Query", "dynamodb:Scan"], Resource: !Sub "${Table.Arn}/index/Reviews" }
             - { Effect: Allow, Action: "cognito-idp:AdminDeleteUser", Resource: !GetAtt People.Arn }
       FunctionUrlConfig:
         AuthType: NONE
-        # Any page may ask, but only with a sign-in, which no other page has.
-        Cors: { AllowOrigins: ["*"], AllowMethods: [POST, DELETE], AllowHeaders: [authorization, content-type], MaxAge: 86400 }
+        # Any page may ask. Without a sign-in, which no other page has, it gets only what is public.
+        Cors: { AllowOrigins: ["*"], AllowMethods: [GET, POST, DELETE], AllowHeaders: [authorization, content-type], MaxAge: 86400 }
 
   # Says yes or no to each new account. AWS sends 50 emails a day for free and no more, so more people than that could not get
   # their code anyway.
@@ -354,7 +421,7 @@ Resources:
             Condition:
               StringEquals:
                 "token.actions.githubusercontent.com:aud": sts.amazonaws.com
-                "token.actions.githubusercontent.com:sub": !Ref PublishedFrom
+                "token.actions.githubusercontent.com:sub": repo:garethyoder@7002077/painted-blaze@1516837145:ref:refs/heads/main
       Policies:
         - PolicyName: replace-the-files-of-the-map
           PolicyDocument:
@@ -377,7 +444,10 @@ Resources:
 Outputs:
   Address:
     Description: Where the map is
-    Value: !Sub "https://${Site.DomainName}/"
+    Value: !Sub ["https://${Host}/", { Host: !If [HasDomain, !Ref Domain, !GetAtt Site.DomainName] }]
+  Target:
+    Description: Where the record of our own address has to lead
+    Value: !GetAtt Site.DomainName
   Bucket:
     Description: Where its files are
     Value: !Ref SiteBucket

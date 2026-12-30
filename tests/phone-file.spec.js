@@ -18,7 +18,7 @@ test("trips, favorites, markers and hikes fit in a file, and come back on anothe
   // The simulated phones have no share sheet for files, so they save it.
   await page.evaluate(() => { navigator.canShare = undefined; });
   const [file] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save my things" }).click()]), mine = fs.readFileSync(await file.path());
-  expect(file.suggestedFilename()).toMatch(/^PA-Trails-[\d-]+\.json$/);
+  expect(file.suggestedFilename()).toMatch(/^Painted-Blaze-[\d-]+\.json$/);
   await page.evaluate(async () => { localStorage.clear(); await store.remove("hikes", ["3"]); });
   await page.waitForFunction(() => app.map.loaded());
   await page.reload();

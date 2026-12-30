@@ -12,8 +12,10 @@ test("the version on the page is the newest one in the changelog", () => {
 
 test("everything the page loads is kept for when there is no service, and exists", () => {
   const kept = [...read("sw.js").match(/const FILES = \[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
-  const used = [...read("index.html").matchAll(/<(?:script src|link rel="[^"]+"(?: type="[^"]+")? href)="([^"]+)"/g)].map((m) => m[1]);
-  assert.ok(used.length > 15);
+  const used = [...read("index.html").matchAll(/<(?:script src|link rel="(?!canonical)[^"]+"(?: type="[^"]+")? href)="([^"]+)"/g)].map((m) => m[1]);
+  for (const [, file] of read("index.html").matchAll(/<img [^>]*?src="([^"]+)"/g)) used.push(file);
+  for (const [, file] of read("style.css").matchAll(/url\("([^"]+)"\)/g)) used.push(file);
+  assert.ok(used.length > 15 && used.some((file) => file.endsWith(".woff2")));
   for (const file of used) assert.ok(kept.includes(file), `${file} is not in sw.js`);
   for (const file of kept) if (file !== "./") assert.ok(fs.existsSync(path.join(root, file)), `${file} does not exist`);
   for (const { src } of JSON.parse(read("manifest.webmanifest")).icons) assert.ok(kept.includes(src));

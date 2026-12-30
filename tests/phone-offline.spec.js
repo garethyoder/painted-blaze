@@ -3,6 +3,7 @@ const { test, expect } = require("@playwright/test");
 const { open, service, startWalk, tile } = require("./helpers.js");
 
 test("a saved trail works with no service, and deleting it frees the space", async ({ page, context }) => {
+  test.setTimeout(100000); // the simulated iPhone takes about 50 seconds for all of this
   const errors = await open(page);
   await page.waitForFunction(() => navigator.serviceWorker.ready.then(() => navigator.serviceWorker.controller !== null));
   await page.locator("#save-map").click();

@@ -3,7 +3,7 @@
 name: Publish the map
 on:
   push:
-    branches: [claude/project-thread-qrl43k]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

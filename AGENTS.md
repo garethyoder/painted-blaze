@@ -45,6 +45,7 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `blaze.js` | The colors of the blazes, on the map and in words |
 | `trail.js`, `measure.js` | A trail's page and chart, and the math of miles and heights |
 | `ask.js` | Understands questions in the search box, with rules and no AI service. No page code, so that `npm test` can check it |
+| `filters.js` | The filters: what they are, which trails pass, and their page. What a trail is like comes from `ask.js`, so that a filter and a question mean the same |
 | `highlights.js` | What the flyover calls out |
 | `fly.js`, `report.js`, `settings.js` | Flyover, problem reports and feature requests, and the settings menu with the QR code |
 | `phone.js` | The tabs and what they show, on phones and computers, and updates |
@@ -52,13 +53,15 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `trips.js` | What a trip and a favorite are, and keeping them. No page code, so that `npm test` can check it |
 | `plan.js`, `record.js`, `practice.js` | The pages of the trips, goals and markers, recorded hikes, practice walk and phone check |
 | `offline.js`, `store.js`, `sw.js` | Saved maps, what the phone keeps, and opening without service |
+| `reviews.js` | The ratings and comments of other hikers. Someone's own are in their trips |
 | `backup.js` | Someone's trips, favorites, markers and hikes in one file |
 | `cloud.js`, `account.js` | Where the accounts are, and signing in. With `null` in `cloud.js` the map has no accounts |
 | `sync.js` | Keeps trips, favorites and markers the same on the device and in the account. No page code |
 | `install.js` | The offer to put the map on the home screen |
 | `server/` | Everything in AWS: `template.yaml` and its two environments in `samconfig.toml`. `publish.js` puts the map there |
 | `server/api/` | The accounts in AWS Lambda: `things.js` (tested by `npm test`), `limit.js` for new accounts, and `guard.js`, which switches it off in a flood |
-| `data/`, `scripts/` | Trail data, and the Python scripts that build it. The README has their order |
+| `join.js` | Adds the trails of the other states, from `data/near-*.js`, to Pennsylvania's when the map opens |
+| `data/`, `scripts/` | Trail data, and the Python scripts that build it. [DATA.md](DATA.md) says how to refresh each state |
 
 ## Rules
 
@@ -70,14 +73,23 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
   checks this.
 - **It has to open as a file.** People double-click `index.html`, so nothing may depend on a server. Data files are
   scripts that set a variable on `window`.
+- **Pennsylvania's trails have no `states`,** and the others do. What is true for Pennsylvania only, such as a state's rule or a
+  phone number, has to check that.
+- **Keep DATA.md true.** Add every new source, gap and trap that you find. The id of a trail never changes, because trips are saved
+  under it.
 - **Do not edit built data.** Of the files in `data/`, only `guide.js` is written by hand. Change the script behind the
-  others and run it again. Blaze colors that only a club, park or forest tells go into `scripts/blazes.py`.
+  others and run it again. Blaze colors that only a club, park or forest tells go into `scripts/blazes.py`, and camping rules of trails in other
+  states into `scripts/neighbors.py`.
 - **All line layers come before the first symbol layer** in `app.js`. One after it makes 3D and the flyover much slower.
 - **What depends on the zoom** is decided in `app.js`, not in the map's style, because in 3D that differs between tiles.
 - **Look at both** light and dark, computer and phone, and at a trail that is reversed or cut to a stretch.
 - **The privacy policy** in `index.html` has to stay true. If the page stores, sends or loads something new, change the
   policy and its date in the same turn.
-- **Colors** come from the variables at the top of `style.css`, so that dark mode works.
+- **Colors** come from the variables at the top of `style.css`, so that dark mode works. Orange is for the logo and a few small
+  marks, not for words or buttons.
+- **The logo** is two blazes, the upper one to the right, as hikers know it for a right turn. Never mirror, tilt or stretch it. It is
+  in `icons/`, and for the sign-in page in `server/logo.svg` and, as text, in `server/template.yaml`.
+- **Fonts** are in `vendor/` with their licenses, and never come from someone else's server.
 - **Names from map data** go into the page as text, with `el.js`, and never as HTML.
 - **If the address of the map changes,** run `node server/address.js` with the new one. It changes the link, the QR code
   and the README.
@@ -101,6 +113,12 @@ cause if it fails again. GPS, compass, camera, battery and installing need a rea
 Set `PORT=8124` if another copy of this project runs its tests at the same time. With an address in `MAP`, the tests look
 at a published map: `MAP=https://.../ npx playwright test phone`.
 
+## Let the owner check it
+
+When the owner should look at a change, the copy on their computer comes first. Use `test` only for what cannot be checked there, such as
+signing in, emails, installing, GPS or a real phone. Always give the whole link to click, and say what to look at. Before you give it, make
+sure that this copy has the change.
+
 ## Publish
 
 The repository is public, and so is the email address in a commit. Use the GitHub no-reply address of earlier commits.
@@ -111,7 +129,10 @@ checks, and then `node server/publish.js prod`. Installed copies offer an update
 GitHub has no key to AWS. AWS lets in only the main branch, as a role that can replace the map's files and nothing else.
 The secret `AWS_PUBLISH_ROLE` on GitHub has the name of the role, because the account number is in it.
 
-`node server/publish.js test` puts the map from this computer into `test`. Its icon says *PA Trails test*. Try it on a
+Until version 0.18.0 the project was in the repository `backpacking-mapper`. Do not delete that one: older copies of the map send their
+problem reports there, and its GitHub Pages lead people from the first address to the newer one.
+
+`node server/publish.js test` puts the map from this computer into `test`. Its icon says *Blaze test*. Try it on a
 phone there before the merge.
 
 ## AWS
@@ -127,11 +148,19 @@ phone there before the merge.
   additions.
 - **Accounts for tests** have made-up addresses at `example.com`, and get no email:
   `aws cognito-idp admin-create-user --message-action SUPPRESS`.
+- **The owner can remove comments** in the map, once their account is in the group `owner`:
+  `aws cognito-idp admin-add-user-to-group --group-name owner`. They have to sign in again after that.
+- **DynamoDB is free up to 25 reads and 25 writes a second** for the whole AWS account. The tables and indexes of `test` and `prod`
+  together use all of it, so a new index has to take its share from the others.
 - **Touch only what is in the stacks `backpacking-mapper-test` and `backpacking-mapper-prod`.** The rest of the account
   is not part of this project.
 - **No account number, key or email address** in a file, a log or a message to others.
-- **Never delete `Site` in `prod`.** Its address cannot be had again, and it is in the QR code, in shared links and on
-  phones.
+- **Never delete `Site` in `prod`.** The address that AWS gave it cannot be had again, and it is in older QR codes, in shared links and on
+  phones. It goes on working next to an address of our own.
+- **An address of our own** is the parameter `Domain`. Give it once, with `--parameter-overrides "Environment=test Domain=..."`. AWS
+  remembers it. The deploy then waits for two CNAME records at Cloudflare, both *DNS only*: one that proves whose address it is
+  (`aws acm describe-certificate` shows it), and one that leads to the output `Target`. Both have to stay there for good.
+- **What people saved stays with the address where they saved it.** So a new address does not take over trips or offline maps.
 
 What to run in `server/`:
 

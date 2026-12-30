@@ -8,11 +8,17 @@
   const { trips } = window;
   const $ = (id) => document.getElementById(id);
   const phone = matchMedia("(max-width: 900px), (pointer: coarse)");
-  const PA = [[-80.6, 39.65], [-74.6, 42.35]];
+  const HOME = [[-84.6, 38.1], [-71.8, 44.5]]; // Pennsylvania and the states around it
+  const isIn = (t, id) => (t.states ?? ["PA"]).includes(id);
+  // The state that this device was in the last time, so that the map can start there at once, also without service.
+  const lately = [window.store.read("where", "")].find((id) => trails.some((t) => isIn(t, id))) ?? "";
   // On the map of the whole state every trail has a color of its own. Half of them are blazed orange, so in their real
   // colors they could not be told apart there. Once a trail is chosen, or close up, they all wear their blazes.
   const COLORS = ["#c2185b", "#d84315", "#6a1b9a", "#1565c0", "#a3480b", "#00695c", "#ad1f1f", "#4527a0"];
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // For the words that are drawn on the map. A drawing does not wait for a font, so it is fetched before the map starts.
+  const FONT = '"Atkinson Hyperlegible Next", system-ui, sans-serif';
+  const fonts = Promise.all([600, 700].map((weight) => document.fonts.load(`${weight} 16px ${FONT}`))).catch(() => {});
 
   // What the pages beside the map (phone.js) want to be told or asked.
   const hooks = { letGo() {}, turning: () => false, goal: () => null, trip: () => null, mine() {}, chartHome: () => null, onSelect() {}, onTurn() {}, cover: () => null };
@@ -22,7 +28,7 @@
   trails.forEach((t, i) => {
     t.color = COLORS[i % COLORS.length];
     t.blaze = window.GUIDE.trails[t.id].blaze;
-    t.paint = paint(t.blaze);
+    t.paint = paint(t.blaze) ?? { line: "#7f9492", ink: "#455a59", pale: false, second: "" }; // gray, as side trails without a known color
     t.bounds = boundsOf(t.lines);
   });
   const BLAZED_FROM = 10, blazed = () => Boolean(state.selected) || map.getZoom() >= BLAZED_FROM;
@@ -75,7 +81,7 @@
       c.fillRect(0, 18.5 - 14.5 * [0, 0.2, 0.45, 0.7, 1][rate], 24, 24);
     } else if (path) c.fill(new Path2D(path), "evenodd");
     else {
-      c.font = `700 ${text.length > 1 ? 9 : 14}px system-ui, sans-serif`;
+      c.font = `700 ${text.length > 1 ? 9 : 14}px ${FONT}`;
       c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(text, 12, 12.7);
     }
     return canvas;
@@ -113,7 +119,7 @@
     attribution: '<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain Tiles</a>',
   });
 
-  const DARK = "#1d2a24", FLAT = { layout: { "line-join": "round" } }; // no round ends, for lines made of dashes
+  const DARK = "#0c2b2e", FLAT = { layout: { "line-join": "round" } }; // no round ends, for lines made of dashes
   const stroke = (id, source, look = {}, more = {}) => ({ id, type: "line", source, layout: { "line-join": "round", "line-cap": "round" }, paint: look, ...more });
   // What the map has to know about a side trail. The bars keep one trail's id from being found inside another's.
   const sideShape = (s, i) => {
@@ -125,7 +131,7 @@
   const whenReady = (what) => { if (ready) what(); else map.once("style.load", what); };
   try {
     map = new maplibregl.Map({
-      container: "map", bounds: PA, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: 5,
+      container: "map", bounds: lately ? boundsOf(trails.filter((t) => isIn(t, lately)).flatMap((t) => t.lines)) : HOME, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: 4,
       attributionControl: { compact: true },
       style: {
         version: 8,
@@ -150,13 +156,13 @@
           mine: { type: "geojson", data: collection() },
         },
         layers: [
-          { id: "ground", type: "background", paint: { "background-color": "#e4e8dc" } },
+          { id: "ground", type: "background", paint: { "background-color": "#dfe8e5" } },
           { id: "satellite", type: "raster", source: "satellite", layout: { visibility: "none" } },
           { id: "topo", type: "raster", source: "topo", layout: { visibility: "none" } },
-          { id: "shade", type: "hillshade", source: "shade", paint: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#46584c" } },
+          { id: "shade", type: "hillshade", source: "shade", paint: { "hillshade-exaggeration": 0.45, "hillshade-shadow-color": "#3d5654" } },
           { id: "roads", type: "raster", source: "roads", layout: { visibility: "none" } },
-          { id: "states", type: "line", source: "states", paint: { "line-color": "#33453b", "line-width": 1.2, "line-dasharray": [3, 2] } },
-          { id: "state", type: "line", source: "state", paint: { "line-color": "#33453b", "line-width": 2, "line-dasharray": [3, 2] } },
+          { id: "states", type: "line", source: "states", paint: { "line-color": "#274345", "line-width": 1.2, "line-dasharray": [3, 2] } },
+          { id: "state", type: "line", source: "state", paint: { "line-color": "#274345", "line-width": 2, "line-dasharray": [3, 2] } },
           // Side trails are thin lines under the main ones: a rim, the color of their blazes, and bands across it for a
           // second color, as on the blaze itself. The ones without a known color are dashed.
           stroke("picked", "picked", { "line-color": "#5cc8ff", "line-width": 11 }),
@@ -215,46 +221,45 @@
   // Mile markers, arrowheads and the names of side trails are drawn when the map first needs them.
   map.on("styleimagemissing", ({ id }) => {
     const [what, color, ...words] = id.split(" "), text = words.join(" ");
-    if (!["way", "mile", "post", "goal", "pin", "star", "side"].includes(what)) return;
+    if (!["way", "mile", "post", "goal", "pin", "heart", "side"].includes(what)) return;
     const canvas = document.createElement("canvas"), c = canvas.getContext("2d");
     if (what === "way") {
       canvas.width = canvas.height = 44;
       c.beginPath(); c.moveTo(8, 6); c.lineTo(38, 22); c.lineTo(8, 38); c.lineTo(15, 22); c.closePath();
       c.lineJoin = "round"; c.strokeStyle = "#fff"; c.lineWidth = 7; c.stroke();
       c.fillStyle = color; c.fill();
-    } else if (what === "pin" || what === "star") {
+    } else if (what === "pin" || what === "heart") {
       canvas.width = 52; canvas.height = 64;
       c.beginPath(); c.arc(26, 25, 21, Math.PI * 0.8, Math.PI * 0.2); c.lineTo(26, 61); c.closePath();
       c.fillStyle = color; c.fill(); c.strokeStyle = "#fff"; c.lineWidth = 4; c.lineJoin = "round"; c.stroke();
-      c.beginPath();
-      if (what === "pin") c.arc(26, 24, 8, 0, 7); else for (let i = 0; i < 10; i++) c.lineTo(26 + Math.sin((i * Math.PI) / 5) * (i % 2 ? 5.5 : 13), 25 - Math.cos((i * Math.PI) / 5) * (i % 2 ? 5.5 : 13));
-      c.fillStyle = "#fff"; c.fill();
+      c.fillStyle = "#fff";
+      if (what === "pin") { c.beginPath(); c.arc(26, 24, 8, 0, 7); c.fill(); } else { c.translate(12, 13); c.scale(1.17, 1.17); c.fill(new Path2D("M12 20.5l-1.3-1.2C5.9 15 3 12.3 3 8.9 3 6.2 5.1 4.1 7.8 4.1c1.6 0 3.1.7 4.2 1.9 1.1-1.2 2.6-1.9 4.2-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.4-2.9 6.1-7.7 10.4z")); }
     } else if (what === "goal") {
-      c.font = "700 26px system-ui, sans-serif";
+      c.font = `700 26px ${FONT}`;
       canvas.width = Math.ceil(c.measureText(text).width) + 28; canvas.height = 72;
       const x = canvas.width / 2;
       c.beginPath(); c.roundRect(3, 3, canvas.width - 6, 44, 12); c.moveTo(x - 11, 46); c.lineTo(x, 68); c.lineTo(x + 11, 46);
       c.strokeStyle = "#fff"; c.lineWidth = 6; c.lineJoin = "round"; c.stroke(); c.fillStyle = color; c.fill();
-      c.font = "700 26px system-ui, sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#fff"; c.fillText(text, x, 26);
+      c.font = `700 26px ${FONT}`; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#fff"; c.fillText(text, x, 26);
     } else if (what === "side") {
-      const { name, blaze } = sides[text], font = "600 23px system-ui, sans-serif";
+      const { name, blaze } = sides[text], font = `600 23px ${FONT}`;
       c.font = font;
       canvas.width = Math.ceil(c.measureText(name).width) + 14; canvas.height = 78;
       c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
       // Above the line, not on it. On a dark map the words are light and what is around them is dark.
-      c.strokeStyle = color === "dark" ? "#101613" : "#fff"; c.lineWidth = 7; c.strokeText(name, canvas.width / 2, 15);
-      c.fillStyle = paint(blaze)?.ink ?? "#4b5a52"; c.fillText(name, canvas.width / 2, 15);
+      c.strokeStyle = color === "dark" ? "#071517" : "#fff"; c.lineWidth = 7; c.strokeText(name, canvas.width / 2, 15);
+      c.fillStyle = paint(blaze)?.ink ?? "#455a59"; c.fillText(name, canvas.width / 2, 15);
       if (color === "dark") { c.fillStyle = "#ffffff8c"; c.fillText(name, canvas.width / 2, 15); }
     } else {
       // Half miles are lighter than whole ones.
-      const half = text.includes("."), font = `${half ? 500 : 700} 22px system-ui, sans-serif`;
+      const half = text.includes("."), font = `${half ? 500 : 700} 22px ${FONT}`;
       c.font = font;
       canvas.width = Math.ceil(c.measureText(text).width) + 16; canvas.height = what === "post" ? 60 : 32;
       if (what === "post") for (const [style, width] of [["#fff", 8], [color, 4]]) { c.strokeStyle = style; c.lineWidth = width; c.beginPath(); c.moveTo(canvas.width / 2, 28); c.lineTo(canvas.width / 2, 60); c.stroke(); }
       c.beginPath(); c.roundRect(2, 2, canvas.width - 4, 28, 8);
-      c.fillStyle = "#fbfaf5"; c.fill();
+      c.fillStyle = "#f2f5f4"; c.fill();
       c.strokeStyle = color; c.lineWidth = half ? 2 : 4; c.stroke();
-      c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#1d2a24";
+      c.font = font; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#0c2b2e";
       c.fillText(text, canvas.width / 2, 17);
     }
     map.addImage(id, c.getImageData(0, 0, canvas.width, canvas.height), { pixelRatio: 2 });
@@ -325,8 +330,8 @@
   // ---------- light and dark ----------
   // The parts of the look that belong to the map. The rest is in style.css.
   const LOOKS = {
-    light: { ground: "#e4e8dc", shadow: "#46584c", shine: "#ffffff", state: "#33453b", edge: "#ffffff", plain: "#87948b", rim: { dark: "#3a463f", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
-    dark: { ground: "#222c27", shadow: "#070b09", shine: "#55675d", state: "#a5b2a9", edge: "#46544c", plain: "#93a199", rim: { dark: "#0d1310", light: "#c4cec6" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
+    light: { ground: "#dfe8e5", shadow: "#3d5654", shine: "#ffffff", state: "#274345", edge: "#ffffff", plain: "#7f9492", rim: { dark: "#2f4648", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
+    dark: { ground: "#18302f", shadow: "#040d0e", shine: "#4a6866", state: "#a6bab8", edge: "#3a5654", plain: "#8ca19f", rim: { dark: "#081315", light: "#c0d0ce" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
   };
   const look = () => LOOKS[document.documentElement.dataset.look];
   function paintLook() {
@@ -444,6 +449,7 @@
     const spots = lines.flat(), xs = spots.map((p) => p[0]), ys = spots.map((p) => p[1]);
     return [[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]];
   }
+  const around = (some) => (some.length ? boundsOf([some.flatMap((t) => t.bounds)]) : null); // some trails, or none
 
   // Room for the layer box beside the trail, or for the sheet that covers the lower part of a phone's screen.
   // hooks.cover() says how much of each edge is covered.
@@ -476,7 +482,7 @@
   function set3d(on) {
     flight.end();
     showTerrain(on);
-    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : PA);
+    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : overview());
   }
   function showTerrain(on) {
     state.is3d = on;
@@ -501,7 +507,7 @@
 
   // ---------- flyover ----------
   // How much higher than in reality the hills are. A flight has a height of its own, and both keep what someone chooses.
-  const lifts = { view: 1.5, flight: 2.5 };
+  const lifts = { view: 2.5, flight: 2.5 };
   function setLift(v) {
     $("height").value = v;
     $("height-out").textContent = `${v}×`;
@@ -535,7 +541,7 @@
       if (!tell) return;
       page.follow(mile);
       callOut(crossing ? null : mile);
-      $("flight-text").textContent = crossing ? "Skipping: outside PA" : `Mile ${mile.toFixed(1)}, ${Math.round(heightAt(route, mile)).toLocaleString("en-US")} ft`;
+      $("flight-text").textContent = crossing ? "Skipping: not on this map" : `Mile ${mile.toFixed(1)}, ${Math.round(heightAt(route, mile)).toLocaleString("en-US")} ft`;
     },
     onEnd() {
       document.body.classList.remove("flying");
@@ -580,15 +586,20 @@
   // ---------- trail list and trail page ----------
   // The most popular trail comes first. A trail without a number goes last: data/popularity.js.
   const { views } = window.POPULARITY, ranked = [...trails].sort((a, b) => (views[b.id] ?? -1) - (views[a.id] ?? -1));
-  // One star more means twice as many readers: 300 in a year for the second star, and 2,400 for the fifth.
-  const starsOf = (id) => 1 + [300, 600, 1200, 2400].filter((least) => views[id] >= least).length;
-  function popularity({ id }) {
-    const stars = id in views && starsOf(id), row = window.el("small", { className: stars ? "rank stars" : "rank", role: "img" }, stars ? "★".repeat(stars) + "☆".repeat(5 - stars) : "no data");
-    row.title = stars ? `Popularity: ${stars} of 5 stars` : "Popularity: not known";
-    row.setAttribute("aria-label", row.title);
-    return row;
+  const popularity = ({ id }) => window.ask.facts().get(id).popular?.toFixed(1) ?? null;
+  // What hikers gave a trail, once enough of them have rated it. Until then, how popular it is, if that is known. Both are stars in a
+  // box, which is filled if they are from hikers.
+  function rating(trail) {
+    const { el } = window, one = window.reviews.of(trail.id), popular = popularity(trail);
+    if (one?.enough) return el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, el.score(one.average, true));
+    return popular ? el("small", { className: "rank", title: `${popular} of 5, from how many people read about it on Wikipedia` }, el.score(popular)) : "";
   }
-  const listed = () => ranked.filter((t) => !($("hide-limited").checked && t.limited) && !($("favorites").checked && !trips.likesTrail(t.id)));
+  // What someone has chosen in the filters: filters.js. `home` is the state that the map opens on. It is no filter:
+  // the list has all the trails, and only the view starts there.
+  let choice = window.filters.fresh(), home = lately;
+  const overview = () => around(choice.state ? listed() : trails.filter((t) => isIn(t, home))) ?? HOME;
+  const mine = () => ({ walked: new Set(trips.completed().map((trip) => trip.trail)), favorites: new Set(trips.favorites().trails), rated: (id) => { const one = window.reviews.of(id); return one?.enough ? Number(one.average) : null; } });
+  const listed = () => { const me = mine(); return ranked.filter((t) => window.filters.passes(choice, t.id, me)); };
   // Trails that leave the list leave the map as well, and those that come back to it show again.
   let sifted = new Set(trails);
   function sift() {
@@ -596,10 +607,15 @@
     for (const t of trails) if (!now.has(t)) { if (t.id !== state.selected) state.shown.delete(t.id); } else if (!sifted.has(t)) state.shown.add(t.id);
     sifted = now;
   }
-  const star = ({ id, name }) => window.el.star(name, () => trips.likesTrail(id), (yes) => trips.likeTrail(id, yes));
+  const heart = ({ id, name }) => window.el.heart(name, () => trips.likesTrail(id), (yes) => trips.likeTrail(id, yes));
   // The search box takes questions too: ask.js. While there is one, the map shows only the trails that answer it. `unticked` has
   // what someone had taken off the map before that.
-  const answers = () => window.ask.answer($("search").value, listed().map((t) => t.id), { walked: new Set(trips.completed().map((trip) => trip.trail)), favorites: new Set(trips.favorites().trails) });
+  function answers() {
+    const found = window.ask.answer($("search").value, listed().map((t) => t.id), mine());
+    if (!choice.sort) return found;
+    const order = window.filters.sort(choice, found.rows.map(({ id }) => id));
+    return { ...found, rows: [...found.rows].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)) };
+  }
   let unticked = null, answered = "";
   function search() {
     const { asked, rows } = answers(), before = [...state.shown].sort().join(), now = asked ? rows.map(({ id }) => id).join() : "";
@@ -641,7 +657,7 @@
   function drawList() {
     const walked = new Set(trips.completed().map((trip) => trip.trail)), found = answers(), rows = found.rows.map(({ id }) => byId.get(id)), told = new Map(found.rows.map((row) => [row.id, row]));
     drawAnswer(found);
-    $("sorted-first").hidden = found.asked; // the best answer to a question comes first instead
+    drawFilters(rows.length);
     swatches.clear();
     window.el.put($("list"), rows.map((t) => {
       const li = document.createElement("li");
@@ -659,20 +675,26 @@
       li.querySelector("b span").textContent = t.name;
       li.querySelector(".mi").textContent = `${t.miles.match(/^[\d.]+\+?( to \d+)?/)[0]} mi`;
       li.querySelector(".where").textContent = t.where;
-      li.querySelector(".where").after(popularity(t));
-      const { why, misses } = told.get(t.id);
+      li.querySelector(".where").after(rating(t));
+      const { why, misses } = told.get(t.id), { inner, miles } = window.ask.facts().get(t.id);
+      // The list has the miles of all its paths, and the filter goes by the loop.
+      if (inner && !why.length && (choice.low || choice.high < window.filters.STOPS.length - 1)) why.push(`The loop on the map is ${Math.round(miles * 10) / 10} miles`);
       if (why.length) li.querySelector(".open").append(window.el("small", { className: "why" }, why.join(" · ")));
       if (misses.length) li.querySelector(".open").append(window.el("small", { className: "why" }, `Misses: ${misses.join(", ")}`));
       if (walked.has(t.id)) li.querySelector(".open").append(window.el("small", { className: "walked" }, "✓ Walked"));
       li.querySelector(".open").addEventListener("click", () => select(t.id, true));
-      li.append(star(t));
+      li.append(heart(t));
       return li;
     }));
-    const none = $("favorites").checked && !trips.favorites().trails.length;
-    if (!rows.length) $("list").replaceChildren(window.el("li", { className: "empty" }, none ? "You have no favorites yet. The star beside a trail makes it one." : found.asked ? "No trail has all of that. Try it with one wish less." : "No trail matches that search."));
+    if (rows.length) return;
+    const none = choice.on.has("own:heart") && !trips.favorites().trails.length, plain = !$("search").value.trim();
+    $("list").replaceChildren(window.el("li", { className: "empty" },
+      window.el("p", {}, none ? "You have no favorites yet. The heart beside a trail makes it one." : plain ? "No trail passes all of these filters." : found.asked ? "No trail has all of that. Try it with one wish less." : "No trail matches that search."),
+      window.filters.active(choice).length > 0 && window.el.button("Reset all filters", reset, "link")));
   }
-  let boxStar = null; // the star in the box about a place
-  trips.watch((typing) => { if (typing) return; boxStar?.draw(); if ($("favorites").checked) { sift(); redraw(); } search(); });
+  window.reviews.watch(() => { if (choice.on.size) { sift(); redraw(); } drawList(); });
+  let boxHeart = null; // the heart in the box about a place
+  trips.watch((typing) => { if (typing) return; boxHeart?.draw(); if (choice.on.size) { sift(); redraw(); } search(); });
 
   const page = window.trailPage({
     points, sides, kinds: POINTS, levels: LEVELS, levelOf,
@@ -680,6 +702,7 @@
     saveBox: (id, part) => phone.matches && window.offline.box(id, part, page.turnMile),
     goalButton: (p, id) => hooks.goal(p, id),
     planButton: (id) => hooks.trip(id),
+    ratings: (id) => window.reviews.box(id),
     icon: (p) => ICONS[iconOf(p)].icon,
     onPick: (id) => select(id, Boolean(id)),
     onSection: (lines) => { flight.end(); state.stretch = lines; redraw(); drawChosen(); moveTo(lines ? boundsOf(lines) : byId.get(state.selected).bounds); },
@@ -733,7 +756,9 @@
     const button = $("toggle-panel"), what = document.body.dataset.tab === "plan" ? "My trips" : state.selected ? "Trail details" : "Trail list", words = document.createRange();
     button.setAttribute("aria-expanded", listOpen);
     button.setAttribute("aria-label", listOpen ? `Hide ${what.toLowerCase()}` : what);
-    button.textContent = listOpen ? "« Hide" : `» ${what}`;
+    button.textContent = listOpen ? "« Hide" : what;
+    // The two blazes of the logo, as in icons/logo.svg. The name is not on the screen while the list is closed.
+    if (!listOpen) button.insertAdjacentHTML("afterbegin", '<svg class="blazes" viewBox="4 4 42 102" aria-hidden="true"><path d="M16 58H26.5A1.5 1.5 0 0 1 28 59.5V104.5A1.5 1.5 0 0 1 26.5 106H5.5A1.5 1.5 0 0 1 4 104.5V70A12 12 0 0 1 16 58Z"/><path d="M23.5 4H44.5A1.5 1.5 0 0 1 46 5.5V40A12 12 0 0 1 34 52H23.5A1.5 1.5 0 0 1 22 50.5V5.5A1.5 1.5 0 0 1 23.5 4Z"/></svg>');
     words.selectNodeContents(button);
     const wide = words.getBoundingClientRect().width;
     if (listOpen || !wide) return; // a phone does not show the button
@@ -741,6 +766,7 @@
     document.body.style.setProperty("--list-button", `${listButton}px`);
   }
   phone.addEventListener("change", writeListButton);
+  fonts.then(writeListButton); // its words are wider or narrower now
   function setPanel(open) {
     sliding?.();
     const slide = open !== listOpen && !phone.matches && !calm, { body } = document, panel = $("panel");
@@ -856,12 +882,78 @@
   });
   for (const event of ["mousedown", "touchstart", "wheel"]) map.on(event, stopOrbit);
   let typing = 0; // the map waits until someone pauses, and the list does not
-  $("search").addEventListener("input", () => { drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
+  $("search").addEventListener("input", () => { openFilters(false, false); drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
   $("search").addEventListener("keydown", (e) => { if (e.key === "Enter") { clearTimeout(typing); search(); if (phone.matches) e.target.blur(); } });
   showExamples();
-  for (const id of ["hide-limited", "favorites"]) $(id).addEventListener("change", () => { sift(); search(); redraw(); });
-  $("all").addEventListener("click", () => { const { asked, rows } = answers(); state.shown = new Set((asked ? rows : listed()).map(({ id }) => id)); drawList(); redraw(); });
-  $("none").addEventListener("click", () => { state.shown.clear(); select(null); });
+
+  // ---------- filters ----------
+  // They are in the place of the list while they are open, and the map shows at once what they leave. Closed, a button for each one
+  // says that it is on, so that nobody wonders where the other trails are, and takes it off.
+  function change(what) {
+    const place = choice.state;
+    choice = { ...choice, ...what };
+    if (state.selected) select(null);
+    sift(); search(); redraw();
+    if (choice.state !== place) moveTo(overview());
+  }
+  const reset = () => change(window.filters.fresh());
+  const sheet = window.filters.box($("filters-body"), {
+    now: () => ({ choice, ids: ranked.map(({ id }) => id), me: mine(), plain: !$("search").value.trim() }), change,
+    ticks(all) { state.shown = new Set(all ? answers().rows.map(({ id }) => id) : []); drawList(); redraw(); },
+  });
+  function drawFilters(many) {
+    const on = window.filters.active(choice), { el } = window;
+    $("filters-count").textContent = on.length || "";
+    $("filters-count").hidden = !on.length;
+    el.put($("filters-on"), on.map(({ text, off }) => { const one = el.button([text, el("i", { ariaHidden: "true" }, "×")], () => change(off), "chip"); one.setAttribute("aria-label", `Remove filter: ${text}`); return one; }), on.length > 0 && el.button("Reset all", reset, "link"));
+    $("reset").disabled = !on.length;
+    $("filters-done").textContent = many ? `Show ${count(many, "trail")}` : "No trail passes";
+    if (!$("filters").hidden) sheet.draw();
+  }
+  let opened = ""; // the trails that passed when the filters were opened
+  function openFilters(open, move = true) {
+    const as = () => answers().rows.map(({ id }) => id).sort().join(), was = !$("filters").hidden;
+    if (open === was) return;
+    $("filters").hidden = !open;
+    $("filters-open").setAttribute("aria-expanded", open);
+    document.body.classList.toggle("filtering", open);
+    if (open) { opened = as(); sheet.draw(); $("filters-body").scrollTop = 0; } else if (move && opened !== as() && !state.selected) {
+      const some = around(answers().rows.map(({ id }) => byId.get(id)));
+      if (some) moveTo(some);
+    }
+  }
+  $("filters-open").addEventListener("click", () => openFilters($("filters").hidden));
+  $("filters-done").addEventListener("click", () => { openFilters(false); $("filters-open").focus({ preventScroll: true }); });
+  // Safari does not focus a button that is clicked, so the key can come from anywhere on the page.
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && $("filters").getClientRects().length && e.target !== $("search") && $("settings").hidden && !document.querySelector("dialog[open]")) { openFilters(false); $("filters-open").focus({ preventScroll: true }); } });
+  $("reset").addEventListener("click", reset);
+
+  // ---------- the state that someone is in ----------
+  // The map opens on it, and the list still has all the trails. CloudFront knows roughly where a connection comes from, and tells it to nobody but the one
+  // who asks: `Where` in server/template.yaml. So nobody has to be asked for their location. Without a trail there, the state with
+  // the closest one counts, but not for someone who is far away from all of them.
+  const FAR = 500 * 1609;
+  function stateNear({ country, region, at }) {
+    if (country === "US" && trails.some((t) => isIn(t, region))) return region;
+    let best = "", least = FAR;
+    if (Array.isArray(at) && at.length === 2 && at.every(Number.isFinite)) for (const t of trails) for (const line of t.lines) for (let i = 0; i < line.length; i += 20) {
+      const metres = window.measure.metresBetween(line[i], at);
+      if (metres < least) { least = metres; best = (t.states ?? ["PA"])[0]; }
+    }
+    return best;
+  }
+  let busy = false; // once someone does something, nothing moves away under their hands
+  for (const what of ["pointerdown", "keydown", "wheel"]) addEventListener(what, () => { busy = true; }, { capture: true, once: true, passive: true });
+  if (location.protocol.startsWith("http")) fetch("where", { cache: "no-store" }).then((reply) => (reply.ok ? reply.json() : null)).then(async (told) => {
+    if (!told) return;
+    // The answer can be faster than the rest of the page.
+    if (document.readyState === "loading") await new Promise((done) => document.addEventListener("DOMContentLoaded", done, { once: true }));
+    const id = stateNear(told);
+    window.store.write("where", id);
+    if (id === home) return;
+    home = id;
+    if (!busy && !state.selected && !choice.state) moveTo(overview());
+  }).catch(() => { /* no service: it stays with the last one */ });
   $("toggle-panel").addEventListener("click", () => setPanel(!listOpen));
 
   const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false });
@@ -878,13 +970,13 @@
     pointPopup.remove();
     pointPopup.options.anchor = anchor; // or wherever there is room
     const el = document.createElement("div"), [main, ...rest] = [...s.meets].sort((a, b) => (b[0] === state.selected) - (a[0] === state.selected) || state.shown.has(b[0]) - state.shown.has(a[0]));
-    const where = ([id, ...miles]) => (miles.length ? `${id === main[0] ? "Meets the main trail" : `Meets the ${byId.get(id).name}`} at mile ${list(miles.map((mile) => page.mileOn(id, mile)).sort((a, b) => a - b).map((mile) => mile.toFixed(1).replace(".0", "")))}.` : `Belongs to the ${byId.get(id).name}.`);
+    const where = ([id, ...miles]) => (miles.length ? `${id === main[0] ? "Meets the main trail" : `Meets the ${byId.get(id).name}`} at mile ${list(miles.map((mile) => page.mileOn(id, mile)).sort((a, b) => a - b).map((mile) => mile.toFixed(1).replace(".0", "")))}.` : s.via ? `Branches off the ${s.via}, near the ${byId.get(id).name}.` : `Belongs to the ${byId.get(id).name}.`);
     const color = h("p", "", "rate"), told = say(s.blaze);
     color.append(swatch(s.blaze), h("span", `${told[0].toUpperCase()}${told.slice(1)}${s.by === "own" ? ", like the other side trails here" : s.by ? `, according to ${SAYS[s.by]}` : ""}.`));
     const report = h("button", "Report a problem", "link report"), last = h("p", "");
     report.addEventListener("click", () => askReport({ id: main[0], at: main[1] === undefined ? null : Number(page.mileOn(main[0], main[1]).toFixed(1)), point: { layer: "side", kind: "Side trail", name: s.name, at } }));
     last.append(report);
-    el.append(h("b", page.sideName(s)), h("p", `Side trail of the ${byId.get(main[0]).name}, ${page.long(s.miles)}`, "kind"), color, h("p", [main, ...rest].map(where).join(" "), "far"), ...(s.note ? [h("p", s.note, "note")] : []), last);
+    el.append(h("b", page.sideName(s)), h("p", `${s.via ? "Path off a side trail" : "Side trail"} of the ${byId.get(main[0]).name}, ${page.long(s.miles)}`, "kind"), color, h("p", [main, ...rest].map(where).join(" "), "far"), ...(s.note ? [h("p", s.note, "note")] : []), last);
     pointPopup.setLngLat(at).setDOMContent(el).addTo(map);
     openSide = [s, at];
     pickOut(s);
@@ -917,8 +1009,8 @@
     q(".go").hidden = p.layer !== "parking";
     q(".report").addEventListener("click", () => askReport({ id, at: mile === null ? null : Number(mile), point: p }));
     q("a").href = `https://www.google.com/maps/dir/?api=1&destination=${p.at[1]},${p.at[0]}`;
-    boxStar = window.el.star(p.name || p.kind, () => trips.likesPlace(p), (yes) => trips.likePlace(p, yes), "Favorite");
-    q(".acts").prepend(...[hooks.goal(p, id), boxStar].filter(Boolean));
+    boxHeart = window.el.heart(p.name || p.kind, () => trips.likesPlace(p), (yes) => trips.likePlace(p, yes), "Favorite");
+    q(".acts").prepend(...[hooks.goal(p, id), boxHeart].filter(Boolean));
     pointPopup.options.anchor = undefined;
     pointPopup.setLngLat(p.at).setDOMContent(el).addTo(map);
     openPoint = p;
@@ -988,5 +1080,5 @@
 
   setPanel(!phone.matches);
   drawList();
-  window.app = { map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, star, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
+  window.app = { openFilters, popularity, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
 }

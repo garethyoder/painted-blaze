@@ -12,6 +12,8 @@ window.ask = (() => {
   const n = (v) => Math.round(v).toLocaleString("en-US"), mi = (v) => String(Math.round(v * 10) / 10), count = (v, one, many = `${one}s`) => `${v} ${v === 1 ? one : many}`;
 
   // ---------- what the map knows about each trail ----------
+  // How popular a trail is, from 1 to 5, or null. One more means twice as many readers: 300 in a year make a 2, and 2,400 a 5.
+  const popularOf = (id) => { const { views } = window.POPULARITY; return id in views ? Math.round(Math.min(5, Math.max(1, 2 + Math.log2(views[id] / 300))) * 10) / 10 : null; };
   let all = null;
   function facts() {
     if (all) return all;
@@ -31,9 +33,9 @@ window.ask = (() => {
       return [t.id, {
         id: t.id, trail: t, inner, loop: t.kind !== "Point to point", miles: inner ? route.miles : parseFloat(t.miles), up, slope: up / route.miles, dry,
         free: free / route.miles, road: t.roads.reduce((sum, [a, b]) => sum + b - a, 0), share: t.roads.reduce((sum, [a, b]) => sum + b - a, 0) / route.miles,
-        level: guide.level ?? "", blaze: guide.blaze, overnight: !t.limited && allow["*"] !== "no",
+        level: guide.level ?? "", popular: popularOf(t.id), blaze: guide.blaze, overnight: !t.limited && allow["*"] !== "no",
         has: (test) => mine.filter(({ p }) => test(p)).length,
-        name: t.name.toLowerCase(), text: [t.name, t.where, t.note, ...new Set(land.map(([, , , name]) => names[name] ?? ""))].join(" | ").toLowerCase(),
+        name: t.name.toLowerCase().replace(/[()]/g, ""), text: [t.name, t.where, t.note, ...new Set(land.map(([, , , name]) => names[name] ?? ""))].join(" | ").toLowerCase().replace(/[()]/g, ""),
       }];
     }));
     return all;
@@ -193,8 +195,16 @@ window.ask = (() => {
   topic("(?:short|shorter)", (not) => (not ? length("not short (over 30 miles)", 30, Infinity) : length("short (under 30 miles)", 0, 30)));
   topic("(?:long|longer|long[ -]distance)", (not) => (not ? length("not long (under 60 miles)", 0, 60) : length("long (over 60 miles)", 60, Infinity)));
 
+  // Another state, once the map has trails there. Which part of it, the map does not know.
+  const STATES = Object.entries(window.STATES ?? {}), SHORT = { pennsylvania: "PA", pa: "PA", penna: "PA", ny: "NY", nj: "NJ", md: "MD", de: "DE", wv: "WV", ...Object.fromEntries(STATES.map(([id, name]) => [name.toLowerCase(), id])) };
+  const STATE = STATES.length ? Object.keys(SHORT).sort((a, b) => b.length - a.length).join("|") : "(?!)";
+  rule(`(?:(?:in|across|through) )?(?:(north|south|east|west|central|upstate|southeast|southwest|northeast|northwest)(?:ern)? )?(?:the state of )?(${STATE})(?! (?:water|river|state|city))`, ([found, part, said]) => {
+    const id = SHORT[said], name = window.STATES[id];
+    if (part) return id === "PA" ? null : { unknown: found };
+    return { text: `in ${name}`, fits: (f) => (f.trail.states ?? ["PA"]).includes(id), why: () => `In ${name}` };
+  });
   // Where in the state. "West Rim" is a trail, so a plain "west" needs the state after it.
-  const area = (words, tests) => ({ text: `in ${words} Pennsylvania`, fits: (f) => f.trail.lines.some((line) => line.some((at) => tests.every((test) => test(at)))), why: () => `Runs through ${words} Pennsylvania` });
+  const area = (words, tests) => ({ text: `in ${words} Pennsylvania`, fits: (f) => !f.trail.states && f.trail.lines.some((line) => line.some((at) => tests.every((test) => test(at)))), why: () => `Runs through ${words} Pennsylvania` });
   rule("(?:in )?(?:the )?(?:(north|south)[ -]?)?(east|west|central|north|south)(ern)?(?: (?:part|corner|half|side) of)?(?: the)?( pa| pennsylvania| state)?", ([, first, second, ern, state]) => {
     if (!ern && !state && !first) return null;
     if (/^(north|south)$/.test(second) && first) return null;
@@ -206,7 +216,7 @@ window.ask = (() => {
   // What someone has walked or likes.
   rule("(?:that |which )?(?:(?:i|we)(?: have|'ve)? )?(?:haven'?t|have not|not|never)(?: yet)? (?:walked|done|hiked|completed|been on)(?: yet| before)?|new to me", () => ({ text: "not walked yet", fits: (f, { walked }) => !walked.has(f.id), why: () => "Not walked yet" }));
   rule("(?:that |which )?(?:i|we)(?: have|'ve)? (?:already )?(?:walked|done|hiked|completed)|already (?:walked|done|hiked)", () => ({ text: "walked", fits: (f, { walked }) => walked.has(f.id), why: () => "Walked" }));
-  rule("(?:of |from )?(?:my |our )?(?:favou?rites?|starred)", () => ({ text: "favorites", fits: (f, { favorites }) => favorites.has(f.id), why: () => "Favorite" }));
+  rule("(?:of |from )?(?:my |our )?(?:favou?rites?|starred|hearted)", () => ({ text: "favorites", fits: (f, { favorites }) => favorites.has(f.id), why: () => "Favorite" }));
 
   // ---------- reading a question ----------
   // Words that say nothing about a trail.
@@ -232,7 +242,7 @@ window.ask = (() => {
     const words = (phrase) => ({ text: `“${phrase}”`, plain: true, order: (f) => (f.name.includes(phrase) ? 0 : 1), // its own name before a park on the way
       fits: (f) => holds(f, phrase), why: null });
     // The name of a trail or an area, as in "Black Forest" or "Delaware Water Gap", even if one of its words means something else.
-    if (bare.length > 2 && !/^(near|close|around|by|within)\b/.test(clean) && !/^(in )?(the )?(north|south|east|west|central)[a-z -]*( pa| pennsylvania)$/.test(clean)) {
+    if (bare.length > 2 && !new RegExp(`^(?:in )?(?:${STATE})$`).test(bare) && !/^(near|close|around|by|within)\b/.test(clean) && !/^(in )?(the )?(north|south|east|west|central)[a-z -]*( pa| pennsylvania)$/.test(clean)) {
       const phrase = [clean, bare].find((one) => one.includes(" ") && list.some((f) => holds(f, one)));
       if (phrase) return { wishes: [words(phrase)], unknown: [] };
     }
@@ -297,5 +307,10 @@ window.ask = (() => {
       rows: rows.map((f) => ({ id: f.id, why: wishes.filter((wish) => wish.why && wish.fits(f, me)).map((wish) => wish.why(f, me)).filter((text, i, list) => text && list.indexOf(text) === i), misses: missed(f).map((wish) => wish.text) })),
     };
   }
-  return { answer, EXAMPLES };
+  // The rest is for the filters, so that they mean the same as the words here.
+  const some = (test) => (f) => Boolean(f.level) && test(f);
+  return {
+    answer, EXAMPLES, facts, townIn, away: from, FLAT, STEEP, DRY, HOUR, kinds: Object.fromEntries(LAYERS.map(([, name, test]) => [name, test])),
+    level: { easy: some(easy), moderate: some((f) => ranks(f).includes(2)), hard: some((f) => ranks(f).includes(3)) },
+  };
 })();

@@ -1,10 +1,10 @@
 # Product requirements
 
-What Backpacking Mapper has to do, for whom, and how far along each part is. This is a living document: every new
+What Painted Blaze has to do, for whom, and how far along each part is. This is a living document: every new
 or changed requirement goes in here as it comes up. [README.md](README.md) explains how to use the map, and
 [AGENTS.md](AGENTS.md) how to work on it.
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## The problem
 
@@ -16,7 +16,7 @@ someone is, and work without service. Listing an app in a store costs more than 
 
 ## Who it is for
 
-People who plan and walk backpacking trips in Pennsylvania. They plan at home on a computer, and carry an iPhone or
+People who plan and walk backpacking trips in Pennsylvania and the states around it. They plan at home on a computer, and carry an iPhone or
 an Android phone on the trail.
 
 ## Goals
@@ -33,7 +33,7 @@ an Android phone on the trail.
 ## Not part of it
 
 - A paid listing in an app store (P2).
-- Trails outside Pennsylvania. Of a trail that crosses the state line, only the Pennsylvania part is mapped.
+- Trails outside Pennsylvania and the six states around it.
 - Replacing an official map. The water ratings are estimates, and rules and closures change.
 
 ## Requirements
@@ -71,7 +71,9 @@ The wording follows the original requests. M1 is the first version of the map, f
 | M18 | During the flyover the height is 2.5 by default, the settings menu is there to turn on topo, roads and so on, and the elevation chart is visible but can be hidden | Built | 2026-12-28 |
 | M19 | The search understands questions in everyday words, such as "find me a trail that is a loop and is less than 30 miles" | Built | 2026-12-28 |
 | M20 | The search box shows examples of what to ask, one after another | Built | 2026-12-28 |
-| M21 | The list shows how popular each trail is, as stars out of five under the miles, and starts with the most popular one | Built | 2026-12-28 |
+| M21 | The list starts with the most popular trail, and shows how popular each one is, as a number up to 5 with one decimal place, in a box with *Stars* through its bottom line and without the word popularity, until it has a rating from hikers (A11) | Built | 2026-12-28 |
+| M22 | 3D view has a height of 2.5 by default | Built | 2026-12-28 |
+| M23 | The options under the search are together in *Filters*, which opens and closes. They include length, loop or point to point, popularity and whatever else helps a backpacker to choose, react at once, and have a *Reset all* | Built | 2026-12-28 |
 
 ### Trails on the map
 
@@ -79,6 +81,9 @@ The wording follows the original requests. M1 is the first version of the map, f
 | --- | --- | --- | --- |
 | T1 | Side trails, connectors and alternates are on the map, in the color of the blazes that they really have, or else in a lighter shade | Built | 2026-12-27 |
 | T2 | The main trail is pronounced, so that it is clear which line is the main trail | Built | 2026-12-27 |
+| T3 | The backpacking trails of the states around Pennsylvania are on the map too, with their side trails and connectors | Built | 2026-12-28 |
+| T4 | Trails that branch off a side trail or connector are on the map as well, so that people can put together shorter routes | Built | 2026-12-28 |
+| T5 | The map opens on the state that someone is in, or on the closest one that has trails. That is no filter: the list has all the trails | Built | 2026-12-29 |
 
 ### Phone app
 
@@ -90,6 +95,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | P4 | It is hosted on AWS S3, at the address that AWS gives it for free | Built | 2026-12-27 |
 | P5 | It is tested on several kinds of devices | Built, real phones still open | 2026-12-27 |
 | P6 | The old address leads to the new one, and people can take along what they saved there | Check on a phone | 2026-12-27 |
+| P7 | The address of the map is paintedblaze.com, and `test` has one under it. The address from AWS goes on working. What was saved there does not have to come along | Built | 2026-12-29 |
 
 ### Walking mode
 
@@ -109,7 +115,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | G2 | Trips of several days have a goal for each day | Built | 2026-12-27 |
 | G3 | People can add their own markers | Built | 2026-12-27 |
 | G4 | People can keep several trips, each with its own name, first day, goals and note | Built | 2026-12-27 |
-| G5 | People can mark trails and places as favorites | Built | 2026-12-27 |
+| G5 | People can mark trails and places as favorites, with a heart | Built | 2026-12-27 |
 
 ### Offline
 
@@ -126,6 +132,9 @@ The wording follows the original requests. M1 is the first version of the map, f
 | A3 | Trips can be shared with other users and on social media, by a link that opens without an account | Planned | 2026-12-27 |
 | A4 | People can leave comments and pictures at points of interest. Comments show at once, and pictures after the owner has approved them | Planned | 2026-12-27 |
 | A5 | Trips can be marked as completed | Built | 2026-12-27 |
+| A9 | After completing a trip, people can rate the trail with 1 to 5 stars | Built | 2026-12-28 |
+| A10 | After rating a trail, people can leave comments about it | Built | 2026-12-28 |
+| A11 | Other people can see the ratings and comments. A trail shows its rating once 5 or more people have rated it, as a number with one decimal place. Until then it shows its popularity (M21). Nothing in the list or on a trail's page shows stars | Built | 2026-12-28 |
 | A6 | It is serverless as far as possible, on AWS, so that there is no recurring cost | Planned | 2026-12-27 |
 | A7 | The pages to sign in and sign up show the logo and the name of the map | Built | 2026-12-28 |
 | A8 | The emails with a code say that they are from this map | Planned | 2026-12-28 |
@@ -143,7 +152,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | S7 | On a phone, the menu has "Share" in the place of "Send to phone" | Check on a phone | 2026-12-27 |
 | S8 | On a phone, the list of trails, *Walk*, *Trips* and *Offline* close with a swipe down | Check on a phone | 2026-12-27 |
 | S9 | On a phone, the tab with offline maps, hikes and markers is called "Offline" | Built | 2026-12-28 |
-| S10 | People can request a feature from the settings menu, and the request goes to GitHub | Built | 2026-12-28 |
+| S10 | People can request a feature from the settings menu, above *Report a problem*, and the request goes to GitHub | Built | 2026-12-28 |
 
 ### Home screen shortcut
 
@@ -165,6 +174,11 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D6 | AWS SAM sets up everything in AWS | Built | 2026-12-27 |
 | D7 | There are two environments in AWS, `test` and `prod` | Built | 2026-12-27 |
 | D8 | The owner gets a warning if `test` costs more than 10 cents | Built | 2026-12-28 |
+| D9 | Notes in a file say where the trail data comes from and how to refresh it | Built | 2026-12-28 |
+| D10 | It is called "Painted Blaze", with the slogan "Plan your trip. Follow the blaze." | Built | 2026-12-29 |
+| D11 | What search engines show makes clear that it is built for backpackers | Built | 2026-12-29 |
+| D12 | One look everywhere, on the map, the icons, the sign-in page and in the emails: a logo of two offset blazes, with its own colors and lettering. While the list is closed on a computer, the logo is on the button that opens it | Check on a phone | 2026-12-29 |
+| D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
 
 ## Done when
 
@@ -189,15 +203,22 @@ Open `index.html` and go through this before a change counts as done:
 | M18 | During that flight, switch on *Topo map* in the settings, and hide the chart and show it again | The flight goes on over the topo map, and the chart goes and comes back |
 | M19 | Type "find me a trail that is a loop and is less than 30 miles" in the search box, then clear it | The list and the map have six loops, each with its miles, and then all the trails again |
 | M20 | Look at the empty search box for ten seconds | The example in it changes, and stops when you click into the box |
-| M21 | Look at the list of trails, then type "longest" in the search box | The Appalachian Trail is first, with five stars, and then the longest trail is first |
+| M21 | Look at the list of trails, then type "longest" in the search box | The Appalachian Trail is first, and then the longest trail is first |
+| M22 | Press *3D view* | The height says 2.5 |
+| M23 | Open *Filters*, press *Loop*, pull the right end of the slider to 50 miles and press *Show*. Then press *Reset all* | The numbers and the map change with each step, both filters stand under the search box, and then all trails are back |
 | M9 | Switch on *Dark mode* and open the map again | It is still dark |
 | M10 | Report a problem from a trail and from a place, up to the page on GitHub | Trail, mile and position are filled in |
 | S10 | Press *Settings*, then *Request a feature*, fill it in and go on to the page on GitHub | The title starts with "Feature request", and the idea is filled in |
 | G1, G4 | Pick a trail, press *Plan a trip*, right-click the map and choose *Set as goal* twice. Then make a second trip on the same trail | *My trips* has both, each with its own goals, days and miles, also after opening the map again |
 | A5 | Mark one of them as completed, correct its miles, press *Undo*, complete it once more and press *Walk it again* | It moves to *Completed* and into the total, the trail shows *Walked*, and the new trip has the same goals |
-| G5 | Click the star of a trail and of a campsite, then *Favorites only* | The list and the map have only that trail, and *My trips* lists the campsite |
+| A9, A10 | On a completed trip, choose four stars and write a comment, then open the map again | Both are still there, and *My trips* and the trail's page say 4.0 |
+| A11 | Sign in, press *Post for other hikers*, and open the map in a browser that is not signed in | The trail's page has the comment and no name, and still shows the popularity. With five people the list and the page show their rating. *Stop showing it* takes both away |
+| G5 | Click the heart of a trail and of a campsite, then *Favorites only* | The list and the map have only that trail, and *My trips* lists the campsite |
 | T1 | Pick the Loyalsock Trail and click a thin line | It has the color of its blazes, or is gray and dashed, and says its name, length, blazes and miles |
 | T2 | Pick any trail | It is the widest line, with a dark edge, and the other trails turn pale |
+| T3 | Open *Filters*, choose *Maryland* under *State*, and pick the Catoctin Trail | Only Maryland's trails are listed, and its page has a chart, water, camps, parking and side trails |
+| T5 | Open the published map in Pennsylvania | The map is on Pennsylvania, nothing stands beside *Filters*, and the list has the trails of all states |
+| T4 | On the same page, open *Paths off the side trails* | Each says which side trail it branches off, and a click shows them on the map |
 
 ### On a real phone
 
@@ -248,11 +269,24 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
   movement (M20).
 - Nobody publishes how many people walk these trails. So popularity is how often a trail's article on Wikipedia was read in
   the last 12 full months, because that is public and counted in the same way for all (M21).
-- One star more means twice as many readers: 300 in a year for two stars, 600 for three, 1,200 for four and 2,400 for five.
-  The line above the list says that they are readers on Wikipedia, so that nobody takes them for a rating by hikers (M21).
+- Popularity and ratings are both stars in a box. So the box of a rating is filled, and the trail's page says in words where
+  the stars are from. A trail whose popularity nobody knows has no box. For popularity, one more means twice as many readers (M21, A11).
+- People still choose stars when they rate a trail, because that is quicker than a number (A9).
+- The 5 people count for each trail by itself. Comments show from the first one on, each with its own number (A11).
+- The state comes from AWS's guess for an internet address, because asking everybody for their location at the start would scare
+  people off. Phones often look as if they were in another state. The answer goes only to the visitor's own device (T5).
+- For someone who is more than 500 miles from all the trails, the map opens on all states. So does the map opened as a file (T5).
+- A state that someone chose holds until the map is opened again (T3, T5).
 - A question in the search box puts the best answer first, and
   popularity decides only between equals (M21).
-- 3D view without a flight keeps its height of 1.5. Each of the two remembers what someone chooses (M18).
+- 3D view and the flight each remember the height that someone chooses (M18, M22).
+- The choice of a state is one of the filters (M23, T3).
+- When *Filters* is closed, each filter that is on stands beside it, so that nobody wonders where the other trails are (M23).
+- Also in the filters: climbing, the drive from a town, camping, water, road walks, places on the way and to see, difficulty, what
+  someone has not walked yet, and the order of the list. A rating by hikers joins them once a trail has enough ratings (M23).
+- Each filter says how many trails it would leave, and one that would leave none cannot be pressed (M23).
+- *Reset all*, and the × on a state, go back to how the map opens: all the trails, and the view of the state that someone is in (M23, T5).
+- Filters are not kept until the next visit, because a forgotten one hides trails (M23).
 - Trails over 27 miles are flown faster and from higher up. The flight switches on satellite photos (M8).
 - Dark mode follows the device until someone chooses (M9).
 - A report opens a filled-in issue on GitHub. Nothing is sent until the person sends it there (M10).
@@ -289,6 +323,15 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - When a trip is completed, the map fills in its last day and its miles, and people can correct both. What is left of the
   trail after the last goal counts if it leads back to the start, or if it is no more than 15 miles. Reaching the last
   goal offers to complete the trip. It can be undone, or walked again as a new trip (A5).
+- Stars and comments belong to the completed trip, so each walk of a trail can have its own. The trail's page shows those of
+  the last walk. *Undo* keeps them for when the trip is completed again. They go into the account and into the file of *Save
+  my things* (A9, A10).
+- Others see stars and comments only after a press on *Post for other hikers*. So nobody reads half a sentence, and nothing that was
+  meant for oneself gets out. Later changes wait for the button too (A11).
+- They show without a name, with the month of the walk. Posting and reporting need an account, reading does not (A11).
+- Each person counts once for a trail, with their last walk there (A11).
+- A comment that three people report is hidden, but its stars still count. The owner can remove a comment with its stars, or
+  bring one back, from the trail's page. Posting it again does not get around that (A11).
 - *Favorites only* leaves the other trails off the map too, as *Overnight trails only* does (G5).
 - A practice walk and a phone check help to try the app at home (P5).
 - A new version waits for a tap, and never interrupts a walk (P1).
@@ -303,8 +346,17 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - *Save my things* makes a file with someone's trips, favorites, markers and hikes. Opening it adds what is missing. Of a
   trip that is on the device already, the one that was changed last stays. Nothing is deleted. Saved maps are too big for
   it (P6, G4).
-- GitHub publishes to `prod` after a merge. `test` is published by hand before it, and its icon says *PA Trails test*
-  (D7).
+- GitHub publishes to `prod` after a merge. `test` is published by hand before it, and its icon says *Blaze test*
+  (D7). "Painted Blaze test" would be cut off under an icon, so that both looked the same.
+- What is in AWS keeps the old name "backpacking-mapper". Nobody who uses the map sees it there, and AWS would have to make
+  everything again under a new one (D10).
+- The old repository stays, because older copies of the map send their reports there, and the first address needs it (P6, D13).
+- The domain is at Cloudflare, but only as the place for its records. Visitors go straight to AWS, so there is one company
+  less that sees them (P7).
+- Shared links show the same title and description as search engines, with the logo (D11, D12).
+- The fonts are part of the map, so they work without service and no one else learns who opens it (D12).
+- The button for the list has only the two blazes of the logo, beside its words, so that it stays small (D12).
+- Orange is only for the logo and small marks, because on the map it is the color of many blazes (D12).
 - On a phone, messages are at the top of the map, because an open page would cover them further down (P1).
 - People sign in on AWS's own page, so the map never gets to see a password. If a phone does not come back to the app after
   that, the page shows a code to paste there (A1).
@@ -320,9 +372,21 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - The email with a code is the same for a new account and a new password. Its sender is Amazon's address, because one of our
   own needs a domain (A8).
 - The 10 cents are for each month. A first email comes at 5 cents. For `prod` it is $1 (D8).
+- Pennsylvania's trails keep their own data, and each other state has a file of its own. So a refresh of one state cannot move the
+  miles of a trip in another (T3, D9).
+- A trail through several states has an entry for each state or region, such as *Appalachian Trail (Maryland)* (T3).
+- A wilderness without an official main trail has the outside of its network of paths as the main route (T3).
+- Side trails go two steps out from a main trail, and up to 5 miles from it (T4).
+- Where nobody has checked a new trail's camping rules, its page says so and tells people to ask (T3).
+- The list has a choice of state, and the map starts with all of them (T3).
 
 ## Limits
 
+- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 27 of them are not checked.
+  Their pages say so. DATA.md lists what is missing (T3).
+- Only Pennsylvania's list of polluted streams is on the map, and the water ratings were set with Pennsylvania's stream gauges
+  (T3).
+- The map shows the shorter routes, but it cannot add up a loop over several trails for you (T4).
 - The water ratings are estimates, and in a drought even a reliable stream can stop. Most springs, taps and wells have no
   rating, because no source has one (M13).
 - The search knows only what the map knows. It cannot answer questions about dogs, swimming, crowds or permits (M19).
@@ -343,11 +407,14 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - On an iPhone, maps saved in Safari do not carry over to the app (O1, H3).
 - The $0 plan covers 1 million requests and 100 GB a month, about 15,000 new visitors. If it stays above that, AWS may
   slow the map down, but it sends no bill (P4).
-- The blazes are known for 253 of 713 side trails. The East Fork Trail and the South Link Trail, near the Susquehannock
+- In Pennsylvania, the blazes are known for 253 of 713 side trails. The East Fork Trail and the South Link Trail, near the Susquehannock
   Trail System, are missing because no public map has them (T1).
 
 ## Still open
 
+- [x] Switch on the accounts in `prod`. Done on 2026-12-29. The map shows them with version 0.20.0
+- [ ] Nobody tells the owner when a comment is reported. Until there is a page for that, they are only on the trails' pages (A11,
+  A4).
 - [ ] Try it on a real iPhone and a real Android phone, with the list under *On a real phone*.
 - [ ] Have someone who knows the law read the terms and the privacy policy (D3).
 - [ ] Send one real problem report, to see that it arrives (M10). The tests stop before sending.
@@ -392,3 +459,21 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-28 | M21 added: the popularity of each trail, and the order of the list |
 | 2026-12-28 | M21 changed: the popularity was a place, such as "1 of 28". Now it is stars out of five |
 | 2026-12-28 | M21 changed: the stars had a line of their own. Now they are under the miles, at the right |
+| 2026-12-28 | G5 changed: it did not say how a favorite looks, and it was a star. Now it is a heart |
+| 2026-12-28 | A9 and A10 added: rating a trail after a trip, and comments |
+| 2026-12-28 | A11 added: others see the ratings. For some hours they were for oneself only |
+| 2026-12-28 | M21 changed: the list also had stars for popularity, and a line that explained them |
+| 2026-12-28 | M22 and M23 added: the height of 3D view, which was 1.5, and the filters |
+| 2026-12-29 | A11 and M21 changed: a rating showed from the first one on, and the list had no stars for popularity. Now the stars show until 5 people have rated a trail |
+| 2026-12-28 | T3, T4 and D9 added: the states around Pennsylvania, trails off the side trails, and notes for a refresh. "Not part of it" was everything outside Pennsylvania |
+| 2026-12-29 | D10 and D11 added: the name, which was "Backpacking Mapper" here and "PA Trails" on phones, the slogan, and what search engines show |
+| 2026-12-29 | D12 added: the logo and the look. Before, the icon was a mountain, and the colors were a lighter green |
+| 2026-12-29 | P7 is built: paintedblaze.com leads to the map, and its accounts are in `prod` |
+| 2026-12-29 | M23 changed: *Filters* had only the state, overnight trails and favorites, and no reset |
+| 2026-12-29 | T5 added: the map started with all states |
+| 2026-12-29 | S10 changed: the feature request was beside the problem report, after it |
+| 2026-12-29 | M21 and A11 changed: the popularity was stars, with a line above the list that explained them. Now it is a number in a box with *Stars* on its bottom line, and the line above the list is gone |
+| 2026-12-29 | P7 changed: it did not say that saved trips can stay behind |
+| 2026-12-29 | P7 and D13 added: an address of its own, which was the free one from AWS only (P4), and the new repository, which was `backpacking-mapper` |
+| 2026-12-29 | T5 changed: the state was also a filter at the start, with a button, and the list had only its trails |
+| 2026-12-29 | D12 changed: the button that opens the list had two arrows, and now has the logo |

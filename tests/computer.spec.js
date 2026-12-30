@@ -46,7 +46,8 @@ test("the buttons on the map have the same space around their words", async ({ p
   await page.click("#toggle-panel");
   for (const id of [null, "loyalsock"]) {
     if (id) await page.evaluate((id) => app.select(id), id);
-    await expect(page.locator("#toggle-panel")).toHaveText(id ? "» Trail details" : "» Trail list");
+    await expect(page.locator("#toggle-panel")).toHaveText(id ? "Trail details" : "Trail list");
+    await expect(page.locator("#toggle-panel .blazes")).toBeVisible();
     await page.waitForTimeout(300); // the button grows to its new words
     const seen = await page.evaluate(() => ["toggle-panel", "mode", "settings-open"].map((id) => {
       const button = document.getElementById(id), words = document.createRange(), b = button.getBoundingClientRect();
@@ -141,7 +142,7 @@ test("the settings are in one menu, which sends the map to a phone", async ({ pa
 test("side trails wear their blazes, and the settings can hide them", async ({ page }) => {
   const errors = await open(page, { id: "loyalsock" });
   await page.locator("summary", { hasText: "Side trails and connectors" }).click();
-  await page.locator("#trail-body li button", { hasText: "Canyon Vista Trail" }).click();
+  await page.locator("#trail-body li button", { hasText: /^Canyon Vista Trail/ }).click();
   await expect(page.locator(".maplibregl-popup.point")).toContainText("Blue blazes");
   const seen = () => page.evaluate(() => app.map.getLayoutProperty("sides", "visibility"));
   expect(await seen()).toBe("visible");
@@ -166,7 +167,7 @@ test("the flyover still starts and ends", async ({ page }) => {
   // A height that someone picks for the flight is kept for the next one, and 3D view keeps its own.
   await page.locator("#height").fill("3");
   await page.click("#flight-end");
-  await expect(page.locator("#height-out")).toHaveText("1.5×");
+  await expect(page.locator("#height-out")).toHaveText("2.5×");
   await page.click("#fly");
   await expect(page.locator("#height-out")).toHaveText("3×");
   await page.click("#flight-end");
@@ -206,6 +207,7 @@ test("a trip is planned on a computer, with a right-click and from the list of c
 test("a goal on the map opens its trip and can be removed there, and a second click on a tab leads to its first page", async ({ page }) => {
   const errors = await open(page, { id: null }), days = page.locator("#plan .day h3"), box = page.locator(".maplibregl-popup.point");
   await page.locator("#list").getByRole("button", { name: /^Old Loggers Path/ }).click();
+  await spotOf(page, 16); // a goal that is set while the map still moves there would stop it
   await page.evaluate(() => { for (const mile of [9, 16]) { app.plan.menu(measure.spotAt(app.page.routeOf("old-loggers"), mile)); document.querySelector(".menu .main").click(); } });
   const [x, y] = await spotOf(page, 16);
   await page.mouse.click(x, y - 24);
@@ -229,7 +231,7 @@ test("the button for the list says what it opens, and a trail on the map leads b
   const errors = await open(page, { id: null });
   await tab(page, "My trips");
   await page.click("#toggle-panel");
-  await expect(page.locator("#toggle-panel")).toHaveText("» My trips");
+  await expect(page.locator("#toggle-panel")).toHaveText("My trips");
   await page.click("#toggle-panel");
   await expect(page.locator("#plan")).toBeVisible();
   await page.evaluate(() => app.select("loyalsock"));
@@ -239,17 +241,18 @@ test("the button for the list says what it opens, and a trail on the map leads b
 });
 
 test("favorites work with the keyboard, and show in a second window", async ({ page, context }) => {
-  const errors = await open(page, { id: null }), star = (on) => on.getByRole("button", { name: "Favorite: Mid State Trail" });
-  await star(page).focus();
+  const errors = await open(page, { id: null }), heart = (on) => on.getByRole("button", { name: "Favorite: Mid State Trail" });
+  await heart(page).focus();
   await page.keyboard.press("Enter");
-  await expect(star(page)).toHaveAttribute("aria-pressed", "true");
-  await expect(star(page)).toBeFocused();
+  await expect(heart(page)).toHaveAttribute("aria-pressed", "true");
+  await expect(heart(page)).toBeFocused();
   const other = await context.newPage(), wrong = await open(other, { id: null });
-  await expect(star(other)).toHaveAttribute("aria-pressed", "true");
-  await star(other).click();
-  await expect(star(page)).toHaveAttribute("aria-pressed", "false");
-  await page.getByLabel("Favorites only").check();
-  await expect(page.locator("#list")).toHaveText("You have no favorites yet. The star beside a trail makes it one.");
+  await expect(heart(other)).toHaveAttribute("aria-pressed", "true");
+  await page.locator("#filters-open").click();
+  await page.locator("#filters").getByRole("button", { name: "Favorites 1" }).click();
+  await page.getByRole("button", { name: "Show 1 trail" }).click();
+  await heart(other).click();
+  await expect(page.locator("#list")).toContainText("You have no favorites yet. The heart beside a trail makes it one.");
   expect([errors, wrong]).toEqual([[], []]);
 });
 
@@ -275,8 +278,8 @@ test("when the browser cannot save, it says so and goes on", async ({ page }) =>
   await page.evaluate(() => { Storage.prototype.setItem = () => { throw new DOMException("full", "QuotaExceededError"); }; });
   await page.evaluate(() => { app.plan.menu(measure.spotAt(app.page.routeOf("old-loggers"), 9)); document.querySelector(".menu .main").click(); });
   await expect(page.locator("#toast")).toContainText("This was not saved.");
-  await page.locator("#trail-star .star").click();
-  await expect(page.locator("#trail-star .star")).toHaveAttribute("aria-pressed", "false");
+  await page.locator("#trail-heart .heart").click();
+  await expect(page.locator("#trail-heart .heart")).toHaveAttribute("aria-pressed", "false");
   await page.getByRole("button", { name: "Plan a trip" }).click();
   await expect(page.locator("#trail-name")).toBeVisible();
   expect(errors).toEqual([]);
