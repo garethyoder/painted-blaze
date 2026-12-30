@@ -83,7 +83,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | T2 | The main trail is pronounced, so that it is clear which line is the main trail | Built | 2026-12-27 |
 | T3 | The backpacking trails of the states around Pennsylvania are on the map too, with their side trails and connectors | Built | 2026-12-28 |
 | T4 | Trails that branch off a side trail or connector are on the map as well, so that people can put together shorter routes | Built | 2026-12-28 |
-| T5 | The list and the map start with the state that someone is in, or with the closest one that has trails | Built | 2026-12-29 |
+| T5 | The map opens on the state that someone is in, or on the closest one that has trails. That is no filter: the list has all the trails | Built | 2026-12-29 |
 
 ### Phone app
 
@@ -217,7 +217,7 @@ Open `index.html` and go through this before a change counts as done:
 | T1 | Pick the Loyalsock Trail and click a thin line | It has the color of its blazes, or is gray and dashed, and says its name, length, blazes and miles |
 | T2 | Pick any trail | It is the widest line, with a dark edge, and the other trails turn pale |
 | T3 | Open *Filters*, choose *Maryland* under *State*, and pick the Catoctin Trail | Only Maryland's trails are listed, and its page has a chart, water, camps, parking and side trails |
-| T5 | Open the published map in Pennsylvania, then type the name of a trail in New York in the search box | *Pennsylvania* stands beside *Filters*, only its trails are listed and on the map, and the search finds the other one |
+| T5 | Open the published map in Pennsylvania | The map is on Pennsylvania, nothing stands beside *Filters*, and the list has the trails of all states |
 | T4 | On the same page, open *Paths off the side trails* | Each says which side trail it branches off, and a click shows them on the map |
 
 ### On a real phone
@@ -275,9 +275,8 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - The 5 people count for each trail by itself. Comments show from the first one on, each with its own number (A11).
 - The state comes from AWS's guess for an internet address, because asking everybody for their location at the start would scare
   people off. Phones often look as if they were in another state. The answer goes only to the visitor's own device (T5).
-- Someone who is more than 500 miles from all the trails starts with all states. So does the map opened as a file (T5).
-- If nobody has chosen the state, a search that finds nothing there looks in all of them. A state that someone chose holds until
-  the map is opened again (T5).
+- For someone who is more than 500 miles from all the trails, the map opens on all states. So does the map opened as a file (T5).
+- A state that someone chose holds until the map is opened again (T3, T5).
 - A question in the search box puts the best answer first, and
   popularity decides only between equals (M21).
 - 3D view and the flight each remember the height that someone chooses (M18, M22).
@@ -286,7 +285,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 - Also in the filters: climbing, the drive from a town, camping, water, road walks, places on the way and to see, difficulty, what
   someone has not walked yet, and the order of the list. A rating by hikers joins them once a trail has enough ratings (M23).
 - Each filter says how many trails it would leave, and one that would leave none cannot be pressed (M23).
-- *Reset all* goes back to how the map opens, so to the state that someone is in. The × on the state shows all of them (M23, T5).
+- *Reset all*, and the × on a state, go back to how the map opens: all the trails, and the view of the state that someone is in (M23, T5).
 - Filters are not kept until the next visit, because a forgotten one hides trails (M23).
 - Trails over 27 miles are flown faster and from higher up. The flight switches on satellite photos (M8).
 - Dark mode follows the device until someone chooses (M9).
@@ -475,3 +474,4 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-29 | M21 and A11 changed: the popularity was stars, with a line above the list that explained them. Now it is a number in a box with *Stars* on its bottom line, and the line above the list is gone |
 | 2026-12-29 | P7 changed: it did not say that saved trips can stay behind |
 | 2026-12-29 | P7 and D13 added: an address of its own, which was the free one from AWS only (P4), and the new repository, which was `backpacking-mapper` |
+| 2026-12-29 | T5 changed: the state was also a filter at the start, with a button, and the list had only its trails |

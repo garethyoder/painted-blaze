@@ -482,7 +482,7 @@
   function set3d(on) {
     flight.end();
     showTerrain(on);
-    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : (choice.state && around(listed())) || HOME);
+    moveTo(state.stretch ? boundsOf(state.stretch) : state.selected ? byId.get(state.selected).bounds : overview());
   }
   function showTerrain(on) {
     state.is3d = on;
@@ -594,10 +594,12 @@
     if (one?.enough) return el("small", { className: "rank", title: `${one.average} of 5, from ${one.from}` }, el.score(one.average, true));
     return popular ? el("small", { className: "rank", title: `${popular} of 5, from how many people read about it on Wikipedia` }, el.score(popular)) : "";
   }
-  // What someone has chosen in the filters: filters.js. `home` is the state that the map starts with, and that a reset goes back to.
-  let choice = window.filters.fresh(), home = "", guessed = false; // guessed: the map has chosen the state, and nobody has changed it
+  // What someone has chosen in the filters: filters.js. `home` is the state that the map opens on. It is no filter:
+  // the list has all the trails, and only the view starts there.
+  let choice = window.filters.fresh(), home = lately;
+  const overview = () => around(choice.state ? listed() : trails.filter((t) => isIn(t, home))) ?? HOME;
   const mine = () => ({ walked: new Set(trips.completed().map((trip) => trip.trail)), favorites: new Set(trips.favorites().trails), rated: (id) => { const one = window.reviews.of(id); return one?.enough ? Number(one.average) : null; } });
-  const listed = (place = choice.state) => { const me = mine(), asked = { ...choice, state: place }; return ranked.filter((t) => window.filters.passes(asked, t.id, me)); };
+  const listed = () => { const me = mine(); return ranked.filter((t) => window.filters.passes(choice, t.id, me)); };
   // Trails that leave the list leave the map as well, and those that come back to it show again.
   let sifted = new Set(trails);
   function sift() {
@@ -609,15 +611,10 @@
   // The search box takes questions too: ask.js. While there is one, the map shows only the trails that answer it. `unticked` has
   // what someone had taken off the map before that.
   function answers() {
-    const from = (place) => {
-      const found = window.ask.answer($("search").value, listed(place).map((t) => t.id), mine());
-      if (!choice.sort) return found;
-      const order = window.filters.sort(choice, found.rows.map(({ id }) => id));
-      return { ...found, rows: [...found.rows].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)) };
-    };
-    const here = from();
-    // A state that nobody asked for must not hide the trail that someone is looking for.
-    return guessed && $("search").value.trim() && (here.close || !here.rows.length) ? from("") : here;
+    const found = window.ask.answer($("search").value, listed().map((t) => t.id), mine());
+    if (!choice.sort) return found;
+    const order = window.filters.sort(choice, found.rows.map(({ id }) => id));
+    return { ...found, rows: [...found.rows].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)) };
   }
   let unticked = null, answered = "";
   function search() {
@@ -693,7 +690,7 @@
     const none = choice.on.has("own:heart") && !trips.favorites().trails.length, plain = !$("search").value.trim();
     $("list").replaceChildren(window.el("li", { className: "empty" },
       window.el("p", {}, none ? "You have no favorites yet. The heart beside a trail makes it one." : plain ? "No trail passes all of these filters." : found.asked ? "No trail has all of that. Try it with one wish less." : "No trail matches that search."),
-      changed() && window.el.button("Reset all filters", reset, "link")));
+      window.filters.active(choice).length > 0 && window.el.button("Reset all filters", reset, "link")));
   }
   window.reviews.watch(() => { if (choice.on.size) { sift(); redraw(); } drawList(); });
   let boxHeart = null; // the heart in the box about a place
@@ -890,16 +887,14 @@
   // ---------- filters ----------
   // They are in the place of the list while they are open, and the map shows at once what they leave. Closed, a button for each one
   // says that it is on, so that nobody wonders where the other trails are, and takes it off.
-  const changed = () => window.filters.active(choice).some(({ off }) => !("state" in off)) || choice.state !== home;
-  function change(what, move = true, guess = false) {
+  function change(what) {
     const place = choice.state;
     choice = { ...choice, ...what };
-    if ("state" in what) guessed = guess;
     if (state.selected) select(null);
     sift(); search(); redraw();
-    if (move && choice.state !== place) moveTo((choice.state && around(listed())) || HOME);
+    if (choice.state !== place) moveTo(overview());
   }
-  const reset = () => change(window.filters.fresh(home), true, true);
+  const reset = () => change(window.filters.fresh());
   const sheet = window.filters.box($("filters-body"), {
     now: () => ({ choice, ids: ranked.map(({ id }) => id), me: mine(), plain: !$("search").value.trim() }), change,
     ticks(all) { state.shown = new Set(all ? answers().rows.map(({ id }) => id) : []); drawList(); redraw(); },
@@ -908,8 +903,8 @@
     const on = window.filters.active(choice), { el } = window;
     $("filters-count").textContent = on.length || "";
     $("filters-count").hidden = !on.length;
-    el.put($("filters-on"), on.map(({ text, off }) => { const one = el.button([text, el("i", { ariaHidden: "true" }, "×")], () => change(off), "chip"); one.setAttribute("aria-label", `Remove filter: ${text}`); return one; }), on.length && changed() && el.button("Reset all", reset, "link"));
-    $("reset").disabled = !changed();
+    el.put($("filters-on"), on.map(({ text, off }) => { const one = el.button([text, el("i", { ariaHidden: "true" }, "×")], () => change(off), "chip"); one.setAttribute("aria-label", `Remove filter: ${text}`); return one; }), on.length > 0 && el.button("Reset all", reset, "link"));
+    $("reset").disabled = !on.length;
     $("filters-done").textContent = many ? `Show ${count(many, "trail")}` : "No trail passes";
     if (!$("filters").hidden) sheet.draw();
   }
@@ -932,7 +927,7 @@
   $("reset").addEventListener("click", reset);
 
   // ---------- the state that someone is in ----------
-  // The list and the map start with it. CloudFront knows roughly where a connection comes from, and tells it to nobody but the one
+  // The map opens on it, and the list still has all the trails. CloudFront knows roughly where a connection comes from, and tells it to nobody but the one
   // who asks: `Where` in server/template.yaml. So nobody has to be asked for their location. Without a trail there, the state with
   // the closest one counts, but not for someone who is far away from all of them.
   const FAR = 500 * 1609;
@@ -945,8 +940,6 @@
     }
     return best;
   }
-  function startIn(id, move) { home = id; change({ state: id }, move, true); }
-  startIn(lately, false);
   let busy = false; // once someone does something, nothing moves away under their hands
   for (const what of ["pointerdown", "keydown", "wheel"]) addEventListener(what, () => { busy = true; }, { capture: true, once: true, passive: true });
   if (location.protocol.startsWith("http")) fetch("where", { cache: "no-store" }).then((reply) => (reply.ok ? reply.json() : null)).then(async (told) => {
@@ -955,7 +948,9 @@
     if (document.readyState === "loading") await new Promise((done) => document.addEventListener("DOMContentLoaded", done, { once: true }));
     const id = stateNear(told);
     window.store.write("where", id);
-    if (!busy && !state.selected && id !== choice.state) startIn(id);
+    if (id === home) return;
+    home = id;
+    if (!busy && !state.selected && !choice.state) moveTo(overview());
   }).catch(() => { /* no service: it stays with the last one */ });
   $("toggle-panel").addEventListener("click", () => setPanel(!listOpen));
 

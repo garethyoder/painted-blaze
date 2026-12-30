@@ -9,6 +9,11 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.20.1 - 2026-12-29
+
+### Changed
+- The state that you are in is no longer a filter at the start. The map opens on it, and the list has all the trails
+
 ## 0.20.0 - 2026-12-29
 
 ### Added

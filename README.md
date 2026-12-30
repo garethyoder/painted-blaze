@@ -28,8 +28,8 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   trail on Wikipedia. The *Stars* in the box, from 1 to 5, show it. They do not say how good the trail is.
 - **Ratings** from hikers, in a filled box, take the place of these stars once five people have rated a trail. Their comments are
   on the trail's page from the first one on. They need the accounts, so a copy of the map without those has no ratings.
-- **It starts with your state,** or the closest one that has trails. It does not ask for your location, but goes by where your
-  internet connection comes from, so it can be off. A button under the search box says which state it is, and its × shows all states. A search finds trails in the others too.
+- **The map opens on your state,** or the closest one that has trails. The list still has all the trails. It does not ask for
+  your location, but goes by where your internet connection comes from, so it can be off.
 - **Filters**, under the search box, sort the list and leave out what you do not want: by state, length, shape, climbing, the drive from
   a town, camping, water, road walks, what is on the way and to see, popularity, difficulty, your favorites and what you have not walked.
   Each button says how many trails it leaves, and the map follows at once. What is on stands under the search box, to take off one by one

@@ -33,7 +33,7 @@ window.filters = (() => {
   ];
   const slope = (f) => f.slope;
   const SORTS = [["", "Most popular"], ["short", "Shortest", (f) => f.miles], ["long", "Longest", (f) => -f.miles], ["flat", "Flattest", slope], ["steep", "Steepest", (f) => -slope(f)], ["name", "Name, A to Z"], ["near", "Closest"]];
-  const fresh = (state = "") => ({ state, low: 0, high: END, town: null, hours: 2, sort: "", on: new Set() });
+  const fresh = () => ({ state: "", low: 0, high: END, town: null, hours: 2, sort: "", on: new Set() });
 
   // ---------- which trails pass ----------
   // What each trail has does not change while the map is open. Only what is `mine` does.
