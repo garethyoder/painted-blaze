@@ -300,6 +300,7 @@
       ]
     },
     "superior-hiking": {
+      "ways": ["^North Country National Scenic Trail$|^North Country Trail$", [46.565, -92.34, 46.609, -92.28]],
       "name": "Superior Hiking Trail",
       "where": "Along the ridges above Lake Superior, from the Wisconsin line through Duluth to an overlook near the Canadian line",
       "link": "https://superiorhiking.org/know-before-you-go/",
@@ -308,8 +309,8 @@
       ],
       "stops": [
         [
-          -92.29166,
-          46.60767
+          -92.29348,
+          46.57359
         ],
         [
           -89.9335885,

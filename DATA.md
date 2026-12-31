@@ -83,8 +83,8 @@ country the streams that it calls *always has water* had a dry day in 15% of the
 - In the river basins in `scripts/parched.json` everything gets one level less, because the gauges there show more dry summers than the rule expects.
 
 `python scripts/gauges.py` compares the rule with the daily records of all gauges in the river basins that the map uses, and writes that file. Run it
-after new basins came in and before you build a state. The last time, on December 30, 2026, it had 2,994 gauges in 119 of the 133
-basins: a dry day in 0.6% of the summers for rivers, 5.6% for reliable, 15.2% for small streams and 44.9% for the lowest rating. 19 basins get one level less. It cannot see springs, or a stream without a gauge.
+after new basins came in and before you build a state. The last time, on December 31, 2026, it had 3,872 gauges in 165 of the 179
+basins: a dry day in 0.6% of the summers for rivers, 5.5% for reliable, 13.4% for small streams and 39.7% for the lowest rating. 24 basins get one level less. It cannot see springs, or a stream without a gauge.
 
 ## The trails
 
@@ -97,12 +97,14 @@ The list of its 29 trails is in `scripts/build_trails.py`. 335 paths that branch
 
 ## What is missing, and why
 
-- **Arizona, Arkansas, Colorado, Idaho, Minnesota, Missouri, Montana, Nevada, New Mexico, Oklahoma, Utah, Washington, Wisconsin and Wyoming.** Their trails are listed in `scripts/states/`, but not built yet. The test of `tests/neighbors.test.js` names them too.
 - **Alaska and Hawaii.** Nobody has looked at those yet.
 - **Sunapee-Ragged-Kearsarge Greenway (New Hampshire).** Its club does not allow camping anywhere on it.
 - **Walks near cities and rail trails,** such as the Bay Circuit Trail near Boston. They are long, but run from town to town.
 - **Pieces of the long trails that OpenStreetMap does not have.** `python scripts/whole.py` compares each long trail with its whole route there, and
-  says what is missing by state. It has not been run for this version yet, because 14 states are still missing.
+  says what is missing by state. On December 31, 2026, these were the only ones of more than 5 miles: the old road walk of the Great Eastern Trail in Georgia (40), a part
+  of segment 9A of the Mountains-to-Sea Trail (16), the Baker Trail in Pennsylvania (14), the Potomac Heritage Trail in the District of Columbia (14), and stage 13 of the Hayduke Trail in
+  Utah (11). What OpenStreetMap itself does not have is not in that list. SOURCES.md has those holes, trail by trail.
+- **The Hayduke Trail** is there in part only. Much of it goes over open desert and through washes, where no path is mapped.
 - **Streams on Isle Royale (Michigan).** The stream maps of USGS for Lake Superior have none on the island, only lakes. The Greenstone Ridge Trail and the Feldtmann Loop show those.
 - **Harriman's many trails.** Two are main trails here. The others are side trails.
 - **Finger Lakes Trail.** It is in OpenStreetMap by region, and so it is here.
@@ -151,6 +153,10 @@ To add one, read the agency's own page, put the rule and the link into `CAMPING`
   `scripts/build_neighbor.py` does.
 - **A point in `stops` that is beside the path** makes a trail too short, and nothing says so: the route starts at the nearest spot. That cost
   the Appalachian Trail 12 miles at Bly Gap and one at Damascus. `python scripts/check_stops.py` finds such points.
+- **Heights on the floor of a narrow canyon** are often those of a wall or the rim. The Narrows of Zion had 5,895 feet of climbing that way, though the route follows
+  the river down. Give such a trail `canyon` with the miles that the longest false bump has. A test checks four of them in Utah.
+- **A trail that goes along a state line** steps across it again and again, and its first or last miles can end up in neither state. That happened to the North
+  Country Trail near Jay Cooke State Park. Look whether the pieces of a long trail meet.
 - **Loops whose paths have other names in OpenStreetMap** need `stops` at each junction, `ways` with an empty pattern, and `part`. Then the script takes
   the shortest mapped way from one stop to the next. Compare the miles with the official ones, because it can take a shortcut.
 
@@ -158,6 +164,7 @@ To add one, read the agency's own page, put the rule and the link into `CAMPING`
 
 Wikipedia has no article about many trails, or only one about the whole trail of which the map shows a piece. Their stars are an estimate
 from the people who recorded plants and animals along them. We tried it first on the trails that have both numbers. The order of the two
-agrees by 0.71, where 1 is the same order, and miles alone would give 0.63. Half of the estimates are off by less than half a star, and the worst
-by 2.2. People per mile was much worse (0.32), so it was not used. A trail in a park beside a city comes out too high, because many of the
+agreed by 0.71, where 1 is the same order, and miles alone would have given 0.63. People per mile was much worse (0.32), so it was not used. With all 48
+states, 119 trails have both numbers, and the order agrees by 0.64. Half of the estimates are off by less than 0.8 stars, and the worst by 6.1, before
+the limits of 1 and 5. A trail in a park beside a city comes out too high, because many of the
 people there are not hiking the trail. So the map shows an estimate in a dashed box and says where it is from.

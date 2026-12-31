@@ -212,6 +212,15 @@ test("goals from before version 0.10.0 are a trip after the update", async ({ pa
   expect(errors).toEqual([]);
 });
 
+test("favorite places show even if the hikes cannot be read", async ({ page }) => {
+  // Safari sometimes never answers when a page asks for what it keeps there.
+  await page.addInitScript(() => { const open = indexedDB.open.bind(indexedDB); indexedDB.open = (...what) => { const ask = open(...what); Object.defineProperty(ask, "onsuccess", { set() {} }); return ask; }; });
+  await open(page);
+  await page.evaluate(() => trips.likePlace(POINT_DATA.points.find((p) => p.name === "Sharp Top Vista"), true));
+  await tab(page, "saved");
+  await expect(page.locator("#saved .thing", { hasText: "Sharp Top Vista" })).toBeVisible();
+});
+
 test("a heart makes a trail or a place a favorite", async ({ page }) => {
   const errors = await open(page, { id: null }), rows = page.locator("#list li .open");
   await tab(page, "trails");

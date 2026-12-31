@@ -286,6 +286,14 @@ def too_high(land, feet, north):
     return land
 
 
+def floor_of(feet, step, wide):
+    """The floor of a narrow canyon. The height data there is often that of a wall or the rim, for a point or a few. What stands out of the
+    floor for less than `wide` miles goes. A real slope stays, because it is lowest on one side."""
+    k = max(1, math.ceil(wide / step / 2))
+    low = [min(feet[max(0, i - k):i + k + 1]) for i in range(len(feet))]
+    return [max(low[max(0, i - k):i + k + 1]) for i in range(len(low))]
+
+
 def measure(trails, others):
     legs = [(t, line, start, miles) for t in trails for line, start, miles in main_route(t)]
     points = [along(line, max(1, round(miles / profiles.SAMPLE))) for _, line, _, miles in legs]
@@ -300,6 +308,8 @@ def measure(trails, others):
         whole = [round(z) for z in feet[n]]
         entry = out.setdefault(t["id"], {"feet": [], "land": [], "meets": []})
         step = miles / (len(points[n]) - 1)
+        if canyon := TRAILS[STATE][t["id"]].get("canyon"):
+            whole = floor_of(whole, step, canyon)
         spots = [(start + i * step, x, y) for i, (x, y) in enumerate(points[n])]
         at = lambda i: round(start + edge(i, len(spots), miles), 2)
         entry["meets"] += profiles.meetings(t["id"], spots[::4] + spots[-1:], grid)

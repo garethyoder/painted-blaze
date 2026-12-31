@@ -72,6 +72,7 @@ test("filters: each button says what it leaves, the map follows at once, and one
   await page.locator("#filters-open").click();
   await sheet.getByRole("button", { name: /^Caves/ }).click();
   await sheet.getByRole("button", { name: /^Food or supplies/ }).click();
+  await sheet.getByRole("button", { name: /^Waterfalls/ }).click();
   await high.fill("1");
   await done.click();
   await expect(page.locator("#list")).toContainText("No trail passes all of these filters.");

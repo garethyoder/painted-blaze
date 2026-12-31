@@ -4,7 +4,7 @@ What Painted Blaze has to do, for whom, and how far along each part is. This is 
 or changed requirement goes in here as it comes up. [README.md](README.md) explains how to use the map, and
 [AGENTS.md](AGENTS.md) how to work on it.
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## The problem
 
@@ -86,8 +86,8 @@ The wording follows the original requests. M1 is the first version of the map, f
 | T4 | Trails that branch off a side trail or connector are on the map as well, so that people can put together shorter routes | Built | 2026-12-28 |
 | T5 | The map opens on the state that someone is in, or on the closest one that has trails. That is no filter: the list has all the trails | Built | 2026-12-29 |
 | T6 | The backpacking trails of New England and the rest of the East are on the map too, with their side trails and connectors | Built | 2026-12-29 |
-| T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | In part: the Appalachian Trail is, others wait for states | 2026-12-29 |
-| T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | In part: 34 of 48 | 2026-12-29 |
+| T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | Built, but for pieces that the public maps do not have | 2026-12-29 |
+| T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | Built | 2026-12-29 |
 
 ### Phone app
 
@@ -405,7 +405,7 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 ## Limits
 
-- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 55 of them are not checked.
+- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 57 of them are not checked.
   Their pages say so. DATA.md lists what is missing (T3).
 - Only Pennsylvania's list of polluted streams is on the map (T3).
 - The map shows the shorter routes, but it cannot add up a loop over several trails for you (T4).
@@ -413,8 +413,8 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
   rating, because no source has one (M13).
 - The search knows only what the map knows. It cannot answer questions about dogs, swimming, crowds or permits (M19).
 - Popularity shows interest, not footsteps. For a trail through several states it counts readers of the whole trail (M21).
-- The popularity of 242 trails is an estimate. It puts trails in nearly the same order as the readers on Wikipedia do, but one trail can be off by two
-  stars, and trails in busy parks near cities come out too high (M24).
+- The popularity of 460 trails is an estimate. It puts trails in roughly the same order as the readers on Wikipedia do. Half of them are off by less than 0.8
+  stars, but a few by far more, and trails in busy parks near cities come out too high (M24).
 - Outside Pennsylvania, a trail that nobody has opened on this device before has only a rough line and no page without service (T6).
 - Points of interest are only as complete as the public maps. Nobody has mapped the Warrior Trail's shelters, or parking
   within a mile of the Bucktail Path (M5, M12).
@@ -506,3 +506,4 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-30 | S11 added: an About page |
 | 2026-12-30 | T6 and D14 built. T7 and T8 are built in part: 14 states in the West and Midwest are still to come |
 | 2026-12-30 | D15 added: the logo gets painted when the map opens |
+| 2026-12-31 | T7 and T8 built: the last 14 states. T7 has holes where the public maps have none of the trail |

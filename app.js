@@ -279,7 +279,7 @@
     el.className = "name";
     // The middle of the trail is the best place for its name. The others are for when something is in the way there.
     const spots = Array.from({ length: 19 }, (_, i) => longest[Math.floor((longest.length - 1) * (0.5 + (i % 2 ? 0.05 : -0.05) * Math.ceil(i / 2)))]);
-    return { trail: t, el, spots, marker: new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, -6] }).setLngLat(spots[0]).addTo(map) };
+    return { trail: t, el, spots, marker: new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, -6] }).setLngLat(spots[0]), on: false };
   });
 
   const overlap = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
@@ -295,15 +295,20 @@
   }
   function placeLabels() {
     const taken = [], markers = markerBoxes();
+    // Only what is on the screen or up to a screen away from it. The map moves every name on the page with each picture that it draws.
+    const [[west, south], [east, north]] = map.getBounds().toArray(), wide = east - west, high = north - south;
+    const close = ([x, y]) => x > west - wide && x < east + wide && y > south - high && y < north + high;
     const order = [...labels].sort((a, b) => (b.trail.id === state.selected) - (a.trail.id === state.selected) || b.trail.mapped - a.trail.mapped);
-    for (const { trail, el, marker, spots } of order) {
-      const places = !$("names").checked || !state.shown.has(trail.id) ? [] : spots.map((spot) => {
+    for (const label of order) {
+      const { trail, el, marker, spots } = label;
+      const places = !$("names").checked || !state.shown.has(trail.id) ? [] : spots.filter(close).map((spot) => {
         const p = map.project(spot), w = trail.name.length * 3.8;
         return { spot, box: [p.x - w, p.y - 26, p.x + w, p.y - 5] };
       }).filter(({ box }) => !taken.some((other) => overlap(box, other)));
       const best = places.find(({ box }) => !markers.some((other) => overlap(box, other))) ?? places[0];
       if (best) { taken.push(best.box); marker.setLngLat(best.spot); }
       el.style.visibility = best ? "visible" : "hidden";
+      if (Boolean(best) !== label.on) { if (best) marker.addTo(map); else marker.remove(); label.on = Boolean(best); }
     }
   }
   map.on("moveend", () => { if (!flight.playing && !hooks.turning()) placeLabels(); lookCloser(); });
@@ -385,7 +390,7 @@
     set("bands", { "line-width": wide(0, 0), "line-color": fade(["to-color", ["get", "second"]], chosen) });
     set("roadwalks", { "line-color": dressed ? ["case", ["get", "pale"], DARK, "#fff"] : "#fff" });
     // Side trails of the trails that are shown. The ones that do not belong to the chosen trail are pale as well.
-    const near = ["any", ...[...state.shown].map((id) => ["in", `|${id}|`, ["get", "of"]])], mine = ["in", `|${one}|`, ["get", "of"]], known = ["has", "line"];
+    const near = state.shown.size === trails.length || ["any", ...[...state.shown].map((id) => ["in", `|${id}|`, ["get", "of"]])], mine = ["in", `|${one}|`, ["get", "of"]], known = ["has", "line"];
     const seen = dressed && $("sides").checked;
     for (const [id, which] of [["sides-rim", known], ["sides", known], ["sides-bands", ["all", known, second]], ["sides-plain", ["!", known]], ["sides-hit", true], ["side-names", one ? mine : true]]) {
       map.setFilter(id, ["all", near, which]);
@@ -567,7 +572,8 @@
   function lighten(on) {
     if (on === !map.hasControl(scale)) return;
     if (on) map.removeControl(scale); else map.addControl(scale, "bottom-right");
-    for (const { marker } of [...labels, ...flags.map((marker) => ({ marker }))]) if (on) marker.remove(); else marker.addTo(map);
+    for (const marker of flags) if (on) marker.remove(); else marker.addTo(map);
+    if (on) for (const label of labels) { label.marker.remove(); label.on = false; } // placeLabels puts back the ones that fit
     map.setLayoutProperty("side-names", "visibility", !on && $("sides").checked && $("names").checked ? "visible" : "none");
     if (!on) { drawChosen(); placeLabels(); }
   }
