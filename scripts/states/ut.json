@@ -227,6 +227,7 @@
       ]
     },
     "zion-narrows": {
+      "canyon": 0.3,
       "name": "The Narrows (Top-Down)",
       "where": "Zion National Park, down the North Fork of the Virgin River from Chamberlain’s Ranch to the Temple of Sinawava",
       "link": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
@@ -294,6 +295,7 @@
       ]
     },
     "coyote-gulch": {
+      "canyon": 0.3,
       "name": "Coyote Gulch",
       "where": "Glen Canyon National Recreation Area, near Escalante, from the Hole-in-the-Rock Road to the Escalante River",
       "link": "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm",
@@ -346,6 +348,7 @@
       ]
     },
     "paria-canyon": {
+      "canyon": 0.3,
       "name": "Paria Canyon",
       "where": "Paria Canyon-Vermilion Cliffs Wilderness, from the White House Trailhead in Utah to Lees Ferry in Arizona",
       "link": "https://www.blm.gov/programs/recreation/permits-and-passes/lotteries-and-permit-systems/arizona/paria-canyon",
@@ -384,6 +387,7 @@
       ]
     },
     "buckskin-gulch": {
+      "canyon": 0.6,
       "name": "Buckskin Gulch",
       "where": "Paria Canyon-Vermilion Cliffs Wilderness, from Wire Pass to the White House Trailhead",
       "link": "https://www.blm.gov/visit/buckskin-gulch",

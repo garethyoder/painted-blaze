@@ -139,7 +139,13 @@
   // On a phone they are under Offline, and on a computer under the list of trips. It is one box that stays, so that a page which
   // draws itself again does not jump while the hikes are being read.
   const things = h("div"), mi = (v) => v.toFixed(1).replace(".0", "");
-  function drawThings() { recorder.list().catch(() => []).then(fillThings); return things; }
+  let known = null; // the hikes, once they were read
+  function drawThings() {
+    // Reading the hikes can hang in Safari. The favorites and markers do not wait for it.
+    const late = setTimeout(() => fillThings(known ?? []), known ? 0 : 300);
+    recorder.list().catch(() => known ?? []).then((past) => { clearTimeout(late); known = past; fillThings(past); });
+    return things;
+  }
   function fillThings(past) {
     const marks = plan.markers(), { places } = window.trips.favorites(), small = phone.matches;
     const row = (kind, name, about, ...acts) => h("div", { className: `pack ${kind}` }, h("p", {}, h("b", {}, name), about && h("small", {}, about)), h("p", { className: "acts" }, acts));

@@ -15,6 +15,7 @@ Each trail has:
     note    a line for the list, if there is something to know
     stops   where it starts, what it passes, and where it ends, for a trail whose ends are not its farthest points. In place of go
     part    True: the trail goes from one of its stops to the other, and the rest of the relation is another trail on this map
+    canyon  for a trail on the floor of a narrow canyon: bumps in its heights that are shorter than this many miles are walls, and go
     limited True if there are few legal places to camp, by the rules in CAMPING
 
 A trail whose club allows no camping on any of it is not here, such as the Sunapee-Ragged-Kearsarge Greenway ("Overnight camping is

@@ -9,6 +9,22 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.22.0 - 2026-12-31
+
+### Added
+- 242 more backpacking trails, so that the map now has some in all 48 connected states, and 580 in all. New are Arizona, Arkansas, Colorado, Idaho, Minnesota,
+  Missouri, Montana, Nevada, New Mexico, Oklahoma, Utah, Washington, Wisconsin and Wyoming
+- The Pacific Crest Trail and the Continental Divide Trail from Mexico to Canada, the Arizona Trail, the Colorado Trail, the Ice Age Trail and the
+  Pacific Northwest Trail, in pieces. The North Country Trail now goes on through Wisconsin and Minnesota
+
+### Fixed
+- On an iPhone, the favorite places and markers were sometimes missing on the page *Offline*
+
+### Changed
+- Opening a trail is quicker than before, though the list is much longer now
+- Water in five more dry river basins, such as the Salt River in Arizona, is rated one level lower, because the stream gauges there show more dry summers
+- The estimated stars of some trails changed a little, because more trails with readers on Wikipedia help to set them
+
 ## 0.21.0 - 2026-12-30
 
 ### Added

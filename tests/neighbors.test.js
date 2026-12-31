@@ -12,9 +12,6 @@ const short = JSON.parse(JSON.stringify(fresh)), told = new Set(); // as the map
 details.watch((some) => { for (const id of some) told.add(id); });
 for (const id of files) { load(`data/near-${id.toLowerCase()}.js`); details.add(id); }
 
-// Not built yet. Take a state off this list when it is. Nevada is not either, but the Tahoe Rim Trail goes there.
-const LATER = ["AR", "AZ", "CO", "ID", "MN", "MO", "MT", "NM", "OK", "UT", "WA", "WI", "WY"];
-
 test("the map starts with a short list, and gets the rest state by state", () => {
   assert.equal(told.size, fresh.length);
   for (const [i, t] of fresh.entries()) {
@@ -37,10 +34,11 @@ test("the trails of other states leave Pennsylvania's as they were", () => {
 });
 
 test("every new trail has a line, heights, land, roads and a page that fit together", () => {
-  assert.ok(fresh.length > 300);
-  // Every state has some, but for the ones that are not built yet.
+  assert.ok(fresh.length > 500);
+  // Every state of the 48 has some.
   const all = new Set(fresh.flatMap((t) => t.states));
-  assert.deepEqual(Object.keys(STATES).filter((s) => s !== "PA" && !all.has(s)).sort(), LATER);
+  assert.deepEqual(Object.keys(STATES).filter((s) => s !== "PA" && !all.has(s)), []);
+  assert.equal(Object.keys(STATES).length, 48);
   for (const t of fresh) {
     const { feet, land: strips, meets } = PROFILE_DATA.trails[t.id], route = routeOf(t.id), guide = GUIDE.trails[t.id];
     assert.equal(feet.length, t.legs.length, t.id);
@@ -56,6 +54,14 @@ test("every new trail has a line, heights, land, roads and a page that fit toget
     for (let i = 1; i < t.legs.length; i++) assert.ok(t.between[i - 1] !== undefined, t.id);
   }
   assert.ok(land < PROFILE_DATA.names.length);
+});
+
+test("a route along the floor of a canyon does not climb its walls", () => {
+  for (const [id, most] of [["zion-narrows", 100], ["paria-canyon", 200], ["buckskin-gulch", 400], ["coyote-gulch", 400]]) {
+    let up = 0;
+    for (const [, ...steps] of PROFILE_DATA.trails[id].feet) for (const step of steps) up += Math.max(0, step);
+    assert.ok(up < most, `${id} climbs ${up} feet`);
+  }
 });
 
 test("side trails say what they branch off, and lines are in the states of the map", () => {
@@ -84,7 +90,6 @@ test("places near the new trails have miles that are on them", () => {
 test("a question can name a state", () => {
   const found = (question) => { const { rows, unknown, close } = ask.answer(question, ids, { walked: new Set(), favorites: new Set() }); return { trails: rows.map((r) => trailOf(r.id)), unknown, close }; };
   for (const [question, state] of [["trails in New York", "NY"], ["new york", "NY"], ["a loop in West Virginia", "WV"], ["under 30 miles in Maryland", "MD"], ["ohio loops", "OH"], ["in NJ", "NJ"], ["trails in Delaware", "DE"], ["trails in Maine", "ME"], ["in Colorado", "CO"], ["trails in New Mexico", "NM"], ["loops in Indiana", "IN"], ["Kansas", "KS"], ["trails in Arkansas", "AR"], ["trails in Washington", "WA"], ["virginia", "VA"], ["a loop in New Hampshire", "NH"], ["under 100 miles in Georgia", "GA"], ["in NC", "NC"], ["trails in Oregon", "OR"], ["trails in Texas", "TX"], ["in California", "CA"]]) {
-    if (LATER.includes(state)) continue;
     const { trails, unknown, close } = found(question);
     assert.ok(trails.length && !close && !unknown.length && trails.every((t) => t.states?.includes(state)), `${question}: ${trails.map((t) => t.id)} ${unknown}`);
   }
@@ -96,9 +101,9 @@ test("a question can name a state", () => {
   // Two towns with the same name, and boroughs with the name of a state or a city.
   const where = (question) => ask.answer(question, ids).wishes.join();
   assert.deepEqual(["near Portland", "near Portland ME", "near Portland, Oregon", "near Denver", "near Denver PA", "near Indiana PA"].map(where), ["near Portland", "near Portland, Maine", "near Portland", "near Denver", "near Denver, Pennsylvania", "near Indiana"]);
-  if (!LATER.includes("ID")) assert.ok(found("near Boise, Idaho").trails.some((t) => t.states.includes("ID")) && !found("near Boise, Idaho").unknown.length);
+  assert.ok(found("near Boise, Idaho").trails.some((t) => t.states.includes("ID")) && !found("near Boise, Idaho").unknown.length);
   assert.ok(found("Mount Washington").trails.every((t) => !t.states?.includes("WA")));
-  if (!LATER.includes("CO")) assert.ok(found("Colorado Trail").trails[0].name.startsWith("Colorado Trail"));
+  assert.ok(found("Colorado Trail").trails[0].name.startsWith("Colorado Trail"));
   for (const example of ask.EXAMPLES) { const { trails, unknown, close } = found(example); assert.ok(trails.length > 1 && !unknown.length && !close, example); }
   for (const { id, name } of fresh) assert.ok(found(name).trails.some((t) => t.id === id), name);
 });
