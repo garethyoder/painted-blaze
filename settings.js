@@ -1,6 +1,6 @@
 "use strict";
 // The version that people see. It is the same as the newest one in CHANGELOG.md, and a test checks that.
-window.VERSION = "0.20.2";
+window.VERSION = "0.21.0";
 // The menu in the upper right, the terms and the privacy policy, and the code that takes the map to a phone. What the switches do is in app.js.
 {
   const { map, phone } = window.app, $ = (id) => document.getElementById(id), menu = $("settings"), opener = $("settings-open");
@@ -16,6 +16,8 @@ window.VERSION = "0.20.2";
   for (const v of document.querySelectorAll(".version")) v.textContent = `Version ${window.VERSION}`;
   for (const b of document.querySelectorAll("[data-opens]")) b.addEventListener("click", () => { $(b.dataset.opens).showModal(); $(b.dataset.opens).scrollTop = 0; });
   for (const d of document.querySelectorAll("dialog.text")) d.addEventListener("click", (e) => { if (e.target === d || e.target.className === "shut") d.close(); });
+  // The pictures come only when someone opens About, and are not kept for later. Without service, the page is there without them.
+  for (const img of document.querySelectorAll("#about img")) img.addEventListener("error", () => { img.closest("figure").hidden = true; });
 
   // On a phone, Share stands where a computer has "Send to phone". Only the address of the map goes along, not the trail or a position.
   $("share-map").addEventListener("click", async () => {

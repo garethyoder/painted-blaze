@@ -1,0 +1,832 @@
+{
+  "state": "MO",
+  "checked": "2026-12-30",
+  "trails": {
+    "ozark-trail-north": {
+      "name": "Ozark Trail (Onondaga Cave to the Current River)",
+      "where": "From Onondaga Cave State Park near Leasburg to the Current River at Owls Bend: the Courtois, Trace Creek, Middle Fork, Karkaghne and Blair Creek sections",
+      "link": "https://ozarktrail.com/trail-directory/",
+      "rel": [
+        16710911
+      ],
+      "stops": [
+        [
+          -91.2222,
+          38.057
+        ],
+        [
+          -91.1775,
+          37.1857
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads. In Huzzah Conservation Area camp only in the campground. On the Blair Creek section register first, for free, and camp 100 feet or more from the trail and 200 feet or more from water. In Ozark National Scenic Riverways camp for up to two nights at a place, 100 feet or more from water and 300 yards or more from roads and campgrounds.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Huzzah": "limited",
+        "Pioneer": "limited",
+        "Ozark National Scenic Riverways": "yes"
+      },
+      "camp_links": [
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ],
+        [
+          "Rules of the Mark Twain National Forest",
+          "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+        ],
+        [
+          "Backcountry camping near the Current River, from Missouri State Parks",
+          "https://mostateparks.com/webform/register-backcountry-camp-current-riverecho-bluff-state-park"
+        ],
+        [
+          "Huzzah Conservation Area",
+          "https://mdc.mo.gov/discover-nature/places/huzzah-conservation-area"
+        ],
+        [
+          "Camping along the Ozark Trail, from Ozark National Scenic Riverways",
+          "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarktrail.com/trail-directory/",
+        "https://ozarktrail.com/courtois-2/",
+        "https://ozarktrail.com/trace-creek-2/",
+        "https://ozarktrail.com/middle-fork-john-roth-memorial/",
+        "https://ozarktrail.com/karkaghne-3/",
+        "https://ozarktrail.com/blaircreek/",
+        "https://ozarktrail.com/thru-hiking/",
+        "https://ozarktrail.com/safety-and-guidelines/",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail",
+        "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide",
+        "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm",
+        "https://mostateparks.com/webform/register-backcountry-camp-current-riverecho-bluff-state-park",
+        "https://mdc.mo.gov/discover-nature/places/huzzah-conservation-area"
+      ]
+    },
+    "ozark-trail-south": {
+      "name": "Ozark Trail (Current River to Eleven Point)",
+      "where": "From the Current River at Owls Bend to the Western Trailhead of the Eleven Point section near Thomasville: the Current River, Between the Rivers and Eleven Point sections",
+      "link": "https://ozarktrail.com/trail-directory/",
+      "rel": [
+        16710911
+      ],
+      "stops": [
+        [
+          -91.1775,
+          37.1857
+        ],
+        [
+          -91.4811,
+          36.8402
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Closed by tornado damage from Midco Hollow to Pike Creek Road, says the club (April 2025). The fenced part of Peck Ranch closes in deer season and when elk calve",
+      "miles": 88,
+      "miles_from": "https://ozarktrail.com/trail-directory/",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads. The club says: no camping in Peck Ranch Conservation Area. In Ozark National Scenic Riverways camp for up to two nights at a place, 100 feet or more from water and 300 yards or more from roads and campgrounds. There camping is free, and you need no reservation.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Peck Ranch": "no",
+        "Ozark National Scenic Riverways": "yes"
+      },
+      "camp_links": [
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ],
+        [
+          "Rules of the Mark Twain National Forest",
+          "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+        ],
+        [
+          "Camping along the Ozark Trail, from Ozark National Scenic Riverways",
+          "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarktrail.com/trail-directory/",
+        "https://ozarktrail.com/currentriver/",
+        "https://ozarktrail.com/between-the-rivers-2/",
+        "https://ozarktrail.com/elevenpoint/",
+        "https://ozarktrail.com/thru-hiking/",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail",
+        "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide",
+        "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm"
+      ]
+    },
+    "ozark-trail-taum-sauk": {
+      "name": "Ozark Trail (Taum Sauk)",
+      "where": "From the junction near Highway DD by Council Bluff Lake to Highway A, then over the St. Francois Mountains past Johnson’s Shut-Ins and Taum Sauk Mountain to Highway 21: the south end of the Trace Creek section and the Taum Sauk section",
+      "link": "https://ozarktrail.com/taum-sauk-2/",
+      "ways": [
+        "^ozark trail - (?:taum sauk|trace creek)",
+        [
+          37.52,
+          -90.96,
+          37.6999,
+          -90.66
+        ]
+      ],
+      "stops": [
+        [
+          -90.9485,
+          37.701
+        ],
+        [
+          -90.6798,
+          37.5487
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp 100 feet or more from the trail and 200 feet or more from water, and in the state parks a quarter mile or more from trailheads. No camping from Highway N east to mile marker 18, nor from the Taum Sauk trailhead west to Mina Sauk Falls. Who starts at a state park must register first, for free. No campfires in the state parks: bring a stove.",
+      "allow": {
+        "Johnson": "limited",
+        "Taum Sauk": "limited",
+        "Mark Twain National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Johnson’s Shut-Ins and Taum Sauk Mountain State Parks",
+          "https://mostateparks.com/webform/register-backcountry-camp-johnsons-shut-instaum-sauk-mountain-state-park"
+        ],
+        [
+          "Backpacking in Missouri State Parks",
+          "https://mostateparks.com/activity/backpacking"
+        ],
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://ozarktrail.com/taum-sauk-2/",
+        "https://ozarktrail.com/trace-creek-2/",
+        "https://mostateparks.com/webform/register-backcountry-camp-johnsons-shut-instaum-sauk-mountain-state-park",
+        "https://mostateparks.com/activity/backpacking",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+      ]
+    },
+    "ozark-trail-wappapello": {
+      "name": "Ozark Trail (Wappapello)",
+      "where": "Along the St. Francis River and Lake Wappapello, from Sam A. Baker State Park to the Black River north of Poplar Bluff",
+      "link": "https://ozarktrail.com/wappapello-2/",
+      "rel": [
+        21357646
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "",
+      "miles": 35,
+      "miles_from": "https://ozarktrail.com/wappapello-2/",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads. On the land of the Army Corps of Engineers around Lake Wappapello camp only north of Highway 67, says the club. In Sam A. Baker State Park register first, for free, and do not make a campfire.",
+      "sources": [
+        "https://ozarktrail.com/wappapello-2/",
+        "https://mostateparks.com/webform/register-backcountry-camp-sam-baker-state-park",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+      ],
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Wappapello": "limited",
+        "Sam A. Baker": "limited"
+      },
+      "camp_links": [
+        [
+          "Wappapello section, from the Ozark Trail Association",
+          "https://ozarktrail.com/wappapello-2/"
+        ],
+        [
+          "Backcountry camping in Sam A. Baker State Park",
+          "https://mostateparks.com/webform/register-backcountry-camp-sam-baker-state-park"
+        ],
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ]
+      ],
+      "camp_read": "search"
+    },
+    "ozark-trail-upper-current": {
+      "name": "Ozark Trail (Upper Current)",
+      "where": "Along bluffs and hollows of the Current River, from the Blair Creek section through the Roger Pryor Pioneer Backcountry and Round Spring to the Echo Bluff area",
+      "link": "https://ozarktrail.com/upper-current-river/",
+      "ways": [
+        "^ozark trail(?!.*blair creek)",
+        [
+          37.25,
+          -91.44,
+          37.325,
+          -91.2185
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "",
+      "miles": 29,
+      "miles_from": "https://ozarktrail.com/upper-current-river/",
+      "wikipedia": null,
+      "camp": "Register first, for free. Camp 100 feet or more from the trail, 200 feet or more from water and private land, and a quarter mile or more from trailheads. In Echo Bluff State Park camp only in the campground. In Ozark National Scenic Riverways camp for up to two nights at a place, 100 feet or more from water and 300 yards or more from roads and campgrounds.",
+      "allow": {
+        "Pioneer": "limited",
+        "Echo Bluff": "limited",
+        "Current River State Park": "limited",
+        "Ozark National Scenic Riverways": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping near the Current River, from Missouri State Parks",
+          "https://mostateparks.com/webform/register-backcountry-camp-current-riverecho-bluff-state-park"
+        ],
+        [
+          "Camping along the Ozark Trail, from Ozark National Scenic Riverways",
+          "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://ozarktrail.com/upper-current-river/",
+        "https://mostateparks.com/webform/register-backcountry-camp-current-riverecho-bluff-state-park",
+        "https://home.nps.gov/ozar/planyourvisit/ozark-trail-camping.htm"
+      ]
+    },
+    "ozark-trail-north-fork": {
+      "name": "Ozark Trail (North Fork)",
+      "where": "From Highway P near Pomona past Blue Hole and the North Fork of the White River to Collins Ridge in the Devils Backbone Wilderness",
+      "link": "https://ozarktrail.com/northfork/",
+      "ways": [
+        "ozark trail.*north fork",
+        [
+          36.7,
+          -92.19,
+          36.89,
+          -91.92
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "The trail has no markers in the Devils Backbone Wilderness",
+      "miles": 27,
+      "miles_from": "https://ozarktrail.com/northfork/",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads. In the Devils Backbone Wilderness a group may have at most 10 people. There are no toilets, trash cans or treated water.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Backbone": "yes"
+      },
+      "camp_links": [
+        [
+          "Ozark Trail, North Fork section, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/trails/ozark-trail-north-fork-section"
+        ],
+        [
+          "Devils Backbone Wilderness",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/devils-backbone-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarktrail.com/northfork/",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/ozark-trail-north-fork-section",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/devils-backbone-wilderness"
+      ]
+    },
+    "ozark-trail-victory": {
+      "name": "Ozark Trail (Victory)",
+      "where": "Mark Twain National Forest northwest of Poplar Bluff, from the Wrangler Trailhead past Upalika Pond and Brush Arbor to Brushy Creek",
+      "link": "https://ozarktrail.com/victory-2/",
+      "ways": [
+        "^ozark trail.*victory",
+        [
+          36.86,
+          -90.76,
+          36.99,
+          -90.51
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Three miles are missing between this section and the Wappapello section",
+      "miles": 19,
+      "miles_from": "https://ozarktrail.com/victory-2/",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads.",
+      "allow": {
+        "Mark Twain National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ],
+        [
+          "Rules of the Mark Twain National Forest",
+          "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarktrail.com/victory-2/",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail",
+        "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+      ]
+    },
+    "ozark-trail-marble-creek": {
+      "name": "Ozark Trail (Marble Creek)",
+      "where": "From Marble Creek Campground, between Fredericktown and Arcadia, to Crane Lake, with a loop around the lake",
+      "link": "https://ozarktrail.com/marblecreek/",
+      "ways": [
+        "^ozark trail.*marble creek|^crane lake",
+        [
+          37.4,
+          -90.64,
+          37.46,
+          -90.53
+        ]
+      ],
+      "stops": [
+        [
+          -90.53995,
+          37.44965
+        ],
+        [
+          -90.62606,
+          37.42537
+        ]
+      ],
+      "blaze": "",
+      "note": "Not joined to the other sections yet",
+      "miles": 9,
+      "miles_from": "https://ozarktrail.com/marblecreek/",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest camp 100 feet or more from trails, water and other camps, but not at trailheads.",
+      "allow": {
+        "Mark Twain National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Ozark Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail"
+        ],
+        [
+          "Rules of the Mark Twain National Forest",
+          "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarktrail.com/marblecreek/",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/ozark-trail",
+        "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+      ]
+    },
+    "berryman": {
+      "name": "Berryman Trail",
+      "where": "Mark Twain National Forest near Steelville and Potosi, from Berryman Campground past Brazil Creek and Harmon Spring",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/berryman-trail",
+      "ways": [
+        "berryman|^ozark trail - courtois",
+        [
+          37.9295,
+          -91.1079,
+          38.02,
+          -90.98
+        ]
+      ],
+      "loop": true,
+      "blaze": "white",
+      "note": "The west side is also the Ozark Trail",
+      "miles": 24,
+      "miles_from": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/berryman-trail",
+      "wikipedia": null,
+      "camp": "Camp 100 feet or more from trails and water. You need no permit. Do not camp at trailheads or in picnic areas. Berryman Campground has eight sites, for a fee, and no drinking water. Bury human waste 6 inches deep or more.",
+      "allow": {
+        "Mark Twain National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Berryman Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/trails/berryman-trail"
+        ],
+        [
+          "Berryman Campground",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/berryman-campground"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/berryman-trail",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/berryman-campground",
+        "https://ozarktrail.com/courtois-2/"
+      ]
+    },
+    "hercules-glades": {
+      "name": "Hercules Glades Wilderness Loop",
+      "where": "Hercules Glades Wilderness, Mark Twain National Forest, between Forsyth and Ava, by Long Creek, Coy Bald and Pees Hollow",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/hercules-glades-wilderness-trails",
+      "rel": [
+        16889449
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Nine trails with 32 miles join here, so many loops are possible",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "You need no permit. Camp 100 feet or more from trails, streams, caves, rock shelters and other camps. A group may have at most 10 people. Bury human waste 6 inches deep or more.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Hercules": "yes"
+      },
+      "camp_links": [
+        [
+          "Hercules Glades Wilderness, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/hercules-glades-wilderness"
+        ],
+        [
+          "Rules of the wilderness areas, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-12-07-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/hercules-glades-wilderness-trails",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/hercules-glades-wilderness",
+        "https://www.fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-12-07-wilderness"
+      ]
+    },
+    "whites-creek": {
+      "name": "Whites Creek Trail",
+      "where": "Irish Wilderness, Mark Twain National Forest, near Doniphan, from Camp Five Pond to the Eleven Point River and back",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/whites-creek-trail",
+      "ways": [
+        "^white'?s? creek",
+        [
+          36.68,
+          -91.32,
+          36.9,
+          -91.02
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "The trail is not marked well, and streams have no bridges",
+      "miles": 18.6,
+      "miles_from": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/whites-creek-trail",
+      "wikipedia": null,
+      "camp": "Camp 100 feet or more from trails, streams, caves, rock shelters and other camps. A group may have at most 10 people. This area is known for its bears.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Irish": "yes"
+      },
+      "camp_links": [
+        [
+          "Irish Wilderness, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/irish-wilderness"
+        ],
+        [
+          "Rules of the wilderness areas, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-12-07-wilderness"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/whites-creek-trail",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/irish-wilderness",
+        "https://www.fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-12-07-wilderness"
+      ]
+    },
+    "big-piney": {
+      "name": "Big Piney Trail",
+      "where": "Paddy Creek Wilderness, Mark Twain National Forest, near Roby, from the Paddy Creek or Roby Lake Trailhead",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/big-piney-trail",
+      "ways": [
+        "big piney",
+        [
+          37.47,
+          -92.22,
+          37.63,
+          -91.97
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "",
+      "miles": 17,
+      "miles_from": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/big-piney-trail",
+      "wikipedia": null,
+      "camp": "Camp 100 feet or more from trails, water and other camps, but not at the trailheads. A group may have at most 10 people. Bury human waste 6 inches deep or more. Paddy Creek also has a campground, for a fee.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Paddy Creek": "yes"
+      },
+      "camp_links": [
+        [
+          "Big Piney Trail, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/trails/big-piney-trail"
+        ],
+        [
+          "Paddy Creek Wilderness",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/groups/paddy-creek-wilderness"
+        ],
+        [
+          "Paddy Creek Recreation Area",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/paddy-creek-recreation-area"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/big-piney-trail",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/groups/paddy-creek-wilderness",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/paddy-creek-recreation-area"
+      ]
+    },
+    "bell-mountain-mo": {
+      "name": "Bell Mountain Loop",
+      "where": "Bell Mountain Wilderness, Mark Twain National Forest, near Belleview, over Bell Mountain and back along Joe’s Creek",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/bell-mountain-wilderness-trail",
+      "ways": [
+        "bell mountain|joe.?s creek",
+        [
+          37.605,
+          -90.905,
+          37.675,
+          -90.845
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "With the ways in from the trailheads it is a trip of about 11 or 12 miles",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp 100 feet or more from trails, water and other camps, but not at the trailheads. There are no toilets, trash cans or treated water.",
+      "allow": {
+        "Mark Twain National Forest": "yes",
+        "Bell Mountain": "yes"
+      },
+      "camp_links": [
+        [
+          "Bell Mountain Wilderness, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/bell-mountain-wilderness"
+        ],
+        [
+          "Bell Mountain Wilderness Trail",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/trails/bell-mountain-wilderness-trail"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/bell-mountain-wilderness-trail",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/bell-mountain-wilderness",
+        "https://ozarktrail.com/trace-creek-2/"
+      ]
+    },
+    "cedar-creek-mo": {
+      "name": "Cedar Creek Trail",
+      "where": "Mark Twain National Forest between Columbia and Fulton, in several loops",
+      "link": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/cedar-creek-trail-system",
+      "rel": [
+        7176641,
+        7182895
+      ],
+      "loop": true,
+      "blaze": "white",
+      "note": "Parts of it follow roads",
+      "miles": 36,
+      "miles_from": "https://www.fs.usda.gov/r09/marktwain/recreation/trails/cedar-creek-trail-system",
+      "wikipedia": null,
+      "camp": "In the Mark Twain National Forest you may camp along the trail without a permit or a fee, for up to 14 days in 30. There are no set places. Pine Ridge campground on the trail has eight sites and drinking water, from April 15 to December 1. Treat all water from streams.",
+      "allow": {
+        "Mark Twain National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Pine Ridge, from the Mark Twain National Forest",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/pine-ridge-recreation-area"
+        ],
+        [
+          "Camping along the trail at Pine Ridge",
+          "https://www.fs.usda.gov/r09/marktwain/recreation/pine-ridge-recreation-area-day-use-and-picnic-area"
+        ],
+        [
+          "Rules of the Mark Twain National Forest",
+          "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r09/marktwain/recreation/trails/cedar-creek-trail-system",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/pine-ridge-recreation-area",
+        "https://www.fs.usda.gov/r09/marktwain/recreation/pine-ridge-recreation-area-day-use-and-picnic-area",
+        "https://fs.usda.gov/r09/marktwain/alerts/forest-order-09-05-20-01-conditions-use-forest-wide"
+      ]
+    },
+    "whispering-pine": {
+      "name": "Whispering Pine Trail",
+      "where": "Hawn State Park near Ste. Genevieve, a north and a south loop by Pickle Creek and the River Aux Vases",
+      "link": "https://mostateparks.com/basic-page/backcountry-camping-hawn",
+      "ways": [
+        "whispering pine",
+        [
+          37.79,
+          -90.28,
+          37.87,
+          -90.18
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Red arrows mark the north loop and blue arrows the south loop",
+      "miles": 9.5,
+      "miles_from": "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2024/10/TrailDetails-WhisperingPineTrail.pdf",
+      "wikipedia": null,
+      "camp": "Camp only at the 10 numbered sites along the trail. Each is $10 a night for up to six people. Reserve at icampmo.com or by phone by 7 p.m. of the day, or ask at the park office for one that is free. Fires only in the metal rings at the sites. Dogs on a leash. No saws or hatchets.",
+      "allow": {
+        "Hawn State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Hawn State Park",
+          "https://mostateparks.com/basic-page/backcountry-camping-hawn"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://mostateparks.com/basic-page/backcountry-camping-hawn",
+        "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2024/10/TrailDetails-WhisperingPineTrail.pdf"
+      ]
+    },
+    "mudlick": {
+      "name": "Mudlick Trail",
+      "where": "Sam A. Baker State Park near Patterson, over Mudlick Mountain and Green Mountain",
+      "link": "https://mostateparks.com/park/sam-a-baker-state-park/trails",
+      "ways": [
+        "mudlick",
+        [
+          37.2,
+          -90.57,
+          37.31,
+          -90.46
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Orange blazes on the part for hikers only, yellow on the part that horses use too",
+      "miles": 11,
+      "miles_from": "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/TrailDetails-Mudlick-Equestrian-Hike-Trail.pdf",
+      "wikipedia": null,
+      "camp": "Register first, for free. Camp anywhere along the trail, 100 feet or more from it, 200 feet or more from water and a quarter mile or more from trailheads. Seven people or more must use one of the two group sites. No campfires, except in the fireplaces of the three shelters. The shelters are for up to 10 people each, and only from October 1 to May 15.",
+      "allow": {
+        "Sam A. Baker": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Sam A. Baker State Park",
+          "https://mostateparks.com/webform/register-backcountry-camp-sam-baker-state-park"
+        ],
+        [
+          "Backpacking in Missouri State Parks",
+          "https://mostateparks.com/activity/backpacking"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://mostateparks.com/webform/register-backcountry-camp-sam-baker-state-park",
+        "https://mostateparks.com/activity/backpacking",
+        "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/TrailDetails-Mudlick-Equestrian-Hike-Trail.pdf",
+        "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/TrailDetails-Mudlick-Hike-OnlyTrail.pdf"
+      ]
+    },
+    "lake-wappapello": {
+      "name": "Lake Wappapello Trail",
+      "where": "Lake Wappapello State Park, north of Poplar Bluff",
+      "link": "https://mostateparks.com/park/lake-wappapello/trails",
+      "rel": [
+        21357644
+      ],
+      "loop": true,
+      "blaze": "yellow",
+      "note": "",
+      "miles": 12.75,
+      "miles_from": "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2024/12/TrailDetails-LakeWappapelloTrail.pdf",
+      "wikipedia": null,
+      "camp": "Register first, for free. Camp along the trail, 100 feet or more from it, 200 feet or more from water and a quarter mile or more from trailheads. Some parts are closed for camping, so ask the park. A larger group must use the backpack camp. No campfires: bring a stove. No saws or hatchets.",
+      "allow": {
+        "Wappapello State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Lake Wappapello State Park",
+          "https://mostateparks.com/webform/register-backcountry-camp-lake-wappapello-state-park"
+        ],
+        [
+          "Backpacking in Missouri State Parks",
+          "https://mostateparks.com/activity/backpacking"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://mostateparks.com/webform/register-backcountry-camp-lake-wappapello-state-park",
+        "https://mostateparks.com/activity/backpacking",
+        "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2024/12/TrailDetails-LakeWappapelloTrail.pdf"
+      ]
+    },
+    "meramec-wilderness": {
+      "name": "Wilderness Trail (Meramec)",
+      "where": "Meramec State Park near Sullivan, through the Meramec Upland Forest",
+      "link": "https://mostateparks.com/park/meramec-state-park/trails",
+      "ways": [
+        "^wilderness trail",
+        [
+          38.19,
+          -91.14,
+          38.27,
+          -91.05
+        ]
+      ],
+      "loop": true,
+      "blaze": "orange",
+      "note": "",
+      "miles": 8.25,
+      "miles_from": "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/TrailDetails-WildernessTrail_0.pdf",
+      "wikipedia": null,
+      "camp": "Register first, for free. Camp only at the eight marked sites along the trail. Who comes first gets them. Fires only in the metal rings at the sites. Dogs on a leash. No saws or hatchets.",
+      "allow": {
+        "Meramec State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Meramec State Park",
+          "https://mostateparks.com/webform/register-backcountry-camp-meramec-state-park"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://mostateparks.com/webform/register-backcountry-camp-meramec-state-park",
+        "https://mostateparks.com/sites/g/files/zuston361/files/media/pdf/2025/01/TrailDetails-WildernessTrail_0.pdf"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Katy Trail",
+      "A rail trail, and most of its places to sleep are in towns"
+    ],
+    [
+      "American Discovery Trail",
+      "In Missouri it follows the Katy Trail, roads and streets for the most part"
+    ],
+    [
+      "Goggins Mountain Trail (Johnson’s Shut-Ins State Park)",
+      "The park lists it for hikers and horses, not for backpacking, and its camping permit covers only the Ozark Trail"
+    ],
+    [
+      "Devils Backbone Wilderness trails",
+      "About 13 miles of short trails without markers. The North Fork section of the Ozark Trail goes through them"
+    ],
+    [
+      "Piney Creek Wilderness Loop",
+      "Only about 8 miles"
+    ],
+    [
+      "Cuivre River State Park trails",
+      "Short loops with four places to camp in all"
+    ],
+    [
+      "Spanish Land Grant Trail (Hawn State Park)",
+      "Short, with three places to camp. Whispering Pine Trail in the same park is on the map"
+    ],
+    [
+      "Weston Bend State Park trails",
+      "Short day hikes"
+    ]
+  ],
+  "to_check": [
+    "The website of the Forest Service refuses automatic requests. Its pages were not opened. The rules of the Mark Twain National Forest and the lengths of its trails are from what a search showed of them.",
+    "Names of paths in OpenStreetMap that nobody has verified: Ozark Trail Upper Current, North Fork, Victory and Marble Creek, the south end of its Trace Creek section, Berryman (east side), Whites Creek, Big Piney, Bell Mountain, Whispering Pine, Mudlick and Wilderness Trail (Meramec). The names of the Taum Sauk section and of the west side of the Berryman Trail are verified.",
+    "The boxes of Whites Creek, Big Piney, Whispering Pine and Mudlick are estimates with much room. Those of the Ozark Trail sections and Bell Mountain are from the club’s GPS files.",
+    "Ozark Trail (Taum Sauk): the club gives 35 miles for the Taum Sauk section. About 9 miles of the Trace Creek section, from the junction with the Middle Fork section to Highway A, are added to it.",
+    "Ozark Trail (north): the club gives 230 miles for the whole way from Onondaga to the Western Trailhead and 88 for the three southern sections. That leaves about 142 for this piece.",
+    "Peck Ranch Conservation Area: the club says no camping. The Missouri Department of Conservation lists walk-in camping there, but not where. The stricter one is on the map.",
+    "Is the Ozark Trail still closed from Midco Hollow to Pike Creek Road? The club’s last word is from April 2025.",
+    "Eleven Point: the relation has both the high route and the low route. One of them will be a side trail.",
+    "Wappapello section: the club’s rule for the land of the Army Corps of Engineers was not checked with the Corps.",
+    "Cedar Creek Trail: which stretches are on private land, and where nobody may camp, was not found.",
+    "Lake Wappapello Trail: one page of the park allows camping anywhere along it, and the trail sheet says that some parts are closed for it.",
+    "The article Ozark Trail (hiking trail) exists on Wikipedia, for the trail as a whole."
+  ]
+}

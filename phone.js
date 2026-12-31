@@ -189,6 +189,10 @@
     // Someone in the middle of a walk is not asked.
     const offer = (worker) => { if (!worker || !navigator.serviceWorker.controller || walker.on) return; say("A new version of this map is ready.", "Update", () => { wanted = true; worker.postMessage("update"); }); };
     navigator.serviceWorker.addEventListener("controllerchange", () => { if (wanted) location.reload(); });
+    // So that a trail in another state opens without service too, once someone has looked at one there.
+    const keep = () => { const files = window.details.files(); if (files.length) navigator.serviceWorker.ready.then((reg) => reg.active.postMessage({ keep: files })); };
+    window.details.watch(keep);
+    keep();
     navigator.serviceWorker.register("sw.js").then((reg) => {
       offer(reg.waiting);
       // The first copy that a phone gets is not an update, although it can be in charge by the time that it says it is ready.
@@ -207,7 +211,11 @@
   const left = phone.matches && store.read("walk", null);
   // A recording belongs to a walk. Without one, it is over.
   if (recorder.on && !left) recorder.stop();
-  if (left && byId.has(left.trail)) app.whenReady(() => walker.start(left.trail));
+  if (left && byId.has(left.trail)) {
+    const go = () => app.whenReady(() => walker.start(left.trail));
+    if (window.details.has(left.trail)) go(); else window.details.need([left.trail]).then(go, () => say("The details of your trail are not on this phone, and there is no service."));
+  }
+  app.hooks.onMore = () => { plan.draw(); plan.render(); if (tab === "saved") drawSaved(); };
   const said = store.read("said", null);
   if (said) { store.write("said", null); say(said); }
   Object.assign(app, { walker, plan, recorder, rehearsal, say });

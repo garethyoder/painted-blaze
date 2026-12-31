@@ -7,7 +7,11 @@ test("a state can be chosen, and the page of a trail there says what is known an
   await page.evaluate(() => app.setPanel(true));
   await expect(rows).toHaveCount(await page.evaluate(() => TRAIL_DATA.trails.length));
   const labels = await page.locator("#state option").allTextContents();
-  expect(labels).toEqual(["All states", "Pennsylvania", "New York", "New Jersey", "Delaware", "Maryland", "West Virginia", "Ohio"]);
+  // All that have trails, by their names, and nothing that has none.
+  expect(labels[0]).toBe("All states");
+  expect(labels.slice(1)).toEqual([...labels.slice(1)].sort());
+  expect(labels.length).toBe(1 + await page.evaluate(() => new Set(TRAIL_DATA.trails.flatMap((t) => t.states ?? ["PA"])).size));
+  expect(labels.length).toBeGreaterThan(34);
   await page.locator("#filters-open").click();
   await page.locator("#state").selectOption("MD");
   await page.locator("#filters-done").click();

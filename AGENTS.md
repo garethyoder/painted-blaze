@@ -60,8 +60,9 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `install.js` | The offer to put the map on the home screen |
 | `server/` | Everything in AWS: `template.yaml` and its two environments in `samconfig.toml`. `publish.js` puts the map there |
 | `server/api/` | The accounts in AWS Lambda: `things.js` (tested by `npm test`), `limit.js` for new accounts, and `guard.js`, which switches it off in a flood |
-| `join.js` | Adds the trails of the other states, from `data/near-*.js`, to Pennsylvania's when the map opens |
-| `data/`, `scripts/` | Trail data, and the Python scripts that build it. [DATA.md](DATA.md) says how to refresh each state |
+| `join.js` | Adds the trails of the other states to Pennsylvania's: a short list of them when the map opens, from `data/index.js`, and the rest of a state from `data/near-*.js` when someone needs it |
+| `data/`, `scripts/` | Trail data, and the Python scripts that build it. [DATA.md](DATA.md) says how to refresh each state, and [SOURCES.md](SOURCES.md) where each trail is from |
+| `scripts/neighbors.py`, `scripts/states/` | The list of trails outside Pennsylvania, with their rules and sources: 18 states of the East in the first, one file for each other state in the second |
 
 ## Rules
 
@@ -75,12 +76,15 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
   scripts that set a variable on `window`.
 - **Pennsylvania's trails have no `states`,** and the others do. What is true for Pennsylvania only, such as a state's rule or a
   phone number, has to check that.
-- **Keep DATA.md true.** Add every new source, gap and trap that you find. The id of a trail never changes, because trips are saved
+- **Keep DATA.md true.** Add every new source, gap and trap that you find. SOURCES.md is made by `scripts/build_sources.py`: run it after every change of the trails. The id of a trail never changes, because trips are saved
   under it.
 - **Do not edit built data.** Of the files in `data/`, only `guide.js` is written by hand. Change the script behind the
   others and run it again. Blaze colors that only a club, park or forest tells go into `scripts/blazes.py`, and camping rules of trails in other
-  states into `scripts/neighbors.py`.
+  states into `scripts/neighbors.py` or `scripts/states/`.
 - **All line layers come before the first symbol layer** in `app.js`. One after it makes 3D and the flyover much slower.
+- **The details of a trail outside Pennsylvania can be missing.** Ask `details.has(id)`, or get them with `details.need([id])`. Until then it
+  has a rough line, no heights and no places. The list, the filters and the search have to work without them, so what they need goes into
+  `tally` in `ask.js`. After any change of the data, run `node scripts/build_index.js`.
 - **What depends on the zoom** is decided in `app.js`, not in the map's style, because in 3D that differs between tiles.
 - **Look at both** light and dark, computer and phone, and at a trail that is reversed or cut to a stretch.
 - **The privacy policy** in `index.html` has to stay true. If the page stores, sends or loads something new, change the
@@ -89,6 +93,8 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
   marks, not for words or buttons.
 - **The logo** is two blazes, the upper one to the right, as hikers know it for a right turn. Never mirror, tilt or stretch it. It is
   in `icons/`, and for the sign-in page in `server/logo.svg` and, as text, in `server/template.yaml`.
+- **Photos** of the About page are in `photos/`, less than 300 KB each, and without what a phone writes into them, such as the place. They load when
+  someone opens the page, so they are not in `sw.js`. The originals are not in the project.
 - **Fonts** are in `vendor/` with their licenses, and never come from someone else's server.
 - **Names from map data** go into the page as text, with `el.js`, and never as HTML.
 - **If the address of the map changes,** run `node server/address.js` with the new one. It changes the link, the QR code

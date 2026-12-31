@@ -24,7 +24,7 @@ test("a saved trail works with no service, and deleting it frees the space", asy
   await expect.poll(() => page.evaluate(() => app.map.queryRenderedFeatures({ layers: ["line"] }).length), { timeout: 15000 }).toBeGreaterThan(0);
   await expect(page.locator("#status")).toBeHidden();
   expect(await page.evaluate(() => document.getElementById("topo").checked)).toBe(true);
-  await page.evaluate(() => app.map.jumpTo({ center: [-79.5, 40.2], zoom: 14 }));
+  await page.evaluate(() => { app.map.jumpTo({ center: [-79.5, 40.2], zoom: 14 }); });
   await expect(page.locator("#status")).toContainText("not saved");
 
   await page.click('#tabs [data-tab="saved"]');

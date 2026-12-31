@@ -1,0 +1,51 @@
+{
+  "state": "TN",
+  "checked": "2026-12-30",
+  "trails": {
+    "natchez-trace-highland-rim": {
+      "name": "Natchez Trace National Scenic Trail (Highland Rim)",
+      "where": "Tennessee, south of Nashville, from milepost 408 to Garrison Creek at milepost 427.6",
+      "link": "https://www.nps.gov/thingstodo/highland-rim-section.htm",
+      "ways": [
+        "^(natchez trace (national )?(scenic )?trail|highland rim)",
+        [
+          35.69,
+          -87.3,
+          35.9,
+          -87.0
+        ]
+      ],
+      "go": "south",
+      "blaze": "white",
+      "miles": 20,
+      "miles_from": "https://www.nps.gov/thingstodo/highland-rim-section.htm",
+      "wikipedia": null,
+      "camp": "You may not camp on the trail or at its trailheads. All camping has to be in a campground. The nearest one of the Park Service is Meriwether Lewis at milepost 385.9, about 22 miles down the Parkway. It is free, and first come, first served.",
+      "allow": {
+        "Natchez Trace": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping along the Natchez Trace Parkway, from the National Park Service",
+          "https://www.nps.gov/natr/planyourvisit/camping.htm"
+        ],
+        [
+          "Highland Rim Section, from the National Park Service",
+          "https://www.nps.gov/thingstodo/highland-rim-section.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/highland-rim-section.htm",
+        "https://www.nps.gov/natr/planyourvisit/camping.htm",
+        "https://www.nps.gov/natt/planyourvisit/hiking.htm",
+        "https://www.nps.gov/natt/planyourvisit/conditions.htm"
+      ],
+      "usgs": "^nst - highland rim section"
+    }
+  },
+  "left_out": [],
+  "to_check": [
+    "Highland Rim: OpenStreetMap has almost nothing of it, so its line is from the trail map of USGS"
+  ]
+}

@@ -6,7 +6,7 @@ const from = (page, whereFrom) => page.addInitScript((one) => { window.whereFrom
 const names = (page) => page.locator("#list .open b span").allTextContents();
 const inState = (page, id) => page.evaluate((one) => TRAIL_DATA.trails.filter((t) => (t.states ?? ["PA"]).includes(one)).map((t) => t.name).sort(), id);
 
-const OF = { PA: [[-80.6, 39.7], [-74.7, 42.3]], MD: [[-79.5, 37.9], [-75, 39.8]] }; // around the state
+const OF = { PA: [[-80.6, 39.7], [-74.7, 42.3]], MD: [[-79.5, 37.9], [-75, 39.8]], VA: [[-83.7, 36.5], [-75.2, 39.5]] }; // around the state
 // Is the middle of what someone sees of the map in this state, and is the map closer than the one of all trails?
 const onState = (page, id) => page.evaluate(([[west, south], [east, north]]) => {
   const { lng, lat } = app.map.getCenter();
@@ -45,8 +45,8 @@ test("the map opens on the state that someone is in, without a filter", async ({
 });
 
 for (const [who, where, wanted] of [
-  ["in a state without trails, on the closest one that has some", { country: "US", region: "VA", at: [-77.4, 39] }, "MD"],
-  ["far away, on all states", { country: "US", region: "CA", at: [-120, 37] }, ""],
+  ["in a place without trails of its own, on the closest state that has some", { country: "US", region: "DC", at: [-77.04, 38.91] }, "VA"],
+  ["far away, on all states", { country: "US", region: "HI", at: [-157.8, 21.3] }, ""],
   ["in another country that has a PA too, on all states", { country: "BR", region: "PA", at: [-48.5, -1.4] }, ""],
   ["if the answer makes no sense, on all states", { country: "", region: "", at: null }, ""],
 ]) test(`the map opens ${who}`, async ({ page }) => {

@@ -1,0 +1,292 @@
+{
+  "state": "NE",
+  "checked": "2026-12-30",
+  "trails": {
+    "pine-ridge-ne": {
+      "name": "Pine Ridge Trail",
+      "where": "Nebraska National Forest, from the Spotted Tail Trailhead south of Chadron past Chadron State Park to the West Ash Trailhead southeast of Crawford",
+      "link": "https://www.fs.usda.gov/r02/nebraska/recreation/pine-ridge-trailhead",
+      "ways": [
+        "^pine ridge trail",
+        [
+          42.58,
+          -103.28,
+          42.8,
+          -102.92
+        ]
+      ],
+      "usgs": [
+        "Pine Ridge A",
+        "Pine Ridge B",
+        "Pine Ridge C"
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "Carry water: there is little on the way",
+      "miles": 40,
+      "miles_from": "https://www.fs.usda.gov/r02/nebraska/recreation/pine-ridge-trailhead",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest, but not at its offices and work sites. In its campgrounds, use the campsites. Stay at most 14 days at a time. Bury human waste 6 inches deep and 100 feet or more from water. In Chadron State Park, camp only at a campsite and pay first. Cars there need a park permit. In dry times, campfires can be forbidden: ask at 308-432-0300. Nobody has checked the rules of Chadron Creek Wildlife Management Area for this map yet.",
+      "allow": {
+        "Nebraska National Forest": "yes",
+        "Pine Ridge National Recreation Area": "yes",
+        "Chadron State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Guide to the Pine Ridge Ranger District, from the Forest Service",
+          "https://discovernwnebraska.com/wp-content/uploads/2021/01/A-Guide-to-the-Nebraska-National-Forests-and-Grassland.pdf"
+        ],
+        [
+          "Camping, from the Forest Service",
+          "https://www.fs.usda.gov/r02/nebraska/recreation/camping-cabins"
+        ],
+        [
+          "Chadron State Park",
+          "https://outdoornebraska.gov/location/chadron/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.fs.usda.gov/r02/nebraska/recreation/pine-ridge-trailhead",
+        "https://discovernwnebraska.com/wp-content/uploads/2021/01/A-Guide-to-the-Nebraska-National-Forests-and-Grassland.pdf",
+        "https://www.recreation.gov/camping/poi/243172",
+        "https://www.recreation.gov/camping/poi/243153",
+        "https://www.recreation.gov/camping/poi/243169",
+        "https://www.fs.usda.gov/r02/nebraska/recreation/camping-cabins",
+        "https://outdoornebraska.gov/location/chadron/",
+        "https://www.law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-5-SS-001",
+        "https://carto.nationalmap.gov/arcgis/rest/services/transportation/MapServer/37"
+      ]
+    },
+    "soldier-creek-ne": {
+      "name": "Trooper and Boots and Saddle Trails",
+      "where": "Around the Soldier Creek Wilderness in the Nebraska National Forest, from the campground northwest of Fort Robinson and back to it",
+      "link": "https://www.fs.usda.gov/r02/nebraska/recreation/soldier-creek-wilderness",
+      "ways": [
+        "^(trooper|boots (and|&) saddle)",
+        [
+          42.67,
+          -103.65,
+          42.735,
+          -103.555
+        ]
+      ],
+      "usgs": [
+        "Trooper",
+        "Boots and Saddle"
+      ],
+      "stops": [
+        [
+          -103.5694,
+          42.6958
+        ],
+        [
+          -103.5998,
+          42.6837
+        ],
+        [
+          -103.6277,
+          42.6971
+        ],
+        [
+          -103.6038,
+          42.6996
+        ],
+        [
+          -103.5946,
+          42.7199
+        ],
+        [
+          -103.5725,
+          42.699
+        ]
+      ],
+      "blaze": "",
+      "note": "Burned in June 2026 and closed after that. Ask if it is open again",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "A wildfire burned here in June 2026, and the Forest Service closed the trails and the campground. Nobody could find out for this map if they are open again, so call 308-432-0300 before you go. When the forest is open, you may camp in it, but not at its offices and work sites, for at most 14 days at a time. In the campground, use the campsites. Bury human waste 6 inches deep and 100 feet or more from water.",
+      "camp_links": [
+        [
+          "Guide to the Pine Ridge Ranger District, from the Forest Service",
+          "https://discovernwnebraska.com/wp-content/uploads/2021/01/A-Guide-to-the-Nebraska-National-Forests-and-Grassland.pdf"
+        ],
+        [
+          "Closures and alerts, from the Forest Service",
+          "https://www.fs.usda.gov/r02/nebraska/alerts"
+        ],
+        [
+          "News of the fire from June 2026, from the state",
+          "https://nema.nebraska.gov/articles.php?nid=394"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/camping/campgrounds/10315102",
+        "https://discovernwnebraska.com/wp-content/uploads/2021/01/A-Guide-to-the-Nebraska-National-Forests-and-Grassland.pdf",
+        "https://www.fs.usda.gov/r02/nebraska/recreation/soldier-creek-wilderness",
+        "https://nema.nebraska.gov/articles.php?nid=394",
+        "https://panhandlepost.com/posts/6cd21f5d-0b24-4ebf-8162-03b0a7bc4aa2",
+        "https://www.nrtapplication.org/trails/trooper-trail",
+        "https://carto.nationalmap.gov/arcgis/rest/services/transportation/MapServer/37"
+      ]
+    },
+    "indian-cave-ne": {
+      "name": "Hardwood and Rock Bluff Run Trails",
+      "where": "Indian Cave State Park, in the wooded hills above the Missouri River near Shubert",
+      "link": "https://outdoornebraska.gov/location/indian-cave/",
+      "ways": [
+        "^(hardwood|rock bluff|east ridge)",
+        [
+          40.235,
+          -95.57,
+          40.268,
+          -95.515
+        ]
+      ],
+      "usgs": [
+        "Hardwood Trail",
+        "Rock Bluff Run Trail",
+        "East Ridge Trail"
+      ],
+      "stops": [
+        [
+          -95.5588,
+          40.2494
+        ],
+        [
+          -95.5573,
+          40.241
+        ],
+        [
+          -95.5506,
+          40.2432
+        ],
+        [
+          -95.5443,
+          40.2487
+        ],
+        [
+          -95.5415,
+          40.2411
+        ],
+        [
+          -95.5411,
+          40.2492
+        ],
+        [
+          -95.5403,
+          40.2406
+        ],
+        [
+          -95.5386,
+          40.2433
+        ],
+        [
+          -95.5293,
+          40.2417
+        ],
+        [
+          -95.5348,
+          40.2462
+        ],
+        [
+          -95.538,
+          40.2516
+        ],
+        [
+          -95.5551,
+          40.2617
+        ],
+        [
+          -95.5583,
+          40.2526
+        ]
+      ],
+      "blaze": "",
+      "note": "The park has 22 miles of trails with open shelters along them",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at the park's own places. Along the trails there are hike-in tent sites and open shelters, called Adirondacks. A shelter costs $25 a night, and in the busy season you have to book it. Check in at the entrance or the office, and pay before you camp. Cars need a park permit. Light fires only where the park provides a place for them, and never leave one alone. Stay at most 14 days in a row.",
+      "allow": {
+        "Indian Cave State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Indian Cave State Park",
+          "https://outdoornebraska.gov/location/indian-cave/"
+        ],
+        [
+          "What camping costs",
+          "https://outdoornebraska.gov/parks/park-pricing/"
+        ],
+        [
+          "Campground policy",
+          "https://outdoornebraska.gov/parks/go-camping/campground-policy/"
+        ],
+        [
+          "The rules of the state's parks",
+          "https://www.law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-5-SS-001"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://outdoornebraska.gov/location/indian-cave/",
+        "https://outdoornebraska.gov/parks/explore-trails/hiking-biking/",
+        "https://outdoornebraska.gov/parks/park-pricing/",
+        "https://outdoornebraska.gov/parks/go-camping/campground-policy/",
+        "https://outdoornebraska.gov/wp-content/uploads/2025/01/IndianCave_Layout-19-Apr-2023.pdf",
+        "https://www.law.cornell.edu/regulations/nebraska/163-Neb-Admin-Code-ch-5-SS-001",
+        "https://carto.nationalmap.gov/arcgis/rest/services/transportation/MapServer/37"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Cowboy Trail",
+      "A rail trail, and camping on it is forbidden. People sleep in the towns: https://outdoornebraska.gov/parks/explore-trails/hiking-biking/cowboy-trail/"
+    ],
+    [
+      "Steamboat Trace Trail",
+      "A rail trail that closes in the deer seasons. No page found that allows camping on it"
+    ],
+    [
+      "American Discovery Trail (Nebraska)",
+      "A route for crossing the country, about 500 miles here, and no single footpath. No camping rules found for it"
+    ],
+    [
+      "Fort Robinson State Park",
+      "60 miles of hiking trails, but the park names only its campgrounds as places to camp, and some of it burned in June 2026"
+    ],
+    [
+      "Ponca State Park",
+      "22 miles of trails, but the park names only its campgrounds as places to camp"
+    ],
+    [
+      "Platte River State Park",
+      "17 miles of short trails, mostly for mountain bikes. No camps along them found"
+    ],
+    [
+      "Branched Oak State Recreation Area",
+      "Only about 6 miles of trails"
+    ],
+    [
+      "Toadstool Geologic Park and the trail to Hudson-Meng",
+      "Trails for a day, from a campground"
+    ],
+    [
+      "Spotted Tail Loop, Roberts Loop and the other trails near Chadron",
+      "Short loops that join the Pine Ridge Trail"
+    ]
+  ],
+  "to_check": [
+    "Soldier Creek: is it open again after the South Fork Fire of June 2026? The last news found is of June 21 and 22, 2026, and the closure was still on then. Fort Robinson State Park still reported closed rides later in the year. If the closure stays, the trail should not be shown as a trip.",
+    "The website of the Forest Service (fs.usda.gov) refuses the program, so its pages were only seen in a search. The camping rules are from its printed guide of about 2021, which the county's tourism office has online. The guide says 14 days in a row and then 14 days away. The Forest Service's camping page says 14 days in any 60.",
+    "Pine Ridge Trail: OpenStreetMap's relation 20777511 has only 2 miles near Strong Canyon. The rest comes from the trail map of USGS (parts A, B and C, about 27 miles). Holes are expected in Chadron State Park, between Chadron Creek and Deadhorse Road, and near East Ash Road. The Forest Service says 40 miles, and others who walked it 35.5.",
+    "The names of the paths in OpenStreetMap are not verified for the Trooper, Boots and Saddle, Hardwood, Rock Bluff Run and East Ridge trails. Their names and shapes in the trail map of USGS are.",
+    "Trooper and Boots and Saddle: the trip around the outside is put together for this map, about 13 miles in the USGS map. Its two ends are about 0.3 mile apart, at trailheads by the campground. The Forest Service gives 9.7 miles for the Trooper loop and 7.1 for Boots and Saddle on recreation.gov.",
+    "Indian Cave: the trip is put together for this map from two trails, about 10 miles in the USGS map. Its two ends are about 0.2 mile apart. The park's map of 2023 calls the shelters nonreservable, but the newer page with the prices says that they are booked in the busy season.",
+    "No source tells a blaze color for any of the three. The Forest Service says that trail posts mark the trails in Soldier Creek."
+  ]
+}

@@ -25,7 +25,7 @@ window.filters = (() => {
     { id: "see", name: "To see", options: [
       there("vista", "Vistas", "vista"), there("fall", "Waterfalls", "waterfall"), there("lake", "Lakes or ponds", "lake or pond"), there("tower", "Lookout towers", "lookout tower"),
       there("rock", "Rock formations", "rock formation or boulder field"), there("cave", "Caves", "cave"), there("old", "Historic sites", "historic site")] },
-    { id: "popular", name: "Popularity, up to 5 stars", one: true, note: "It comes from the readers on Wikipedia. Trails without a page there have no stars.", options: [2, 3, 4].map(least((f) => f.popular, "Popularity")) },
+    { id: "popular", name: "Popularity, up to 5 stars", one: true, note: "It comes from the readers on Wikipedia. Where a trail has no page there, it is an estimate, in a dashed box, from the people who recorded plants and animals along it.", options: [2, 3, 4].map(least((f) => f.popular, "Popularity")) },
     // Nobody sees this one until some trail has enough ratings.
     { id: "rated", name: "Rating by hikers, up to 5 stars", one: true, mine: true, options: [3, 4].map(least((f, me) => me.rated?.(f.id), "Rating")) },
     { id: "level", name: "Difficulty", any: true, options: [["easy", "Easy", level.easy], ["moderate", "Moderate", level.moderate], ["hard", "Hard", level.hard]] },

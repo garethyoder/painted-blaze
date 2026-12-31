@@ -1,0 +1,500 @@
+{
+  "state": "AR",
+  "checked": "2026-12-30",
+  "trails": {
+    "ouachita-trail": {
+      "name": "Ouachita National Recreation Trail",
+      "where": "The Ouachita Mountains, from Talimena State Park near Talihina in Oklahoma to Pinnacle Mountain State Park near Little Rock",
+      "link": "https://www.friendsoftheouachita.org/",
+      "rel": [
+        3838499
+      ],
+      "go": "west",
+      "states": [
+        "AR",
+        "OK"
+      ],
+      "blaze": "blue",
+      "note": "Shelters about every 10 miles, first come, first served",
+      "miles": 223,
+      "miles_from": "https://www.friendsoftheouachita.org/hiker-info/mountain-biking/",
+      "wikipedia": "Ouachita National Recreation Trail",
+      "camp": "In the Ouachita National Forest you may camp away from campgrounds, picnic areas and trailheads and 100 feet or more from water. Fires are allowed unless there are fire restrictions. Around Lake Maumelle (miles 195 to 220) camp only at the Red Bluff Creek and Scott Tarvin Shelters, one night each, with fires only in fire pits that are there. Nobody has checked the rules of Talimena and Pinnacle Mountain State Parks for this map yet.",
+      "allow": {
+        "Ouachita National Forest": "yes",
+        "Lake Maumelle": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ],
+        [
+          "Lake Maumelle, from Central Arkansas Water",
+          "https://carkw.com/lake-maumelle/"
+        ],
+        [
+          "Rules of Central Arkansas Water",
+          "https://carkw.com/site/assets/files/4364/2023_update_to_rules.pdf"
+        ],
+        [
+          "Shelters on the trail, from its club",
+          "https://www.friendsoftheouachita.org/hiker-info/trail-shelters/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.friendsoftheouachita.org/hiker-info/mountain-biking/",
+        "https://www.friendsoftheouachita.org/hiker-info/trail-shelters/",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/trails/ouachita-national-recreation-trail",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/trails/mountain-top-trail",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins",
+        "https://carkw.com/lake-maumelle/",
+        "https://carkw.com/site/assets/files/4364/2023_update_to_rules.pdf"
+      ]
+    },
+    "ozark-highlands-trail": {
+      "name": "Ozark Highlands Trail",
+      "where": "The Boston Mountains, the Buffalo River, the Sylamore area and Norfork Lake, from Lake Fort Smith State Park to the Missouri line",
+      "link": "https://ozarkhighlandstrail.com/trail/",
+      "rel": [
+        10868744,
+        18514216
+      ],
+      "go": "west",
+      "blaze": "white",
+      "note": "Not finished: no trail through the Lower Buffalo Wilderness and along part of Norfork Lake. Blue markers at Norfork Lake",
+      "miles": 290,
+      "miles_from": "https://ozarkhighlandstrail.com/trail/",
+      "wikipedia": "Ozark Highlands Trail",
+      "camp": "In the Ozark National Forest you may camp away from campgrounds, picnic areas and trailheads. At the Buffalo National River no permit is needed: stay half a mile from developed areas, 50 feet off the trail and 100 feet from water, or camp on a gravel bar. Not in caves, rock shelters, fields or at historic sites. No pets on trails in that park. Nobody has checked the rules of Norfork Lake and Lake Fort Smith State Park for this map yet.",
+      "allow": {
+        "Ozark National Forest": "yes",
+        "Ozark-St. Francis": "yes",
+        "Buffalo National River": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ozark-St. Francis National Forests",
+          "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins"
+        ],
+        [
+          "Backcountry camping at the Buffalo National River",
+          "https://www.nps.gov/buff/planyourvisit/backcountry-camping.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://ozarkhighlandstrail.com/trail/",
+        "https://ozarkhighlandstrail.com/faq/",
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins",
+        "https://www.nps.gov/buff/planyourvisit/backcountry-camping.htm"
+      ]
+    },
+    "buffalo-river-trail": {
+      "name": "Buffalo River Trail (Boxley to Pruitt)",
+      "where": "Buffalo National River and the Ponca Wilderness, from the south end of Boxley Valley to Pruitt",
+      "link": "https://www.nps.gov/thingstodo/hike-the-buffalo-river-trail.htm",
+      "rel": [
+        18507081
+      ],
+      "go": "west",
+      "blaze": "white",
+      "note": "Its other part, from Woolum to Dillard's Ferry, is in the Ozark Highlands Trail on this map",
+      "miles": 37,
+      "miles_from": "https://www.nps.gov/thingstodo/hike-the-buffalo-river-trail.htm",
+      "wikipedia": null,
+      "camp": "No permit is needed. Camp half a mile or more from developed areas, or in their campsites, and 50 feet off the trail and 100 feet from water, or on a gravel bar. No camping in Boxley Valley (its fields are private), in caves and rock shelters, at historic sites, in the Erbie historic zone outside its campgrounds, or on the Lost Valley and Goat Trails. Use only dead wood on the ground. Keep food in a closed container away from camp. No pets.",
+      "allow": {
+        "Buffalo National River": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping at the Buffalo National River",
+          "https://www.nps.gov/buff/planyourvisit/backcountry-camping.htm"
+        ],
+        [
+          "Rules of the superintendent",
+          "https://www.nps.gov/buff/learn/management/compendium-1-5.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/hike-the-buffalo-river-trail.htm",
+        "https://www.nps.gov/buff/planyourvisit/backcountry-camping.htm",
+        "https://www.nps.gov/buff/learn/management/compendium-1-5.htm",
+        "https://www.nps.gov/buff/planyourvisit/leave-no-trace.htm",
+        "https://www.nps.gov/buff/planyourvisit/hiking-trails.htm"
+      ]
+    },
+    "eagle-rock-loop": {
+      "name": "Eagle Rock Loop",
+      "where": "Ouachita National Forest, near Albert Pike and Langley: the Little Missouri, Athens-Big Fork and Viles Branch Trails",
+      "link": "https://www.fs.usda.gov/r08/ouachita/recreation/eagle-rock-loop",
+      "rel": [
+        14585781
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Many crossings of rivers and creeks. After rain they can be too high",
+      "miles": 27,
+      "miles_from": "https://www.friendsoftheouachita.org/wp-content/uploads/2025/05/FoOT-brochure-V11-05-26-25.pdf",
+      "wikipedia": null,
+      "camp": "In the Ouachita National Forest you may camp away from campgrounds, picnic areas and trailheads and 100 feet or more from water. Fires are allowed unless there are fire restrictions.",
+      "allow": {
+        "Ouachita National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ],
+        [
+          "Eagle Rock Loop, from the Forest Service",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/eagle-rock-loop"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/ouachita/recreation/eagle-rock-loop",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins",
+        "https://www.friendsoftheouachita.org/wp-content/uploads/2025/05/FoOT-brochure-V11-05-26-25.pdf"
+      ]
+    },
+    "butterfield-hiking-trail": {
+      "name": "Butterfield Hiking Trail",
+      "where": "Devil's Den State Park and the Ozark National Forest, near West Fork",
+      "link": "https://www.arkansas.com/state-parks/explore/trails/butterfield-hiking-trail",
+      "rel": [
+        15690459
+      ],
+      "loop": true,
+      "blaze": "blue",
+      "note": "Get the free permit at the visitor center first",
+      "miles": 15,
+      "miles_from": "https://www.arkansas.com/state-parks/explore/trails/butterfield-hiking-trail",
+      "wikipedia": null,
+      "camp": "Get a free permit at the visitor center of the state park before you start, and give it back when you are done. No camping and no fires along the trail inside the state park. In the Ozark National Forest you may camp 100 feet or more from the trail and away from water, or in one of the two primitive camping areas on the trail. Fires are allowed there unless the county has a burn ban. Tie up your food outside the tent.",
+      "allow": {
+        "Devil's Den": "no",
+        "Ozark National Forest": "yes",
+        "Ozark-St. Francis": "yes"
+      },
+      "camp_links": [
+        [
+          "Butterfield Hiking Trail, from Arkansas State Parks",
+          "https://www.arkansas.com/state-parks/explore/trails/butterfield-hiking-trail"
+        ],
+        [
+          "The guide to the trail, with its rules",
+          "https://www.arkansas.com/sites/default/files/2025-12/dd-bfhtrlside1.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.arkansas.com/state-parks/explore/trails/butterfield-hiking-trail",
+        "https://www.arkansas.com/sites/default/files/2025-12/dd-bfhtrlside1.pdf"
+      ]
+    },
+    "north-sylamore-creek": {
+      "name": "North Sylamore Creek Trail",
+      "where": "Ozark National Forest near Mountain View: along the creek past Barkshed, Gunner Pool and Blanchard Springs, from the Cripple Turkey Trailhead to Allison",
+      "link": "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/north-sylamore-creek",
+      "rel": [
+        18504213
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Floods and a tornado closed parts of it in 2025. Look at the alerts of the forest first",
+      "miles": 23.75,
+      "miles_from": "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/north-sylamore-creek",
+      "wikipedia": null,
+      "camp": "Camp only at the developed sites in the recreation areas along the creek, or at the Allison and Cripple Turkey Trailheads, where primitive camping is allowed.",
+      "allow": {
+        "Ozark National Forest": "limited",
+        "Ozark-St. Francis": "limited"
+      },
+      "camp_links": [
+        [
+          "North Sylamore Creek, from the Forest Service",
+          "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/north-sylamore-creek"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/north-sylamore-creek",
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/alerts/sylamore-district-flood-and-tornado-closures"
+      ]
+    },
+    "white-rock-shores-lake": {
+      "name": "White Rock and Shores Lake Loop",
+      "where": "Ozark National Forest, north of Mulberry: from Shores Lake up to White Rock Mountain and back",
+      "link": "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/white-rock-mountain-recreation-area",
+      "rel": [
+        10946324
+      ],
+      "loop": true,
+      "blaze": "blue",
+      "note": "Shares a stretch with the Ozark Highlands Trail",
+      "miles": 13.4,
+      "miles_from": "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/white-rock-mountain-recreation-area",
+      "wikipedia": null,
+      "camp": "In the Ozark National Forest you may camp away from campgrounds, picnic areas and trailheads. There are campgrounds at Shores Lake and on White Rock Mountain.",
+      "allow": {
+        "Ozark National Forest": "yes",
+        "Ozark-St. Francis": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ozark-St. Francis National Forests",
+          "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins"
+        ],
+        [
+          "White Rock Mountain, from the Forest Service",
+          "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/white-rock-mountain-recreation-area"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/white-rock-mountain-recreation-area",
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/shores-lake-recreation-area",
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins"
+      ]
+    },
+    "womble-trail": {
+      "name": "Womble Trail",
+      "where": "Ouachita National Forest near Mount Ida, from North Fork Lake to the Ouachita Trail near Story",
+      "link": "https://www.friendsoftheouachita.org/hiker-info/womble-trail/",
+      "rel": [
+        19366885
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "A well-known mountain bike trail: expect riders",
+      "miles": 38,
+      "miles_from": "https://www.friendsoftheouachita.org/hiker-info/womble-trail/",
+      "wikipedia": "Womble Trail",
+      "camp": "In the Ouachita National Forest you may camp away from campgrounds, picnic areas and trailheads and 100 feet or more from water. Fires are allowed unless there are fire restrictions.",
+      "allow": {
+        "Ouachita National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.friendsoftheouachita.org/hiker-info/womble-trail/",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/trails/womble-trail",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+      ]
+    },
+    "cossatot-river-corridor": {
+      "name": "River Corridor Trail (Cossatot River)",
+      "where": "Cossatot River State Park-Natural Area near Wickes, from the Brushy Creek access to Highway 278",
+      "link": "https://www.arkansas.com/state-parks/explore/trails/river-corridor-trail",
+      "rel": [
+        19298656
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "",
+      "miles": 12.5,
+      "miles_from": "https://www.arkansas.com/state-parks/explore/trails/river-corridor-trail",
+      "wikipedia": null,
+      "camp": "Camp only at the Ed Banks, Sandbar and Cossatot Falls access areas. If you want to stay overnight, fill in a hiking plan at the visitor center first.",
+      "allow": {
+        "Cossatot River": "limited"
+      },
+      "camp_links": [
+        [
+          "River Corridor Trail, from Arkansas State Parks",
+          "https://www.arkansas.com/state-parks/explore/trails/river-corridor-trail"
+        ],
+        [
+          "The park's guide to its trails",
+          "https://www.arkansas.com/sites/default/files/2025-12/dde57c59e6794232afd0a46976eccffd_cossatotriverstateparktrailsbrochure.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.arkansas.com/state-parks/explore/trails/river-corridor-trail",
+        "https://www.arkansas.com/sites/default/files/2025-12/dde57c59e6794232afd0a46976eccffd_cossatotriverstateparktrailsbrochure.pdf"
+      ]
+    },
+    "caney-creek-ar": {
+      "name": "Caney Creek Trail",
+      "where": "Caney Creek Wilderness in the Ouachita National Forest, between Forest Road 38 and Forest Road 31, southeast of Mena",
+      "link": "https://www.fs.usda.gov/r08/ouachita/recreation/trails/caney-creek-trail",
+      "ways": [
+        "^caney creek",
+        [
+          34.34,
+          -94.2,
+          34.46,
+          -93.97
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "13 crossings of creeks and the Cossatot River. They can flood after heavy rain",
+      "miles": null,
+      "miles_from": null,
+      "wikipedia": null,
+      "camp": "In the Ouachita National Forest you may camp away from campgrounds, picnic areas and trailheads and 100 feet or more from water. Fires are allowed unless there are fire restrictions.",
+      "allow": {
+        "Ouachita National Forest": "yes",
+        "Caney Creek Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/ouachita/recreation/trails/caney-creek-trail",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/caney-creek-wilderness",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+      ]
+    },
+    "cove-lake-mount-magazine": {
+      "name": "Cove Lake Trail (Mount Magazine)",
+      "where": "Ozark National Forest near Paris, from the Cameron Bluff Campground on Mount Magazine down to Cove Lake",
+      "link": "https://www.arkansasstateparks.com/trails/cove-lake-trail",
+      "ways": [
+        "^(mount |mt\\.? )?magazine (hiking )?trail|^cove lake trail",
+        [
+          35.15,
+          -93.7,
+          35.26,
+          -93.57
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "",
+      "miles": 9.7,
+      "miles_from": "https://www.arkansasstateparks.com/trails/cove-lake-trail",
+      "wikipedia": null,
+      "camp": "You may camp along the trail in the national forest, which has all of it but the first half mile. That part is in the state park, with a campground at the start.",
+      "allow": {
+        "Ozark National Forest": "yes",
+        "Ozark-St. Francis": "yes"
+      },
+      "camp_links": [
+        [
+          "Cove Lake Trail, from Arkansas State Parks",
+          "https://www.arkansasstateparks.com/trails/cove-lake-trail"
+        ],
+        [
+          "Camping in the Ozark-St. Francis National Forests",
+          "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.arkansasstateparks.com/trails/cove-lake-trail",
+        "https://www.arkansas.com/sites/default/files/2026-01/Mount%20Magazine%20Park%20Information%20Brochure%202026.pdf",
+        "https://www.fs.usda.gov/r08/ozark-stfrancis/recreation/camping-cabins"
+      ]
+    },
+    "pigeon-roost": {
+      "name": "Pigeon Roost Trail",
+      "where": "Hobbs State Park-Conservation Area on Beaver Lake, east of Rogers",
+      "link": "https://www.arkansas.com/state-parks/explore/trails/pigeon-roost-trail",
+      "ways": [
+        "pigeon roost|^dry creek loop|^huckleberry loop",
+        [
+          36.27,
+          -93.98,
+          36.34,
+          -93.89
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Closed during the deer permit hunts in November, December and January. The park tells the days",
+      "miles": 8.5,
+      "miles_from": "https://www.arkansas.com/state-parks/explore/trails/pigeon-roost-trail",
+      "wikipedia": null,
+      "camp": "Camp only at the five primitive campsites on the longer loop, above Beaver Lake. You have to reserve them.",
+      "allow": {
+        "Hobbs": "limited"
+      },
+      "camp_links": [
+        [
+          "Pigeon Roost Trail, from Arkansas State Parks",
+          "https://www.arkansas.com/state-parks/explore/trails/pigeon-roost-trail"
+        ],
+        [
+          "Reserve a campsite",
+          "https://reserve.arkansasstateparks.com/hobbs/camping"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.arkansas.com/state-parks/explore/trails/pigeon-roost-trail",
+        "https://reserve.arkansasstateparks.com/hobbs/camping"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Buffalo River Trail, Woolum to Dillard's Ferry",
+      "The Ozark Highlands Trail runs on it, so it is on the map as part of that"
+    ],
+    [
+      "Little Missouri and Athens-Big Fork Trails",
+      "The Eagle Rock Loop has most of them"
+    ],
+    [
+      "Black Fork Mountain Trail",
+      "Only 6 miles"
+    ],
+    [
+      "Seven Hollows Trail (Petit Jean State Park)",
+      "A day hike"
+    ],
+    [
+      "Lost Valley and Goat Trails (Buffalo National River)",
+      "Day hikes, and nobody may camp there"
+    ],
+    [
+      "Old River Trail (Buffalo National River)",
+      "A trail for horses"
+    ],
+    [
+      "Lake Ouachita Vista Trail",
+      "Known as a mountain bike trail, and nobody has checked where one may camp along it"
+    ],
+    [
+      "Syllamo Trails",
+      "Mountain bike trails"
+    ],
+    [
+      "Arkansas River Trail",
+      "A bicycle route in and around Little Rock"
+    ],
+    [
+      "Delta Heritage Trail",
+      "A long bicycle trail in the Delta"
+    ]
+  ],
+  "to_check": [
+    "The Forest Service and the Corps of Engineers refuse automated reading. The rules of the Ouachita and Ozark National Forests are from what searches showed of their pages, and so are not read in full",
+    "Ozark Highlands Trail: OpenStreetMap has 201 miles from Lake Fort Smith to Dillard's Ferry, 31 in the Sylamore area and 32 on Norfork Lake (Panther Creek to the Missouri line). Not built: about 14 miles in the Lower Buffalo Wilderness and 18 on Norfork Lake. Built, but without a relation: the Norfork Trail of 13 miles at the south end of the lake. Between Matney Knob and Norfork Dam hikers walk about 10 miles on roads",
+    "Ozark Highlands Trail: the rules for camping on Corps of Engineers land at Norfork Lake. A search showed that its four primitive areas need a permit from the office in Mountain Home, but not what is true along the trail",
+    "Ozark Highlands Trail: its club says 270 miles on its home page and 290 on its trail page",
+    "Ouachita Trail: the rules of Talimena State Park and Pinnacle Mountain State Park, and of other private land near the east end. The Encyclopedia of Arkansas says that camping is not allowed in the wilderness areas on the trail. No page of the Forest Service that a search showed says so",
+    "Ouachita Trail: friendsot.org is no longer the club's page. The club is at friendsoftheouachita.org",
+    "Caney Creek Trail, Cove Lake Trail and Pigeon Roost Trail have no relation in OpenStreetMap. The names of their paths there are not verified, and no official page with the length of the Caney Creek Trail was found",
+    "Cove Lake Trail: the park's brochure of 2026 says white diamonds and the one of 2008 says blue, so the blaze is left out. The Forest Service calls it the Mount Magazine Hiking Trail",
+    "North Sylamore Creek Trail: an alert of June 2026 has it among the reopened places, but the trail's own page still named closed parts. Its miles are the two parts of the page added up (13.75 and 10)",
+    "The blazes of the Eagle Rock Loop, Womble Trail, North Sylamore Creek Trail, River Corridor Trail, Caney Creek Trail and Pigeon Roost Trail were not found",
+    "White Rock and Shores Lake Loop: the blue blaze is from the route in OpenStreetMap only, and nothing was found about camping on this trail in particular"
+  ]
+}

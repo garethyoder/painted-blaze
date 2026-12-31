@@ -151,6 +151,7 @@ test("a map without accounts does not mention them", async ({ page }) => {
 });
 
 test("a trip comes to the next device, leaves this one with signing out, and is gone with the account", async ({ page, context, browser, baseURL }) => {
+  test.setTimeout(100000); // two maps at once are slow on a simulated iPhone
   const other = await browser.newContext({ baseURL, serviceWorkers: "block" }), seen = await cloud(context, other), errors = await open(page);
   await page.evaluate(() => trips.save(trips.make("old-loggers", { name: "Spring weekend" })));
   await signIn(page); await page.getByText("Continue").click();
@@ -160,7 +161,7 @@ test("a trip comes to the next device, leaves this one with signing out, and is 
   const second = await other.newPage(), wrong = await open(second, { id: null });
   await signIn(second); await second.getByText("Continue").click();
   await expect(second.locator("#toast")).toContainText("You are signed in as");
-  await expect.poll(() => second.evaluate(() => window.trips?.all().map(({ name }) => name))).toEqual(["Spring weekend"]);
+  await expect.poll(() => second.evaluate(() => window.trips?.all().map(({ name }) => name)), { timeout: 20000 }).toEqual(["Spring weekend"]);
   // Without a connection nobody loses anything.
   await context.setOffline(true); seen.silent = true;
   await page.evaluate(() => trips.likeTrail("loyalsock", true));

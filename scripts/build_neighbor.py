@@ -1,7 +1,7 @@
-"""Build the trails of one state around Pennsylvania. Writes data/near-md.js and so on.
+"""Build the trails of one state other than Pennsylvania. Writes data/near-md.js and so on.
 
     python scripts/extracts.py                   first: gets OpenStreetMap for all states
-    python scripts/build_neighbor.py MD          one state: MD, WV, OH, NJ or NY (Delaware's trail is in MD)
+    python scripts/build_neighbor.py MD          one state, as neighbors.py has them (Delaware's trail is in MD). A big one gets several files
     python scripts/build_neighbor.py MD catoctin  only try these trails, without writing the file
     python scripts/build_neighbor.py MD nowater  for when the stream maps of USGS do not answer. Not to be published
     python scripts/build_neighbor.py PA          only side trails: those that branch off the side trails in data/sides.js
@@ -18,7 +18,8 @@ import re
 import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from itertools import accumulate
+from itertools import accumulate, combinations
+from pathlib import Path
 
 import geopandas as gpd
 import numpy as np
@@ -29,8 +30,8 @@ import common
 
 STATE = sys.argv[1] if len(sys.argv) > 1 else "MD"
 # The other scripts measure as if everything were as far north as Pennsylvania. That has to be right before they load.
-NORTH = {"PA": 41, "NY": 42.5, "NJ": 40.7, "MD": 39.5, "WV": 38.8, "OH": 39.4}[STATE]
-common.KX = 111_320 * math.cos(math.radians(NORTH))
+# main() sets this again for each group of trails.
+common.KX = 111_320 * math.cos(math.radians(41))
 # The stream maps of USGS answer in seconds or not at all. So give up soon, and ask again.
 common.WAITS, common.TIMEOUT = (2, 3, 5, 10, 10, 20, 30, 30, 60, 60, None), 40
 
@@ -42,20 +43,45 @@ from build_sides import SAME, SHORTEST, TOUCH, Spots, plain, simple, size, walk,
 from build_trails import MILE, cut, lines
 from build_trails import walk as follow
 from common import KX, KY, ask, along, contains, edge, index_routes, load, main_route, runs, save
-from extracts import PATHS, ROADS, Extracts, elements
+from extracts import NAMES, PATHS, ROADS, Extracts, age, elements
 from neighbors import CAMPING, TRAILS
+from rivers import Rivers, basins
 from roads import on_roads
 
 WATER = "nowater" not in sys.argv
-METRIC = 32617 if STATE in ("OH", "WV") else 32618  # the map projection that is true to size there
 LAND = "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Managers_PADUS/FeatureServer/0/query"  # USGS PAD-US 4.1
+TRAILS_USGS = "https://carto.nationalmap.gov/arcgis/rest/services/transportation/MapServer/37/query"
+ASIDE = {"alternate", "alternative", "excursion", "approach", "connection", "side_trip", "spur", "link", "station"}
 BORDERS = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/0/query"
-# The extracts of OpenStreetMap that a state needs: its own, and those that its trails run through.
-EXTRACTS = {"PA": ["pennsylvania"], "NY": ["new-york", "new-jersey", "pennsylvania", "connecticut", "massachusetts", "vermont"], "NJ": ["new-jersey", "new-york", "pennsylvania"],
-            "MD": ["maryland", "delaware", "west-virginia", "pennsylvania", "virginia"], "WV": ["west-virginia", "virginia"], "OH": ["ohio"]}[STATE]
+# The extracts of OpenStreetMap that a state needs: its own, those that its trails run through, and in the East those next to it.
+MORE = {"NY": "NJ PA CT MA VT", "NJ": "NY PA", "MD": "DE WV PA VA DC", "WV": "VA PA MD", "CT": "MA NY", "RI": "CT MA", "MA": "CT RI VT NH", "VT": "NH MA", "NH": "ME VT MA", "ME": "NH", "VA": "WV TN NC KY MD DC",
+        "NC": "TN SC GA", "SC": "NC GA", "GA": "NC TN AL", "TN": "NC KY", "KY": "TN VA WV", "AL": "GA"}
+NEEDED = [STATE, *MORE.get(STATE, "").split()] + sorted({s for t in TRAILS.get(STATE, {}).values() for s in t.get("states", [])})
+EXTRACTS = [NAMES[s] for s in dict.fromkeys(NEEDED)]
 FAR = 8000  # metres: side trails are looked for up to this far from a main route
 LONGEST = 16 * MILE  # a longer one is a trail of its own
 SMALL_WORDS = {"Sf": "State Forest", "Sb": "State Battlefield", "Sp": "State Park", "Wma": "Wildlife Management Area", "Nf": "National Forest", "Np": "National Park", "Nhp": "National Historical Park"}
+
+
+def northern(lat):
+    """The scripts measure as if everything were equally far north. This says how far, for all of them."""
+    for script in (common, places, profiles, branches, streams, sys.modules[__name__]):
+        script.KX = 111_320 * math.cos(math.radians(lat))
+
+
+def projection():
+    """A map projection that is true to size in the state, to about a quarter of a percent."""
+    zones = {32616: "KY AL", 32617: "OH WV VA NC SC GA TN", 32618: "PA NY NJ MD CT MA VT", 32619: "RI NH ME"}
+    for zone, some in zones.items():
+        if STATE in some.split():
+            return zone
+    reply = ask(BORDERS, keep=True, where=f"STUSAB='{STATE}'", outFields="STUSAB", outSR=4326, maxAllowableOffset=0.0002, geometryPrecision=5, f="geojson")["features"]
+    west, south, east, north = shapely.union_all([shapely.geometry.shape(f["geometry"]) for f in reply]).bounds
+    sixth = (north - south) / 6
+    return f"+proj=lcc +lat_1={south + sixth:.2f} +lat_2={north - sixth:.2f} +lat_0={(south + north) / 2:.2f} +lon_0={(west + east) / 2:.2f} +datum=WGS84 +units=m"
+
+
+METRIC = projection()
 
 
 def border(states):
@@ -69,12 +95,41 @@ def wgs(geoms):
 
 def ways_of(t, osm):
     """The mapped ways that make up a trail, and what its route relation says."""
-    if "rel" in t:
+    found, tags = [], {}
+    if t.get("rel"):
         told = [osm.routes[n] for n in t["rel"]]
-        return osm.ways(ids={m["ref"] for r in told for m in r["members"] if m["type"] == "way"}), told[0]["tags"]
-    pattern, (south, west, north, east) = t["ways"]
-    ways = osm.ways((west, south, east, north), kinds=PATHS)
-    return ways[ways.name.str.contains(pattern, case=False, regex=True)], {}
+        tags = told[0]["tags"]
+        # An alternate or a way to a parking lot is not the trail itself.
+        found.append(osm.ways(ids={m["ref"] for r in told for m in r["members"] if m["type"] == "way" and m.get("role", "") not in ASIDE}))
+    if t.get("ways"):
+        pattern, (south, west, north, east) = t["ways"]
+        ways = osm.ways((west, south, east, north), kinds=PATHS)
+        found.append(ways[ways.name.str.contains(pattern, case=False, regex=True)])
+    ways = pd.concat(found).drop_duplicates("id").reset_index(drop=True)
+    if t.get("usgs"):
+        ways = pd.concat([ways, national(t["usgs"], t["ways"][1], ways)], ignore_index=True)
+    return ways, tags
+
+
+def national(pattern, box, known):
+    """What the trail map of USGS has of a trail that OpenStreetMap does not. `pattern` is for its name, or a list of the names of its paths."""
+    south, west, north, east = box
+    pattern = pattern if isinstance(pattern, str) else "^(" + "|".join(re.escape(name) for name in pattern) + ")$"
+    # The server does not answer searches for a name, only for all trails in an area.
+    found = []
+    while not found or found[-1].get("exceededTransferLimit"):
+        found.append(ask(TRAILS_USGS, keep=True, f="json", where="1=1", geometry=f"{west},{south},{east},{north}", geometryType="esriGeometryEnvelope", inSR=4326,
+                         outFields="objectid,name", outSR=4326, geometryPrecision=6, returnGeometry="true", orderByFields="objectid", resultOffset=sum(len(r["features"]) for r in found)))
+    rows = [(-f["attributes"]["objectid"], shapely.LineString(path)) for r in found for f in r["features"] if re.search(pattern, f["attributes"]["name"] or "", re.I) for path in f["geometry"]["paths"] if len(path) > 1]
+    if not rows:
+        print("nothing from USGS", flush=True)
+        return known.iloc[:0]
+    fresh = gpd.GeoSeries([g for _, g in rows], crs=4326).to_crs(METRIC)
+    if len(known):
+        fresh = fresh.difference(known.geometry.to_crs(METRIC).buffer(60).union_all())
+    keep = [(n, part) for (n, _), g in zip(rows, fresh) for part in lines(g) if part.length > 100]
+    print(f"from USGS: {sum(p.length for _, p in keep) / MILE:.1f} miles", flush=True)
+    return gpd.GeoDataFrame(dict(id=[n for n, _ in keep], highway="path", name="", tags="{}"), geometry=wgs([p for _, p in keep]).values, crs=4326)
 
 
 def ring(parts, start=None):
@@ -84,6 +139,9 @@ def ring(parts, start=None):
     ends = [shapely.Point(p.coords[i]) for p in parts for i in (0, -1)]
     links = [shapely.shortest_line(e, shapely.union_all([p for p in parts if p.distance(e) > 1])) for e in ends if any(1 < p.distance(e) < 200 for p in parts)] if len(parts) > 1 else []
     faces = list(shapely.polygonize([shapely.node(shapely.union_all([net, *links]))]).geoms)
+    if not faces:  # one line that goes all the way around, but whose ends do not quite meet
+        links = [shapely.LineString([a, b]) for a, b in combinations(ends, 2) if 1 < a.distance(b) < 200]
+        faces = list(shapely.polygonize([shapely.node(shapely.union_all([net, *links]))]).geoms)
     assert faces, "no loop found"
     whole = shapely.union_all(faces)
     whole = max(shapely.get_parts(whole), key=lambda g: g.area)
@@ -107,61 +165,82 @@ def far_ends(parts, go):
 
 # ---------- the main routes ----------
 def routes(state, only, osm):
-    out, roads, told, shapes = [], [], {}, {}
+    out, roads, told, shapes, wrong = [], [], {}, {}, []
     for tid, t in TRAILS[state].items():
         if only and tid not in only:
             continue
-        ways, told[tid] = ways_of(t, osm)
-        real = border(t.get("states", [state]))
-        area = real.buffer(150)
-        shapely.prepare(area)
-        geoms = ways.geometry.to_crs(METRIC)
-        shapes[tid] = shapely.union_all(geoms.values)
-        parts = lines(shapely.line_merge(shapes[tid]))
-        # The ends are looked for in this state only, but the trail is followed as a whole. So a part in another state is known as one.
-        inland = lines(shapely.line_merge(shapely.union_all(parts).intersection(area)))
-        if t.get("loop"):
-            lots = [p for p in osm.around(shapes[tid], 200) if p["tags"].get("amenity") == "parking"]
-            spots = gpd.GeoSeries([shapely.Point(p["lon"], p["lat"]) for p in lots], crs=4326).to_crs(METRIC)
-            line = shapely.LineString(ring(inland))
-            start = min(spots, key=line.distance).coords[0] if len(spots) else None
-            stops = ring(inland, start)
-        else:
-            stops = far_ends(inland, t["go"])
-        way, breaks, rest = follow(parts, stops)
-        # A trail along the line steps across it again and again. Less than half a mile on the other side does not cut it.
-        steps = [p for p in lines(shapely.LineString(way).difference(area)) if p.length < 0.5 * MILE]
-        area = shapely.union_all([area, *(p.buffer(20) for p in steps)])
-        shapely.prepare(area)
-        main_line, between = cut(way, breaks, area)
-        # Nor does a trail begin where it only touches the line of a state that it enters much later.
-        for end in (0, -1):
-            while len(main_line) > 1 and main_line[end].intersection(real).length < 0.5 * main_line[end].length:
-                main_line.pop(end), between.pop(end)
-        assert main_line, tid
-        # Ways that are drawn twice, or a few steps long, are not side trails.
-        side = [p for p in lines(shapely.union_all(rest).intersection(area)) if p.length > 0.05 * MILE] if rest else []
-        legs = [p.length / MILE for p in main_line]
-        near = osm.ways(ways.total_bounds + [-0.001, -0.001, 0.001, 0.001])
-        near = near[near.highway.isin(ROADS) | near.id.isin(ways.id)].to_crs(METRIC)
-        near = near.iloc[near.sindex.query(shapes[tid], predicate="dwithin", distance=25)]
-        called = lambda w: None if w.highway in PATHS else w.name or json.loads(w.tags).get("ref") or "Road without a name"
-        named = gpd.GeoDataFrame({"road": [called(w) for w in near.itertuples(index=False)]}, geometry=near.geometry.values, crs=METRIC)
-        drawn = [p.simplify(4) for p in main_line + side]
-        coords = [[[round(x, 5), round(y, 5)] for x, y in np.array(g.coords)[:, :2]] for g in wgs(drawn)]
-        followed = []
-        for i, long in enumerate(legs):
-            for a, b, road in on_roads(drawn[i], long, named):
-                if road not in roads:
-                    roads.append(road)
-                followed.append([round(sum(legs[:i]) + a, 2), round(sum(legs[:i]) + b, 2), roads.index(road)])
-        missing = [long for long, outside in between if not outside]
-        total = sum(legs)
-        out.append(dict(id=tid, name=t["name"], miles=f"{total:.1f}" if total < 100 else f"{total:.0f}", kind="Loop" if t.get("loop") else "Point to point", where=t["where"], note=t.get("note", ""),
-                        link=t["link"], limited=False, north=NORTH, states=t.get("states", [state]), mapped=round(total, 1), side=round(sum(p.length for p in side) / MILE, 1), partial=sum(missing) >= 0.25,
-                        legs=[round(m, 3) for m in legs], between=between, sources=["OpenStreetMap"], roads=followed, lines=coords))
-        print(f"{t['name']:50}{total:7.1f} mi  side {out[-1]['side']:5.1f}  on roads {sum(b - a for a, b, _ in followed):5.1f}  gaps {between}", flush=True)
+        # Say what is wrong with each trail, and not only with the first one.
+        try:
+            route(state, tid, t, osm, out, roads, told, shapes)
+        except Exception as error:
+            wrong.append(tid)
+            print(f"{tid}: WRONG, {type(error).__name__} {str(error)[:150]}", flush=True)
+    if wrong and not only:
+        raise SystemExit(f"{state} is not written, because of {', '.join(wrong)}")
     return out, roads, told, shapes
+
+
+def route(state, tid, t, osm, out, roads, told, shapes):
+    """The line of one trail with its roads, added to the lists."""
+    ways, told[tid] = ways_of(t, osm)
+    real = border(t.get("states", [state]))
+    area = real.buffer(150)
+    shapely.prepare(area)
+    geoms = ways.geometry.to_crs(METRIC)
+    shapes[tid] = shapely.union_all(geoms.values)
+    parts = lines(shapely.line_merge(shapes[tid]))
+    # The ends are looked for in this state only, but the trail is followed as a whole. So a part in another state is known as one.
+    inland = lines(shapely.line_merge(shapely.union_all(parts).intersection(area)))
+    if t.get("loop"):
+        lots = [p for p in osm.around(shapes[tid], 200) if p["tags"].get("amenity") == "parking"]
+        spots = gpd.GeoSeries([shapely.Point(p["lon"], p["lat"]) for p in lots], crs=4326).to_crs(METRIC)
+        line = shapely.LineString(ring(inland))
+        start = min(spots, key=line.distance).coords[0] if len(spots) else None
+        stops = ring(inland, start)
+    elif "stops" in t:
+        stops = [np.array(p.coords[0]) for p in gpd.GeoSeries([shapely.Point(s) for s in t["stops"]], crs=4326).to_crs(METRIC)]
+    else:
+        stops = far_ends(inland, t["go"])
+    way, breaks, rest = follow(parts, stops, touch=40)
+    rest = [] if t.get("part") else rest
+    # A trail along the line steps across it again and again. Less than half a mile on the other side does not cut it.
+    steps = [p for p in lines(shapely.LineString(way).difference(area)) if p.length < 0.5 * MILE]
+    area = shapely.union_all([area, *(p.buffer(20) for p in steps)])
+    shapely.prepare(area)
+    main_line, between = cut(way, breaks, area)
+    # Nor does a trail begin where it only touches the line of a state that it enters much later.
+    for end in (0, -1):
+        while len(main_line) > 1 and main_line[end].intersection(real).length < 0.5 * main_line[end].length:
+            main_line.pop(end), between.pop(end)
+    assert main_line, tid
+    # Ways that are drawn twice, or a few steps long, are not side trails.
+    side = [p for p in lines(shapely.union_all(rest).intersection(area)) if p.length > 0.05 * MILE] if rest else []
+    legs = [p.length / MILE for p in main_line]
+    near = osm.ways(ways.total_bounds + [-0.001, -0.001, 0.001, 0.001], close=geoms.buffer(30).to_crs(4326).values)
+    near = near[near.highway.isin(ROADS) | near.id.isin(ways.id)].to_crs(METRIC)
+    near = near.iloc[near.sindex.query(shapes[tid], predicate="dwithin", distance=25)]
+    def called(w):
+        """The name of the road that this is, or None for a path. One that is closed for repairs says elsewhere what it was."""
+        tags = json.loads(w.tags)
+        return None if tags.get("construction" if w.highway == "construction" else "highway") in PATHS else w.name or tags.get("ref") or "Road without a name"
+
+    named = gpd.GeoDataFrame({"road": [called(w) for w in near.itertuples(index=False)]}, geometry=near.geometry.values, crs=METRIC)
+    drawn = [p.simplify(4) for p in main_line + side]
+    coords = [[[round(x, 5), round(y, 5)] for x, y in np.array(g.coords)[:, :2]] for g in wgs(drawn)]
+    followed = []
+    for i, long in enumerate(legs):
+        for a, b, road in on_roads(drawn[i], long, named):
+            if road not in roads:
+                roads.append(road)
+            followed.append([round(sum(legs[:i]) + a, 2), round(sum(legs[:i]) + b, 2), roads.index(road)])
+    missing = [long for long, outside in between if not outside]
+    total = sum(legs)
+    # With stops, a trail can come back to where it began too.
+    back = total > 2 and math.dist(main_line[0].coords[0][:2], main_line[-1].coords[-1][:2]) < 300
+    out.append(dict(id=tid, name=t["name"], miles=f"{total:.1f}" if total < 100 else f"{total:.0f}", kind="Loop" if t.get("loop") or back else "Point to point", where=t["where"], note=t.get("note", ""),
+                    link=t.get("link"), limited=t.get("limited", False), states=t.get("states", [state]), mapped=round(total, 1), side=round(sum(p.length for p in side) / MILE, 1), partial=sum(missing) >= 0.25,
+                    legs=[round(m, 3) for m in legs], between=between, **({"ferries": True} if t.get("ferries") else {}), sources=["OpenStreetMap"], roads=followed, lines=coords))
+    print(f"{t['name']:50}{total:7.1f} mi  side {out[-1]['side']:5.1f}  on roads {sum(b - a for a, b, _ in followed):5.1f}  gaps {between}", flush=True)
 
 
 # ---------- heights and land ----------
@@ -191,7 +270,7 @@ def owned(trail):
 def camping(a):
     """May you camp there? Only where the agency's own page says so: see CAMPING in neighbors.py. Otherwise the page says to ask."""
     name = tidy_land(a["Unit_Nm"])
-    if a["Mang_Name"] == "SDC":  # New York's Department of Environmental Conservation
+    if STATE == "NY" and a["Mang_Name"] == "SDC":  # New York's Department of Environmental Conservation
         if re.search(r"wildlife management|unique area|game", name, re.I):
             return profiles.NO, name
         if re.search(r"state forest|wild forest|wilderness|primitive area", name, re.I):
@@ -233,28 +312,16 @@ def measure(trails, others):
 
 
 # ---------- places ----------
-def in_boxes(chunks, url, fields, more):
-    """Everything of a stream map in the squares of 0.1 degree that the trails cross. streams.py works out what is close to a trail.
-    USGS can take minutes to find what is near a line, and answers a question about a box in seconds."""
+def squares_of(trails):
+    """The squares of 0.1 degree that the trails cross, side trails too."""
     squares = set()
-    for paths in chunks:
-        for line in paths:
+    for t in trails:
+        for line in t["lines"]:
             for (ax, ay), (bx, by) in zip(line, line[1:]):
                 for k in range(5):
                     x, y = ax + (bx - ax) * k / 4, ay + (by - ay) * k / 4
                     squares |= {(math.floor((x + dx) * 10), math.floor((y + dy) * 10)) for dx in (-0.001, 0.001) for dy in (-0.001, 0.001)}
-
-    def one(box):
-        west, south, size = box
-        reply = common.ask(url, keep=True, f="json", geometry=f"{west:.4f},{south:.4f},{west + size:.4f},{south + size:.4f}", geometryType="esriGeometryEnvelope", inSR=4326,
-                           spatialRel="esriSpatialRelIntersects", outSR=4326, outFields=fields, returnGeometry="true", geometryPrecision=6, **more)
-        if reply.get("exceededTransferLimit"):
-            return [f for dx in (0, size / 2) for dy in (0, size / 2) for f in one((west + dx, south + dy, size / 2))]
-        return reply["features"]
-
-    with ThreadPoolExecutor(4) as pool:
-        found = {json.dumps(f["attributes"], sort_keys=True): f for part in pool.map(one, [(i / 10, j / 10, 0.1) for i, j in sorted(squares)]) for f in part}
-    return list(found.values())
+    return squares
 
 
 def points_of(trails, shapes, osm):
@@ -285,10 +352,11 @@ def points_of(trails, shapes, osm):
         p["town"] = places.nearest_town(towns, p)
     # Pennsylvania's own maps of pollution and of dry regions do not reach here. What is left is the size of the stream.
     real = streams.ask, streams.along_routes
-    streams.ask = lambda url, **form: {"features": []} if "pasda" in url else real[0](url, **form)
-    streams.along_routes = lambda chunks, url, reach, fields, **more: [] if "pasda" in url else in_boxes(chunks, url, fields, more)
     if WATER:
-        water = list(close(streams.stream_points(trails)))
+        rivers = Rivers(squares_of(trails))
+        streams.ask = lambda url, **form: {"features": [] if "pasda" in url else rivers.middle(*map(float, form["geometry"].split(",")), form["distance"], form["where"].split("'")[1])}
+        streams.along_routes = lambda chunks, url, *_, **__: [] if "pasda" in url else rivers.all(url.split("/")[-2])
+        water = list(close(streams.stream_points(trails, elsewhere=True)))
     else:
         water = []
         print("WITHOUT STREAMS: run it again without nowater before you publish", flush=True)
@@ -305,8 +373,9 @@ def points_of(trails, shapes, osm):
 
 
 # ---------- side trails, and the trails that branch off them ----------
-def sides_of(trails, osm, points, inside, known=()):
-    """Side trails in two steps: those that touch a main route, and those that touch one of these."""
+def sides_of(trails, osm, points, inside, known=(), away=(), drawn=()):
+    """Side trails in two steps: those that touch a main route, and those that touch one of these. The trails that are in another file of
+    the state, `away`, and side trails that are in one already, `drawn`, are not side trails here."""
     main_ = gpd.GeoSeries([shapely.LineString(line) for t in trails for line in t["lines"][:len(t["legs"])]], crs=4326)
     box = main_.total_bounds + [-0.1, -0.1, 0.1, 0.1]
     relations = [r for r in osm.routes.values() if r["tags"].get("name")]
@@ -319,7 +388,7 @@ def sides_of(trails, osm, points, inside, known=()):
     branches.fetch = lambda url, data="", **_: {"elements": relations if data == branches.ROUTES else ways}
     found = branches.openstreetmap()
     branches.fetch = real
-    ours = {plain(re.sub(r" \(.*\)$", "", t["name"])) for t in trails}
+    ours = {plain(re.sub(r" \(.*\)$", "", t["name"])) for t in [*trails, *away]}
     route, taken, first, net = Spots(), Spots(), Spots(), Spots()
     for t in trails:
         for line, start, miles in main_route(t):
@@ -329,6 +398,9 @@ def sides_of(trails, osm, points, inside, known=()):
         for line in t["lines"][len(t["legs"]):]:
             net.add(spots := walk(line), [t["id"]] * len(spots))
             found.append(dict(name="", blaze=None, by="osm", lines=[line], own=t["id"]))
+    for line in [line for t in away for line in t["lines"]] + [line for s in drawn for line in s["lines"]]:
+        spots = walk(line)
+        taken.add(spots, [-1] * len(spots))
     for n, s in enumerate(known):
         for line in s["lines"]:
             spots = walk(line)
@@ -440,15 +512,45 @@ def main():
     osm = Extracts(EXTRACTS, METRIC)
     trails, roads, told, shapes = routes(state, only, osm)
     if only:
+        print("river basins:", *basins(shapely.union_all([shapely.LineString(line).simplify(0.01) for t in trails for line in t["lines"]])))
         return
     others = load("trails.js")["trails"]
-    names, measured = measure(trails, others)
-    points, towns = points_of(trails, shapes, osm)
     states = sorted({s for t in TRAILS[state].values() for s in t.get("states", [state])})
     area = wgs([border(states).simplify(100)]).iloc[0]
     inside = contains([(state, [list(map(list, g.exterior.coords)) for g in shapely.get_parts(area)])])
-    sides = sides_of(trails, osm, points, inside)
-    save(f"near-{state.lower()}.js", f"NEAR = window.NEAR || {{}}; window.NEAR.{state}", dict(trails=trails, roads=roads, names=names, profiles=measured, points=points, sides=sides, guide=guide_of(state, trails, told, towns)))
+    drawn, written = [], []
+    for n, (north, some) in enumerate(groups(trails)):
+        northern(north)
+        file = f"{state}{n + 1 if n else ''}"
+        written.append(f"near-{file.lower()}.js")
+        used = sorted({road for t in some for *_, road in t["roads"]})
+        for t in some:
+            t["north"], t["roads"] = north, [[a, b, used.index(road)] for a, b, road in t["roads"]]
+        names, measured = measure(some, others)
+        points, towns = points_of(some, {t["id"]: shapes[t["id"]] for t in some}, osm)
+        sides = sides_of(some, osm, points, inside, away=[t for t in trails if t not in some], drawn=drawn)
+        drawn += sides
+        save(written[-1], f"NEAR = window.NEAR || {{}}; window.NEAR.{file}", dict(trails=some, roads=[roads[k] for k in used], names=names, profiles=measured, points=points, sides=sides, guide=guide_of(state, some, told, towns)))
+    dates = Path(__file__).parent / "fetched.json"
+    known = json.loads(dates.read_text()) if dates.exists() else {}
+    known[state] = age(NAMES[state])
+    dates.write_text(json.dumps(dict(sorted(known.items())), indent=1) + "\n")
+    for old in common.DATA.glob(f"near-{state.lower()}*.js"):
+        if old.name not in written:
+            old.unlink()  # from a time when the state had more files
+
+
+def groups(trails):
+    """The trails in groups from south to north, each with its latitude. A phone gets one group at a time, so none may be too large, and
+    distances from east to west are right only close to that latitude."""
+    lat = {t["id"]: sum(y for line in t["lines"][:len(t["legs"])] for _, y in line) / sum(len(line) for line in t["lines"][:len(t["legs"])]) for t in trails}
+    out = []
+    for t in sorted(trails, key=lambda t: lat[t["id"]]):
+        if not out or sum(o["mapped"] for o in out[-1]) + t["mapped"] > 800 or lat[t["id"]] - lat[out[-1][0]["id"]] > 2.5:
+            out.append([])
+        out[-1].append(t)
+    order = {t["id"]: n for n, t in enumerate(trails)}
+    return [(round(sum(lat[t["id"]] for t in some) / len(some), 1), sorted(some, key=lambda t: order[t["id"]])) for some in out]
 
 
 if __name__ == "__main__":

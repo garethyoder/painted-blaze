@@ -1,0 +1,481 @@
+{
+  "state": "OK",
+  "checked": "2026-12-30",
+  "trails": {
+    "greenleaf": {
+      "name": "Greenleaf Hiking Trail (Ankle Express)",
+      "where": "Greenleaf State Park near Braggs, around Greenleaf Lake",
+      "link": "https://www.travelok.com/state-parks/greenleaf-state-park",
+      "ways": [
+        "^(greenleaf|(oklahoma )?.?ankle express)",
+        [
+          35.58,
+          -95.24,
+          35.74,
+          -95.08
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Two loops that meet in the middle, with a swinging bridge",
+      "miles": 18,
+      "miles_from": "https://www.travelok.com/articles/backcountry-camping-in-oklahoma",
+      "wikipedia": null,
+      "camp": "You may camp only at Mary's Cove and at the North Primitive Campground. Both are free, but you need a parking pass. Register at the trailhead before you start. No wood fires on the trail: use a camp stove. Part of the trail is on land of Camp Gruber, and it closes beyond the swinging bridge during hunts in spring and fall, so ask the park first.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping, from TravelOK",
+          "https://www.travelok.com/articles/backcountry-camping-in-oklahoma"
+        ],
+        [
+          "Map of the trail",
+          "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6224/GSP%20Trail%20Maps%20Printout%20%2722.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.travelok.com/articles/backcountry-camping-in-oklahoma",
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6224/GSP%20Trail%20Maps%20Printout%20%2722.pdf",
+        "https://www.travelok.com/state-parks/greenleaf-state-park",
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/4/4132/HIKING%20TRAIL%20MAP,%20RULES%20AND%20REGS%202015-1.pdf",
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6223/GSP%20Hiking%20Trail%20Brochure%20%2722.pdf"
+      ]
+    },
+    "boardstand-old-military-road": {
+      "name": "Boardstand and Old Military Road Loop",
+      "where": "Winding Stair Mountain in the Ouachita National Forest, near Talimena State Park",
+      "link": "https://www.travelok.com/listings/view.profile/id.18008",
+      "ways": [
+        "^(boardstand|old military road|ouachita (national recreation )?trail)",
+        [
+          34.765,
+          -94.955,
+          34.825,
+          -94.85
+        ]
+      ],
+      "stops": [
+        [
+          -94.9449,
+          34.789
+        ],
+        [
+          -94.9447,
+          34.7964
+        ],
+        [
+          -94.8968,
+          34.8189
+        ],
+        [
+          -94.8568,
+          34.7828
+        ],
+        [
+          -94.8642,
+          34.7727
+        ],
+        [
+          -94.9449,
+          34.789
+        ]
+      ],
+      "part": true,
+      "blaze": "white",
+      "note": "Closes over the Ouachita Trail, which has blue blazes. 0.7 miles from Talimena State Park",
+      "miles": 22.1,
+      "miles_from": "https://ouachitamaps.com/boardstand.php",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest outside of campgrounds, for up to 30 days, but not close to campgrounds, picnic areas or trailheads. Campfires are allowed unless the forest has announced fire restrictions, so look before you go.",
+      "sources": [
+        "https://ouachitamaps.com/boardstand.php",
+        "https://www.travelok.com/listings/view.profile/id.18008",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+      ],
+      "allow": {
+        "Ouachita National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search"
+    },
+    "horsethief-springs": {
+      "name": "Horsethief Springs Trail",
+      "where": "Winding Stair Mountain in the Ouachita National Forest, from Cedar Lake",
+      "link": "https://www.travelok.com/listings/view.profile/id.3646",
+      "ways": [
+        "^(horse ?thief|ouachita (national recreation )?trail)",
+        [
+          34.73,
+          -94.76,
+          34.785,
+          -94.685
+        ]
+      ],
+      "stops": [
+        [
+          -94.6924,
+          34.7788
+        ],
+        [
+          -94.7102,
+          34.7627
+        ],
+        [
+          -94.7395,
+          34.7554
+        ],
+        [
+          -94.7457,
+          34.7434
+        ],
+        [
+          -94.7252,
+          34.7382
+        ],
+        [
+          -94.714,
+          34.7496
+        ],
+        [
+          -94.7102,
+          34.7627
+        ],
+        [
+          -94.6924,
+          34.7788
+        ]
+      ],
+      "part": true,
+      "blaze": "white",
+      "note": "Uses a piece of the Ouachita Trail, which has blue blazes. Treat the water of the spring",
+      "miles": 11.2,
+      "miles_from": "https://www.fs.usda.gov/recarea/ouachita/recreation/recarea/?recid=10765&actid=104",
+      "wikipedia": null,
+      "camp": "You may camp in the national forest outside of campgrounds, for up to 30 days, but not close to campgrounds, picnic areas or trailheads. Campfires are allowed unless the forest has announced fire restrictions, so look before you go.",
+      "allow": {
+        "Ouachita National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Ouachita National Forest",
+          "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.travelok.com/listings/view.profile/id.3646",
+        "https://www.fs.usda.gov/recarea/ouachita/recreation/recarea/?recid=10765&actid=104",
+        "https://www.travelok.com/articles/hitthetrailexpertleveltrails",
+        "https://ouachitamaps.com/horsethief.php",
+        "https://www.fs.usda.gov/r08/ouachita/recreation/camping-cabins"
+      ]
+    },
+    "mcgee-creek": {
+      "name": "McGee Creek Natural Scenic Recreation Area",
+      "where": "Northeast of Atoka, in the hills above McGee Creek Lake",
+      "link": "https://www.travelok.com/state-parks/mcgee-creek-state-park",
+      "ways": [
+        "",
+        [
+          34.33,
+          -95.97,
+          34.5,
+          -95.7
+        ]
+      ],
+      "blaze": "",
+      "miles": null,
+      "miles_from": null,
+      "wikipedia": null,
+      "camp": "To walk or camp here you need a permit from the entrance station or the park office. You may camp only at the site that your permit names, for up to 4 days, with at most 12 people. Bring a fire pan, a fire blanket or a camp stove, or they do not let you in. No fire rings, pits or axes, and burn only fallen dead wood. Bury human waste 100 yards or more from water. If you come after hours, camp in the state park and get the permit the next day.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the McGee Creek Natural Scenic Recreation Area",
+          "https://www.law.cornell.edu/regulations/oklahoma/OAC-725-30-18-3"
+        ],
+        [
+          "Map with the camps",
+          "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6670/FinalNSRAMap.pdf"
+        ],
+        [
+          "Backcountry camping, from TravelOK",
+          "https://www.travelok.com/articles/backcountry-camping-in-oklahoma"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.law.cornell.edu/regulations/oklahoma/OAC-725-30-18-3",
+        "https://www.travelok.com/articles/backcountry-camping-in-oklahoma",
+        "https://www.travelok.com/state-parks/mcgee-creek-state-park",
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6670/FinalNSRAMap.pdf"
+      ],
+      "note": "A net of trails, about 45 miles in all, shared with horses and bicycles. This map put together a loop over the two rims from them, and many others are possible",
+      "stops": [
+        [
+          -95.8253,
+          34.3895
+        ],
+        [
+          -95.8006,
+          34.4257
+        ],
+        [
+          -95.8197,
+          34.423
+        ],
+        [
+          -95.8459,
+          34.4111
+        ],
+        [
+          -95.8478,
+          34.3997
+        ],
+        [
+          -95.8265,
+          34.3963
+        ],
+        [
+          -95.8253,
+          34.3895
+        ]
+      ],
+      "part": true
+    },
+    "david-boren": {
+      "name": "David Boren Hiking Trail",
+      "where": "Beavers Bend State Park, from the low-water dam in the south to the spillway of Broken Bow Lake",
+      "link": "https://www.travelok.com/listings/view.profile/id.18030",
+      "ways": [
+        "",
+        [
+          34.09,
+          -94.78,
+          34.17,
+          -94.65
+        ]
+      ],
+      "blaze": "white",
+      "note": "The Skyline Trail is its hardest part. It does not loop",
+      "miles": 12,
+      "miles_from": "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6465/BBSP%20Trail%20Guide%20Brochure%202023.pdf",
+      "wikipedia": null,
+      "camp": "You may camp along the hiking trails, which are marked with white paint, but not along the nature trails. No campfires anywhere on the trails: use a camp stove. Register at the Forest Heritage Center or the Nature Center before you start, and tell somebody which trail you take and when you will be back.",
+      "allow": {
+        "Beavers Bend State Park": "yes"
+      },
+      "camp_links": [
+        [
+          "Trail guide of Beavers Bend State Park",
+          "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6465/BBSP%20Trail%20Guide%20Brochure%202023.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6465/BBSP%20Trail%20Guide%20Brochure%202023.pdf",
+        "https://www.travelok.com/listings/view.profile/id.18030",
+        "https://www.travelok.com/articles/hitthetrailexpertleveltrails"
+      ],
+      "stops": [
+        [
+          -94.683,
+          34.1261
+        ],
+        [
+          -94.6979,
+          34.1342
+        ],
+        [
+          -94.71,
+          34.1295
+        ],
+        [
+          -94.7188,
+          34.1375
+        ],
+        [
+          -94.7134,
+          34.1493
+        ],
+        [
+          -94.6944,
+          34.1479
+        ],
+        [
+          -94.7041,
+          34.1561
+        ]
+      ],
+      "part": true
+    },
+    "robbers-cave": {
+      "name": "Robbers Cave Loop",
+      "where": "Robbers Cave State Park in the Sans Bois Mountains, north of Wilburton",
+      "link": "https://www.travelok.com/state-parks/robbers-cave-state-park",
+      "ways": [
+        "^(mountain trail|rough canyon|cattail pond|multi[- ]?use)",
+        [
+          34.96,
+          -95.39,
+          35.03,
+          -95.32
+        ]
+      ],
+      "stops": [
+        [
+          -95.3399,
+          35.005
+        ],
+        [
+          -95.333,
+          35.0136
+        ],
+        [
+          -95.3408,
+          35.0105
+        ],
+        [
+          -95.3451,
+          35.015
+        ],
+        [
+          -95.3602,
+          35.009
+        ],
+        [
+          -95.3655,
+          35.003
+        ],
+        [
+          -95.3559,
+          34.9717
+        ],
+        [
+          -95.3407,
+          34.9912
+        ],
+        [
+          -95.3343,
+          35.0054
+        ],
+        [
+          -95.3399,
+          35.005
+        ]
+      ],
+      "blaze": "blue",
+      "note": "Over the Rough Canyon, Cattail Pond, Mountain and Multi-Use Trails. The blazes change on the way",
+      "miles": null,
+      "miles_from": null,
+      "wikipedia": null,
+      "camp": "You may camp in the backcountry only at 4 sites, and only with a permit from the park office: Coon Creek, The Quarry, Rocky Top and Lost Lake. Rocky Top is about 3 miles up the Mountain Trail from Deep Ford Campground, and Lost Lake 1.25 miles from the Robbers Cave parking lot. Cars that stay there overnight are locked in after dusk.",
+      "allow": {
+        "Robbers Cave State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping at Robbers Cave State Park",
+          "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/4/4182/RCSP_Camping_info_and_rates.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/4/4182/RCSP_Camping_info_and_rates.pdf",
+        "https://d1pk12b7bb81je.cloudfront.net/okdataengine/appmedia/documents/6/6227/Robbers%20Cave%20Trails%20Map%20Embed%20Fonts.pdf",
+        "https://ouachitamaps.com/robbers-cave.php",
+        "https://www.travelok.com/state-parks/robbers-cave-state-park"
+      ]
+    },
+    "charons-garden": {
+      "name": "Charon's Garden Trail",
+      "where": "Wichita Mountains Wildlife Refuge, from the Sunset picnic area to the south",
+      "link": "https://www.fws.gov/refuge/wichita-mountains/visit-us/activities/backpacking",
+      "rel": [
+        20267852
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Short, but it is the way into the best-known backcountry of Oklahoma",
+      "miles": 2.4,
+      "miles_from": "https://www.travelok.com/articles/hitthetrailexpertleveltrails",
+      "wikipedia": null,
+      "camp": "You may camp only in the marked part of the Charon's Garden Wilderness that your permit names, about 1.5 miles from the Sunset picnic area. Book the permit on Recreation.gov, up to 3 months ahead. It is for Friday to Sunday or Monday to Wednesday, never for Thursday, and costs a fee. Only 10 people may camp there at a time. No fires of any kind. Bring all your water.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Backpacking, from the refuge",
+          "https://www.fws.gov/refuge/wichita-mountains/visit-us/activities/backpacking"
+        ],
+        [
+          "Charon's Garden permits, on Recreation.gov",
+          "https://www.recreation.gov/permits/4675313"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.fws.gov/refuge/wichita-mountains/visit-us/activities/backpacking",
+        "https://www.recreation.gov/permits/4675313",
+        "https://www.travelok.com/articles/hitthetrailexpertleveltrails"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Ouachita Trail",
+      "Its part in Oklahoma belongs to the trail in the file for Arkansas"
+    ],
+    [
+      "Jean-Pierre Chouteau Trail",
+      "The Corps of Engineers says that it no longer maintains it"
+    ],
+    [
+      "Cross Timbers Trail at Lake Texoma",
+      "It is on the shore in Texas"
+    ],
+    [
+      "Eagle View Trail at Kaw Lake",
+      "About 12 miles, but the Corps of Engineers allows camping only at designated sites, and none is known along it"
+    ],
+    [
+      "Will Rogers Country Centennial Trail at Oologah Lake",
+      "18 miles, made for horses, and no source for camping along it"
+    ],
+    [
+      "Choctaw Nation Trail (before: Indian Nations Trail)",
+      "About 43 miles, made for horses, and for 11 miles the same as the Boardstand and Old Military Road Trails"
+    ],
+    [
+      "Billy Creek Trail",
+      "About 11 miles beside the Horsethief Springs Trail, and no official page was found"
+    ],
+    [
+      "Trails at Lake Carl Blackwell",
+      "For horses, bicycles and day walks. No source for camping along them"
+    ]
+  ],
+  "to_check": [
+    "Names and boxes in ways for greenleaf, mcgee-creek, robbers-cave, david-boren and horsethief-springs are not verified in OpenStreetMap: none of them has a relation there. Only Cedar Bluff at Beavers Bend has one, 20658037. The names are those of the park maps",
+    "boardstand-old-military-road: its ways were looked up and the loop is complete in OpenStreetMap, except for 0.04 miles on a road near the Talimena Drive. It should measure about 20 miles. The 22.1 miles of the guide start at Talimena State Park and count the way to the loop twice",
+    "robbers-cave: the stops were measured on the park's map, to about 200 yards. The loop crosses Highway 2 and the park roads near the cave and at Deep Ford, which are not part of any trail. No official length for the loop",
+    "robbers-cave: the blue blazes are only from ouachitamaps.com, for the Mountain Trail and the Cattail Pond Loop. The price of a backcountry permit is not on the park's page",
+    "greenleaf: the park's own rules of 2015 and its brochure of 2022 are gone from the web. The hunts, the wood fires and the registration come from what a search still showed of them. Is the trail closed during hunts now, and on which days? Phone of the park: 918-487-5196",
+    "horsethief-springs and boardstand-old-military-road: the Forest Service's site refuses to be read by a program, so its rules are from a search. Its pages do not agree about the longest stay: 30 days, or 90 days in a year. TravelOK says that camping is allowed at Horsethief Springs, but the Forest Service calls it a day use area",
+    "horsethief-springs: the Forest Service says 11.2 miles. The track of ouachitamaps.com, where the stops are from, has 12.9 with the way from Cedar Lake and back",
+    "mcgee-creek: the rules are the state's code, which calls them interim. No official length for one loop. The park's map gives a length for every trail, and they add up to 45 miles",
+    "david-boren: TravelOK says 16 miles, and the park's guide of 2023 says 12 for the south part up to the spillway. The guide calls the blazes white in one place and red on white in another",
+    "charons-garden: the camping area is off the trail, and the map of its limits comes with the permit. Officials say 2.4 miles, and OpenStreetMap has about 2.1"
+  ]
+}

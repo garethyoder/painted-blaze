@@ -2,12 +2,13 @@
 
 **Plan your trip. Follow the blaze.** A trip planner and trail map, built for backpackers.
 
-An interactive map of 29 backpacking trails in Pennsylvania and 49 in the states around it: a flat map and a 3D terrain
+An interactive map of 338 backpacking trails in 34 states: a flat map and a 3D terrain
 view, with satellite, topo, road and hill-shading layers you can switch on and off. It also works as a free app on
 an iPhone or Android phone, with a walking mode and maps for places without service.
 
 [REQUIREMENTS.md](REQUIREMENTS.md) lists what it has to do and how far along that is. [AGENTS.md](AGENTS.md) is for
-working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each version.
+working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each version. [SOURCES.md](SOURCES.md) says for every
+trail where its data is from, and [DATA.md](DATA.md) how to refresh it.
 
 - **Click a trail** for its page: an elevation chart, climb, walking time, water, camping rules,
   shelters and campsites, parking, food and lodging, connecting trails, notices and phone numbers.
@@ -25,7 +26,10 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
   understands miles, days, loops, difficulty, climbing, water, camping, road walks, sights, towns and parts of the state,
   and it works without service. It is a set of rules, not an AI service, and your questions stay on your device.
 - **The most popular trail is first in the list.** Nobody counts the hikers, so this goes by how often people read about a
-  trail on Wikipedia. The *Stars* in the box, from 1 to 5, show it. They do not say how good the trail is.
+  trail on Wikipedia. The *Stars* in the box, from 1 to 5, show it. They do not say how good the trail is. A dashed box is an estimate,
+  for a trail without a page there. It comes from how many people recorded plants and animals along it on iNaturalist.
+- **The details of a trail outside Pennsylvania come when you open it,** or when you come close to it on the map. After that they are on your
+  device, also without service.
 - **Ratings** from hikers, in a filled box, take the place of these stars once five people have rated a trail. Their comments are
   on the trail's page from the first one on. They need the accounts, so a copy of the map without those has no ratings.
 - **The map opens on your state,** or the closest one that has trails. The list still has all the trails. It does not ask for
@@ -62,6 +66,7 @@ working on the code. [CHANGELOG.md](CHANGELOG.md) says what changed in each vers
 - **Dark mode** follows your device until you switch it on or off in the settings.
 - **Hide** and **Trail list**, in the upper left on a computer, close and open the list of trails. On a phone, swipe
   down to close the list, *Walk*, *Trips* or *Offline*, and tap its button at the bottom to open it again.
+- **About** says who made the site and why, with pictures, and how to support it. It is under the list of trails and in the settings.
 - **Terms and conditions** and the **privacy policy** are under the list of trails, and on a phone in the settings.
 - **Report a problem** is in the settings, on every trail's page and on every place you click. It opens a
   GitHub issue with the trail, mile and position already filled in. Without a GitHub account you can copy the
@@ -127,12 +132,12 @@ Things to know:
 | State borders | US Census Bureau |
 | Trail notes, rules and notices | The trails' and agencies' own pages, copied by hand into `data/guide.js` |
 | Popularity | Wikimedia page views (CC0): reads of each trail's English Wikipedia article in 12 months, without robots |
+| Estimated popularity | The number of people with records along the trail in iNaturalist Research-grade Observations, by way of [GBIF](https://doi.org/10.15468/ab3s5x) (CC BY-NC 4.0) |
 | Preferred direction | Trail clubs, agencies and guidebooks. The trail's page links to the one used |
 | Satellite, topo, roads | USGS The National Map |
 | 3D terrain, hill shading | Terrain Tiles on AWS |
 
-No route is drawn by hand. A trail through several states has an entry for each state or region. Virginia, Massachusetts and
-other states farther away are not mapped. Miles are
+No route is drawn by hand. A long trail through several states has an entry for each state or region. Miles are
 measured along the line on this map, so they can differ from guidebooks and trail signs.
 
 ### How far to trust the water ratings
@@ -147,22 +152,29 @@ between the ratings were set with the daily records of 224 stream gauges in Penn
 | Small stream | 17% |
 | Trickle | 34%, from only 8 gauges |
 
+In the other states the rule is stricter, because much of the West is dry: a wash can drain 500 square miles and have water for
+a week in the year. There it also counts how much water USGS worked out for a stream, and whether its map calls it steady. A
+stream that the map calls intermittent is always *Often dry*, and one that runs only after rain is left out. In river basins where even
+the large streams dry up, everything gets one rating less. Of 2,994 streams with a gauge
+in the 133 river basins of these trails, those rated river had a day without water in 0.6% of the summers, reliable ones in 6%, small ones in
+15%, and the rest in 45%.
+
 They are estimates. Nobody has checked every stream, and in a drought even a reliable one can stop.
 Most springs, taps and wells have no rating, because no source says how reliable they are.
 
 ### How far to trust the blaze colors
 
 No color is guessed. In Pennsylvania the map shows 713 side trails, and a source tells the blazes of 253 of them. In the
-other states it shows 1285, with the colors that OpenStreetMap has. Sources can be
+other states it shows 8,211, and the blazes of 1,346, with the colors that OpenStreetMap has. Sources can be
 out of date, and trails do get new blazes, so trust the ones on the trees. A few official connectors are missing
 or have gaps, because no public map has them: the East Fork Trail and the South Link Trail near the Susquehannock
 Trail System, for example.
 
-### The states around Pennsylvania
+### The other states
 
 Their trails are newer on this map, and less is known about them. Nobody has read their notices, phone numbers or best direction
-yet, and their pages say where the camping rules have not been checked. The map has no list of polluted streams for these
-states, and the water ratings were set with Pennsylvania’s gauges. [DATA.md](DATA.md) lists what is missing.
+yet, and their pages say where the camping rules have not been checked, and at which mile the line of a trail has a hole. The map has
+no list of polluted streams for these states. [DATA.md](DATA.md) lists what is missing.
 
 ### Everything else
 

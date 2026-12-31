@@ -13,21 +13,21 @@ The scripts need Python with a few packages, best in an environment of its own:
 | --- | --- | --- |
 | Pennsylvania | The scripts under *Update the data* in the README, in order | `data/trails.js` and the files beside it |
 | Paths off Pennsylvania's side trails | `python scripts/build_neighbor.py PA` | `data/near-pa.js` |
-| New York | `python scripts/build_neighbor.py NY` | `data/near-ny.js` |
-| New Jersey | `python scripts/build_neighbor.py NJ` | `data/near-nj.js` |
-| Maryland, with Delaware | `python scripts/build_neighbor.py MD` | `data/near-md.js` |
-| West Virginia | `python scripts/build_neighbor.py WV` | `data/near-wv.js` |
-| Ohio | `python scripts/build_neighbor.py OH` | `data/near-oh.js` |
-| Where trails of different states meet, and how popular they are | `python scripts/link_neighbors.py`, after any of the above | `data/near-links.js` |
+| Another state, by its two letters | `python scripts/build_neighbor.py NY`, and so on. Delaware's trail is in `MD` | `data/near-ny.js`, and so on |
+| Where trails of different states meet, and how many people read about them | `python scripts/link_neighbors.py`, after any of the above | `data/near-links.js` |
+| The estimate of how popular the other trails are | `python scripts/build_people.py`, after that | `data/people.js` |
+| The short list that the map starts with | `node scripts/build_index.js`, always last | `data/index.js` |
+| The page with the source of every trail | `python scripts/build_sources.py`, after that | [SOURCES.md](SOURCES.md) |
 
-1. **Delete `scripts/cache/replies/` and `scripts/cache/extracts/` first**, or you get the old data again. The scripts keep everything
-   there, so that one that stopped halfway goes on where it was.
-2. Run `python scripts/extracts.py` once. It gets OpenStreetMap for all the states, about 3 GB, and picks out what the map needs. Then
-   run each state, and `link_neighbors.py` last. A state takes a few minutes, and New York about an hour, because USGS answers slowly. Run
-   one state at a time.
-3. Read what it prints. Each trail has its miles, side trails, road miles and gaps. Compare them with the table below.
-4. Run `npm test`, open the map, and look at each trail that changed.
-5. Raise the version, as AGENTS.md says, and put the new date in *Last refreshed*.
+1. **Delete `replies/`, `extracts/`, `rivers/` and `people.json` in `scripts/cache/` first**, or you get the old data again. The scripts
+   keep everything there, so that one that stopped halfway goes on where it was.
+2. Run `python scripts/extracts.py` with one state after another, such as `north-carolina`. It gets OpenStreetMap for the state, up to
+   500 MB, and picks out what the map needs. A big state takes 10 to 20 minutes and 1.5 GB of memory. Then build each state, which takes a
+   few minutes. **Never do two of these at the same time** on a computer with 16 GB.
+3. Then run the last three scripts of the table, in that order. A test fails if the short list is not made from the newest data.
+4. Read what it prints. Each trail has its miles, side trails, road miles and gaps. Compare them with the table below.
+5. Run `npm test`, open the map, and look at each trail that changed.
+6. Raise the version, as AGENTS.md says, and put the new date in *Last refreshed*.
 
 To try one trail without writing anything: `python scripts/build_neighbor.py NY devils-path`.
 
@@ -36,10 +36,16 @@ someone planned at mile 12 can end up beside the trail. So refresh when there is
 
 ## How it fits together
 
-- `scripts/neighbors.py` is the list of trails: name, area, link, and which OpenStreetMap relations make up the line. **To add a
+- `scripts/neighbors.py` is the list of trails in 18 states of the East: name, area, link, and which OpenStreetMap relations make up the line. **To add a
   trail, add a line there** and run its state. Its id may never change, because trips are saved under it.
+- `scripts/states/xx.json` is the same for each of the other states, with the camping rules, the source of each and the day when somebody read it.
+  [Its README](scripts/states/README.md) says what goes in, and `python scripts/check_state.py xx` finds mistakes.
+- A big state has several files, such as `near-ca.js` and `near-ca2.js`, because a phone should not have to load all of it at once.
 - `scripts/build_neighbor.py` does the rest for one state, and writes one file with everything about it.
-- `join.js` adds those files to Pennsylvania's when the map opens. Pennsylvania's own files stay as they are.
+- `join.js` adds those files to Pennsylvania's. Pennsylvania's own files stay as they are.
+- **The map does not start with all of it.** `data/index.js` has a rough line of each trail, its guide, and what the list, the filters and
+  the search have to know. The file of a state comes when someone opens a trail there, comes close to one on the map, or has a trip, a
+  favorite or a saved map there. What `index.js` says about a trail is counted by `ask.js` itself, so both always agree.
 - `CAMPING` in `neighbors.py` has the camping rules, with their sources. It is written by hand.
 
 ### Side trails, and trails off the side trails
@@ -58,99 +64,32 @@ It leaves out bicycle paths, paths over 16 miles, paths under about 260 feet, an
 | --- | --- | --- |
 | Routes, side trails, places, road walks | OpenStreetMap, from the daily state extracts of download.geofabrik.de | `scripts/extracts.py`. A trail that runs through another state needs that state's extract too: see `EXTRACTS` in `build_neighbor.py` |
 | Heights | USGS 3DEP | A sample every 0.025 mile |
-| Streams, rivers and lakes | USGS NHDPlus HR | Asked for in boxes, which is much quicker than along a line. The ratings were set with stream gauges in Pennsylvania only |
+| Streams, rivers and lakes | USGS NHDPlus HR, as one file for each river basin | `scripts/rivers.py` gets the basins that the trails cross. The server of USGS has the same maps, but it was down for hours. How they are rated is below, under *Water* |
 | Whose land it is | USGS PAD-US 4.1, the layer `Fee_Managers_PADUS` | It misses some land. Where it knows nothing, the page says so |
 | State borders | US Census Bureau, TIGERweb | Cut trails at the state line |
 | Towns in questions | US Census Bureau gazetteer, in `build_towns.py` | A town in Pennsylvania wins over one with the same name elsewhere |
 | Popularity | Wikipedia page views | Over the same 12 months as Pennsylvania's. Run `build_popularity.py` first |
+| Popularity of trails without an article | iNaturalist Research-grade Observations, by way of [GBIF](https://doi.org/10.15468/ab3s5x), CC BY-NC 4.0 | How many different people recorded a plant or an animal within 100 meters since 2021. Only the counts are published, no names or places. See *The estimated stars* |
+
+### Water
+
+`rate` in `scripts/streams.py` is for Pennsylvania, and was set with 224 stream gauges there. Outside of it that rule is dangerous: in the rest of the
+country the streams that it calls *always has water* had a dry day in 15% of the summers, and in one basin in Arizona in 68%. So the other states have
+`rate_elsewhere`:
+
+- A stream that the map calls ephemeral, and a lake that it calls intermittent, are left out. An intermittent stream is always *often dry*.
+- Where a stream has half a cubic foot a second or more for each square mile that drains to it, Pennsylvania's limits count.
+- In a drier place only the amount of water counts: 100 cubic feet a second for *reliable*, and 20 for *small stream*. Nothing there is rated higher.
+- In the river basins in `scripts/parched.json` everything gets one level less, because the gauges there show more dry summers than the rule expects.
+
+`python scripts/gauges.py` compares the rule with the daily records of all gauges in the river basins that the map uses, and writes that file. Run it
+after new basins came in and before you build a state. The last time, on December 30, 2026, it had 2,994 gauges in 119 of the 133
+basins: a dry day in 0.6% of the summers for rivers, 5.6% for reliable, 15.2% for small streams and 44.9% for the lowest rating. 19 basins get one level less. It cannot see springs, or a stream without a gauge.
 
 ## The trails
 
-OpenStreetMap's number is that of the route: `https://www.openstreetmap.org/relation/` and the number.
-
-### New York
-
-23 trails, 469 side trails and 257 paths off those. Last refreshed on December 28, 2026.
-
-| Trail | Id | Miles | Known gaps, in miles | OpenStreetMap |
-| --- | --- | --- | --- | --- |
-| Appalachian Trail (New York) | `appalachian-ny` | 87.9 | none | 2007688 |
-| Northville-Placid Trail | `northville-placid` | 137 | none | 4286650 |
-| Cranberry Lake 50 | `cranberry-lake` | 48.8 | none | 7580730 |
-| Finger Lakes Trail (Allegany region) | `finger-lakes-allegany` | 97.5 | none | 12725656 |
-| Finger Lakes Trail (western region) | `finger-lakes-west` | 133 | none | 12725657 |
-| Finger Lakes Trail (eastern region) | `finger-lakes-east` | 155 | none | 12725658 |
-| Finger Lakes Trail (Catskill region) | `finger-lakes-catskills` | 182 | none | 12725661 |
-| Crystal Hills Trail | `crystal-hills` | 46.7 | none | 11366018 |
-| Bristol Hills Trail | `bristol-hills` | 53.5 | none | 3630775 |
-| Letchworth Trail | `letchworth` | 24.7 | none | 12728272 |
-| Onondaga Trail | `onondaga` | 37.7 | none | 5143274 |
-| Link Trail | `link` | 36.0 | 1.27 | 4856726 |
-| Long Path | `long-path` | 371 | 4.82, 8.35, 1.97, 0.24 | 919642 |
-| Devil’s Path | `devils-path` | 22.0 | none | 5461814 |
-| Escarpment Trail | `escarpment` | 22.0 | none | 3971080 |
-| Shawangunk Ridge Trail | `shawangunk-ridge` | 64.2 | none | 3934864 |
-| Highlands Trail (New York) | `highlands-ny` | 42.0 | none | 6335422 |
-| Ramapo-Dunderberg Trail | `ramapo-dunderberg` | 21.2 | 0.35 | 5485397 |
-| Suffern-Bear Mountain Trail | `suffern-bear-mountain` | 21.6 | none | 4266621 |
-| Taconic Crest Trail | `taconic-crest` | 18.6 | none | 7041837 |
-| South Taconic Trail | `south-taconic` | 14.9 | none | 11160927 |
-| Westside Overland Trail | `westside-overland` | 27.0 | none | 18618250 |
-| Paumanok Path | `paumanok` | 120 | none | 12900097 |
-
-### New Jersey
-
-3 trails, 136 side trails and 87 paths off those. Last refreshed on December 28, 2026.
-
-| Trail | Id | Miles | Known gaps, in miles | OpenStreetMap |
-| --- | --- | --- | --- | --- |
-| Appalachian Trail (New Jersey) | `appalachian-nj` | 67.9 | none | 2007688, 18326382 |
-| Batona Trail | `batona` | 52.7 | none | 4129027 |
-| Highlands Trail (New Jersey) | `highlands-nj` | 124 | 0.13, 0.13 | 6335422 |
-
-### Maryland, with Delaware
-
-8 trails, 99 side trails and 54 paths off those. Last refreshed on December 28, 2026.
-
-| Trail | Id | Miles | Known gaps, in miles | OpenStreetMap |
-| --- | --- | --- | --- | --- |
-| Appalachian Trail (Maryland) | `appalachian-md` | 39.8 | none | 18330829 |
-| Catoctin Trail | `catoctin` | 26.6 | none | 6249386 |
-| C&O Canal Towpath | `co-canal` | 179 | 0.72, 0.31, 0.56, 0.13 | Paths by name, in a box |
-| Green Ridge Trail | `green-ridge` | 22.1 | none | 11490616 |
-| Big Savage Mountain Trail | `big-savage` | 16.4 | none | 14870713 |
-| Meadow Mountain Trail | `meadow-mountain` | 11.7 | none | 14870804 |
-| Tuscarora Trail (Maryland and West Virginia) | `tuscarora-south` | 69.9 | none | 10449263 |
-| Mason-Dixon Trail (Maryland and Delaware) | `mason-dixon-south` | 73.1 | 0.86 | 1820324 |
-
-### West Virginia
-
-5 trails, 50 side trails and 6 paths off those. Last refreshed on December 28, 2026.
-
-| Trail | Id | Miles | Known gaps, in miles | OpenStreetMap |
-| --- | --- | --- | --- | --- |
-| North Fork Mountain Trail | `north-fork-mountain` | 21.6 | 1.29 | Paths by name, in a box |
-| Dolly Sods Wilderness | `dolly-sods` | 20.4 | none | Paths by name, in a box |
-| Otter Creek Wilderness | `otter-creek` | 23.4 | 0.17 | Paths by name, in a box |
-| Seneca Creek Backcountry | `seneca-creek` | 20.4 | none | Paths by name, in a box |
-| Cranberry Wilderness | `cranberry` | 17.7 | none | Paths by name, in a box |
-
-### Ohio
-
-10 trails, 84 side trails and 43 paths off those. Last refreshed on December 28, 2026.
-
-| Trail | Id | Miles | Known gaps, in miles | OpenStreetMap |
-| --- | --- | --- | --- | --- |
-| Shawnee Backpack Trail | `shawnee-backpack` | 36.4 | none | 9690607 |
-| Burr Oak Lakeview Trail | `burr-oak` | 21.2 | none | 17557030 |
-| Wildcat Hollow Trail | `wildcat-hollow` | 14.5 | none | 17557029 |
-| Zaleski Backpack Trail | `zaleski` | 16.6 | none | 12876085, 12876137, 12876119 |
-| Logan Trail | `logan-trail` | 16.6 | none | 19442214, 19442276 |
-| Vesuvius Backpack Trail | `vesuvius` | 16.1 | none | 9433514 |
-| Archers Fork Trail | `archers-fork` | 13.1 | 0.18 | Paths by name, in a box |
-| Steve Newman Worldwalker Perimeter Trail | `east-fork` | 31.3 | none | 17484306 |
-| Buckeye Trail (Old Man’s Cave section) | `buckeye-hocking` | 52.7 | none | 2104521 |
-| Buckeye Trail (New Straitsville section) | `buckeye-straitsville` | 61.0 | none | 7357823 |
+[SOURCES.md](SOURCES.md) lists every trail outside Pennsylvania with its miles, its holes, the numbers of its routes in OpenStreetMap, the pages behind its text,
+and what was left out. A script writes it.
 
 ### Pennsylvania
 
@@ -158,10 +97,13 @@ The list of its 29 trails is in `scripts/build_trails.py`. 335 paths that branch
 
 ## What is missing, and why
 
-- **Virginia and Massachusetts.** Virginia does not border Pennsylvania, so the Tuscarora Trail stops at its line.
-- **Allegheny Trail (West Virginia).** OpenStreetMap has it only in scattered pieces. Look again at a refresh.
-- **The rest of the Buckeye Trail (Ohio).** It goes around the whole state in sections, much of it on roads. Two sections in the
-  southeast are here. Each other one has a relation of its own and can be added with one line.
+- **Arizona, Arkansas, Colorado, Idaho, Minnesota, Missouri, Montana, Nevada, New Mexico, Oklahoma, Utah, Washington, Wisconsin and Wyoming.** Their trails are listed in `scripts/states/`, but not built yet. The test of `tests/neighbors.test.js` names them too.
+- **Alaska and Hawaii.** Nobody has looked at those yet.
+- **Sunapee-Ragged-Kearsarge Greenway (New Hampshire).** Its club does not allow camping anywhere on it.
+- **Walks near cities and rail trails,** such as the Bay Circuit Trail near Boston. They are long, but run from town to town.
+- **Pieces of the long trails that OpenStreetMap does not have.** `python scripts/whole.py` compares each long trail with its whole route there, and
+  says what is missing by state. It has not been run for this version yet, because 14 states are still missing.
+- **Streams on Isle Royale (Michigan).** The stream maps of USGS for Lake Superior have none on the island, only lakes. The Greenstone Ridge Trail and the Feldtmann Loop show those.
 - **Harriman's many trails.** Two are main trails here. The others are side trails.
 - **Finger Lakes Trail.** It is in OpenStreetMap by region, and so it is here.
 - **Polluted streams.** Only Pennsylvania's list is used. The pages of the other states say that there is none.
@@ -169,9 +111,8 @@ The list of its 29 trails is in `scripts/build_trails.py`. 335 paths that branch
 
 ## Camping rules
 
-Checked on December 28, 2026, each with its page in `CAMPING`: the Appalachian Trail in three states, the C&O Canal, New York's
-state land, private land on the Finger Lakes Trail, Maryland's Savage River State Forest, and Ohio's three backpack trails in state
-forests (Shawnee, Zaleski, Logan).
+Checked on December 28 and 29, 2026, each with its page in `CAMPING`. A trail without an entry there has not been checked, and its page
+says so.
 
 Not checked yet, so their pages say that you have to ask:
 
@@ -179,6 +120,10 @@ Not checked yet, so their pages say that you have to ask:
 - **Green Ridge State Forest in Maryland, and Ohio's state parks (Burr Oak, East Fork).** We did not find a page with the rule. The site
   ohiodnr.gov answers scripts with *404*, so those two trails have no link.
 - **Batona Trail, Harriman and Bear Mountain, Long Island and the Taconics.** Not found yet.
+- **Rhode Island, the state parks of Maine and Tennessee, and the national forests in the South.** Their sites answer scripts with *403*.
+  Open them in a browser.
+- **The Appalachian Trail in Georgia, North Carolina and Tennessee.** The page of the Appalachian Trail Conservancy is so long that we could
+  read only a summary of its last part. Read those entries again first. Georgia requires bear canisters from January 1, 2027.
 
 To add one, read the agency's own page, put the rule and the link into `CAMPING`, and run the state again.
 
@@ -191,7 +136,28 @@ To add one, read the agency's own page, put the rule and the link into `CAMPING`
 - **Do not use overpass-api.de for whole states.** We tried, and it stopped answering. Pennsylvania's older scripts still use it, for a few
   requests. It answers *406* to a program that does not say what it is.
 - An extract ends at the state line. A trail's way through a state without an extract shows up as a gap in this one.
-- **The stream maps of USGS are often slow or down.** With `nowater` at the end, `build_neighbor.py` leaves the streams out, so that you can
-  go on with the rest. Run it again without that before you publish: a test fails if a state has no streams.
-- Wikipedia counts a redirect apart. Use the exact name of the article. *Link Trail* leads to Pennsylvania's Standing Stone Trail, and *North
-  Fork Mountain* and *Devil's Path* are about mountains, so the popularity of those trails is not known.
+- **The servers of USGS are often slow or down.** That is why the streams come as files. Heights and land still come from a server, and
+  answers are kept. It refuses long questions with *403*, so ask in small parts.
+- With `nowater` at the end, `build_neighbor.py` leaves the streams out, for trying things. A test fails if a state has no streams.
+- Wikipedia counts a redirect apart. Use the exact name of the article. *Link Trail* leads to Pennsylvania's Standing Stone Trail, *North
+  Fork Mountain* is about the mountain, and *Mohawk Trail* is about an old route in Massachusetts and not the trail in Connecticut.
+- GBIF refuses a shape with many more than 140 corners with *400*, and too many requests with *429*. `build_people.py` does two at a time.
+- The site of the Pinhoti Trail Alliance has been taken over by advertising for gambling. Do not link to it.
+- **A trail that is closed for repairs** has `highway=construction` in OpenStreetMap, and what it was in `construction`. It is not a road. The tag can
+  also be months behind: in December 2026 the stairs at the footbridge of Harpers Ferry still had it, though they opened on
+  [November 20](https://www.nps.gov/choh/planyourvisit/byron-bridge.htm). So look at the page of the park before you write a note, as for the
+  North Kaibab Trail, which really was closed.
+- **The trail map of USGS** answers a search for a name with *403*. Ask it for an area and look for the name yourself, as `national` in
+  `scripts/build_neighbor.py` does.
+- **A point in `stops` that is beside the path** makes a trail too short, and nothing says so: the route starts at the nearest spot. That cost
+  the Appalachian Trail 12 miles at Bly Gap and one at Damascus. `python scripts/check_stops.py` finds such points.
+- **Loops whose paths have other names in OpenStreetMap** need `stops` at each junction, `ways` with an empty pattern, and `part`. Then the script takes
+  the shortest mapped way from one stop to the next. Compare the miles with the official ones, because it can take a shortcut.
+
+### The estimated stars
+
+Wikipedia has no article about many trails, or only one about the whole trail of which the map shows a piece. Their stars are an estimate
+from the people who recorded plants and animals along them. We tried it first on the trails that have both numbers. The order of the two
+agrees by 0.71, where 1 is the same order, and miles alone would give 0.63. Half of the estimates are off by less than half a star, and the worst
+by 2.2. People per mile was much worse (0.32), so it was not used. A trail in a park beside a city comes out too high, because many of the
+people there are not hiking the trail. So the map shows an estimate in a dashed box and says where it is from.

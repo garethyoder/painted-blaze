@@ -12,7 +12,9 @@ const GROUND = png(129, 200, 0), PAPER = png(214, 226, 200);
 async function open(page, { id = "old-loggers", path = "./" } = {}) {
   const errors = [];
   // WebKit also reports a request as an error that ended because the page was left. The app has dealt with it by then.
-  page.on("pageerror", (e) => { if (!/^Fetch API cannot load \S+ due to access control checks/.test(e.stack)) errors.push(e.stack); });
+  // The simulated iPhone calls a file that did not come an error of the page, without a stack.
+  const away = (e) => /^Fetch API cannot load \S+ due to access control checks/.test(e.stack) || !e.stack && /^(Response served by service worker is an error|Cannot load \S*)$/.test(e.message);
+  page.on("pageerror", (e) => { if (!away(e)) errors.push(e.stack || e.message); });
   page.on("console", (m) => { if (m.type() === "error" && !/Failed to load resource|access control|due to|ERR_/.test(m.text())) errors.push(m.text()); });
   await page.addInitScript(([ground, paper]) => {
     const real = window.fetch, bytes = (text) => Uint8Array.from(atob(text), (c) => c.charCodeAt(0));

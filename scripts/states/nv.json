@@ -1,0 +1,679 @@
+{
+  "state": "NV",
+  "checked": "2026-12-30",
+  "trails": {
+    "ruby-crest": {
+      "name": "Ruby Crest National Recreation Trail",
+      "where": "The Ruby Mountains in the northeast, from the end of Lamoille Canyon Road to Green Mountain Trailhead near Harrison Pass",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/ruby-crest-national-recreation-trail",
+      "rel": [
+        19418753
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "",
+      "miles": 33,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/ruby-crest-national-recreation-trail",
+      "wikipedia": "Ruby Crest National Recreation Trail",
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. Campfires are banned outside developed campgrounds when it is dry, as from June to October 2026: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ],
+        [
+          "Fires in the Ruby Mountains and Jarbidge in 2026, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/ruby-crest-national-recreation-trail",
+        "https://www.nrtapplication.org/trails/ruby-crest-trail",
+        "https://wilderness.net/visit-wilderness/?ID=505",
+        "https://www.recreation.gov/camping/campgrounds/232091",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+      ]
+    },
+    "toiyabe-crest": {
+      "name": "Toiyabe Crest National Recreation Trail",
+      "where": "The Toiyabe Range in the middle of Nevada, from South Twin River through the Arc Dome Wilderness and over Ophir Summit to Kingston Canyon",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/toiyabe-crest-national-recreation-trail",
+      "ways": [
+        "^toiyabe crest",
+        [
+          38.7,
+          -117.6,
+          39.32,
+          -117.05
+        ]
+      ],
+      "stops": [
+        [
+          -117.24129,
+          38.88842
+        ],
+        [
+          -117.16603,
+          39.2437
+        ]
+      ],
+      "blaze": "",
+      "note": "Older pages say 72 miles",
+      "miles": 62.7,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/toiyabe-crest-national-recreation-trail",
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. When it is dry, campfires are banned outside developed campgrounds: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/toiyabe-crest-national-recreation-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/kingston-trailhead",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/northsouth-twin-trailhead",
+        "https://www.nrtapplication.org/trails/toiyabe-crest-trail",
+        "https://wilderness.net/visit-wilderness/?ID=16",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      ]
+    },
+    "mount-charleston-loops": {
+      "name": "Mount Charleston National Recreation Trail",
+      "where": "Spring Mountains near Las Vegas, up the South Loop from Cathedral Rock to Charleston Peak and down the North Loop to Deer Creek Highway",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/mt-charleston-national-recreation-trail-south-loop",
+      "rel": [
+        19733488,
+        21635231
+      ],
+      "stops": [
+        [
+          -115.64591,
+          36.25625
+        ],
+        [
+          -115.61177,
+          36.30888
+        ]
+      ],
+      "blaze": "",
+      "note": "The two ends are at different roads. Trail Canyon and Mary Jane Falls nearby are closed since the storm of 2023",
+      "miles": 20,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/north-loop-trail",
+      "wikipedia": null,
+      "camp": "You need no permit. Camp 100 feet or more from water, not near trailheads or picnic areas, and a mile or more from campgrounds. The forest also asks for 100 feet from trails. No campfires at any time in the Mt. Charleston Wilderness: bring a stove. No more than 14 days, and please no more than 12 people.",
+      "allow": {
+        "Toiyabe": "yes",
+        "Charleston Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Mt. Charleston Wilderness, from the Bureau of Land Management",
+          "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf"
+        ],
+        [
+          "Camping in the Spring Mountains, from the partner of the Forest Service there",
+          "https://www.gomtcharleston.com/dispersed-camping/"
+        ],
+        [
+          "What is closed now",
+          "https://www.gomtcharleston.com/spring-mountains-weekly-update/"
+        ],
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/mt-charleston-national-recreation-trail-south-loop",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/north-loop-trail",
+        "https://www.gomtcharleston.com/mount-charleston-national-recreation-trailsouth-loop/",
+        "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf",
+        "https://www.gomtcharleston.com/dispersed-camping/",
+        "https://www.gomtcharleston.com/spring-mountains-weekly-update/",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+      ]
+    },
+    "baker-johnson-lakes": {
+      "name": "Baker and Johnson Lakes Loop",
+      "where": "Great Basin National Park, from Baker Creek Trailhead past both lakes",
+      "link": "https://www.nps.gov/thingstodo/backpack-baker-johnson.htm",
+      "ways": [
+        "^(?:baker lake|baker creek|johnson lake|johnson-baker|baker.{1,5}johnson|south fork (?:of )?baker|johnson pass|timber creek)",
+        [
+          38.91,
+          -114.34,
+          39.0,
+          -114.2
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "",
+      "miles": 11.7,
+      "miles_from": "https://www.nps.gov/thingstodo/backpack-baker-johnson.htm",
+      "wikipedia": null,
+      "camp": "First get a free permit at one of the visitor centers. There is no quota. Camp 100 feet or more from the trail, water and old mines, and a quarter of a mile or more from trailheads, roads and other camps. No more than 14 days, and 12 people. No fires above 10,000 feet, and both lakes are higher. Keep food in a hard container that animals cannot open. No pets.",
+      "allow": {
+        "Great Basin National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules for the backcountry, from the National Park Service",
+          "https://www.nps.gov/grba/learn/management/backcountry-regulations.htm"
+        ],
+        [
+          "Permits of the park",
+          "https://www.nps.gov/grba/planyourvisit/permits-reservations.htm"
+        ],
+        [
+          "All rules of the park",
+          "https://www.nps.gov/grba/learn/management/superintendent-s-compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/backpack-baker-johnson.htm",
+        "https://www.nps.gov/grba/learn/management/backcountry-regulations.htm",
+        "https://www.nps.gov/grba/planyourvisit/permits-reservations.htm",
+        "https://www.nps.gov/grba/learn/management/superintendent-s-compendium.htm"
+      ]
+    },
+    "santa-rosa-summit": {
+      "name": "Summit Trail (Santa Rosa Range)",
+      "where": "Santa Rosa-Paradise Peak Wilderness north of Winnemucca, from Rebel Creek to Buffalo Canyon",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/summit-trail",
+      "ways": [
+        "^summit trail",
+        [
+          41.3,
+          -117.9,
+          41.8,
+          -117.45
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Only its southern part, 16 of 28 miles, is on a public map",
+      "miles": 27.8,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/summit-trail",
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. Campfires are banned when it is dry, as from July to October 2026: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ],
+        [
+          "Fires in the Santa Rosa Range in 2026, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-santa-rosa-ranger-district"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/summit-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/buffalo-creek-trailhead",
+        "https://wilderness.net/visit-wilderness/?ID=532",
+        "https://travelnevada.com/parks-recreational-areas/santa-rosa-paradise-peak-wilderness/",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-santa-rosa-ranger-district"
+      ]
+    },
+    "mount-jefferson-nv": {
+      "name": "Pine Creek and Mount Jefferson Trails",
+      "where": "Alta Toquima Wilderness in the middle of Nevada, from Pine Creek Trailhead over the south summit of Mount Jefferson to Jefferson Summit",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/mount-jefferson-trail",
+      "rel": [
+        9149436
+      ],
+      "stops": [
+        [
+          -116.85188,
+          38.79551
+        ],
+        [
+          -116.9406,
+          38.69229
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "A part of the American Discovery Trail",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. When it is dry, campfires are banned outside developed campgrounds: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/mount-jefferson-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/pine-creek-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/jefferson-summit-trailhead",
+        "https://discoverytrail.org/western-states",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      ]
+    },
+    "twin-rivers-loop": {
+      "name": "North and South Twin River Loop",
+      "where": "Arc Dome Wilderness in the Toiyabe Range, up the North Twin River and back along the South Twin on the Toiyabe Crest Trail",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/north-twin-river-trail",
+      "ways": [
+        "",
+        [
+          38.8,
+          -117.37,
+          38.93,
+          -117.22
+        ]
+      ],
+      "blaze": "",
+      "note": "Almost a loop: the two trailheads are about a mile apart",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. When it is dry, campfires are banned outside developed campgrounds: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/north-twin-river-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/twin-rivers-connector-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/northsouth-twin-trailhead",
+        "https://wilderness.net/visit-wilderness/?ID=16",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      ],
+      "stops": [
+        [
+          -117.2542,
+          38.8945
+        ],
+        [
+          -117.3005,
+          38.8898
+        ],
+        [
+          -117.2933,
+          38.8506
+        ],
+        [
+          -117.2413,
+          38.8884
+        ]
+      ],
+      "part": true
+    },
+    "bonanza": {
+      "name": "Bonanza Trail",
+      "where": "Spring Mountains near Las Vegas, from Cold Creek along the ridge and behind McFarland Peak to the Bristlecone Trail",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/bonanza-trail",
+      "rel": [
+        20165482
+      ],
+      "stops": [
+        [
+          -115.74078,
+          36.38221
+        ],
+        [
+          -115.69653,
+          36.31126
+        ]
+      ],
+      "blaze": "",
+      "note": "It ends at the Bristlecone Trail. The upper trailhead of that one is closed since the storm of 2023, the lower one is open",
+      "miles": 13.6,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/bonanza-trail",
+      "wikipedia": null,
+      "camp": "You need no permit. Camp 100 feet or more from water, not near trailheads or picnic areas, and a mile or more from campgrounds. The forest also asks for 100 feet from trails. No campfires at any time in the Mt. Charleston Wilderness: bring a stove. No more than 14 days, and please no more than 12 people.",
+      "allow": {
+        "Toiyabe": "yes",
+        "Charleston Wilderness": "yes"
+      },
+      "camp_links": [
+        [
+          "Mt. Charleston Wilderness, from the Bureau of Land Management",
+          "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf"
+        ],
+        [
+          "Camping in the Spring Mountains, from the partner of the Forest Service there",
+          "https://www.gomtcharleston.com/dispersed-camping/"
+        ],
+        [
+          "What is closed now",
+          "https://www.gomtcharleston.com/spring-mountains-weekly-update/"
+        ],
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/bonanza-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/bonanza-trailhead",
+        "https://www.blm.gov/sites/blm.gov/files/uploads/Programs_NationalConservationLands_WildernessAreas_NV_Mt.%20Charleston%20Wilderness%20Fact%20Sheet%20Web%20Opt.pdf",
+        "https://www.gomtcharleston.com/dispersed-camping/",
+        "https://www.gomtcharleston.com/spring-mountains-weekly-update/",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+      ]
+    },
+    "east-fork-jarbidge": {
+      "name": "East Fork Jarbidge River Trail",
+      "where": "Jarbidge Wilderness near the Idaho line, from the Three Day Creek Trail through the whole wilderness to Chalk Basin Road",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/east-fork-jarbidge-river-trail",
+      "ways": [
+        "^east fork (?:of the )?jarbidge",
+        [
+          41.55,
+          -115.6,
+          42.0,
+          -115.1
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "",
+      "miles": 26.3,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/east-fork-jarbidge-river-trail",
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. Campfires are banned outside developed campgrounds when it is dry, as from June to October 2026: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ],
+        [
+          "Fires in the Ruby Mountains and Jarbidge in 2026, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/east-fork-jarbidge-river-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/three-day-creek-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+      ]
+    },
+    "jarbidge-river": {
+      "name": "Jarbidge River Trail",
+      "where": "Jarbidge Wilderness, from Snowslide Gulch Trailhead south of Jarbidge past Jarbidge Lake to the East Fork Jarbidge River Trail",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/jarbidge-river-trail",
+      "ways": [
+        "^(?:west fork (?:of the )?)?jarbidge river",
+        [
+          41.55,
+          -115.6,
+          42.0,
+          -115.1
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "",
+      "miles": 10.7,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/jarbidge-river-trail",
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. Campfires are banned outside developed campgrounds when it is dry, as from June to October 2026: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ],
+        [
+          "Fires in the Ruby Mountains and Jarbidge in 2026, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/jarbidge-river-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/stage-1-fire-restrictions-mountain-city-ruby-mountains-jarbidge-ranger"
+      ]
+    },
+    "hendrys-creek": {
+      "name": "Hendrys Creek Trail",
+      "where": "Mount Moriah Wilderness in the Snake Range, up to the high plateau of The Table",
+      "link": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/hendrys-creek-trail",
+      "ways": [
+        "^hendr(?:y.?s?|ies) creek",
+        [
+          39.12,
+          -114.35,
+          39.38,
+          -113.98
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "",
+      "miles": 9.9,
+      "miles_from": "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/hendrys-creek-trail",
+      "wikipedia": null,
+      "camp": "Use a campsite that is there already, 100 feet or more from trails and water. Groups of 15 people at most, and no more than 14 days in any 30. When it is dry, campfires are banned outside developed campgrounds: look at the fire restrictions first.",
+      "allow": {
+        "Humboldt": "yes",
+        "Toiyabe": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness areas of the forest, from the Forest Service",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness"
+        ],
+        [
+          "Its limit of 14 days",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide"
+        ],
+        [
+          "Its fire restrictions",
+          "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/hendrys-creek-trail",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/hampton-creek-trail",
+        "https://wilderness.net/visit-wilderness/?ID=395",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/wilderness",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/alerts/camping-occupancy-and-use-restrictions-14-day-camping-limit-forest-wide",
+        "https://www.fs.usda.gov/r04/humboldt-toiyabe/fire/fire-restrictions"
+      ]
+    },
+    "hidden-forest": {
+      "name": "Hidden Forest Trail",
+      "where": "Desert National Wildlife Refuge north of Las Vegas, up Deadman Canyon to the Hidden Forest Cabin",
+      "link": "https://www.fws.gov/story/2022-03/discover-hidden-forest-cabin",
+      "ways": [
+        "",
+        [
+          36.45,
+          -115.4,
+          36.72,
+          -115.02
+        ]
+      ],
+      "blaze": "",
+      "note": "The refuge says that the only reliable water is the spring near the cabin, and that its flow varies",
+      "miles": 5.6,
+      "miles_from": "https://www.fws.gov/story/2022-03/discover-hidden-forest-cabin",
+      "wikipedia": null,
+      "camp": "You need no permit. Camp 100 yards or more from springs and from the water places for animals. No campfires, not even at the cabin: bring a gas stove. The cabin is a historic building and not for sleeping in. Leave nothing there.",
+      "allow": {
+        "Desert National Wildlife Refuge": "yes"
+      },
+      "camp_links": [
+        [
+          "Backpacking in the refuge, from the Fish and Wildlife Service",
+          "https://www.fws.gov/refuge/desert/visit-us/activities/backpacking"
+        ],
+        [
+          "Hidden Forest Cabin, from the Fish and Wildlife Service",
+          "https://www.fws.gov/story/2022-03/discover-hidden-forest-cabin"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.fws.gov/refuge/desert",
+        "https://www.fws.gov/refuge/desert/visit-us/activities/backpacking",
+        "https://www.fws.gov/story/2022-03/discover-hidden-forest-cabin"
+      ],
+      "stops": [
+        [
+          -115.2876,
+          36.6289
+        ],
+        [
+          -115.2081,
+          36.6308
+        ]
+      ],
+      "part": true
+    }
+  },
+  "left_out": [
+    [
+      "American Discovery Trail in Nevada",
+      "Its club says about 520 miles, largely on dirt roads. Its crossing of Mount Jefferson is on the map"
+    ],
+    [
+      "Tahoe Rim Trail",
+      "It is in the file of California, with its Nevada side"
+    ],
+    [
+      "Table Mountain Wilderness, Barley Creek to Morgan Creek",
+      "A crossing of about 20 miles. Nobody could tell whether OpenStreetMap has all of its paths"
+    ],
+    [
+      "Hampton Creek Trail, a loop with Hendrys Creek",
+      "Damaged by fire and flood. It was to be rebuilt by the summer of 2026, and nobody found out whether it is done"
+    ],
+    [
+      "Black Rock Desert",
+      "No long hiking trail there in OpenStreetMap, and none was found"
+    ],
+    [
+      "River Mountains Loop Trail",
+      "A bicycle route around Henderson and Boulder City"
+    ]
+  ],
+  "to_check": [
+    "The site of the Forest Service refused all requests. So everything from its pages is from what the search showed of them",
+    "Toiyabe Crest, Baker and Johnson Lakes, Summit Trail, North and South Twin River, the two Jarbidge trails, Hendrys Creek and Hidden Forest have no relation in OpenStreetMap. The names of their paths are from the agencies, and nobody has checked them in OpenStreetMap, except for the 16 miles of the Toiyabe Crest Trail from South Twin River to the Reese River Trail",
+    "Toiyabe Crest Trail: the Forest Service says 62.7 miles, and its application from 1979 and Wilderness.net say 72. The north end is the Kingston Trailhead as the Forest Service gives it, so the trail in OpenStreetMap may begin a little away from it",
+    "North and South Twin River: no official page gives the length of the loop",
+    "Mount Jefferson: in OpenStreetMap the paths are called FR 31 and FR 30. The Mount Jefferson Trail itself is 15.4 miles and goes on north to Moores Creek, and that part is not here",
+    "Mount Charleston and Bonanza: the mile of distance from campgrounds is from the partner of the Forest Service, for all camping in the Spring Mountains. No page has special rules for camping along the two loops",
+    "Summit Trail: the Forest Service says 27.8 miles, and Travel Nevada 23",
+    "The rules of Great Basin National Park differ a little between its pages: groups of 12 people, which is here, or 15 on one page that only the search showed"
+  ]
+}

@@ -1,0 +1,1141 @@
+{
+  "state": "WA",
+  "checked": "2026-12-30",
+  "trails": {
+    "pacific-crest-wa-south": {
+      "name": "Pacific Crest Trail (southern Washington)",
+      "where": "From the Bridge of the Gods past Mount Adams, the Goat Rocks and Mount Rainier to Snoqualmie Pass",
+      "link": "https://www.pcta.org/discover-the-trail/",
+      "rel": [
+        1285294,
+        1285818
+      ],
+      "stops": [
+        [
+          -121.9029,
+          45.66265
+        ],
+        [
+          -121.4153,
+          47.42713
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The rest of the way to Canada is a trail of its own on this map",
+      "miles": 246.3,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "Fill in the free permit of each wilderness at its trailhead. In the wildernesses of the Gifford Pinchot National Forest, do not camp within 100 feet of this trail or a lake. Camping is forbidden in Shoe Lake Basin and at Snowgrass Flat. Mount Rainier National Park has no camps along this trail: camp in the national forest beside it. For 500 miles or more in one trip, the trail’s association gives one permit for all.",
+      "allow": {
+        "Gifford Pinchot National Forest": "yes",
+        "Mount Rainier National Park": "no"
+      },
+      "camp_links": [
+        [
+          "Local permits, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "Wilderness rules of the Gifford Pinchot National Forest",
+          "https://www.fs.usda.gov/r06/giffordpinchot/wilderness/wilderness-regulations"
+        ],
+        [
+          "Trails of Mount Rainier, from the National Park Service",
+          "https://www.nps.gov/mora/planyourvisit/trails-of-mount-rainier.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.fs.usda.gov/r06/giffordpinchot/wilderness/wilderness-regulations",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-2000-pacific-crest-trail-goat-rocks",
+        "https://www.nps.gov/mora/planyourvisit/trails-of-mount-rainier.htm",
+        "https://www.pcta.org/discover-the-trail/permits/"
+      ]
+    },
+    "pacific-crest-wa-north": {
+      "name": "Pacific Crest Trail (northern Washington)",
+      "where": "From Snoqualmie Pass through the Alpine Lakes, past Glacier Peak and through the North Cascades to the line of Canada",
+      "link": "https://www.pcta.org/discover-the-trail/",
+      "rel": [
+        1296807,
+        1304995,
+        1322978
+      ],
+      "stops": [
+        [
+          -121.4153,
+          47.42713
+        ],
+        [
+          -120.80008,
+          49.00002
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Eight more miles in Canada lead to the road at Manning Park",
+      "miles": 259.4,
+      "miles_from": "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+      "wikipedia": null,
+      "camp": "Fill in the free permit of each wilderness at its trailhead. In the Alpine Lakes Wilderness, fires are forbidden above 4,000 feet west of the crest and above 5,000 feet east of it, and the Forest Service asks for 100 feet from lakes and this trail. In North Cascades National Park, camp only at its camps, with the park’s permit. The association’s permit for 500 miles or more is enough at Six Mile and Bridge Creek camps.",
+      "allow": {
+        "Snoqualmie National Forest": "yes",
+        "Wenatchee National Forest": "yes",
+        "North Cascades National Park": "limited",
+        "Lake Chelan National Recreation Area": "limited"
+      },
+      "camp_links": [
+        [
+          "Local permits, from the Pacific Crest Trail Association",
+          "https://www.pcta.org/discover-the-trail/permits/local-permits/"
+        ],
+        [
+          "The trail in North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/pacific-crest-trail.htm"
+        ],
+        [
+          "Rules of the Alpine Lakes Wilderness",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/alpine-lakes-wilderness-okanogan-wenatchee"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.pcta.org/discover-the-trail/permits/local-permits/",
+        "https://pctmap.net/wp-content/uploads/2023/11/pct_overview_1pg.pdf",
+        "https://www.nps.gov/noca/planyourvisit/pacific-crest-trail.htm",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/alpine-lakes-wilderness-okanogan-wenatchee",
+        "https://www.fs.usda.gov/sites/nfs/files/legacy-media/okanogan-wenatchee/alpine%20lakes%20wild%20regs%20booklet.pdf"
+      ]
+    },
+    "pacific-northwest-wa-northeast": {
+      "name": "Pacific Northwest Trail (northeastern Washington)",
+      "where": "From the line of Idaho through the Selkirks, Northport and the Kettle River Range to Sweat Creek, west of Republic",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/kettle-river-range/",
+      "rel": [
+        3718820,
+        20310625
+      ],
+      "stops": [
+        [
+          -117.0322,
+          48.9459
+        ],
+        [
+          -118.93073,
+          48.61793
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "Some of it follows roads, and some needs a map and a way through brush",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the national forests you may camp along the trail for free. In the Colville National Forest, for at most 14 days at one place. From March to December, food must be out of reach of bears there: 10 feet up and 4 feet out from the tree, or in a bear-proof container. Grizzly bears live here. In the Okanogan National Forest most campfires are forbidden, and so are stoves that burn alcohol or twigs.",
+      "allow": {
+        "Colville National Forest": "yes",
+        "Okanogan National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Kettle River Range, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/kettle-river-range/"
+        ],
+        [
+          "Food storage in the Colville National Forest",
+          "https://www.fs.usda.gov/r06/colville/alerts/food-storage-order"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.pnt.org/pnta/know-before-you-go/selkirk-mountains/",
+        "https://www.pnt.org/pnta/know-before-you-go/kettle-river-range/",
+        "https://www.fs.usda.gov/r06/colville/alerts/food-storage-order",
+        "https://www.fs.usda.gov/r06/colville/alerts/occupancy-and-use-camping-restrictions-order"
+      ]
+    },
+    "pacific-northwest-wa-pasayten": {
+      "name": "Pacific Northwest Trail (Okanogan and Pasayten)",
+      "where": "From Sweat Creek through the Okanogan Highlands, Oroville and the Pasayten Wilderness to Ross Lake",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/",
+      "rel": [
+        3718820
+      ],
+      "stops": [
+        [
+          -118.93073,
+          48.61793
+        ],
+        [
+          -121.01834,
+          48.83706
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The miles around Oroville and Loomis are mostly on roads",
+      "miles": 218,
+      "miles_from": "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/",
+      "wikipedia": null,
+      "camp": "In the national forest you may camp along the trail for free. Fill in the free permit of the Pasayten Wilderness at its trailhead. Stoves that burn alcohol or twigs are forbidden in the Okanogan National Forest. The Loomis conservation area is for the day only. In the Loomis State Forest make fires only in its campgrounds. At Ross Lake, camp only at the camps, with a permit from North Cascades National Park.",
+      "allow": {
+        "Okanogan National Forest": "yes",
+        "Wenatchee National Forest": "yes",
+        "Loomis Natural Resource": "no",
+        "Ross Lake National Recreation Area": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Pasayten Wilderness, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/"
+        ],
+        [
+          "Okanogan Highlands, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/okanogan-highlands/"
+        ],
+        [
+          "The trail in North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/pacific-northwest-trail.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/",
+        "https://www.pnt.org/pnta/know-before-you-go/okanogan-highlands/",
+        "https://www.nps.gov/noca/planyourvisit/pacific-northwest-trail.htm",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee"
+      ]
+    },
+    "pacific-northwest-wa-cascades": {
+      "name": "Pacific Northwest Trail (North Cascades and Puget Sound)",
+      "where": "From Ross Lake over Whatcom Pass, past Mount Baker and over Whidbey Island to the ferry at Coupeville",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/north-cascades/",
+      "rel": [
+        3718820
+      ],
+      "stops": [
+        [
+          -121.01834,
+          48.83706
+        ],
+        [
+          -122.67272,
+          48.15913
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "The western half has many miles on roads. A ferry goes on to Port Townsend",
+      "miles": 266,
+      "miles_from": "https://www.pnt.org/pnta/know-before-you-go/north-cascades/",
+      "wikipedia": null,
+      "camp": "In North Cascades National Park and at Ross Lake, camp only at the camps, with a permit from the park. In the national forest you may camp along the trail for free. On state forest land, camp 200 feet or more from streams. Private land and county parks are for the day only. From Oyster Dome to Coupeville, camp only in campgrounds.",
+      "allow": {
+        "North Cascades National Park": "limited",
+        "Ross Lake National Recreation Area": "limited",
+        "Snoqualmie National Forest": "yes",
+        "State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "The trail in North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/pacific-northwest-trail.htm"
+        ],
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "North Cascades, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/north-cascades/"
+        ],
+        [
+          "Puget Sound, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/puget-sound/"
+        ],
+        [
+          "Camping on state forest land",
+          "https://dnr.wa.gov/recreation/find-your-campsite"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/noca/planyourvisit/pacific-northwest-trail.htm",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.pnt.org/pnta/know-before-you-go/north-cascades/",
+        "https://www.pnt.org/pnta/know-before-you-go/puget-sound/",
+        "https://dnr.wa.gov/recreation/find-your-campsite"
+      ]
+    },
+    "pacific-northwest-wa-olympic": {
+      "name": "Pacific Northwest Trail (Olympic Peninsula)",
+      "where": "From the ferry at Port Townsend over the Olympic Mountains and along the wild coast to Cape Alava",
+      "link": "https://www.pnt.org/pnta/know-before-you-go/olympic-mountains/",
+      "rel": [
+        3718820
+      ],
+      "stops": [
+        [
+          -122.75945,
+          48.11099
+        ],
+        [
+          -124.73168,
+          48.16073
+        ]
+      ],
+      "part": true,
+      "blaze": "",
+      "note": "On the coast, the tide closes some headlands: bring a tide table",
+      "miles": 234,
+      "miles_from": "https://www.pnt.org/pnta/know-before-you-go/olympic-mountains/",
+      "wikipedia": null,
+      "camp": "In Olympic National Park every night needs a permit from Recreation.gov, and a bear canister. Camp a mile or more from roads and trailheads. Around the Seven Lakes Basin, and on the coast north of Sand Point, only at the campsites on your permit. No fires above 3,500 feet, or from Yellow Banks to Wedding Rocks. On state forest land, camp 200 feet or more from streams. Private land and county parks are for the day only.",
+      "allow": {
+        "Olympic National Park": "limited",
+        "Olympic National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "The trail in Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/pacific-northwest-trail.htm"
+        ],
+        [
+          "Wilderness rules of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-regulations.htm"
+        ],
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Camping on state forest land",
+          "https://dnr.wa.gov/recreation/find-your-campsite"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/pacific-northwest-trail.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-regulations.htm",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.pnt.org/pnta/know-before-you-go/olympic-mountains/",
+        "https://www.pnt.org/pnta/know-before-you-go/wilderness-coast/",
+        "https://dnr.wa.gov/recreation/find-your-campsite"
+      ]
+    },
+    "wonderland": {
+      "name": "Wonderland Trail",
+      "where": "Around Mount Rainier, in Mount Rainier National Park",
+      "link": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+      "rel": [
+        4111743
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "A part in the north was closed after the fires of 2026. Ask the park before you plan",
+      "miles": 93,
+      "miles_from": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+      "wikipedia": "Wonderland Trail",
+      "camp": "Camp only at the park’s camps, at the one that your permit names for each night. The permit is required all year and has a fee. Reserve early: there is a lottery for the first dates in February. A third of the permits are kept for people who come to a ranger station the day before or on the day. No fires and no pets. In October 2026 the trail was closed from the Carbon River to Summerland after fires.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "The Wonderland Trail, from the National Park Service",
+          "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm"
+        ],
+        [
+          "Wilderness permits",
+          "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm"
+        ],
+        [
+          "Wilderness rules",
+          "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+        ],
+        [
+          "Trail conditions and closures",
+          "https://www.nps.gov/mora/planyourvisit/trails-and-backcountry-camp-conditions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+        "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+        "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm",
+        "https://www.nps.gov/mora/planyourvisit/trails-and-backcountry-camp-conditions.htm"
+      ]
+    },
+    "loowit": {
+      "name": "Loowit Trail",
+      "where": "Around Mount St. Helens, in the National Volcanic Monument",
+      "link": "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-216-loowit",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 30,
+      "rel": [
+        5632621
+      ],
+      "loop": true,
+      "note": "Little water, deep gullies and loose ground. For people with experience",
+      "miles_from": "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-216-loowit",
+      "camp": "For about 10 miles in the north, between Windy Pass and the South Fork of the Toutle River, camping, fires and leaving the trail are forbidden: walk them in one day. On the rest you may camp, but there are no set campsites. There is room on the south side of the South Fork Toutle, on the Plains of Abraham, and in the south.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Loowit Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-216-loowit"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-216-loowit",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/loowit-trail-216"
+      ]
+    },
+    "olympic-coast-south": {
+      "name": "South Coast Route",
+      "where": "Along the Pacific in Olympic National Park, from Third Beach near La Push to Oil City",
+      "link": "https://www.nps.gov/olym/planyourvisit/south-coast-route.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 17,
+      "rel": [
+        14429346
+      ],
+      "go": "north",
+      "note": "Ladders, ropes and three creeks to ford. Diamond Rock can only be passed at a tide of 2 feet or less",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/south-coast-route.htm",
+      "camp": "Every night needs a permit from Recreation.gov. Camp at the campsites in the trees, or on the sand above the high tide. The main ones are at Third Beach, Scott Creek, Toleak Point and Mosquito Creek. Keep food in a bear canister. Make fires only on the beach, and only of driftwood. No pets.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "South Coast Route, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/south-coast-route.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/south-coast-route.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+      ]
+    },
+    "olympic-coast-north": {
+      "name": "North Coast Route",
+      "where": "Along the Pacific in Olympic National Park, from Rialto Beach past Cape Alava to Shi Shi Beach",
+      "link": "https://www.nps.gov/olym/planyourvisit/north-coast-route.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 35,
+      "rel": [
+        14433336
+      ],
+      "go": "south",
+      "note": "Some headlands can only be passed at low tide, and the Ozette River has to be forded",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/north-coast-route.htm",
+      "camp": "Every night needs a permit from Recreation.gov, and there are few from Yellow Banks to Point of the Arches. Keep food in a bear canister. No camping on the Ozette Reservation, between Cape Alava and the Ozette River. No fires from Yellow Banks to Wedding Rocks. Elsewhere only on the beach, of driftwood. Shi Shi Beach also needs a pass from the Makah Tribe. No pets.",
+      "allow": {
+        "Olympic National Park": "limited",
+        "Ozette": "no"
+      },
+      "camp_links": [
+        [
+          "North Coast Route, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/north-coast-route.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/north-coast-route.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+      ]
+    },
+    "ozette-loop": {
+      "name": "Ozette Loop",
+      "where": "From Lake Ozette on boardwalks to Cape Alava and Sand Point, in Olympic National Park",
+      "link": "https://www.nps.gov/olym/planyourvisit/ozette-loop.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 9.2,
+      "rel": [
+        14426845
+      ],
+      "loop": true,
+      "note": "Short and flat, and well known for a first night on the beach",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/ozette-loop.htm",
+      "camp": "Every night needs a permit from Recreation.gov, and their number is limited all year. The main campsites are at Cape Alava and Sand Point. Keep food in a bear canister. No fires from Wedding Rocks to Yellow Banks, which includes Sand Point. At Cape Alava burn only driftwood. No pets.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Ozette Loop, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/ozette-loop.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/ozette-loop.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+      ]
+    },
+    "hoh-river": {
+      "name": "Hoh River Trail",
+      "where": "From the Hoh Rain Forest to Glacier Meadows, below Mount Olympus",
+      "link": "https://www.nps.gov/olym/planyourvisit/hoh-river-trail.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 17.4,
+      "ways": [
+        "^hoh river trail",
+        [
+          47.82,
+          -123.95,
+          47.9,
+          -123.68
+        ]
+      ],
+      "go": "west",
+      "note": "A rope ladder crosses a washed out slope just before Glacier Meadows",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/hoh-river-trail.htm",
+      "camp": "Every night needs a permit from Recreation.gov. Camp on the gravel bars of the river or at the campsites, such as Five Mile Island, Olympus Guard Station, Lewis Meadow, Elk Lake and Glacier Meadows. Keep food in a bear canister. No fires above Martin Creek. More than six people have to use the group camps.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Hoh River Trail, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/hoh-river-trail.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ],
+        [
+          "Wilderness rules of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-regulations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/hoh-river-trail.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+      ]
+    },
+    "high-divide": {
+      "name": "High Divide and Seven Lakes Basin Loop",
+      "where": "From Sol Duc Falls over the High Divide, in Olympic National Park",
+      "link": "https://www.nps.gov/olym/planyourvisit/high-divide-loop.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 18.2,
+      "ways": [
+        "^(sol duc river|high divide|deer lake) trail",
+        [
+          47.895,
+          -123.835,
+          47.96,
+          -123.72
+        ]
+      ],
+      "loop": true,
+      "note": "Snow lies on the trail until early or mid-July",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/high-divide-loop.htm",
+      "camp": "Camp only at the campsites, at the one on your permit from Recreation.gov. The main ones are Deer Lake, Lunch Lake, Heart Lake and Sol Duc Park. Their number is limited all year, so reserve early. Keep food in a bear canister. No fires above 3,500 feet. Seven people or more have to use the group sites.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "High Divide Loop, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/high-divide-loop.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/high-divide-loop.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+      ]
+    },
+    "enchanted-valley": {
+      "name": "East Fork Quinault River Trail (Enchanted Valley)",
+      "where": "From Graves Creek through the rain forest to Enchanted Valley and Anderson Pass, in Olympic National Park",
+      "link": "https://www.nps.gov/olym/planyourvisit/east-fork-quinault-river-trail.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 18.3,
+      "rel": [
+        15269937
+      ],
+      "go": "west",
+      "note": "In 2026 the road was closed to cars about 6 miles before the trail",
+      "miles_from": "https://www.nps.gov/olym/planyourvisit/east-fork-quinault-river-trail.htm",
+      "camp": "Every night needs a permit from Recreation.gov. Camp at the campsites: Pony Bridge, O’Neil Creek, Pyrites Creek and Enchanted Valley. Many bears live in the valley: keep food in a bear canister, because hanging it is forbidden. Use the fire rings that are there. No fires above 3,500 feet.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "East Fork Quinault River Trail, from the National Park Service",
+          "https://www.nps.gov/olym/planyourvisit/east-fork-quinault-river-trail.htm"
+        ],
+        [
+          "Permits of Olympic National Park",
+          "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/olym/planyourvisit/east-fork-quinault-river-trail.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-reservations.htm",
+        "https://www.nps.gov/olym/planyourvisit/wilderness-trail-conditions.htm"
+      ]
+    },
+    "enchantments": {
+      "name": "Enchantments Traverse",
+      "where": "From Stuart Lake Trailhead over Aasgard Pass to Snow Lakes Trailhead, near Leavenworth",
+      "link": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 18,
+      "rel": [
+        4829792
+      ],
+      "stops": [
+        [
+          -120.8208,
+          47.5278
+        ],
+        [
+          -120.7097,
+          47.5442
+        ]
+      ],
+      "note": "Aasgard Pass rises 1,900 feet in less than a mile",
+      "miles_from": "https://www.wta.org/go-hiking/hikes/enchantment-lakes",
+      "camp": "From May 15 to October 31 camping needs a permit with a fee, and only in the zone on it. Most are drawn in a lottery from February 15 to March 1, and a few each day. Camp only where others have camped before. No fires and no dogs. At most eight people.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Overnight permits for the Enchantments, from the Forest Service",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments-overnight-permits"
+        ],
+        [
+          "The lottery on Recreation.gov",
+          "https://www.recreation.gov/permits/233273"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments-overnight-permits",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/enchantments",
+        "https://www.recreation.gov/permits/233273",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/snow-lakes-trailhead",
+        "https://www.wta.org/go-hiking/hikes/enchantment-lakes"
+      ]
+    },
+    "spider-gap": {
+      "name": "Spider Gap and Buck Creek Pass Loop",
+      "where": "Glacier Peak Wilderness, from Phelps Creek past Lyman Lakes and Suiattle Pass to Trinity",
+      "link": "https://www.wta.org/go-hiking/hikes/spider-gap-buck-creek-pass-loop",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 34,
+      "stops": [
+        [
+          -120.8349,
+          48.0829
+        ],
+        [
+          -120.8764,
+          48.1611
+        ],
+        [
+          -120.8824,
+          48.1697
+        ],
+        [
+          -120.9092,
+          48.1981
+        ],
+        [
+          -120.9784,
+          48.1707
+        ],
+        [
+          -120.8509,
+          48.0721
+        ]
+      ],
+      "note": "Over a steep snowfield without a trail at Spider Gap. The road closes the loop",
+      "miles_from": "https://www.wta.org/go-hiking/hikes/spider-gap-buck-creek-pass-loop",
+      "camp": "Fill in the free wilderness permit at the trailhead. Do not camp within 200 feet of Lyman Lake or a quarter mile of Image Lake. There is little firewood, and the Forest Service asks people to bring a stove. Hang food 10 feet up and 4 feet out from the tree, or keep it in a bear-proof container. ",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Glacier Peak Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/glacier-peak-wilderness-okanogan-wenatchee"
+        ],
+        [
+          "Food storage in the Okanogan-Wenatchee National Forest",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/glacier-peak-wilderness-okanogan-wenatchee",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/trails/upper-lyman-lake-trail",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/trails/buck-creek-trail",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide",
+        "https://www.wta.org/go-hiking/hikes/spider-gap-buck-creek-pass-loop"
+      ],
+      "ways": [
+        "",
+        [
+          48.05,
+          -121.04,
+          48.27,
+          -120.79
+        ]
+      ],
+      "part": true
+    },
+    "ross-lake-east-bank": {
+      "name": "East Bank Trail",
+      "where": "Along Ross Lake from State Route 20 to Hozomeen, in the North Cascades",
+      "link": "https://www.nps.gov/noca/planyourvisit/east-bank-trail.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 31,
+      "rel": [
+        4816505
+      ],
+      "go": "south",
+      "note": "The north end, past Lightning Creek, was closed after a fire in 2026. Ask the park",
+      "miles_from": "https://www.nps.gov/noca/planyourvisit/east-bank-trail.htm",
+      "camp": "Camp only at the camps along the trail, with a permit for each night from North Cascades National Park. Hozomeen Lake is closed in April and May for nesting loons. Hang your food 12 feet up and 5 feet out, or use the camp’s box or a canister.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "East Bank Trail, from the National Park Service",
+          "https://www.nps.gov/noca/planyourvisit/east-bank-trail.htm"
+        ],
+        [
+          "Permits of North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/permits.htm"
+        ],
+        [
+          "Camps and their rules, from North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/wilderness-trip-planner.htm"
+        ],
+        [
+          "Trail conditions and closures",
+          "https://www.nps.gov/noca/planyourvisit/trail-conditions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/noca/planyourvisit/east-bank-trail.htm",
+        "https://www.nps.gov/noca/planyourvisit/trail-conditions.htm",
+        "https://www.nps.gov/noca/planyourvisit/permits.htm",
+        "https://www.nps.gov/noca/planyourvisit/wilderness-trip-planner.htm"
+      ]
+    },
+    "copper-ridge": {
+      "name": "Copper Ridge and Chilliwack River Loop",
+      "where": "North Cascades National Park, from Hannegan Pass near Mount Baker",
+      "link": "https://www.nps.gov/noca/planyourvisit/copper-ridge-trail.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 33.5,
+      "rel": [
+        4813553,
+        4813555,
+        4813554
+      ],
+      "loop": true,
+      "note": "The 5 miles from the trailhead over Hannegan Pass to the loop are walked twice",
+      "miles_from": "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm",
+      "camp": "Camp only at the camps on your permit from North Cascades National Park. On the ridge they are Silesia, Egg Lake and Copper Lake, and they fill early. No fires on the ridge or at Boundary Camp. No pets in the park. The camps at Bear Creek and Little Chilliwack are closed.",
+      "allow": {
+        "North Cascades National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Copper Ridge and Chilliwack River, from the National Park Service",
+          "https://www.nps.gov/noca/planyourvisit/copper-ridge-trail.htm"
+        ],
+        [
+          "Permits of North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/permits.htm"
+        ],
+        [
+          "Camps and their rules, from North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/wilderness-trip-planner.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/noca/planyourvisit/copper-ridge-trail.htm",
+        "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm",
+        "https://www.nps.gov/noca/planyourvisit/permits.htm",
+        "https://www.nps.gov/noca/planyourvisit/wilderness-trip-planner.htm"
+      ]
+    },
+    "devils-dome": {
+      "name": "Devil’s Dome Loop",
+      "where": "Around Jack Mountain, through the Pasayten Wilderness and along Ross Lake",
+      "link": "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 40.4,
+      "rel": [
+        4816569
+      ],
+      "loop": true,
+      "note": "The bridge over Canyon Creek was damaged in 2026: begin at the East Bank Trailhead",
+      "miles_from": "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm",
+      "camp": "Along Ross Lake camp only at the camps, with a permit from North Cascades National Park. In the Pasayten Wilderness fill in the free permit at the trailhead, and choose your own place to camp. Hang food 10 feet up and 4 feet out from the tree, or keep it in a bear-proof container. ",
+      "allow": {
+        "Ross Lake National Recreation Area": "limited",
+        "Okanogan National Forest": "yes",
+        "Wenatchee National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Loop trips, from North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm"
+        ],
+        [
+          "Permits of North Cascades National Park",
+          "https://www.nps.gov/noca/planyourvisit/permits.htm"
+        ],
+        [
+          "Pasayten Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee"
+        ],
+        [
+          "Food storage in the Okanogan-Wenatchee National Forest",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.nps.gov/noca/planyourvisit/loop-backpacks.htm",
+        "https://www.nps.gov/noca/planyourvisit/permits.htm",
+        "https://www.nps.gov/noca/planyourvisit/trail-conditions.htm",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+      ]
+    },
+    "boundary-pasayten": {
+      "name": "Boundary Trail",
+      "where": "Pasayten Wilderness, near the line of Canada, from the southeast corner of the wilderness to the Pacific Crest Trail at Castle Pass",
+      "link": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 73,
+      "rel": [
+        5252516
+      ],
+      "go": "east",
+      "note": "The Pacific Northwest Trail follows most of it",
+      "miles_from": "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee",
+      "camp": "Fill in the free permit of the Pasayten Wilderness at the trailhead. You may camp along the trail. Stoves that burn alcohol or twigs are forbidden in the Okanogan National Forest. Hang food 10 feet up and 4 feet out from the tree, or keep it in a bear-proof container. Grizzly bears are possible, but rare.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Pasayten Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee"
+        ],
+        [
+          "Pasayten Wilderness, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/"
+        ],
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ],
+        [
+          "Food storage in the Okanogan-Wenatchee National Forest",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/pasayten-wilderness-okanogan-wenatchee",
+        "https://www.pnt.org/pnta/know-before-you-go/pasayten-wilderness/",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/alerts/safe-storage-possession-and-handling-food-and-refuse-forestwide"
+      ]
+    },
+    "chelan-lakeshore": {
+      "name": "Lakeshore Trail",
+      "where": "Along Lake Chelan from Prince Creek to Stehekin. A boat goes to both ends",
+      "link": "https://www.nps.gov/places/lakeshore-trail.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 17.2,
+      "rel": [
+        4833636
+      ],
+      "go": "south",
+      "note": "Storms of December 2025 washed out much of it. Ask before you go",
+      "miles_from": "https://www.nps.gov/places/lakeshore-trail.htm",
+      "camp": "You may camp at Prince Creek and Flick Creek, and on the land of the national forest, where there is little flat ground. Moore Point and Cascade Creek campgrounds were closed for the night in 2026, but Orchard Camp above Moore Point was open. Around Stehekin reserve a campsite before you come.",
+      "allow": {
+        "Wenatchee National Forest": "yes",
+        "Lake Chelan National Recreation Area": "limited"
+      },
+      "camp_links": [
+        [
+          "Lakeshore Trail, from the National Park Service",
+          "https://www.nps.gov/places/lakeshore-trail.htm"
+        ],
+        [
+          "Lakeshore Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/trails/lakeshore-trail-1247"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.nps.gov/places/lakeshore-trail.htm",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/trails/lakeshore-trail-1247",
+        "https://www.fs.usda.gov/r06/okanogan-wenatchee/recreation/prince-creek-campground",
+        "https://www.nps.gov/noca/planyourvisit/trail-conditions.htm"
+      ]
+    },
+    "northern-loop-rainier": {
+      "name": "Northern Loop Trail",
+      "where": "North side of Mount Rainier, past Windy Gap, Lake James and Mystic Lake, with a part of the Wonderland Trail",
+      "link": "https://www.nps.gov/mora/planyourvisit/northern-loop.htm",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 45,
+      "rel": [
+        5194394
+      ],
+      "loop": true,
+      "note": "Closed after the fires of 2026 until further notice. Ask the park before you plan",
+      "miles_from": "https://www.nps.gov/mora/planyourvisit/northern-loop.htm",
+      "camp": "Camp only at the park’s camps, at the one that your permit names for each night. The permit is required all year and has a fee. The camps on the loop include Yellowstone Cliffs, Lake James, Fire Creek, Berkeley Park, Granite Creek and Mystic. No fires and no pets. In October 2026 the trail and its camps were closed after a fire.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Northern Loop Trail, from the National Park Service",
+          "https://www.nps.gov/mora/planyourvisit/northern-loop.htm"
+        ],
+        [
+          "Wilderness permits",
+          "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm"
+        ],
+        [
+          "Trail conditions and closures",
+          "https://www.nps.gov/mora/planyourvisit/trails-and-backcountry-camp-conditions.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/mora/planyourvisit/northern-loop.htm",
+        "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+        "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm",
+        "https://www.nps.gov/mora/planyourvisit/trails-and-backcountry-camp-conditions.htm"
+      ]
+    },
+    "kettle-crest": {
+      "name": "Kettle Crest National Recreation Trail",
+      "where": "Colville National Forest, along the Kettle River Range north and south of Sherman Pass",
+      "link": "https://www.fs.usda.gov/r06/colville/recreation/trails/kettle-crest-north-national-recreation-13",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": 44.6,
+      "rel": [
+        18623355,
+        20310625
+      ],
+      "go": "south",
+      "note": "The Pacific Northwest Trail follows a part of it",
+      "miles_from": "https://www.fs.usda.gov/recarea/colville/recarea/?recid=67870",
+      "camp": "You may camp along the trail in the national forest, for at most 14 days at one place. The Forest Service asks people not to camp at the trailhead at Sherman Pass, and forbids campfires there. From March to December hang food 10 feet up and 4 feet out from the tree, or keep it in a bear-proof container.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Food storage in the Colville National Forest",
+          "https://www.fs.usda.gov/r06/colville/alerts/food-storage-order"
+        ],
+        [
+          "How long you may camp in the Colville National Forest",
+          "https://www.fs.usda.gov/r06/colville/alerts/occupancy-and-use-camping-restrictions-order"
+        ],
+        [
+          "Trailhead at Sherman Pass",
+          "https://www.fs.usda.gov/r06/colville/recreation/kettle-crest-trailhead-sherman-pass"
+        ],
+        [
+          "Camping and fees, from the Pacific Northwest Trail Association",
+          "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/colville/recreation/trails/kettle-crest-north-national-recreation-13",
+        "https://www.fs.usda.gov/recarea/colville/recarea/?recid=67870",
+        "https://www.fs.usda.gov/r06/colville/alerts/food-storage-order",
+        "https://www.fs.usda.gov/r06/colville/alerts/occupancy-and-use-camping-restrictions-order",
+        "https://www.fs.usda.gov/r06/colville/recreation/kettle-crest-trailhead-sherman-pass",
+        "https://www.pnt.org/pnta/know-before-you-go/plan-your-trip/permits-fees/"
+      ]
+    },
+    "goat-rocks-loop": {
+      "name": "Goat Ridge and Snowgrass Loop",
+      "where": "Goat Rocks Wilderness near Packwood, past Goat Lake and Snowgrass Flat",
+      "link": "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-96-snowgrass",
+      "blaze": "",
+      "wikipedia": null,
+      "miles": null,
+      "rel": [
+        7838363
+      ],
+      "loop": true,
+      "note": "Very popular in summer, and the campsites fill",
+      "camp": "Fill in the free wilderness permit at the trailhead. No camping at Snowgrass Flat, or within 100 feet of a lake or the Pacific Crest Trail. No fires within a quarter mile of Goat Lake.",
+      "allow": {
+        "*": "yes"
+      },
+      "camp_links": [
+        [
+          "Wilderness rules of the Gifford Pinchot National Forest",
+          "https://www.fs.usda.gov/r06/giffordpinchot/wilderness/wilderness-regulations"
+        ],
+        [
+          "Goat Rocks Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r06/giffordpinchot/recreation/wilderness-goat-rocks"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r06/giffordpinchot/wilderness/wilderness-regulations",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/wilderness-goat-rocks",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-95-goat-ridge",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-96-snowgrass",
+        "https://www.fs.usda.gov/r06/giffordpinchot/recreation/trails/trail-86-lily-basin"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Palouse to Cascades State Park Trail",
+      "A rail trail across the state, known for bicycles and horses"
+    ],
+    [
+      "Olympic Discovery Trail",
+      "A paved trail and roads for bicycles, from Port Townsend to La Push"
+    ],
+    [
+      "Columbia Plateau Trail",
+      "A rail trail"
+    ],
+    [
+      "Klickitat Trail",
+      "A rail trail"
+    ],
+    [
+      "William O. Douglas Trail",
+      "Its rules were not checked for this map yet"
+    ],
+    [
+      "Around Mount Adams",
+      "No trail goes all the way around: the east side has none, and is land of the Yakama Nation that is closed most of the year"
+    ],
+    [
+      "Alpine Lakes traverse",
+      "The Pacific Crest Trail between Snoqualmie Pass and Stevens Pass is on the map"
+    ],
+    [
+      "Shedroof Divide and Salmo-Priest Loop",
+      "No route in OpenStreetMap. In June 2026 the Forest Service called it impassable because of fallen trees"
+    ],
+    [
+      "Elwha and North Fork Quinault traverse",
+      "No route in OpenStreetMap, and the road to the Elwha end is washed out"
+    ],
+    [
+      "Chelan Summit Trail",
+      "Motorcycles use a part of it, and no page tells how long all of it is"
+    ],
+    [
+      "Bailey Range and Ptarmigan Traverse",
+      "Routes for climbers without a trail"
+    ],
+    [
+      "Rainbow and McAlester Pass Loop",
+      "Less known, and partly on the Pacific Crest Trail"
+    ]
+  ],
+  "to_check": [
+    "Pacific Crest Trail: complete in OpenStreetMap from the Columbia to Canada, without a hole. The miles are those of Halfmile’s maps of 2018, because the page of the Pacific Crest Trail Association about Washington refused the request",
+    "Pacific Northwest Trail: the piece in the northeast has a hole of about 3.5 miles in OpenStreetMap between the Kettle Crest and the Thirteen Mile Trail, and one of 0.4 miles near State Route 21. The Kettle Crest Trail South (20310625) is in rel because the main relation lacks it. There is one of 0.3 miles at the coast near La Push. The rest is without a hole",
+    "Pacific Northwest Trail: the pieces from Ross Lake and to Cape Alava do not share a point, on purpose. A ferry of about 5 miles goes from Coupeville to Port Townsend between them. With the same start as the end before it (-122.67272, 48.15913) there would be a gap over the water",
+    "Pacific Northwest Trail: its association gives no miles for the part of the Selkirks in Washington. OpenStreetMap has about 77 from Idaho to Northport, and the association 128 on to Sweat Creek. The point for Sweat Creek is where Forest Road 31 begins, and is not from the association",
+    "Pacific Northwest Trail: the relations tell different colors for lines on maps, and no source for a blaze was found",
+    "The pages of the Forest Service (fs.usda.gov) refused the request. What is from them is only what a search showed: camp_read is \"search\" there",
+    "Wonderland Trail: the closure from the Carbon River to Summerland is from the park’s page of October 16, 2026. The road to the Carbon River and Mowich Lake was closed too, because of the Fairfax Bridge. Look again in the summer of 2027",
+    "Loowit, Enchantments, Spider Gap, Kettle Crest, Goat Rocks, Boundary Trail, Lakeshore Trail: the rules are from what a search showed of pages of the Forest Service. Somebody should open them in a browser",
+    "Kettle Crest and Boundary Trail: that people may camp along them is from the Pacific Northwest Trail Association, which says so of the national forests along its trail",
+    "Hoh River and High Divide: no relation in OpenStreetMap. The names in ways were checked there one by one. The ends of the High Divide Loop at Sol Duc Falls may be up to 200 yards apart, so look whether the loop closes",
+    "Copper Ridge: the 33.5 miles of the park count the 5 miles from the trailhead twice. OpenStreetMap has about 23 miles for the loop alone",
+    "Northern Loop: the 45 miles of the park begin at the entrance at the Carbon River, with 6.7 miles there and back. OpenStreetMap has 26.9 miles for the loop alone",
+    "North Coast: the 35 miles are 20 from Rialto Beach to the Ozette trailhead and 15 from there to Shi Shi, and count the way inland to Ozette. OpenStreetMap has 32 along the shore",
+    "Spider Gap: the 34 miles are from the Washington Trails Association, and 3 of them are road. The Mountaineers say 44 miles",
+    "Goat Rocks loop: no official page tells its miles. Its relation is a loop by name, but whether the two trailheads in it touch was not looked at",
+    "East Bank Trail and Devil’s Dome: the closure after the Border 2 Fire, from Willow Lake to Deerlick camp, and the damaged bridge over Canyon Creek are from the park’s page of November 3, 2026. Look again in the summer of 2027",
+    "Lakeshore Trail and Enchanted Valley: whether their relations have holes was not looked at. The alert about the damage to the Lakeshore Trail was seen only in a search",
+    "Boundary Trail: the 79 miles in OpenStreetMap include short alternates",
+    "Pacific Northwest Trail, the two western pieces: the 200 feet from streams on state forest land is from what a search showed of the page of the Department of Natural Resources. The other rules there are from pages that were read"
+  ]
+}

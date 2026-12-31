@@ -41,6 +41,8 @@ def ask(url, keep=False, **form):
             problem = data.get("remark") or data.get("error")
         except (OSError, ValueError) as error:
             problem = error
+            if getattr(error, "code", None) == 403:  # it refuses, and asking again would not change that
+                raise SystemExit(f"{url} did not answer: {problem}")
         if not problem:
             break
         if wait is None:
@@ -146,11 +148,11 @@ def index_routes(trails):
             at = [(x * KX, y * KY) for x, y in line]
             size = [math.dist(a, b) for a, b in zip(at, at[1:])]
             _, start, miles = legs[n] if n < len(legs) else (None, None, None)
-            done = 0
+            done, whole = 0, sum(size)
             for (ax, ay), (bx, by), length in zip(at, at[1:], size):
-                mile = None if start is None else start + miles * done / sum(size)
+                mile = None if start is None else start + miles * done / whole
                 done += length
-                piece = (ax, ay, bx, by, t["id"], mile, None if start is None else miles * length / sum(size))
+                piece = (ax, ay, bx, by, t["id"], mile, None if start is None else miles * length / whole)
                 for i in range(int(min(ax, bx) // CELL), int(max(ax, bx) // CELL) + 1):
                     for j in range(int(min(ay, by) // CELL), int(max(ay, by) // CELL) + 1):
                         grid[i, j].append(piece)

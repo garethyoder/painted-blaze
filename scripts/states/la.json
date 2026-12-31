@@ -1,0 +1,270 @@
+{
+  "state": "LA",
+  "checked": "2026-12-30",
+  "trails": {
+    "wild-azalea": {
+      "name": "Wild Azalea National Recreation Trail",
+      "where": "Kisatchie National Forest southwest of Alexandria, from Valentine Lake to Woodworth",
+      "link": "https://www.fs.usda.gov/recarea/kisatchie/recarea/?recid=34655",
+      "ways": [
+        "^wild azalea",
+        [
+          31.1,
+          -92.78,
+          31.3,
+          -92.45
+        ]
+      ],
+      "go": "west",
+      "blaze": "yellow",
+      "note": "The last part, into Woodworth, is on a paved road",
+      "miles": 26,
+      "miles_from": "https://www.fs.usda.gov/r08/kisatchie/maps-guides/visitor-maps-and-guides-calcasieu-ranger-district-evangeline-unit",
+      "wikipedia": "Wild Azalea Trail",
+      "camp": "You may camp along the trail, 30 feet or more from its middle line and 100 feet or more from streams and other water. No fires on the trail itself. Elsewhere in the forest campfires are allowed, unless there is a burn ban. Carry out all trash. The Forest Service says that the streams are not fit for drinking, and that the only drinking water is at Valentine Lake.",
+      "allow": {
+        "Kisatchie National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Wild Azalea Trail, from the Forest Service",
+          "https://www.fs.usda.gov/recarea/kisatchie/recarea/?recid=34655"
+        ],
+        [
+          "Brochure of the trail",
+          "https://www.fs.usda.gov/sites/nfs/files/r08/kisatchie/publication/Wild_Azalea_Trail_Brochure.pdf"
+        ],
+        [
+          "Camping in the Kisatchie National Forest",
+          "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/recarea/kisatchie/recarea/?recid=34655",
+        "https://www.fs.usda.gov/sites/nfs/files/r08/kisatchie/publication/Wild_Azalea_Trail_Brochure.pdf",
+        "https://www.fs.usda.gov/r08/kisatchie/maps-guides/visitor-maps-and-guides-calcasieu-ranger-district-evangeline-unit",
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r08/kisatchie/about-area/faqs",
+        "https://www.nrtapplication.org/trails/wild-azalea-trail"
+      ]
+    },
+    "kisatchie-backbone": {
+      "name": "Backbone Trail (Kisatchie Hills)",
+      "where": "Kisatchie Hills Wilderness, Natchitoches Parish, from the Longleaf Trail Scenic Byway to the north trailhead",
+      "link": "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/kisatchie-hills-wilderness-trails",
+      "ways": [
+        "^backbone",
+        [
+          31.4,
+          -93.25,
+          31.62,
+          -92.9
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "A 3-mile walk on roads makes it a loop",
+      "miles": 7,
+      "miles_from": "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/kisatchie-hills-wilderness-trails",
+      "wikipedia": null,
+      "camp": "The Forest Service lists the wilderness for overnight backpacking. From October 1 to April 30 the Red Dirt Preserve around it allows camping only at certain places. Its rules seem to make an exception for the wilderness, but ask the ranger district before you count on it. Camp 100 feet or more from streams and other water. Campfires are allowed, unless there is a burn ban. No bicycles or motors. People may hunt here.",
+      "allow": {
+        "Kisatchie Hills Wilderness": "limited"
+      },
+      "camp_links": [
+        [
+          "Kisatchie Hills Wilderness, from the Forest Service",
+          "https://www.fs.usda.gov/r08/kisatchie/recreation/kisatchie-wilderness-area"
+        ],
+        [
+          "Rules of the Red Dirt Preserve, 2025 to 2026",
+          "https://www.fs.usda.gov/sites/nfs/files/publication/2025_26%20Red%20Dirt-Cat%20NWMP%20Regs%20Permit%20final%20signed_0.pdf"
+        ],
+        [
+          "Camping in the Kisatchie National Forest",
+          "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/kisatchie-hills-wilderness-trails",
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/kisatchie-wilderness-area",
+        "https://www.fs.usda.gov/sites/nfs/files/publication/2025_26%20Red%20Dirt-Cat%20NWMP%20Regs%20Permit%20final%20signed_0.pdf",
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r08/kisatchie/about-area/faqs",
+        "https://www.louisianahikes.com/backbone-trail-guide"
+      ]
+    },
+    "caroline-dormon": {
+      "name": "Caroline Dormon Trail",
+      "where": "Kisatchie National Forest, Natchitoches Parish, from the Longleaf Trail Scenic Byway to Kisatchie Bayou",
+      "link": "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/caroline-dormon-trail",
+      "ways": [
+        "dorm[ao]n",
+        [
+          31.4,
+          -93.25,
+          31.62,
+          -92.9
+        ]
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Also for horses and bicycles. Its north end is near the Backbone Trail",
+      "miles": 10.5,
+      "miles_from": "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/caroline-dormon-trail",
+      "wikipedia": null,
+      "camp": "The trail goes through the Red Dirt Preserve. From October 1 to April 30 you may camp there only at certain places, such as the primitive Oak, Corral and Coyote Camps. The Kisatchie Hills Wilderness, next to half of the trail, seems to be an exception, but ask the ranger district first. The south end is near the Kisatchie Bayou campground. Nobody has checked the rules for hikers from May to September for this map yet.",
+      "sources": [
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/trails/caroline-dormon-trail",
+        "https://www.fs.usda.gov/r08/kisatchie/maps-guides/visitor-maps-and-guides-kisatchie-ranger-district",
+        "https://www.fs.usda.gov/sites/nfs/files/publication/2025_26%20Red%20Dirt-Cat%20NWMP%20Regs%20Permit%20final%20signed_0.pdf",
+        "https://www.fs.usda.gov/sites/nfs/files/r08/kisatchie/publication/Kisatchie%20RD%20February%202025.pdf",
+        "https://www.fs.usda.gov/sites/nfs/files/publication/Longleaf%20Trail%20Scenic%20Byway%20Publication_0.pdf",
+        "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins",
+        "https://www.fs.usda.gov/r08/kisatchie/about-area/faqs",
+        "https://www.backpacker.com/stories/louisiana-s-kisatchie-hills-wilderness/"
+      ],
+      "allow": {
+        "Kisatchie Hills Wilderness": "limited",
+        "Kisatchie National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Red Dirt Preserve, 2025 to 2026",
+          "https://www.fs.usda.gov/sites/nfs/files/publication/2025_26%20Red%20Dirt-Cat%20NWMP%20Regs%20Permit%20final%20signed_0.pdf"
+        ],
+        [
+          "Guide to the Kisatchie Ranger District",
+          "https://www.fs.usda.gov/sites/nfs/files/r08/kisatchie/publication/Kisatchie%20RD%20February%202025.pdf"
+        ],
+        [
+          "Camping in the Kisatchie National Forest",
+          "https://www.fs.usda.gov/r08/kisatchie/recreation/camping-cabins"
+        ]
+      ],
+      "camp_read": "search"
+    },
+    "lake-chicot-loop": {
+      "name": "Lake Chicot Loop",
+      "where": "Chicot State Park, north of Ville Platte, around the whole lake",
+      "link": "https://www.lastateparks.com/parks-preserves/chicot-state-park",
+      "ways": [
+        "",
+        [
+          30.75,
+          -92.36,
+          30.87,
+          -92.2
+        ]
+      ],
+      "blaze": "",
+      "note": "Six backcountry campsites. Also for mountain bikes",
+      "miles": 20,
+      "miles_from": "https://www.lastateparks.com/parks-preserves/chicot-state-park",
+      "wikipedia": null,
+      "camp": "You need a permit for a night on the trail. Get it at the entrance of the park, which also has the rules for backpackers. There are six backcountry campsites, first come, first served, for 9 to 18 dollars a person each night plus tax. Fires only in the places made for them, and not during a burn ban. Be quiet from 9 p.m. to 6 a.m.",
+      "allow": {
+        "Chicot State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Chicot State Park",
+          "https://www.lastateparks.com/parks-preserves/chicot-state-park"
+        ],
+        [
+          "Rules of Louisiana's state parks",
+          "https://www.lastateparks.com/sites/default/files/2025-07/Office%20of%20State%20Parks%20Title%2025%20Revised%20March%202025.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.lastateparks.com/parks-preserves/chicot-state-park",
+        "https://www.lastateparks.com/sites/default/files/2025-07/Office%20of%20State%20Parks%20Title%2025%20Revised%20March%202025.pdf",
+        "https://www.nrtapplication.org/trails/chicot-nature-trail"
+      ],
+      "stops": [
+        [
+          -92.2715,
+          30.7641
+        ],
+        [
+          -92.2795,
+          30.7924
+        ],
+        [
+          -92.2844,
+          30.8093
+        ],
+        [
+          -92.2872,
+          30.8313
+        ],
+        [
+          -92.2665,
+          30.8171
+        ],
+        [
+          -92.2592,
+          30.777
+        ],
+        [
+          -92.2621,
+          30.7746
+        ],
+        [
+          -92.266,
+          30.7646
+        ],
+        [
+          -92.2715,
+          30.7641
+        ]
+      ],
+      "part": true
+    }
+  },
+  "left_out": [
+    [
+      "Sandstone, Enduro and Claiborne Multiple Use Trails",
+      "Loops for off-road vehicles in the Kisatchie National Forest"
+    ],
+    [
+      "Sugar Cane National Recreation Trail",
+      "Less than 6 miles, next to the campground at Caney Lakes"
+    ],
+    [
+      "Gum Springs Horse Trail",
+      "Short loops for riders. No page about nights on it was found"
+    ],
+    [
+      "Longleaf Vista Trail",
+      "1.5 miles with signs about nature"
+    ],
+    [
+      "Tunica Hills",
+      "Day trails. The state's page tells only of one place for tents, off Parker Road, and it closes to hikers in some hunting seasons"
+    ],
+    [
+      "Bogue Chitto State Park",
+      "Day trails for hikers and mountain bikes, with a campground"
+    ],
+    [
+      "Mississippi River Trail",
+      "A bicycle route"
+    ]
+  ],
+  "to_check": [
+    "The Forest Service refuses automated reading. All rules, miles and the blaze from its pages are only from what searches showed of them",
+    "Wild Azalea Trail: relation 7508534 in OpenStreetMap has only 3.4 miles in the middle (six ways), so the file uses the names of the paths. Those six are named Wild Azalea Trail. Nobody verified the names of the rest",
+    "Backbone Trail, Caroline Dormon Trail and Lake Chicot Loop: none has a relation. Nobody verified the names of their paths in OpenStreetMap, so the patterns and the boxes may miss them",
+    "Wild Azalea Trail: the Forest Service says 26 miles on its newer pages and about 31 in its brochure. American Trails says 24",
+    "Backbone Trail: ask the Kisatchie Ranger District, 318-472-1840, to confirm that hikers may camp in the wilderness from October to April. The rules forbid camping then 'except at designated camping areas (see MVUM) and within the Kisatchie Hills Wilderness Area'. This map reads that as an exception for the wilderness",
+    "Caroline Dormon Trail: what hikers may do from May to September. The forest's list of questions says that one may camp anywhere except in the preserves, and another page tells only of camping from a vehicle along certain roads. Blogs tell of primitive campsites on the trail",
+    "Caroline Dormon Trail: a camping site says that the Kisatchie Bayou campground is closed for a time. No page of the Forest Service that a search showed says so",
+    "Backbone Trail: the Forest Service says 7 miles, and hikers 7.5 to 7.7. No source for the blazes of it, the Caroline Dormon Trail or the Lake Chicot Loop",
+    "Lake Chicot Loop: the park gives out its rules for backpackers only at the entrance, so whether one may camp away from the six campsites is not known. The state's rules say 9 dollars a night, and the park's page 9 to 18 dollars a person",
+    "No Caney Trail was found in the Kisatchie Hills. Caney is another ranger district, near Homer and Minden"
+  ]
+}

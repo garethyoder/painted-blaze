@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test"), assert = require("node:assert/strict");
 const { load, trailOf } = require("./load.js");
-load("data/guide.js", "data/towns.js", "data/popularity.js", "ask.js");
+load("data/guide.js", "data/towns.js", "data/popularity.js", "data/people.js", "ask.js");
 const ids = TRAIL_DATA.trails.map((t) => t.id), me = { walked: new Set(["old-loggers"]), favorites: new Set(["loyalsock"]) };
 const ask = (question) => { const { rows, wishes, ...rest } = window.ask.answer(question, ids, me); return { ...rest, rows, wishes, ids: rows.map(({ id }) => id) }; };
 const same = (a, b) => assert.deepEqual(ask(a).ids, ask(b).ids, `${a} / ${b}`);
@@ -66,9 +66,22 @@ test("the best of something comes first", () => {
   assert.ok(ask("longest loop").ids.every((id) => trailOf(id).kind !== "Point to point"));
   assert.ok(ask("shortest").ids.length <= 5);
   assert.equal(ask("the most popular trails").ids[0], "appalachian");
-  const loops = ask("most popular loop"), { views } = POPULARITY;
+  const loops = ask("most popular loop"), { readers } = window.ask;
   assert.deepEqual(loops.unknown, []);
-  assert.ok(loops.ids.every((id, i) => trailOf(id).kind !== "Point to point" && (!i || views[loops.ids[i - 1]] >= views[id])));
+  assert.ok(loops.ids.every((id, i) => trailOf(id).kind !== "Point to point" && (!i || readers(loops.ids[i - 1]) >= readers(id))));
+});
+
+test("a trail without readers on Wikipedia gets an estimate, and the others never do", () => {
+  const { views } = POPULARITY, { people, line: [low, grows] } = PEOPLE, { readers, estimated, facts } = window.ask;
+  assert.ok(grows > 0 && low > 0);
+  assert.ok(Object.keys(people).every((id) => !(id in views)), "both numbers for one trail");
+  assert.equal(readers("mid-state"), views["mid-state"]);
+  assert.ok(!estimated("mid-state") && estimated("raccoon"));
+  assert.equal(readers("no-such-trail"), null);
+  for (const { id, popular } of facts().values()) assert.ok(popular >= 1 && popular <= 5, id);
+  // More people make a higher estimate.
+  const some = Object.keys(people).sort((a, b) => people[a] - people[b]);
+  assert.ok(some.every((id, i) => !i || readers(some[i - 1]) <= readers(id)));
 });
 
 test("what someone has walked and likes", () => {

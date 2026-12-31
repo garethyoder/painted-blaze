@@ -31,7 +31,7 @@ test("publishing takes everything the map needs, and nothing else", () => {
   const { files, version } = collect("prod"), names = [...files.keys()];
   const kept = [...read("sw.js").match(/const FILES = \[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
   for (const name of kept) if (name !== "./") assert.ok(files.has(name), `${name} is not published`);
-  assert.deepEqual(names.filter((name) => !/^(data|icons|vendor)\/[\w.-]+$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest|favicon\.ico)$/.test(name)), []);
+  assert.deepEqual(names.filter((name) => !/^(data|icons|photos|vendor)\/[\w.-]+$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest|favicon\.ico)$/.test(name)), []);
   assert.ok(!files.has("playwright.config.js"));
   assert.match(version, /^[0-9a-f]{12}$/);
   assert.ok(files.get("sw.js").toString().includes(`const VERSION = "${version}";`));

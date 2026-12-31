@@ -58,7 +58,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       stops: points.flatMap((p) => p.near.filter(([t, , mile]) => t === id && mile !== null).map(([, metres, mile]) => ({ p, metres, mile: mileOn(id, mile, back) }))).sort((a, b) => a.mile - b.mile),
       land: stretches(id, back, land, (usual, name) => {
         const own = allow["*"] ?? (names[name] ? allow[Object.keys(allow).find((k) => names[name].startsWith(k))] : allow.private);
-        return { name: names[name], camp: own ?? usual };
+        return { name: names[name] ?? "", camp: own ?? usual };
       }),
       // The side trails, in the order they are met. A few official ones are not joined to the trail in the map data.
       sides: sides.flatMap((s) => s.meets.filter(([t]) => t === id).map(([, ...at]) => ({ s, at: at.map((mile) => mileOn(id, mile, back)).sort((a, b) => a - b) }))).sort((a, b) => (a.at[0] ?? Infinity) - (b.at[0] ?? Infinity)),
@@ -111,6 +111,20 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
         whole() && days[1] > 1 && now.guide.allow?.["*"] !== "no" ? `, or ${days[0] === days[1] ? days[0] : `${days[0]} to ${days[1]}`} days at 8 to 12 miles a day.` : "."));
   }
 
+  // Where the line has a hole, because the map that it is made from has nothing there. The miles do not count those.
+  function holes() {
+    const { trail: t, route: { legs } } = now, back = turned.has(t.id);
+    const found = legs.slice(0, -1).map((leg, i) => ({ mile: leg.to, size: t.between?.[back ? legs.length - 2 - i : i] ?? [0, true] }))
+      .filter(({ mile, size: [long, outside] }) => !outside && long >= 0.1 && mile >= now.from && mile <= now.to);
+    if (!found.length) return null;
+    const total = found.reduce((sum, { size }) => sum + size[0], 0), shown = found.slice(0, 8);
+    const where = shown.flatMap(({ mile, size }, i) => [i ? ", " : "", jump(`mile ${mi(mile)}`, Math.max(0, mile - 1), Math.min(now.route.miles, mile + 1)), ` (${miles(size[0])})`]);
+    const rest = found.length > shown.length ? ` and ${count(found.length - shown.length, "more place")}` : "";
+    return h("section", { className: "holes" }, h("h3", {}, t.ferries ? "Ferries" : "Not all of it is on this map"),
+      t.ferries ? h("p", {}, "The trail goes on by ferry at ", where, rest, ". Look up the timetable first. The miles above do not count the ferries.")
+        : h("p", {}, `About ${miles(total)} are missing, in a straight line, and the miles above do not count them. That is at `, where, rest, ". The trail may well go on there, so get the official map or ask the club before you walk it."));
+  }
+
   function flyover() {
     const go = h("button", { id: "fly" }, `Fly over ${whole() ? "the trail" : "this stretch"} in 3D`);
     go.addEventListener("click", () => onFly(now.from, now.to));
@@ -153,7 +167,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       dry(use, "any clean water on the map"),
       bad > 0 && h("p", { className: "alert" }, `${count(bad, "stream or river is", "streams or rivers are")} listed by the state as polluted by chemicals or metals. A filter does not remove those, so they are left out here.`),
       now.trail.states && h("p", { className: "alert" }, "This map has no list of polluted streams for this state. Mines and farms can spoil water in ways that a filter does not remove."),
-      h("p", { className: "small" }, "The ratings are estimates from USGS stream maps, the area of land each stream drains and years of stream gauge records in Pennsylvania. Nobody has checked every stream, and in a drought even a reliable one can stop. Treat all water."));
+      h("p", { className: "small" }, `The ratings are estimates from USGS stream maps, the area of land each stream drains${now.trail.states ? ", how much water runs in it and ten years of stream gauge records" : " and years of stream gauge records in Pennsylvania"}. Nobody has checked every stream, and in a drought even a reliable one can stop. Treat all water.`));
   }
 
   // The usual rule for each kind of land in Pennsylvania, from state and federal regulations.
@@ -348,7 +362,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       saveBox(now.trail.id, whole() ? null : [now.from, now.to].map((mile) => Math.round(turnMile(now.trail.id, mile) * 100) / 100).sort((a, b) => a - b)),
       g.alerts && h("section", { className: "alert" }, h("h3", {}, "Notices"), g.alerts.map((a) => h("p", {}, h("b", {}, `${a.when}. `), note(a.text), " ", link("Source", a.link))), h("p", { className: "small" }, `Read on ${read}. Check for newer ones before you go.`)),
       t.limited && !now.guide.allow?.["*"] && h("p", { className: "alert" }, "Few legal places to camp. Plan each night before you go."),
-      direction(), numbers(), facts(), ratings(now.trail.id), water(), camping(), beds(), parking(), food(), roads(), connections(), sideTrails(), branches(), sights(), planning(), byMile(),
+      direction(), numbers(), holes(), facts(), ratings(now.trail.id), water(), camping(), beds(), parking(), food(), roads(), connections(), sideTrails(), branches(), sights(), planning(), byMile(),
       h("p", { className: "small" }, `Miles are measured along the line on this map, so they can differ from guidebooks and trail signs. ${t.states ? "Nobody has read this trail’s own rules and notices for this map yet, so look at its page first." : `Trail notes are from the trails’ own pages, read on ${read}.`} For planning only: carry a current official map.`),
     ].flat().filter(Boolean));
   }
@@ -586,6 +600,8 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
     show(id) {
       $("trail").hidden = $("profile").hidden = !id;
       if (!id) { now = null; at = null; return; }
+      const rough = !window.details.has(id); // its heights and places are still on the way: join.js
+      $("trail").classList.toggle("rough", rough);
       if (now?.trail.id === id) return;
       now = load(id);
       at = null;
@@ -593,6 +609,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       closeChart(false);
       $("trail-name").replaceChildren(swatch(now.guide.blaze, true), now.trail.name);
       $("trail-where").textContent = now.trail.where;
+      if (rough) { $("getting").textContent = "Getting the details…"; $("profile").hidden = true; }
       showSection();
       $("trail").scrollTop = $("trail-body").scrollTop = 0;
     },
@@ -602,6 +619,8 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
     follow(mile) { if (now && plot && !chart.matches(mouse.matches ? ":hover, :focus-visible" : ":focus-visible")) point(clamp(mile, now.from, now.to)); },
     // What is worth calling out on a flight over the stretch that is shown.
     highlights: (pace) => window.highlights.find({ route: now.route, from: now.from, to: now.to, pace, water: clean(now.stops).filter((s) => s.p.rate !== 1).map((s) => s.mile), roads: roadWalks(), stops: of("vista", "waterfall", "landmark") }),
+    // More is known about these trails now, so what was worked out before does not count.
+    forget(ids) { for (const id of ids) { routes.delete(`${id} true`); routes.delete(`${id} false`); if (now?.trail.id === id) now = null; } },
     routeOf, mileOn, roadsOf, about, campAt, turnMile,
     turn: () => now && turnAround(),
     redraw: draw,

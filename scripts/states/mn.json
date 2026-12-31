@@ -1,0 +1,1015 @@
+{
+  "state": "MN",
+  "checked": "2026-12-30",
+  "trails": {
+    "north-country-mn-west": {
+      "name": "North Country Trail (western Minnesota)",
+      "where": "From the Red River at the North Dakota line past Fergus Falls, Maplewood State Park, Frazee and Tamarac to Itasca State Park",
+      "link": "https://northcountrytrail.org/the-trail/minnesota/",
+      "rel": [
+        11140514
+      ],
+      "stops": [
+        [
+          -96.7162281,
+          46.4441999
+        ],
+        [
+          -95.15223,
+          47.15236
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Mostly on roads as far as Maplewood State Park",
+      "miles": 170.5,
+      "miles_from": "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+      "wikipedia": null,
+      "camp": "In state parks camp only at a campsite that you reserved, for a fee. No camping and no open fires in Tamarac National Wildlife Refuge, so plan a long day there. In state forests you may camp for free, a mile or more from campgrounds and campsites and 150 feet or more from water, unless a sign says no. Nobody has checked the rules on county and private land for this map yet.",
+      "allow": {
+        "Tamarac National Wildlife Refuge": "no",
+        "State Park": "limited",
+        "State Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+        ],
+        [
+          "Reservations in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/reserve-faq/index.html"
+        ],
+        [
+          "Rules of Tamarac National Wildlife Refuge",
+          "https://www.fws.gov/locations/tamarac-national-wildlife-refuge/rules-and-policies"
+        ],
+        [
+          "Camping in Minnesota’s state forests",
+          "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+        ],
+        [
+          "Trail alerts, from the trail club",
+          "https://northcountrytrail.org/the-trail/trail-alerts/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+        "https://northcountrytrail.org/the-trail/trail-alerts/",
+        "https://northcountrytrail.org/the-trail/hike-resources/",
+        "https://northcountrytrail.org/trail/minnesota/mwp/",
+        "https://northcountrytrail.org/trail/minnesota/llc/",
+        "https://northcountrytrail.org/rogstad-family-property/",
+        "https://www.dnr.state.mn.us/state-parks/camping/back-country.html",
+        "https://www.dnr.state.mn.us/reserve-faq/index.html",
+        "https://www.fws.gov/locations/tamarac-national-wildlife-refuge/rules-and-policies",
+        "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+      ]
+    },
+    "north-country-mn-central": {
+      "name": "North Country Trail (Itasca to Grand Rapids)",
+      "where": "From Itasca State Park through Paul Bunyan State Forest and the Chippewa National Forest, past Walker and Remer, to Grand Rapids",
+      "link": "https://northcountrytrail.org/the-trail/minnesota/",
+      "rel": [
+        11140514
+      ],
+      "stops": [
+        [
+          -95.15223,
+          47.15236
+        ],
+        [
+          -93.52459,
+          47.23298
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "",
+      "miles": 127,
+      "miles_from": "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+      "wikipedia": null,
+      "camp": "In the Chippewa National Forest you may camp on all national forest land. Choose a place away from the trail. In state forests you may camp for free, a mile or more from campgrounds and campsites and 150 feet or more from water, unless a sign says no. In Itasca State Park camp only at a campsite that you reserved, for a fee. Nobody has checked the rules on county and private land for this map yet.",
+      "allow": {
+        "Chippewa National Forest": "yes",
+        "State Forest": "yes",
+        "Itasca State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "North Country Trail in the Chippewa National Forest",
+          "https://www.fs.usda.gov/r09/chippewa/recreation/groups/north-country-national-scenic-trail-and-trail-segments"
+        ],
+        [
+          "Camping in Minnesota’s state forests",
+          "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+        ],
+        [
+          "Backcountry camping in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+        ],
+        [
+          "Reservations in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/reserve-faq/index.html"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+        "https://northcountrytrail.org/the-trail/trail-alerts/",
+        "https://northcountrytrail.org/the-trail/hike-resources/",
+        "https://northcountrytrail.org/trail/minnesota/itm/",
+        "https://northcountrytrail.org/trail/minnesota/stn/",
+        "https://www.fs.usda.gov/r09/chippewa/recreation/groups/north-country-national-scenic-trail-and-trail-segments",
+        "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html",
+        "https://www.dnr.state.mn.us/state-parks/camping/back-country.html",
+        "https://www.dnr.state.mn.us/reserve-faq/index.html"
+      ]
+    },
+    "north-country-mn-east": {
+      "name": "North Country Trail (Grand Rapids to the Kekekabic Trail)",
+      "where": "From Grand Rapids over the Iron Range, past Hibbing, Virginia, Tower and Ely, to Snowbank Lake",
+      "link": "https://northcountrytrail.org/the-trail/minnesota/",
+      "rel": [
+        11140514
+      ],
+      "stops": [
+        [
+          -93.52459,
+          47.23298
+        ],
+        [
+          -91.4655287,
+          47.9678349
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Much of it is on the paved Mesabi Trail and on roads",
+      "miles": 157,
+      "miles_from": "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+      "wikipedia": null,
+      "camp": "On the Mesabi Trail camp only in the areas that are marked for it. In the Superior National Forest outside the Boundary Waters you may camp 150 feet or more from the trail, water and other campsites. In state forests you may camp for free, a mile or more from campgrounds and campsites and 150 feet or more from water, unless a sign says no. In state parks reserve a campsite, for a fee. Nobody has checked the rules on other land for this map yet.",
+      "allow": {
+        "Superior National Forest": "yes",
+        "State Forest": "yes",
+        "State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Rules of the Mesabi Trail",
+          "https://mesabitrail.com/plan-your-trip/trail-use-policies/"
+        ],
+        [
+          "North Country Trail in the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/recreation/groups/north-country-national-scenic-trail"
+        ],
+        [
+          "Camping in Minnesota’s state forests",
+          "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+        ],
+        [
+          "Backcountry camping in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+        "https://northcountrytrail.org/the-trail/trail-alerts/",
+        "https://northcountrytrail.org/the-trail/hike-resources/",
+        "https://northcountrytrail.org/trail/minnesota/arw/",
+        "https://northcountrytrail.org/trail/minnesota/ely/",
+        "https://mesabitrail.com/plan-your-trip/trail-use-policies/",
+        "https://www.fs.usda.gov/r09/superior/recreation/groups/north-country-national-scenic-trail",
+        "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html",
+        "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+      ]
+    },
+    "kekekabic": {
+      "name": "Kekekabic Trail",
+      "where": "Across the Boundary Waters, from Snowbank Lake near Ely to the Gunflint Trail",
+      "link": "https://northcountrytrail.org/trail/minnesota/kek/",
+      "rel": [
+        10831114
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Part of the North Country Trail",
+      "miles": 39,
+      "miles_from": "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+      "wikipedia": "Kekekabic Trail",
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://northcountrytrail.org/trail/minnesota/kek/",
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://northcountrytrail.org/maps/mn_nct_gpx.zip",
+        "https://www.recreation.gov/permits/233396/divisions/11",
+        "https://www.recreation.gov/permits/233396/divisions/84",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+      ]
+    },
+    "border-route": {
+      "name": "Border Route Trail",
+      "where": "Along the line of Canada, from the Gunflint Trail to the Superior Hiking Trail near Otter Lake Road",
+      "link": "https://www.borderroutetrail.org/about-the-trail",
+      "rel": [
+        5996078
+      ],
+      "stops": [
+        [
+          -90.8239045,
+          48.0895562
+        ],
+        [
+          -89.9355183,
+          47.9991088
+        ]
+      ],
+      "part": true,
+      "blaze": "blue",
+      "note": "Part of the North Country Trail. No blazes in the wilderness. Its last mile, to Otter Lake Road, is on this map as the Superior Hiking Trail",
+      "miles": 65,
+      "miles_from": "https://www.borderroutetrail.org/about-the-trail",
+      "wikipedia": "Border Route Trail",
+      "camp": "Plan to stay at the trail’s campsites, and make fires only in their fire rings. Between Crab Lake and McFarland Lake it is in the Boundary Waters, where everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. At most 9 people, no cans or glass bottles there.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Campsites, from the Border Route Trail Association",
+          "https://www.borderroutetrail.org/backpacking"
+        ],
+        [
+          "Permits, from the Border Route Trail Association",
+          "https://www.borderroutetrail.org/permits-and-regulations"
+        ],
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.borderroutetrail.org/about-the-trail",
+        "https://www.borderroutetrail.org/backpacking",
+        "https://www.borderroutetrail.org/permits-and-regulations",
+        "https://www.borderroutetrail.org/hike-planning",
+        "https://www.borderroutetrail.org/trail-conditions",
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+      ]
+    },
+    "superior-hiking": {
+      "name": "Superior Hiking Trail",
+      "where": "Along the ridges above Lake Superior, from the Wisconsin line through Duluth to an overlook near the Canadian line",
+      "link": "https://superiorhiking.org/know-before-you-go/",
+      "rel": [
+        1612587
+      ],
+      "stops": [
+        [
+          -92.29166,
+          46.60767
+        ],
+        [
+          -89.9335885,
+          47.9989987
+        ]
+      ],
+      "blaze": "blue",
+      "note": "Part of the North Country Trail",
+      "miles": 300,
+      "miles_from": "https://superiorhiking.org/know-before-you-go/",
+      "wikipedia": "Superior Hiking Trail",
+      "camp": "Camp only at the trail’s 94 campsites. They are free and need no permit, nobody can reserve them, and you share them. Campsites in state parks have to be reserved, for a fee. In the city of Duluth the trail has no campsites, and campfires are not allowed. Elsewhere make a fire only in a fire ring that is there. No camping at trailheads. Hang your food or use a bear canister.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Know before you go, from the Superior Hiking Trail Association",
+          "https://superiorhiking.org/know-before-you-go/"
+        ],
+        [
+          "Backpacking, from the Superior Hiking Trail Association",
+          "https://superiorhiking.org/backpacking/"
+        ],
+        [
+          "Thru-hiking, from the Superior Hiking Trail Association",
+          "https://superiorhiking.org/thru-hiking/"
+        ],
+        [
+          "Trail conditions",
+          "https://superiorhiking.org/trail-conditions/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://superiorhiking.org/know-before-you-go/",
+        "https://superiorhiking.org/backpacking/",
+        "https://superiorhiking.org/thru-hiking/",
+        "https://superiorhiking.org/faqs/",
+        "https://superiorhiking.org/trail-conditions/",
+        "https://superiorhiking.org/trail-sections/",
+        "https://northcountrytrail.org/the-trail/minnesota/",
+        "https://northcountrytrail.org/maps/wi_nct_gpx.zip"
+      ]
+    },
+    "powwow": {
+      "name": "Powwow Trail",
+      "where": "Boundary Waters, Superior National Forest, near Isabella",
+      "link": "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+      "rel": [
+        11762860
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Burned in 2011 and cleared again. It can be overgrown and hard to follow",
+      "miles": 30,
+      "miles_from": "https://www.recreation.gov/permits/233396/divisions/66",
+      "wikipedia": null,
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Trail conditions, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/trail-conditions"
+        ],
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/66",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+        "https://www.boundarywaterstrails.org/trail-conditions"
+      ]
+    },
+    "sioux-hustler": {
+      "name": "Sioux-Hustler Trail",
+      "where": "Boundary Waters, Superior National Forest, off the Echo Trail northwest of Ely",
+      "link": "https://www.recreation.gov/permits/233396/divisions/94",
+      "rel": [
+        11620273
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Closed after the wildfires of 2026, and its entry point stays closed for the season of 2027",
+      "miles": 25,
+      "miles_from": "https://www.recreation.gov/permits/233396/divisions/94",
+      "wikipedia": "Sioux–Hustler Trail",
+      "camp": "Closed: the Forest Service closed areas along the Echo Trail after the wildfires of 2026, and this trail stays closed for the season of 2027. Once it is open again, everyone needs a permit for the Boundary Waters, all year. For a night from May 1 to September 30 it is reserved on Recreation.gov, for a fee and for one day and entry point.",
+      "allow": {
+        "*": "no"
+      },
+      "camp_links": [
+        [
+          "Closures after the wildfires, from the Forest Service",
+          "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026"
+        ],
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/94",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+        "https://www.mprnews.org/story/2026/12/23/boundary-waters-outfitters-paddlers-look-to-2027-season-after-summer-of-wildfires",
+        "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026"
+      ]
+    },
+    "angleworm": {
+      "name": "Angleworm Trail",
+      "where": "Boundary Waters, Superior National Forest, off the Echo Trail north of Ely",
+      "link": "https://www.recreation.gov/permits/233396/divisions/96",
+      "rel": [
+        9290564
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Wildfires burned near here in 2026. Look at the alerts of the forest before you go",
+      "miles": 12,
+      "miles_from": "https://www.recreation.gov/permits/233396/divisions/96",
+      "wikipedia": null,
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Closures after the wildfires, from the Forest Service",
+          "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026"
+        ],
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/96",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+        "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026",
+        "https://www.mprnews.org/story/2026/12/23/boundary-waters-outfitters-paddlers-look-to-2027-season-after-summer-of-wildfires"
+      ]
+    },
+    "snowbank": {
+      "name": "Snowbank and Old Pines Trails",
+      "where": "Boundary Waters, Superior National Forest, around Snowbank and Disappointment Lakes east of Ely",
+      "link": "https://www.recreation.gov/permits/233396/divisions/11",
+      "rel": [
+        11790296,
+        11579187,
+        11790297
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Shares some miles with the Kekekabic Trail",
+      "miles": 27,
+      "miles_from": "https://www.recreation.gov/permits/233396/divisions/11",
+      "wikipedia": "Snowbank Trail",
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/11",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+        "https://www.fs.usda.gov/r09/superior/recreation/trails/snowbank-lake-trail-and-backcountry-sites"
+      ]
+    },
+    "herriman": {
+      "name": "Herriman Lake Trail",
+      "where": "Boundary Waters, Superior National Forest, near Crane Lake",
+      "link": "https://www.recreation.gov/permits/233396/divisions/67",
+      "blaze": "",
+      "note": "Wildfires burned in this forest in 2026. Look at its alerts before you go",
+      "miles": 15,
+      "miles_from": "https://www.recreation.gov/permits/233396/divisions/67",
+      "wikipedia": null,
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Closures after the wildfires, from the Forest Service",
+          "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026"
+        ],
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/67",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/",
+        "https://www.fs.usda.gov/r09/superior/alerts/post-wildfire-closures-effective-october-1-2026"
+      ],
+      "ways": [
+        "",
+        [
+          48.21,
+          -92.47,
+          48.27,
+          -92.38
+        ]
+      ],
+      "stops": [
+        [
+          -92.3981,
+          48.2621
+        ],
+        [
+          -92.4256,
+          48.248
+        ],
+        [
+          -92.4445,
+          48.2355
+        ],
+        [
+          -92.4498,
+          48.249
+        ],
+        [
+          -92.3981,
+          48.2621
+        ]
+      ],
+      "part": true
+    },
+    "eagle-mountain-brule": {
+      "name": "Eagle Mountain and Brule Lake Trails",
+      "where": "Boundary Waters, Superior National Forest, northwest of Grand Marais",
+      "link": "https://www.recreation.gov/permits/233396/divisions/46",
+      "rel": [
+        11748756,
+        11748859
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "In the Boundary Waters everyone needs a permit, all year. For a night from May 1 to September 30 reserve one on Recreation.gov, for a fee and for one day and entry point. From October 1 to April 30 fill one in at the entry point. Camp at a site with a fire grate and a latrine, or 200 feet or more from trails and water. Fires only in a grate. At most 9 people, no cans or glass bottles. Hang your food or use a bear-resistant container.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396"
+        ],
+        [
+          "Rules of the Boundary Waters, from Recreation.gov",
+          "https://www.recreation.gov/permits/233396/additional-information"
+        ],
+        [
+          "Camping away from the sites, from the Boundary Waters Advisory Committee",
+          "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+        ],
+        [
+          "Alerts of the Superior National Forest",
+          "https://www.fs.usda.gov/r09/superior/alerts"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.recreation.gov/permits/233396/divisions/46",
+        "https://www.recreation.gov/permits/233396/divisions/4",
+        "https://www.recreation.gov/permits/233396",
+        "https://www.recreation.gov/permits/233396/additional-information",
+        "https://www.boundarywaterstrails.org/powwow-trail-guide/"
+      ]
+    },
+    "kab-ash": {
+      "name": "Kab-Ash Trail",
+      "where": "Voyageurs National Park, from Kabetogama to Ash River",
+      "link": "https://www.nps.gov/voya/planyourvisit/primitive-camping.htm",
+      "ways": [
+        "^kab-?ash",
+        [
+          48.37,
+          -93.05,
+          48.44,
+          -92.78
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "",
+      "miles": 28,
+      "miles_from": "https://www.nps.gov/voya/planyourvisit/primitive-camping.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the two primitive sites on the trail, Red Pine and Blueberry Ridge. Reserve them on Recreation.gov, for a fee. Fires only in the metal fire rings. Hang your food 10 feet up and 4 feet out from the tree, or use a bear-resistant container.",
+      "allow": {
+        "Voyageurs National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Primitive camping in Voyageurs National Park",
+          "https://www.nps.gov/voya/planyourvisit/primitive-camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/voya/planyourvisit/primitive-camping.htm"
+      ]
+    },
+    "cruiser-lake": {
+      "name": "Cruiser Lake Trail",
+      "where": "Voyageurs National Park, across the Kabetogama Peninsula from Kabetogama Lake to Rainy Lake",
+      "link": "https://www.nps.gov/thingstodo/hike-the-cruiser-lake-trail.htm",
+      "ways": [
+        "^cruiser lake trail",
+        [
+          48.46,
+          -92.86,
+          48.53,
+          -92.74
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "You need a boat or a water taxi to get there",
+      "miles": 8,
+      "miles_from": "https://www.nps.gov/thingstodo/hike-the-cruiser-lake-trail.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the park’s backcountry campsites. Reserve them on Recreation.gov, for a fee.",
+      "allow": {
+        "Voyageurs National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Voyageurs National Park",
+          "https://www.nps.gov/voya/planyourvisit/backcountry-camping-and-canoes.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/hike-the-cruiser-lake-trail.htm",
+        "https://www.nps.gov/voya/planyourvisit/backcountry-camping-and-canoes.htm"
+      ]
+    },
+    "grand-portage": {
+      "name": "Grand Portage Trail",
+      "where": "Grand Portage National Monument, from Lake Superior to Fort Charlotte on the Pigeon River",
+      "link": "https://www.nps.gov/thingstodo/hike-the-grand-portage.htm",
+      "rel": [
+        18970376
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "",
+      "miles": 8.5,
+      "miles_from": "https://www.nps.gov/thingstodo/hike-the-grand-portage.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the two campsites at Fort Charlotte, at the far end. You need a permit, which is free: ask for it two weeks ahead. At most 9 people. Fires only in the rings or grills there. Hang your food.",
+      "allow": {
+        "Grand Portage National Monument": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping at Grand Portage National Monument",
+          "https://www.nps.gov/grpo/planyourvisit/camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/thingstodo/hike-the-grand-portage.htm",
+        "https://www.nps.gov/grpo/planyourvisit/camping.htm"
+      ]
+    },
+    "crosby-manitou": {
+      "name": "George H. Crosby Manitou State Park",
+      "where": "Above Lake Superior, near Finland",
+      "link": "https://files.dnr.state.mn.us/maps/state_parks/spk00163.pdf",
+      "ways": [
+        "",
+        [
+          47.44,
+          -91.13,
+          47.5,
+          -91.07
+        ]
+      ],
+      "blaze": "",
+      "note": "",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at one of the park’s backpack campsites that you reserved, for a fee. You may gather firewood in the backpack camping areas only. Hang your food or use a bear canister.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Map and rules of the park",
+          "https://files.dnr.state.mn.us/maps/state_parks/spk00163.pdf"
+        ],
+        [
+          "Backcountry camping in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+        ],
+        [
+          "Reservations in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/reserve-faq/index.html"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://files.dnr.state.mn.us/maps/state_parks/spk00163.pdf",
+        "https://www.dnr.state.mn.us/state-parks/camping/back-country.html",
+        "https://www.dnr.state.mn.us/reserve-faq/index.html"
+      ],
+      "stops": [
+        [
+          -91.1125,
+          47.4788
+        ],
+        [
+          -91.1084,
+          47.4883
+        ],
+        [
+          -91.0873,
+          47.4626
+        ],
+        [
+          -91.1151,
+          47.4721
+        ],
+        [
+          -91.1125,
+          47.4788
+        ]
+      ],
+      "part": true
+    },
+    "itasca-loop": {
+      "name": "Deer Park and Ozawindib Loop",
+      "where": "Itasca State Park, at the start of the Mississippi River",
+      "link": "https://files.dnr.state.mn.us/maps/state_parks/spk00181_summer.pdf",
+      "ways": [
+        "",
+        [
+          47.148,
+          -95.2059,
+          47.195,
+          -95.1706
+        ]
+      ],
+      "blaze": "",
+      "note": "Shares about two miles with the North Country Trail",
+      "miles": null,
+      "wikipedia": null,
+      "camp": "Camp only at one of the park’s backpack campsites that you reserved, for a fee. Do not gather firewood.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Map and rules of the park",
+          "https://files.dnr.state.mn.us/maps/state_parks/spk00181_summer.pdf"
+        ],
+        [
+          "Backcountry camping in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/state-parks/camping/back-country.html"
+        ],
+        [
+          "Reservations in Minnesota’s state parks",
+          "https://www.dnr.state.mn.us/reserve-faq/index.html"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://files.dnr.state.mn.us/maps/state_parks/spk00181_summer.pdf",
+        "https://www.dnr.state.mn.us/state-parks/camping/back-country.html",
+        "https://www.dnr.state.mn.us/reserve-faq/index.html"
+      ],
+      "stops": [
+        [
+          -95.1745,
+          47.1908
+        ],
+        [
+          -95.206,
+          47.1497
+        ],
+        [
+          -95.1699,
+          47.1533
+        ],
+        [
+          -95.1703,
+          47.1908
+        ],
+        [
+          -95.1745,
+          47.1908
+        ]
+      ],
+      "part": true
+    },
+    "north-shore-state-trail": {
+      "name": "C.J. Ramstad/North Shore State Trail",
+      "where": "Through the forests above Lake Superior, from Duluth to Grand Marais",
+      "link": "https://www.dnr.state.mn.us/state-trails/north-shore/index.html",
+      "ways": [
+        "north shore state trail",
+        [
+          46.8,
+          -92.2,
+          47.9,
+          -90.2
+        ]
+      ],
+      "go": "south",
+      "blaze": "orange",
+      "note": "A snowmobile trail in winter. Wet in places in summer",
+      "miles": 142,
+      "miles_from": "https://www.dnr.state.mn.us/state-trails/north-shore/index.html",
+      "wikipedia": "North Shore State Trail",
+      "camp": "You may camp at the shelters along the trail and on public land next to it, unless a sign says no. Carry out all garbage.",
+      "allow": {
+        "State Forest": "yes",
+        "Superior National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "North Shore State Trail, from the Minnesota DNR",
+          "https://www.dnr.state.mn.us/state-trails/north-shore/index.html"
+        ],
+        [
+          "Camping in Minnesota’s state forests",
+          "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.dnr.state.mn.us/state-trails/north-shore/index.html",
+        "https://www.dnr.state.mn.us/state-forests/dispersed-camping.html"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "Taconite State Trail",
+      "165 miles, made for snowmobiles, with standing water in summer"
+    ],
+    [
+      "Arrowhead State Trail",
+      "135 miles, made for snowmobiles, and parts cannot be passed in summer because of water"
+    ],
+    [
+      "Matthew Lourey State Trail",
+      "For snowmobiles and off-road vehicles, and some areas cannot be passed in summer"
+    ],
+    [
+      "Paul Bunyan, Heartland, Willard Munger, Gitchi-Gami and Root River trails",
+      "Paved trails for bicycles"
+    ],
+    [
+      "Mesabi Trail",
+      "Paved trail for bicycles. The North Country Trail shares parts of it"
+    ],
+    [
+      "Mississippi River Trail",
+      "A bicycle route, mostly on roads"
+    ],
+    [
+      "Suomi Hills",
+      "19 miles in the Chippewa National Forest with camping, but only about a mile of its paths has the name in OpenStreetMap"
+    ],
+    [
+      "Cut Foot Sioux Trail",
+      "An 18-mile loop, mostly on old forest roads shared with horses and bicycles"
+    ],
+    [
+      "Norway, Big Moose and Astrid Lake Trails",
+      "Too short, or no loop"
+    ],
+    [
+      "Savanna Portage State Park",
+      "Many short trails, the longest 6.3 miles"
+    ],
+    [
+      "Lake Maria State Park",
+      "Has backpack campsites, but the loops are at most 5.5 miles"
+    ],
+    [
+      "St. Croix and Wild River State Parks",
+      "Short separate trails and no backpacking trail with a name"
+    ],
+    [
+      "Loops on the Superior Hiking Trail, such as Bean and Bear Lakes",
+      "Part of the Superior Hiking Trail here"
+    ]
+  ],
+  "to_check": [
+    "North Country Trail: its relation 11140514 is the three pieces, the Kekekabic, the Border Route and the Superior Hiking Trail, end to end, except for 20 meters of a gravel lot. Holes between the ways inside the three pieces were not checked.",
+    "The mile between the 270 Degree Overlook and Otter Lake Road is in the relations of both the Border Route and the Superior Hiking Trail. It is given to the Superior Hiking Trail only.",
+    "Rules of the Forest Service: fs.usda.gov refuses programs, so its pages were seen only in search results. Everything with camp_read search has to be read by a person.",
+    "Boundary Waters: how far from trails and water to camp away from the sites. The rules and the hiking club say 200 feet, other pages 150 or 100. The file says 200.",
+    "Boundary Waters: forest order on food (09-09-26-02, April 1 to November 30), seen only in search: 12 feet up and 6 feet from the trunk, or a certified container.",
+    "Wildfires of 2026: order 09-09-00-26-11 closes areas along the Echo Trail from October 1, 2026 to April 1, 2027, seen only in search. Which trails besides the Sioux-Hustler it covers was not found. Ask about the Angleworm and Herriman trails.",
+    "Sioux-Hustler Trail: allow is no because of the closure. Change it to limited, and the note, once it opens again. Recreation.gov says a 25 mile loop, the news 30 to 31 miles.",
+    "Kekekabic Trail: 39 miles by the points of the trail club, 46 on Recreation.gov.",
+    "Snowbank Trail: Recreation.gov gives 27 miles. That this is all three relations was not checked.",
+    "Herriman Lake Trail: 15 miles on Recreation.gov, 13 on a page of the Forest Service.",
+    "Chippewa National Forest: how far from water and the trail to camp, and for how long, was not found.",
+    "North Country Trail in the west and center: the rules of county forests and private land, for example in Becker, Clearwater and Hubbard counties, were not checked.",
+    "Eagle Mountain and Brule Lake Trails: how many campsites there are, and where, was not found.",
+    "Kab-Ash Trail: a park page of 2024 says that the trailhead on Salmi Road in Kabetogama is closed. It calls 28 miles the total length and does not say if side paths count.",
+    "Cruiser Lake Trail: other pages of the park say 9.5 miles.",
+    "Crosby Manitou: the names Matt Willis Trail and Benson Lake Trail were not verified in OpenStreetMap, nor that the paths close a loop.",
+    "Itasca: the names are verified, but not that the paths close a loop near Douglas Lodge.",
+    "North Shore State Trail: the name was verified on one way of the northern part only, so the southern part may be missing. Its relations are tagged route=horse, so rel cannot be used.",
+    "The names of the lands in allow were not compared with the land map.",
+    "North Country Trail: detours change, see northcountrytrail.org/the-trail/trail-alerts."
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "state": "TX",
+  "checked": "2026-12-30",
+  "trails": {
+    "lone-star": {
+      "name": "Lone Star Hiking Trail",
+      "where": "Sam Houston National Forest, from Richards in the west to Cleveland in the east",
+      "link": "https://www.fs.usda.gov/r08/texas/recreation/trails/lone-star-hiking-trail",
+      "rel": [
+        7014936
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "The dates of the hunting season, when you may camp only at certain sites, change every year",
+      "miles": 96,
+      "miles_from": "https://www.openstreetmap.org/relation/7014936",
+      "wikipedia": "Lone Star Hiking Trail",
+      "camp": "In the hunting season, from the second half of September into January, camp only at designated campgrounds, hunter camps and hiker camps. The dates change every year, so ask the forest. In the rest of the year you may camp along the trail, 100 feet or more from it and 200 feet or more from water. Never camp near trailheads, on closed parts of the trail, on private land or in the Big Creek Scenic Area.",
+      "allow": {
+        "Sam Houston National Forest": "limited",
+        "private": "no"
+      },
+      "camp_links": [
+        [
+          "Lone Star Hiking Trail, from the Forest Service",
+          "https://www.fs.usda.gov/r08/texas/recreation/trails/lone-star-hiking-trail"
+        ],
+        [
+          "Designated camping in the hunting season, from the trail club",
+          "https://lonestartrail.org/content.aspx?page_id=5&club_id=738078&item_id=124641"
+        ],
+        [
+          "Camping outside the hunting season, from the trail club",
+          "https://lonestartrail.org/content.aspx?page_id=5&club_id=738078&item_id=110409"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/7014936",
+        "https://www.fs.usda.gov/r08/texas/recreation/trails/lone-star-hiking-trail",
+        "https://www.fs.usda.gov/r08/texas/recreation/sam-houston-national-forest",
+        "https://lonestartrail.org/content.aspx?page_id=5&club_id=738078&item_id=124641",
+        "https://lonestartrail.org/content.aspx?page_id=5&club_id=738078&item_id=110409",
+        "https://en.wikipedia.org/wiki/Lone_Star_Hiking_Trail"
+      ]
+    },
+    "four-c": {
+      "name": "4-C National Recreation Trail",
+      "where": "Davy Crockett National Forest, from Ratcliff Lake to the Neches Bluff Overlook",
+      "link": "https://www.fs.usda.gov/r08/texas/recreation/davy-crockett-national-forest",
+      "rel": [
+        16316793
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "Large parts were closed for repairs, and the Big Slough Wilderness is impassable after floods. Ask the Forest Service",
+      "miles": 20,
+      "miles_from": "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=678718",
+      "wikipedia": null,
+      "camp": "The Walnut Creek campsite, about halfway, has five tent pads, a shelter and a toilet. You can also camp at Ratcliff Lake and at the Neches Bluff Overlook. In the hunting season camping along the trail is restricted. Ask the Forest Service for the dates and for closed parts of the trail. It advises against the part in the Big Slough Wilderness, because floods washed out the path and its markers.",
+      "allow": {
+        "Davy Crockett National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Davy Crockett National Forest, from the Forest Service",
+          "https://www.fs.usda.gov/r08/texas/recreation/davy-crockett-national-forest"
+        ],
+        [
+          "Alerts of the National Forests in Texas",
+          "https://www.fs.usda.gov/r08/texas/alerts"
+        ],
+        [
+          "Four C Trail, from the Lone Star Hiking Trail Club",
+          "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=678718"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.openstreetmap.org/relation/16316793",
+        "https://www.fs.usda.gov/r08/texas/recreation/davy-crockett-national-forest",
+        "https://www.fs.usda.gov/r08/texas/alerts",
+        "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=678718"
+      ]
+    },
+    "outer-mountain-loop": {
+      "name": "Outer Mountain Loop",
+      "where": "Big Bend National Park, through the Chisos Mountains and the desert south of them",
+      "link": "https://www.nps.gov/bibe/planyourvisit/bc_outermountainloop.htm",
+      "ways": [
+        "^(pinnacles|boot canyon|juniper canyon|dodson|blue creek|laguna meadows?)\\b",
+        [
+          29.14,
+          -103.42,
+          29.29,
+          -103.17
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "No sure water. Nobody should try it from early May to early October",
+      "miles": 30,
+      "miles_from": "https://www.nps.gov/bibe/planyourvisit/bc_outermountainloop.htm",
+      "wikipedia": null,
+      "camp": "You need a permit, for $10 a night. In the Chisos Mountains camp only at your site. For the desert get a zone permit at Panther Junction, at most 24 hours ahead. There camp half a mile or more from roads, and 100 yards or more from trails, water and dry washes. No fires, only stoves. You may leave water only in the boxes at the Homer Wilson Ranch and at the end of the Juniper Canyon road, with your name and the date on it.",
+      "allow": {
+        "Big Bend National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Outer Mountain Loop, from the park",
+          "https://www.nps.gov/bibe/planyourvisit/bc_outermountainloop.htm"
+        ],
+        [
+          "Backcountry permits",
+          "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm"
+        ],
+        [
+          "Backcountry rules",
+          "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm"
+        ],
+        [
+          "Closed areas",
+          "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/bibe/planyourvisit/bc_outermountainloop.htm",
+        "https://www.nps.gov/bibe/planyourvisit/oml-itinerary.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm",
+        "https://www.nps.gov/bibe/planyourvisit/conditions.htm"
+      ]
+    },
+    "chisos-south-rim": {
+      "name": "South Rim Loop",
+      "where": "Big Bend National Park, from the Chisos Basin over the Pinnacles and Laguna Meadows trails",
+      "link": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+      "ways": [
+        "^(pinnacles|boot canyon|south rim|south ?west rim|laguna meadows?)\\b",
+        [
+          29.2,
+          -103.35,
+          29.285,
+          -103.26
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Part of the East Rim can be closed from February to May for nesting falcons",
+      "miles": 12,
+      "miles_from": "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the site on your permit. It costs $10 a night. Many sites can be reserved on Recreation.gov, up to six months ahead. From May to October permits are only at the Panther Junction Visitor Center. No fires, only stoves. Keep food and scented things in the bear box, where there is one. At the South Rim and East Rim sites pack out human waste in a bag for it. From February to May the East Rim can be closed for falcons.",
+      "allow": {
+        "Big Bend National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry permits",
+          "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm"
+        ],
+        [
+          "Backcountry rules",
+          "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm"
+        ],
+        [
+          "Closed areas",
+          "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/bibe/planyourvisit/mountain_hikes.htm",
+        "https://www.nps.gov/thingstodo/backpacking-big-bend.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm",
+        "https://www.nps.gov/bibe/planyourvisit/conditions.htm"
+      ]
+    },
+    "marufo-vega": {
+      "name": "Marufo Vega Trail",
+      "where": "Big Bend National Park, from the road to Boquillas Canyon to the cliffs above the Rio Grande",
+      "link": "https://www.nps.gov/places/marufo-vega-ore-terminal-trails.htm",
+      "ways": [
+        "^marufo vega",
+        [
+          29.18,
+          -102.96,
+          29.31,
+          -102.8
+        ]
+      ],
+      "blaze": "",
+      "note": "No shade and no water. The park says that this hike can kill from April to September",
+      "miles": 14,
+      "miles_from": "https://www.nps.gov/places/marufo-vega-ore-terminal-trails.htm",
+      "wikipedia": null,
+      "camp": "You need a permit, for $10 a night. It is only at the Panther Junction Visitor Center, at most 24 hours ahead, and the ranger wants to hear your plan for each night. Camp half a mile or more from roads and out of sight of them, and 100 yards or more from trails, water, dry washes, old buildings and cliff edges. No fires, only stoves. No dogs.",
+      "allow": {
+        "Big Bend National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Marufo Vega Trail, from the park",
+          "https://www.nps.gov/bibe/planyourvisit/bc_marufovega.htm"
+        ],
+        [
+          "Backcountry permits",
+          "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm"
+        ],
+        [
+          "Backcountry rules",
+          "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm"
+        ],
+        [
+          "Closed areas",
+          "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/places/marufo-vega-ore-terminal-trails.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_marufovega.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_usepermits.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_regulations.htm",
+        "https://www.nps.gov/bibe/planyourvisit/bc_closures.htm",
+        "https://www.nps.gov/thingstodo/backpacking-big-bend.htm"
+      ],
+      "stops": [
+        [
+          -102.933,
+          29.21
+        ],
+        [
+          -102.926,
+          29.2249
+        ],
+        [
+          -102.9169,
+          29.2357
+        ],
+        [
+          -102.9063,
+          29.2544
+        ],
+        [
+          -102.8873,
+          29.2439
+        ],
+        [
+          -102.9003,
+          29.2419
+        ],
+        [
+          -102.9169,
+          29.2357
+        ]
+      ],
+      "part": true
+    },
+    "tejas": {
+      "name": "Tejas Trail",
+      "where": "Guadalupe Mountains National Park, from Pine Springs over the high country to Dog Canyon",
+      "link": "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+      "ways": [
+        "^tejas trail",
+        [
+          31.87,
+          -104.93,
+          32.01,
+          -104.73
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "No water between the two trailheads",
+      "miles": 11.8,
+      "miles_from": "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the park’s wilderness campgrounds, with a permit. Pine Top, Tejas and Mescalero are along the trail. Reserve up to three months ahead, or come before noon. You get the permit only at the Pine Springs Visitor Center, for $6 a person and night, and $6 for a reservation. Show one toilet bag for each person and night. No fires, only stoves. No hammocks. Carry all your water.",
+      "allow": {
+        "Guadalupe Mountains National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Wilderness permits",
+          "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm"
+        ],
+        [
+          "Rules for camping in the wilderness",
+          "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm"
+        ],
+        [
+          "Wilderness campgrounds",
+          "https://www.nps.gov/gumo/planyourvisit/bccamp.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+        "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm",
+        "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm",
+        "https://www.nps.gov/gumo/planyourvisit/bccamp.htm",
+        "https://www.recreation.gov/permits/4675328",
+        "https://www.nps.gov/thingstodo/gumo_tejastrail_hikethru.htm"
+      ]
+    },
+    "mckittrick-traverse": {
+      "name": "Pine Springs to McKittrick Canyon",
+      "where": "Guadalupe Mountains National Park, over the Tejas Trail and McKittrick Ridge",
+      "link": "https://www.nps.gov/thingstodo/gumo_pinesprings2mckittrickcyn.htm",
+      "ways": [
+        "^(tejas trail|mckittrick (canyon|ridge) trail)",
+        [
+          31.87,
+          -104.93,
+          32.01,
+          -104.73
+        ]
+      ],
+      "stops": [
+        [
+          -104.8277,
+          31.8966
+        ],
+        [
+          -104.752,
+          31.9775
+        ]
+      ],
+      "blaze": "",
+      "note": "The gate at McKittrick Canyon closes every day at 5 p.m. Mountain Time",
+      "miles": 18.8,
+      "miles_from": "https://www.nps.gov/thingstodo/gumo_pinesprings2mckittrickcyn.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the park’s wilderness campgrounds, with a permit. Below the McKittrick Ridge campground nobody may camp. Reserve up to three months ahead, or come before noon. You get the permit only at the Pine Springs Visitor Center, for $6 a person and night, and $6 for a reservation. Show one toilet bag for each person and night. No fires, only stoves. No hammocks. Carry all your water.",
+      "allow": {
+        "Guadalupe Mountains National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Wilderness permits",
+          "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm"
+        ],
+        [
+          "Rules for camping in the wilderness",
+          "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm"
+        ],
+        [
+          "Wilderness campgrounds",
+          "https://www.nps.gov/gumo/planyourvisit/bccamp.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+        "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm",
+        "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm",
+        "https://www.nps.gov/gumo/planyourvisit/bccamp.htm",
+        "https://www.recreation.gov/permits/4675328",
+        "https://www.nps.gov/thingstodo/gumo_pinesprings2mckittrickcyn.htm"
+      ]
+    },
+    "bush-mountain-loop": {
+      "name": "Bush Mountain Loop",
+      "where": "Guadalupe Mountains National Park, from Dog Canyon over the Tejas and Bush Mountain trails",
+      "link": "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+      "ways": [
+        "^(tejas|bush mountain) trail",
+        [
+          31.87,
+          -104.93,
+          32.01,
+          -104.73
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "North of Blue Ridge the path can be hard to find in high grass",
+      "miles": 20.4,
+      "miles_from": "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+      "wikipedia": null,
+      "camp": "Camp only at the park’s wilderness campgrounds, with a permit. Marcus, Bush Mountain, Pine Top, Tejas and Mescalero are along the loop. Reserve up to three months ahead, or come before noon. You get the permit only at the Pine Springs Visitor Center, for $6 a person and night, and $6 for a reservation. Show one toilet bag for each person and night. No fires, only stoves. No hammocks. Carry all your water.",
+      "allow": {
+        "Guadalupe Mountains National Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Wilderness permits",
+          "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm"
+        ],
+        [
+          "Rules for camping in the wilderness",
+          "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm"
+        ],
+        [
+          "Wilderness campgrounds",
+          "https://www.nps.gov/gumo/planyourvisit/bccamp.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/gumo/planyourvisit/trails.htm",
+        "https://www.nps.gov/gumo/planyourvisit/backcountry-use-permits.htm",
+        "https://www.nps.gov/gumo/planyourvisit/wilderness_camping_regulations.htm",
+        "https://www.nps.gov/gumo/planyourvisit/bccamp.htm",
+        "https://www.recreation.gov/permits/4675328"
+      ]
+    },
+    "rancherias-loop": {
+      "name": "Rancherias Loop",
+      "where": "Big Bend Ranch State Park, between two trailheads on the River Road (FM 170)",
+      "link": "https://tpwd.texas.gov/state-parks/big-bend-ranch/activities",
+      "ways": [
+        "^(east |west )?rancherias( loop)?( trail)?$",
+        [
+          29.25,
+          -104.16,
+          29.46,
+          -103.9
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Closed from April 19 to 23, 2027, for a training of the game wardens",
+      "miles": 19,
+      "miles_from": "https://tpwd.texas.gov/state-parks/parks/things-to-do/hiking-in-state-parks",
+      "wikipedia": null,
+      "camp": "You need a permit, for $10 a night and the entrance fee. It is at the Barton Warnock Visitor Center in the east or at Fort Leaton in the west. Choose your own site: 3/4 mile or more from trailheads and roads, a quarter mile or more from other campsites, and 300 feet or more from water and old places. At most six people at a site. No ground fires, only stoves. The park closes the trail on some days, so look at its alerts.",
+      "allow": {
+        "Big Bend Ranch State Park": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry campsites, from the state park",
+          "https://tpwd.texas.gov/state-parks/big-bend-ranch/fees-facilities/campsites/backcountry-zone"
+        ],
+        [
+          "Alerts of the state park",
+          "https://tpwd.texas.gov/state-parks/big-bend-ranch/copy_of_alert"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://tpwd.texas.gov/state-parks/big-bend-ranch/fees-facilities/campsites/backcountry-zone",
+        "https://tpwd.texas.gov/state-parks/big-bend-ranch/copy_of_alert",
+        "https://tpwd.texas.gov/state-parks/big-bend-ranch/activities",
+        "https://tpwd.texas.gov/state-parks/parks/things-to-do/hiking-in-state-parks"
+      ]
+    },
+    "goodwater-loop": {
+      "name": "Goodwater Loop",
+      "where": "Around Lake Georgetown, north of Austin",
+      "link": "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Trails/",
+      "rel": [
+        15914332
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Also called San Gabriel River Trail or Good Water Trail. It is open to mountain bikes",
+      "miles": 26,
+      "miles_from": "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Trails/",
+      "wikipedia": null,
+      "camp": "Camp only at the lake’s campsites. Three are reached only on foot or by boat: Cedar Hollow, Sawyer and Walnut Springs. They have no drinking water. Tejas Park has sites for tents and drinking water, and you have to reserve there. You may stay for at most 14 days.",
+      "allow": {
+        "*": "limited"
+      },
+      "camp_links": [
+        [
+          "Undeveloped camping areas, from the Corps of Engineers",
+          "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Camping/Undevareas.shtml"
+        ],
+        [
+          "Trails at Lake Georgetown",
+          "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Trails/"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.openstreetmap.org/relation/15914332",
+        "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Trails/",
+        "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Camping/Undevareas.shtml"
+      ]
+    },
+    "caprock-canyons-trailway": {
+      "name": "Caprock Canyons Trailway",
+      "where": "An old railroad from South Plains on the Caprock through Quitaque and Turkey to Estelline",
+      "link": "https://tpwd.texas.gov/state-parks/caprock-canyons/trailway",
+      "rel": [
+        2262739
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "No water anywhere on the way. Bats live in the Clarity Tunnel from April to October",
+      "miles": 64.25,
+      "miles_from": "https://tpwd.texas.gov/state-parks/caprock-canyons/trailway",
+      "wikipedia": null,
+      "camp": "You may camp anywhere beside the Trailway, as long as you stay on the park’s land. A site costs $12 a night, for at most four people, and there is the entrance fee. For one night pay at a self-pay station, for more nights at the park’s headquarters. No campfires, only stoves. There is no drinking water. Carry out all trash.",
+      "allow": {
+        "Caprock Canyons": "yes"
+      },
+      "camp_links": [
+        [
+          "Trailway, from the state park",
+          "https://tpwd.texas.gov/state-parks/caprock-canyons/trailway"
+        ],
+        [
+          "Campsites along the Trailway",
+          "https://tpwd.texas.gov/state-parks/caprock-canyons/fees-facilities/campsites/campsites-primitive-trailway"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.openstreetmap.org/relation/2262739",
+        "https://tpwd.texas.gov/state-parks/caprock-canyons/trailway",
+        "https://tpwd.texas.gov/state-parks/caprock-canyons/trailway-info",
+        "https://tpwd.texas.gov/state-parks/caprock-canyons/fees-facilities/campsites/campsites-primitive-trailway"
+      ]
+    },
+    "trail-between-the-lakes": {
+      "name": "Trail Between the Lakes",
+      "where": "Sabine National Forest, from Lakeview Campground on the Toledo Bend Reservoir to the west",
+      "link": "https://www.fs.usda.gov/r08/texas/recreation/sabine-national-forest",
+      "ways": [
+        "^trail between the lakes",
+        [
+          31.05,
+          -94.15,
+          31.4,
+          -93.5
+        ]
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "For hikers only. The Forest Service has warned of timber cutting beside the trail",
+      "miles": 28,
+      "miles_from": "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=680289",
+      "wikipedia": null,
+      "camp": "You may camp along the trail. The trail club asks for 100 feet or more between your camp and the trail. In the hunting season camping is restricted: ask the Forest Service for the dates. Do not camp near the nests of the red-cockaded woodpecker, which signs or blue-green paint on the trees show. Lakeview Campground at the east end has sites for tents, toilets and drinking water.",
+      "allow": {
+        "Sabine National Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Trail Between the Lakes, from the Lone Star Hiking Trail Club",
+          "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=680289"
+        ],
+        [
+          "Sabine National Forest, from the Forest Service",
+          "https://www.fs.usda.gov/r08/texas/recreation/sabine-national-forest"
+        ],
+        [
+          "Work near the trail",
+          "https://www.fs.usda.gov/r08/texas/alerts/sabine-national-forest-trail-between-lakes"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://lonestartrail.org/content.aspx?page_id=22&club_id=738078&module_id=680289",
+        "https://www.fs.usda.gov/r08/texas/recreation/sabine-national-forest",
+        "https://www.fs.usda.gov/r08/texas/recreation/lakeview-campground",
+        "https://www.fs.usda.gov/r08/texas/alerts/sabine-national-forest-trail-between-lakes"
+      ]
+    },
+    "turkey-creek": {
+      "name": "Turkey Creek Trail",
+      "where": "Big Thicket National Preserve, through the Turkey Creek Unit north of Kountze",
+      "link": "https://www.nps.gov/bith/planyourvisit/turkey-creek-unit.htm",
+      "ways": [
+        "^turkey creek trail",
+        [
+          30.42,
+          -94.44,
+          30.67,
+          -94.25
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "miles": 14,
+      "miles_from": "https://www.nps.gov/bith/planyourvisit/turkey-creek-unit.htm",
+      "wikipedia": null,
+      "camp": "You may camp here all year, with a free permit from the visitor center. Camp 500 feet or more from roads, trails, buildings and the edge of the preserve, and 100 feet or more from water. No camping within 1,000 feet of the Pitcher Plant Trail, on the Kirby Nature Trail or south of Village Creek. At most eight people. Campfires are allowed with dead wood from the ground, but not during a burn ban.",
+      "allow": {
+        "Big Thicket National Preserve": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping, from the preserve",
+          "https://www.nps.gov/bith/planyourvisit/backcountry-camping.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/bith/planyourvisit/turkey-creek-unit.htm",
+        "https://www.nps.gov/bith/planyourvisit/backcountry-camping.htm"
+      ]
+    },
+    "lost-maples": {
+      "name": "Lost Maples East and West Trails",
+      "where": "Lost Maples State Natural Area, around the canyons of the Sabinal River",
+      "link": "https://tpwd.texas.gov/state-parks/lost-maples",
+      "ways": [
+        "",
+        [
+          29.8,
+          -99.62,
+          29.845,
+          -99.555
+        ]
+      ],
+      "blaze": "",
+      "note": "A short loop, but one that the state parks name for a first night out",
+      "miles": 6.7,
+      "miles_from": "https://tpwd.texas.gov/publications/pwdpubs/media/park_maps/pwd_mp_p4507_0074g.pdf",
+      "wikipedia": null,
+      "camp": "Camp only in the camping area that you have reserved, for $10 a night and the entrance fee. There are 30 sites in the areas A to H, one to 3.2 miles from the parking lot. Area C is closed for good. At most six people at a site. No fires, only stoves. No drinking water. Carry out all trash, and stay on the trails.",
+      "allow": {
+        "Lost Maples": "limited"
+      },
+      "camp_links": [
+        [
+          "Hike-in campsites, from the state park",
+          "https://tpwd.texas.gov/state-parks/lost-maples/fees-facilities/campsites/hike-in-campsites"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://tpwd.texas.gov/state-parks/lost-maples/fees-facilities/campsites/hike-in-campsites",
+        "https://tpwd.texas.gov/state-parks/lost-maples",
+        "https://tpwd.texas.gov/state-parks/parks/things-to-do/hiking-in-state-parks",
+        "https://tpwd.texas.gov/spdest/parkinfo/maps/gis/kmz/lost_maples_sna_trails.kmz",
+        "https://tpwd.texas.gov/publications/pwdpubs/media/park_maps/pwd_mp_p4507_0074g.pdf"
+      ],
+      "stops": [
+        [
+          -99.5861,
+          29.8269
+        ],
+        [
+          -99.5735,
+          29.831
+        ],
+        [
+          -99.5658,
+          29.8256
+        ],
+        [
+          -99.5708,
+          29.8166
+        ],
+        [
+          -99.5764,
+          29.8166
+        ],
+        [
+          -99.581,
+          29.8197
+        ],
+        [
+          -99.6023,
+          29.8228
+        ],
+        [
+          -99.595,
+          29.83
+        ],
+        [
+          -99.5861,
+          29.8269
+        ]
+      ],
+      "part": true
+    }
+  },
+  "left_out": [
+    [
+      "Northeast Texas Trail",
+      "A rail trail of 130 miles through towns and farm land"
+    ],
+    [
+      "Permian Reef Trail",
+      "Only 4.8 miles one way, to the Wilderness Ridge campground in Guadalupe Mountains National Park"
+    ],
+    [
+      "Guadalupe Ridge Trail",
+      "100 miles, most of it in New Mexico, and OpenStreetMap has no route for it"
+    ],
+    [
+      "Mesa de Anguila in Big Bend National Park",
+      "Many vague paths and no single route. The park says that it is only for people who know the desert"
+    ],
+    [
+      "Canyon trails of Caprock Canyons State Park",
+      "The state park’s Upper and Lower Canyon trails do not make one loop without a road, and are short"
+    ],
+    [
+      "Hill Country State Natural Area",
+      "It has backcountry campsites, but a net of short trails and no known route"
+    ],
+    [
+      "Colorado Bend State Park",
+      "No long route was found. Nobody looked at it closely"
+    ],
+    [
+      "Red Trail and others in the LBJ National Grassland",
+      "A net of short loops in several colors. Nobody looked at it closely"
+    ],
+    [
+      "El Camino Real de Tierra Adentro National Historic Trail",
+      "A historic road, and not a path for hikers"
+    ],
+    [
+      "Eagle Rock Loop",
+      "It is in Arkansas"
+    ],
+    [
+      "Cross Timbers Hiking Trail",
+      "Its line is not on a public map"
+    ]
+  ],
+  "to_check": [
+    "Lone Star Hiking Trail, 4-C and Trail Between the Lakes: the sites of the Forest Service and of the trail club refuse automatic readers. The rules are from what a search showed of their pages. For the hunting season the pages give different dates: September 26 to January 8 (Forest Service), and September 20, 2025, to January 25, 2026 (club). Nobody has found the dates of 2026-27",
+    "Lone Star Hiking Trail: its route in OpenStreetMap has 65 ways. Whether it has holes was not checked. The Forest Service counts 129 miles with the loops, and the line from end to end is 96. For the color of the blazes the sources disagree (white, orange, and blue in OpenStreetMap)",
+    "4-C: the club says that the Forest Service shows much of the trail as closed for repairs. Which parts, and until when, is not known. The warning about the Big Slough Wilderness is from July 2025",
+    "Trail Between the Lakes: the warning about timber cutting is from August 2025 and may be over. Its west end is not checked",
+    "The names of the paths in OpenStreetMap are not verified for the trails with ways: Outer Mountain Loop, South Rim Loop, Marufo Vega, Tejas, Pine Springs to McKittrick Canyon, Bush Mountain Loop, Rancherias Loop, Cross Timbers, Trail Between the Lakes, Turkey Creek and Lost Maples",
+    "Rancherias Loop: it has two trailheads on FM 170, a walk along the road apart, so it is not a closed loop here. The state gives 19, 21 and 20.6 miles",
+    "Marufo Vega: the park’s page about it was out of order (error 503), and what it says about the heat is from a search. The trail is a loop with one path to and from the trailhead, about 14 miles in all, and only the loop itself may come out",
+    "McKittrick Canyon: the coordinates of the two trailheads are from memory and have to be checked against the map",
+    "Cross Timbers: the Corps of Engineers for Lake Texoma refuses automatic readers. Its leaflet is old. Whether hikers have to register is not known from an official page",
+    "Goodwater Loop: whether the three camps for hikers have to be reserved is not said. Jim Hogg Park was closed for repairs from July 20, 2026",
+    "Big Bend: the page about building in the Chisos Basin still speaks of a closure from May 2026. The park’s newer page of conditions (December 10, 2026) shows the Basin open"
+  ]
+}

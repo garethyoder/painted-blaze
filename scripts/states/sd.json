@@ -1,0 +1,343 @@
+{
+  "state": "SD",
+  "checked": "2026-12-30",
+  "trails": {
+    "centennial-black-hills": {
+      "name": "Centennial Trail",
+      "where": "The Black Hills, from Bear Butte State Park near Sturgis to Wind Cave National Park near Hot Springs",
+      "link": "https://gfp.sd.gov/csp-trails/",
+      "rel": [
+        7330792
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Trail 89. No wood fires outside campgrounds. Gray diamonds and brown posts in Custer State Park",
+      "miles": 111,
+      "miles_from": "https://www.nps.gov/wica/planyourvisit/hiking.htm",
+      "wikipedia": null,
+      "camp": "Black Hills National Forest: camping is allowed in most places, but near lakes and campgrounds only where marked. No wood fires outside campgrounds. Black Elk Wilderness: register, and camp 100 feet from water. Custer State Park, Bear Butte and Fort Meade: only in campgrounds, or in French Creek canyon, for a fee. Wind Cave: only in the northwest zone, with a free permit, 100 feet from trail and water and 1/4 mile from roads. No fires.",
+      "allow": {
+        "Black Hills National Forest": "yes",
+        "Black Elk Wilderness": "yes",
+        "Custer State Park": "limited",
+        "Bear Butte": "limited",
+        "Fort Meade": "limited",
+        "Wind Cave": "limited"
+      },
+      "camp_links": [
+        [
+          "Camping in the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping"
+        ],
+        [
+          "Fires in the South Dakota part of the forest",
+          "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota"
+        ],
+        [
+          "Rules of the Black Elk Wilderness",
+          "https://www.fs.usda.gov/r02/blackhills/wilderness/wilderness-rules-and-regulations"
+        ],
+        [
+          "Trail guide of Custer State Park",
+          "https://gfp.sd.gov/userdocs/csp23trail_guide.pdf"
+        ],
+        [
+          "Camping rules of South Dakota's state parks",
+          "https://gfp.sd.gov/camping-regulations/"
+        ],
+        [
+          "Fort Meade Recreation Area, from the BLM",
+          "https://www.blm.gov/visit/fort-meade-recreation-area"
+        ],
+        [
+          "Backcountry camping in Wind Cave National Park",
+          "https://www.nps.gov/thingstodo/backcountry-camping-wica.htm"
+        ],
+        [
+          "Rules of Wind Cave National Park",
+          "https://www.nps.gov/wica/learn/management/superintendent-s-compendium.htm"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.nps.gov/wica/planyourvisit/hiking.htm",
+        "https://gfp.sd.gov/csp-trails/",
+        "https://gfp.sd.gov/userdocs/csp23trail_guide.pdf",
+        "https://gfp.sd.gov/camping-regulations/",
+        "https://gfp.sd.gov/userdocs/bear-butte-trails.pdf",
+        "https://www.blm.gov/visit/fort-meade-recreation-area",
+        "https://www.nps.gov/thingstodo/backcountry-camping-wica.htm",
+        "https://www.nps.gov/wica/learn/management/superintendent-s-compendium.htm",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping",
+        "https://www.fs.usda.gov/r02/blackhills/about-area/faqs",
+        "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota",
+        "https://www.fs.usda.gov/r02/blackhills/wilderness/wilderness-rules-and-regulations",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/centennial-trailheads-trail-89-central-hills"
+      ]
+    },
+    "horsethief-grizzly-centennial": {
+      "name": "Horsethief, Grizzly and Centennial Loop",
+      "where": "Black Elk Wilderness, from Horsethief Lake near Mount Rushmore",
+      "link": "https://www.fs.usda.gov/r02/blackhills/recreation/black-elk-wilderness-norbeck-wildlife-preserve",
+      "ways": [
+        "^horsethief #14|^grizzly #7|^centennial trail #89",
+        [
+          43.838,
+          -103.4915,
+          43.8925,
+          -103.455
+        ]
+      ],
+      "loop": true,
+      "blaze": "",
+      "note": "Trails 14, 7 and 89",
+      "miles": 11.1,
+      "miles_from": "https://www.hikingproject.com/trail/7083355/horsethief-lake-loop",
+      "wikipedia": null,
+      "camp": "You may camp in the Black Elk Wilderness, 100 feet or more from water, but not within 1/4 mile of Black Elk Peak or of Trail 9. Fill out the form at the trailhead and carry it with you. At most 25 people and animals together. No open fires: bring a stove. Dogs on a leash or under voice control. Within Custer State Park, camp only in campgrounds.",
+      "allow": {
+        "Black Elk Wilderness": "yes",
+        "Black Hills National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Rules of the Black Elk Wilderness",
+          "https://www.fs.usda.gov/r02/blackhills/wilderness/wilderness-rules-and-regulations"
+        ],
+        [
+          "Questions and answers of the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/about-area/faqs"
+        ],
+        [
+          "Trail guide of Custer State Park",
+          "https://gfp.sd.gov/userdocs/csp23trail_guide.pdf"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/blackhills/wilderness/wilderness-rules-and-regulations",
+        "https://www.fs.usda.gov/r02/blackhills/about-area/faqs",
+        "https://gfp.sd.gov/userdocs/csp23trail_guide.pdf",
+        "https://www.hikingproject.com/trail/7083355/horsethief-lake-loop"
+      ]
+    },
+    "deerfield-trail": {
+      "name": "Deerfield Trail",
+      "where": "Black Hills National Forest, from the Centennial Trail near Pactola Reservoir past Silver City to Deerfield Lake",
+      "link": "https://www.fs.usda.gov/r02/blackhills/recreation/central-hills-rapid-city",
+      "rel": [
+        7330791
+      ],
+      "stops": [
+        [
+          -103.5337,
+          44.1032
+        ],
+        [
+          -103.7893,
+          44.0055
+        ]
+      ],
+      "blaze": "",
+      "note": "Trail 40. A 10 mile loop goes on around Deerfield Lake",
+      "miles": 23,
+      "miles_from": "https://www.fs.usda.gov/r02/blackhills/recreation/central-hills-rapid-city",
+      "wikipedia": null,
+      "camp": "You may camp in most of the Black Hills National Forest, for up to 14 days, but near reservoirs, lakes and campgrounds only in marked places. In the South Dakota part, wood and charcoal fires are allowed only in the fireplaces of developed campgrounds. A gas stove is allowed unless a fire order says no.",
+      "allow": {
+        "Black Hills National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping"
+        ],
+        [
+          "Questions and answers of the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/about-area/faqs"
+        ],
+        [
+          "Fires in the South Dakota part of the forest",
+          "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping",
+        "https://www.fs.usda.gov/r02/blackhills/about-area/faqs",
+        "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/central-hills-rapid-city",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/deer-creek-trailhead",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/deerfield-lake-loop-trailheads-trail-40l"
+      ]
+    },
+    "flume-trail-black-hills": {
+      "name": "Flume Trail",
+      "where": "Black Hills National Forest, from Sheridan Lake to Coon Hollow near Rockerville",
+      "link": "https://www.fs.usda.gov/r02/blackhills/recreation/coon-hollow-trailhead",
+      "ways": [
+        "^flume (trail|#50)|^flume$|trail no\\. 50",
+        [
+          43.9,
+          -103.5,
+          43.99,
+          -103.32
+        ]
+      ],
+      "go": "west",
+      "blaze": "",
+      "note": "Trail 50, along the bed of an old mining flume. For hikers only",
+      "miles": 11,
+      "miles_from": "https://www.fs.usda.gov/media/63241",
+      "wikipedia": null,
+      "camp": "You may camp in most of the Black Hills National Forest, for up to 14 days, but near reservoirs, lakes and campgrounds only in marked places. In the South Dakota part, wood and charcoal fires are allowed only in the fireplaces of developed campgrounds. A gas stove is allowed unless a fire order says no.",
+      "allow": {
+        "Black Hills National Forest": "yes"
+      },
+      "camp_links": [
+        [
+          "Camping in the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping"
+        ],
+        [
+          "Questions and answers of the Black Hills National Forest",
+          "https://www.fs.usda.gov/r02/blackhills/about-area/faqs"
+        ],
+        [
+          "Fires in the South Dakota part of the forest",
+          "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota"
+        ]
+      ],
+      "camp_read": "search",
+      "sources": [
+        "https://www.fs.usda.gov/r02/blackhills/recreation/dispersed-camping",
+        "https://www.fs.usda.gov/r02/blackhills/about-area/faqs",
+        "https://www.fs.usda.gov/r02/blackhills/alerts/open-fire-restriction-black-hills-nf-south-dakota",
+        "https://www.fs.usda.gov/media/63241",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/coon-hollow-trailhead",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/calumet-trailhead",
+        "https://www.fs.usda.gov/r02/blackhills/recreation/non-motorized-trail-brochures"
+      ]
+    },
+    "highland-creek-wind-cave": {
+      "name": "Highland Creek Trail",
+      "where": "Wind Cave National Park, from the Wind Cave Canyon Trail to the road NPS 5",
+      "link": "https://www.nps.gov/wica/planyourvisit/hiking.htm",
+      "ways": [
+        "^highland creek",
+        [
+          43.53,
+          -103.5,
+          43.61,
+          -103.4
+        ]
+      ],
+      "go": "south",
+      "blaze": "",
+      "note": "The longest trail in the park. A free permit is needed to camp",
+      "miles": 8.6,
+      "miles_from": "https://www.nps.gov/wica/planyourvisit/hiking.htm",
+      "wikipedia": null,
+      "camp": "You need a free permit from the visitor center. You may camp only in the northwest of the park: north of Beaver Creek, south of road NPS 5, east of Highway 87 and west of this trail. Stay 100 feet from trails, water and other camps, and 1/4 mile from roads and out of their sight. At most 2 nights at a place, 7 on a trip and 12 people. No fires: bring a stove. Keep food where animals cannot get it. Treat the water. No pets.",
+      "allow": {
+        "Wind Cave": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Wind Cave National Park",
+          "https://www.nps.gov/thingstodo/backcountry-camping-wica.htm"
+        ],
+        [
+          "Rules of Wind Cave National Park",
+          "https://www.nps.gov/wica/learn/management/superintendent-s-compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/wica/planyourvisit/hiking.htm",
+        "https://www.nps.gov/thingstodo/backcountry-camping-wica.htm",
+        "https://www.nps.gov/wica/learn/management/superintendent-s-compendium.htm"
+      ]
+    },
+    "castle-trail-badlands": {
+      "name": "Castle Trail",
+      "where": "Badlands National Park, from the Door and Window parking area to the Fossil Exhibit Trail",
+      "link": "https://www.nps.gov/badl/planyourvisit/hiking-in-badlands.htm",
+      "rel": [
+        5628416
+      ],
+      "go": "east",
+      "blaze": "",
+      "note": "No water. Camps have to be 1/2 mile or more from the trail",
+      "miles": 5.1,
+      "miles_from": "https://www.nps.gov/badl/planyourvisit/hiking-in-badlands.htm",
+      "wikipedia": null,
+      "camp": "You may camp in the North Unit without a permit, 1/2 mile or more from every road and trail and where nobody can see you from them. Talk to the staff at the visitor center first, and sign the register at the trailhead. No fires at all: bring a stove. There is no water that you can drink or filter, so carry a gallon a day for each person. Pack out all trash. No pets.",
+      "allow": {
+        "Badlands": "limited"
+      },
+      "camp_links": [
+        [
+          "Backcountry camping in Badlands National Park",
+          "https://www.nps.gov/thingstodo/backcountry-camping-badl.htm"
+        ],
+        [
+          "Rules of Badlands National Park",
+          "https://www.nps.gov/badl/learn/management/superintendent-s-compendium.htm"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.nps.gov/badl/planyourvisit/hiking-in-badlands.htm",
+        "https://www.nps.gov/places/castle-trailhead.htm",
+        "https://www.nps.gov/thingstodo/backcountry-camping-badl.htm",
+        "https://www.nps.gov/badl/learn/management/superintendent-s-compendium.htm"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "George S. Mickelson Trail",
+      "A rail trail and bicycle route"
+    ],
+    [
+      "French Creek Natural Area",
+      "A canyon in Custer State Park where people camp, for a fee. The state park says that there is no marked trail, so there is no line to draw"
+    ],
+    [
+      "Sage Creek Wilderness and Deer Haven",
+      "Open country in Badlands National Park. People follow paths of bison, or an unmarked path of 2.5 miles, and not a trail"
+    ],
+    [
+      "Deerfield Lake Loop",
+      "10 miles around a lake, where camping is allowed only in marked places"
+    ],
+    [
+      "Sylvan Lake to Black Elk Peak, Trail 9",
+      "A walk of a day. Nobody may camp within 1/4 mile of it"
+    ],
+    [
+      "Tinton Trail",
+      "A trail for mountain bikes. Nothing official was found about camping on it"
+    ],
+    [
+      "Lewis and Clark Trail",
+      "A bicycle route on roads"
+    ]
+  ],
+  "to_check": [
+    "The website of the Forest Service (fs.usda.gov) refused to be read. Its rules here are only what a search showed of its pages, on 2026-12-30. Somebody should open the pages on camping, fires and the Black Elk Wilderness",
+    "Black Elk Wilderness: the order of the Forest Service forbids camping within 1/4 mile of the top of Black Elk Peak. Its questions page and the state park's guide say Trail 9 too. The stricter one is used here",
+    "Black Elk Wilderness: a search showed 'open fires are prohibited except in designated sites'. The rule here says no open fires. Its order 159 ends on 2026-12-31 and may be replaced",
+    "Black Hills National Forest: one page says 14 days in 60, an order says 14 days in 28. The rule here says only 14 days",
+    "Centennial Trail: the agencies say 111 miles, the line in OpenStreetMap is about 121. It has no holes. A search showed that some sources say 124",
+    "Centennial Trail: whether the gray diamonds of Custer State Park are used on the whole trail is not known from an official page, so there is no blaze color",
+    "Fort Meade: the BLM allows camping at the Alkali Creek trailhead and horse camp, for a fee. The season (May 15 to September 30) is only from a search",
+    "French Creek Natural Area: the fee for camping today. A guide of 2020 says 7 dollars a person and night",
+    "Deerfield Trail in OpenStreetMap: about a mile is missing west of 44.041, -103.644, and a few steps near Deerfield Lake at 44.030, -103.756",
+    "Deerfield Trail: its relation has the loop around Deerfield Lake too. The end at the lake was read from the map data and should be looked at",
+    "Flume Trail: the Forest Service says 11 miles and a loop of 3 on one page, and 16.5 on another",
+    "Flume Trail and Highland Creek Trail: the names of the paths in OpenStreetMap are not verified",
+    "Horsethief, Grizzly and Centennial Loop: its miles are from a hiking website, not from the Forest Service"
+  ]
+}

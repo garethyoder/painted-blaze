@@ -103,13 +103,13 @@ test("the chart can be closed, and comes back from the trail's page or with anot
   expect(errors).toEqual([]);
 });
 
-test("the terms and the privacy policy open from under the list", async ({ page }) => {
+test("the About page, the terms and the privacy policy open from under the list", async ({ page }) => {
   const errors = await open(page, { id: null });
   const [policy, version] = [await page.locator("#browse footer").getByRole("button", { name: "Privacy policy" }).boundingBox(), page.locator("#browse footer .version")];
   await expect(version).toHaveText(/^Version \d+\.\d+\.\d+$/);
   expect((await version.boundingBox()).x).toBeGreaterThan(policy.x + policy.width);
   expect(Math.abs((await version.boundingBox()).y - policy.y)).toBeLessThan(policy.height);
-  for (const [name, id] of [["Terms and conditions", "terms"], ["Privacy policy", "privacy"]]) {
+  for (const [name, id] of [["About", "about"], ["Terms and conditions", "terms"], ["Privacy policy", "privacy"]]) {
     await page.locator("#browse footer").getByRole("button", { name }).click();
     await expect(page.locator(`#${id}`)).toBeVisible();
     await page.locator(`#${id} .shut`).click();
@@ -192,7 +192,7 @@ test("a trip is planned on a computer, with a right-click and from the list of c
   await page.mouse.move(x, y); await page.mouse.down({ button: "right" }); await page.mouse.move(x + 60, y, { steps: 5 }); await page.mouse.up({ button: "right" });
   await expect(box).toHaveCount(0);
   expect(await page.evaluate(() => Math.abs(app.map.getBearing()))).toBeGreaterThan(5);
-  await page.evaluate(() => app.map.jumpTo({ bearing: 0 }));
+  await page.evaluate(() => { app.map.jumpTo({ bearing: 0 }); });
   // The trail's page is behind the other tab, just as it was left.
   await tab(page, "Trails");
   await page.locator("summary", { hasText: "Shelters and campsites" }).click();

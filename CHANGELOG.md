@@ -9,6 +9,29 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.21.0 - 2026-12-30
+
+### Added
+- 260 more backpacking trails, so that the map now has some in 34 states. They have their side trails and connectors, water,
+  camps, shelters, parking, vistas and heights, like the others. Still to come: Arizona, Arkansas, Colorado, Idaho, Minnesota, Missouri, Montana, Nevada, New Mexico, Oklahoma, Utah, Washington, Wisconsin and Wyoming
+- Long trails, in pieces: the Appalachian Trail from Georgia to Maine, the Pacific Crest Trail through California and Oregon, the North Country
+  Trail in the states that are there, and many more.
+  Where a part is missing on the map that this one is made from, the trail's page says at which mile, and how much
+- Every trail has *Stars* for its popularity. Where Wikipedia has no page about a trail, they are an estimate from how many people recorded
+  plants and animals along it. Those stand in a dashed box
+- A question can name a town in the new states, such as "a loop near Asheville". Where two states have a town with
+  the same name, add the state, as in "Portland, Maine"
+- When the map opens, the two blazes of the logo get painted. That takes a second and a half, while the map loads. It is off for people whose
+  device is set to less motion
+- An *About* page says who made the site and why, with pictures from the trails, and how you can help. It is under the list of trails, and in
+  the settings
+
+### Changed
+- The map opens faster, because it gets the details of the trails outside Pennsylvania only when you need them: when you open one, come close to one on the map, or
+  have a trip, a favorite or a saved map there. A state that you have looked at also works without service later. If you go somewhere
+  without service, open the trail once before, or save its map
+- Questions about West Virginia no longer find trails in Virginia
+
 ## 0.20.2 - 2026-12-29
 
 ### Changed

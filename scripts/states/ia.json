@@ -1,0 +1,183 @@
+{
+  "state": "IA",
+  "checked": "2026-12-30",
+  "trails": {
+    "yellow-river-backpack": {
+      "name": "Yellow River Backpack Trail",
+      "where": "Paint Creek Unit of Yellow River State Forest, near Harpers Ferry",
+      "link": "https://www.iowadnr.gov/places-go/state-forests/yellow-river-state-forest",
+      "ways": [
+        "",
+        [
+          43.135,
+          -91.28,
+          43.2,
+          -91.203
+        ]
+      ],
+      "blaze": "",
+      "note": "The line here is a loop over parts of it. The forest's own map shows more. Horses and mountain bikes use much of it too",
+      "miles": 25,
+      "miles_from": "https://www.iowadnr.gov/media/575/download?inline",
+      "wikipedia": null,
+      "camp": "Camp only in the five backpacking areas along the trail. Each has four sites. They are free, and the first to come gets them. Sign in at the forest headquarters before you camp. There are no toilets, and you carry out all your trash. You may gather dead wood that is on the ground, and cut it with a hand saw only.",
+      "allow": {
+        "Yellow River State Forest": "limited"
+      },
+      "camp_links": [
+        [
+          "Yellow River State Forest, from the Iowa DNR",
+          "https://www.iowadnr.gov/places-go/state-forests/yellow-river-state-forest"
+        ],
+        [
+          "Iowa's rules for camping in parks and forests",
+          "https://www.legis.iowa.gov/docs/iac/chapter/571.61.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.iowadnr.gov/places-go/state-forests/yellow-river-state-forest",
+        "https://www.iowadnr.gov/media/442/download?inline",
+        "https://www.iowadnr.gov/media/575/download?inline",
+        "https://www.iowadnr.gov/news-release/2019-07-16/discover-adventure-along-iowas-scenic-backpacking-trails",
+        "https://www.legis.iowa.gov/docs/iac/chapter/571.61.pdf"
+      ],
+      "stops": [
+        [
+          -91.2213,
+          43.1732
+        ],
+        [
+          -91.2237,
+          43.1778
+        ],
+        [
+          -91.232,
+          43.1803
+        ],
+        [
+          -91.2468,
+          43.1817
+        ],
+        [
+          -91.246,
+          43.1718
+        ],
+        [
+          -91.2495,
+          43.17
+        ],
+        [
+          -91.253,
+          43.1643
+        ],
+        [
+          -91.2436,
+          43.1575
+        ],
+        [
+          -91.2196,
+          43.1576
+        ],
+        [
+          -91.219,
+          43.1617
+        ],
+        [
+          -91.2213,
+          43.1732
+        ]
+      ],
+      "part": true
+    },
+    "brents": {
+      "name": "Brent's Trail",
+      "where": "Loess Hills State Forest, from Murray Hill to south of the Gleason-Hubel Wildlife Area, near Little Sioux",
+      "link": "https://www.goldenhillsrcd.org/brentstrail.html",
+      "rel": [
+        18039140
+      ],
+      "go": "north",
+      "blaze": "",
+      "note": "Steep, with no water, no toilets and no campsites along it",
+      "miles": 11,
+      "miles_from": "https://www.goldenhillsrcd.org/news/how-to-hike-brents-trail-in-iowas-loess-hills",
+      "wikipedia": null,
+      "camp": "There are no campsites. The plan for Loess Hills State Forest says that primitive camping is allowed throughout the forest, and so does the group that helps look after the trail. But a general leaflet about Iowa's state forests says to camp only in marked areas. So ask the forest first: 712-456-2924. Nobody has checked the rules of Murray Hill and Gleason-Hubel, which belong to the county, for this map yet.",
+      "camp_links": [
+        [
+          "Plan for Loess Hills State Forest, from the Iowa DNR",
+          "https://www.iowadnr.gov/media/4916/download?inline"
+        ],
+        [
+          "Brent's Trail, from Golden Hills RC&D",
+          "https://www.goldenhillsrcd.org/brentstrail.html"
+        ],
+        [
+          "Leaflet about Iowa's state forests, from the Iowa DNR",
+          "https://publications.iowa.gov/37491/1/forests_brochure.pdf"
+        ]
+      ],
+      "camp_read": "page",
+      "sources": [
+        "https://www.openstreetmap.org/relation/18039140",
+        "https://www.goldenhillsrcd.org/brentstrail.html",
+        "https://www.goldenhillsrcd.org/news/how-to-hike-brents-trail-in-iowas-loess-hills",
+        "https://www.iowadnr.gov/places-go/state-forests/loess-hills-state-forest",
+        "https://www.iowadnr.gov/media/4916/download?inline",
+        "https://publications.iowa.gov/37491/1/forests_brochure.pdf"
+      ]
+    }
+  },
+  "left_out": [
+    [
+      "American Discovery Trail in Iowa",
+      "It crosses the state on rail trails, bicycle trails and roads, and is not a backpacking trail here"
+    ],
+    [
+      "Shimek State Forest",
+      "Many miles of trails, but only one hike-in campsite, half a mile from a parking lot. The other campgrounds are at roads"
+    ],
+    [
+      "Whitebreast Unit of Stephens State Forest",
+      "20 miles for horses, bicycles and hikers, but its campgrounds are at roads"
+    ],
+    [
+      "Brushy Creek State Recreation Area",
+      "45 miles for horses, bicycles and hikers, but its campgrounds are at roads"
+    ],
+    [
+      "Paint Rock Unit of Yellow River State Forest",
+      "One backpack camping area on 4 to 8 miles of trails. Not well known"
+    ],
+    [
+      "Whiterock Conservancy",
+      "Two hike-in sites, both less than a mile from the campground where one parks"
+    ],
+    [
+      "Hitchcock Nature Center",
+      "A county park with a few backpack sites. Its pages disagree on how many there are and how to book them"
+    ],
+    [
+      "Rail trails, such as the Wabash Trace, the Raccoon River Valley Trail and the High Trestle Trail",
+      "Bicycle trails between towns"
+    ],
+    [
+      "Preparation Canyon Trails",
+      "Only one of its paths, 1.4 miles, is on a public map"
+    ],
+    [
+      "Woodburn Unit Backpack Trail",
+      "On public maps its paths do not connect, and it has only 6 miles"
+    ]
+  ],
+  "to_check": [
+    "OpenStreetMap has no route for the trails at Yellow River, Woodburn and Preparation Canyon. The names of their paths are from the maps and articles of the Iowa DNR, and nobody has checked that OpenStreetMap uses them. The boxes for Yellow River and Woodburn are from the coordinates inside the DNR's map files",
+    "Yellow River: the forest's plan says 25 miles, but the stretches that are marked as the Backpack Trail on the DNR's map add up to less, so the measured loop will be shorter. About a mile of it follows Donahue Road, which may leave a gap in the loop",
+    "Woodburn: the trail is two loops with the parking lot between them. The builder may draw only one of them as the main line",
+    "Preparation Canyon: the DNR's maps give the trails no names, so the pattern takes every path in the box, which was worked out from the DNR's map and the park's position on Wikipedia. The Iowa DNR says 5 miles of trails in all. Look at the result before it goes onto the map",
+    "Preparation Canyon: no page says if the hike-in sites cost anything. The park's leaflet shows eight sites, and its page says ten",
+    "Brent's Trail: two official papers disagree on camping in the forest, so allow is left out",
+    "Brent's Trail: the relation has a piece of 0.08 miles that is marked private (way 1315217437), and it follows roads for a little more than a mile"
+  ]
+}
