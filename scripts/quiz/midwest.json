@@ -1,0 +1,1760 @@
+[
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-country-nd-west",
+  "q": "In which state does the North Country Trail have its western end?",
+  "right": "North Dakota",
+  "wrong": [
+   "Montana",
+   "South Dakota",
+   "Minnesota"
+  ],
+  "fact": "The North Country Trail starts in the west at Lake Sakakawea State Park in North Dakota.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "north-country-vt",
+  "q": "Which famous trail does the North Country Trail meet at its eastern end in Vermont?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "Pacific Crest Trail",
+   "Continental Divide Trail",
+   "Florida Trail"
+  ],
+  "fact": "At its eastern end in Vermont, the North Country Trail meets the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "records",
+  "trail": null,
+  "q": "About how long is the North Country National Scenic Trail?",
+  "right": "About 4,800 miles",
+  "wrong": [
+   "About 1,200 miles",
+   "About 2,200 miles",
+   "About 9,500 miles"
+  ],
+  "fact": "The North Country National Scenic Trail runs about 4,800 miles from North Dakota to Vermont.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year did Congress make the North Country Trail a National Scenic Trail?",
+  "right": "1980",
+  "wrong": [
+   "1968",
+   "1995",
+   "2009"
+  ],
+  "fact": "Congress made the North Country Trail a National Scenic Trail in 1980.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "north-country-vt",
+  "q": "Which state was added when the North Country Trail was extended eastward in 2019?",
+  "right": "Vermont",
+  "wrong": [
+   "New Hampshire",
+   "Maine",
+   "Massachusetts"
+  ],
+  "fact": "Congress approved the North Country Trail's extension into Vermont in 2019.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-country-mi-upper-east",
+  "q": "Which huge bridge carries the North Country Trail between Michigan's two peninsulas?",
+  "right": "Mackinac Bridge",
+  "wrong": [
+   "Ambassador Bridge",
+   "Blue Water Bridge",
+   "Sault Ste. Marie Bridge"
+  ],
+  "fact": "The North Country Trail crosses the Mackinac Bridge between Michigan's Upper and Lower Peninsulas.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "north-country-mi-upper-east",
+  "q": "On which holiday can people walk across the Mackinac Bridge at the yearly Bridge Walk?",
+  "right": "Labor Day",
+  "wrong": [
+   "Memorial Day",
+   "Independence Day",
+   "Columbus Day"
+  ],
+  "fact": "The Mackinac Bridge Walk is held on Labor Day, when people can cross the five-mile bridge on foot.",
+  "source": "https://en.wikipedia.org/wiki/Mackinac_Bridge"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "north-country-mi-upper-east",
+  "q": "About how long is the Mackinac Bridge, on the route of the North Country Trail?",
+  "right": "About 5 miles",
+  "wrong": [
+   "About 1 mile",
+   "About 12 miles",
+   "About 20 miles"
+  ],
+  "fact": "The Mackinac Bridge on the North Country Trail route is about 5 miles long.",
+  "source": "https://en.wikipedia.org/wiki/Mackinac_Bridge"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-country-oh-northwest",
+  "q": "Which Ohio trail shares most of the North Country Trail's route through that state?",
+  "right": "Buckeye Trail",
+  "wrong": [
+   "Knobstone Trail",
+   "Ice Age Trail",
+   "Ozark Trail"
+  ],
+  "fact": "In Ohio, most of the North Country Trail follows the Buckeye Trail.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-country-mn-east",
+  "q": "Which Minnesota trail along Lake Superior is part of the North Country Trail?",
+  "right": "Superior Hiking Trail",
+  "wrong": [
+   "Maah Daah Hey Trail",
+   "River to River Trail",
+   "Knobstone Trail"
+  ],
+  "fact": "The Superior Hiking Trail along Lake Superior is part of the North Country National Scenic Trail.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "north-country-ny",
+  "q": "Which long trail does the North Country Trail follow for about 430 miles in New York?",
+  "right": "Finger Lakes Trail",
+  "wrong": [
+   "Long Path",
+   "Northville-Placid Trail",
+   "Taconic Crest Trail"
+  ],
+  "fact": "The North Country Trail shares about 430 miles with the Finger Lakes Trail in New York.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "north-country-nd-west",
+  "q": "The North Country Trail follows most of which North Dakota canal?",
+  "right": "McClusky Canal",
+  "wrong": [
+   "Oahe Canal",
+   "Velva Canal",
+   "Snake Creek Canal"
+  ],
+  "fact": "In North Dakota, the North Country Trail follows most of the 73-mile McClusky Canal.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What color are the painted blazes that traditionally mark the North Country Trail?",
+  "right": "Blue",
+  "wrong": [
+   "Yellow",
+   "Orange",
+   "Red"
+  ],
+  "fact": "The North Country Trail is traditionally marked with bright blue blazes.",
+  "source": "https://northcountrytrail.org/the-trail/hike-resources/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": null,
+  "q": "In which Michigan town is the North Country Trail Association's headquarters?",
+  "right": "Lowell",
+  "wrong": [
+   "Marquette",
+   "Petoskey",
+   "Marshall"
+  ],
+  "fact": "The North Country Trail Association is based in Lowell, Michigan.",
+  "source": "https://northcountrytrail.org/the-trail/hike-resources/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": null,
+  "q": "Which federal agency administers the North Country National Scenic Trail?",
+  "right": "National Park Service",
+  "wrong": [
+   "Bureau of Land Management",
+   "Army Corps of Engineers",
+   "Fish and Wildlife Service"
+  ],
+  "fact": "The National Park Service administers the North Country Trail, and volunteers build and maintain most of it.",
+  "source": "https://en.wikipedia.org/wiki/North_Country_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "north-country-mi-upper-east",
+  "q": "Which national lakeshore on Lake Superior is famous for streaked, colorful cliffs?",
+  "right": "Pictured Rocks",
+  "wrong": [
+   "Indiana Dunes",
+   "Sleeping Bear Dunes",
+   "Apostle Islands"
+  ],
+  "fact": "The North Country Trail follows the colorful cliffs of Pictured Rocks National Lakeshore on Lake Superior.",
+  "source": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "north-country-mi-upper-east",
+  "q": "Which place became America's first National Lakeshore, in 1966?",
+  "right": "Pictured Rocks",
+  "wrong": [
+   "Indiana Dunes",
+   "Cape Cod",
+   "Point Reyes"
+  ],
+  "fact": "Pictured Rocks, on Michigan's Lake Superior shore, became America's first National Lakeshore in 1966.",
+  "source": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "north-country-mi-upper-east",
+  "q": "At Pictured Rocks, which mineral is behind the red streaks on the cliffs?",
+  "right": "Iron",
+  "wrong": [
+   "Copper",
+   "Manganese",
+   "Limonite"
+  ],
+  "fact": "Water carrying iron paints red streaks on the cliffs of Pictured Rocks in Michigan.",
+  "source": "https://en.wikipedia.org/wiki/Pictured_Rocks_National_Lakeshore"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "north-country-mi-upper-east",
+  "q": "Tahquamenon Falls in Michigan is often nicknamed for which drink, because of its color?",
+  "right": "Root beer",
+  "wrong": [
+   "Lemonade",
+   "Grape soda",
+   "Buttermilk"
+  ],
+  "fact": "Tahquamenon Falls is nicknamed the Root Beer Falls for its brown water.",
+  "source": "https://en.wikipedia.org/wiki/Tahquamenon_Falls"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "porcupine-mountains",
+  "q": "Michigan's Porcupine Mountains are known for which scenic lake below a long cliff?",
+  "right": "Lake of the Clouds",
+  "wrong": [
+   "Lake of the Woods",
+   "Mirror Lake",
+   "Crater Lake"
+  ],
+  "fact": "Lake of the Clouds lies below a long escarpment in Michigan's Porcupine Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Porcupine_Mountains"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "porcupine-mountains",
+  "q": "Why did the Ojibwe name the Porcupine Mountains after that animal, as the story goes?",
+  "right": "Their outline looks like a crouching porcupine",
+  "wrong": [
+   "Porcupines dug the first trails there",
+   "A chief was named for a porcupine",
+   "Their rocks are covered in sharp spines"
+  ],
+  "fact": "The Porcupine Mountains are said to be named because their outline looks like a crouching porcupine.",
+  "source": "https://en.wikipedia.org/wiki/Porcupine_Mountains"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "greenstone-ridge",
+  "q": "Isle Royale is famous for a long study of which predator and its prey?",
+  "right": "Wolves and moose",
+  "wrong": [
+   "Cougars and elk",
+   "Grizzly bears and caribou",
+   "Coyotes and bison"
+  ],
+  "fact": "Isle Royale National Park is known for its long study of wolves and moose.",
+  "source": "https://en.wikipedia.org/wiki/Isle_Royale_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "greenstone-ridge",
+  "q": "The Greenstone Ridge Trail runs along the spine of which Lake Superior island?",
+  "right": "Isle Royale",
+  "wrong": [
+   "Grand Island",
+   "Madeline Island",
+   "Drummond Island"
+  ],
+  "fact": "The Greenstone Ridge Trail runs about 40 miles along the main ridge of Isle Royale.",
+  "source": "https://en.wikipedia.org/wiki/Isle_Royale_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "greenstone-ridge",
+  "q": "When does Isle Royale National Park close to visitors each year?",
+  "right": "In winter",
+  "wrong": [
+   "In the spring thaw",
+   "During fall hunting season",
+   "In midsummer"
+  ],
+  "fact": "Isle Royale National Park closes entirely from November 1 to April 15.",
+  "source": "https://en.wikipedia.org/wiki/Isle_Royale_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "shore-to-shore-mi",
+  "q": "In the Ojibwe legend behind Sleeping Bear Dunes, what became of the bear's two cubs?",
+  "right": "They became the Manitou islands",
+  "wrong": [
+   "They became two tall pines",
+   "They became stars in the sky",
+   "They became a pair of waterfalls"
+  ],
+  "fact": "In Ojibwe legend, North and South Manitou islands honor the two cubs of the Sleeping Bear.",
+  "source": "https://en.wikipedia.org/wiki/Sleeping_Bear_Dunes_National_Lakeshore"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "superior-hiking",
+  "q": "The Superior Hiking Trail follows ridges above which Great Lake?",
+  "right": "Lake Superior",
+  "wrong": [
+   "Lake Michigan",
+   "Lake Huron",
+   "Lake Erie"
+  ],
+  "fact": "Minnesota's Superior Hiking Trail follows rocky ridges above Lake Superior.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "superior-hiking",
+  "q": "What is the rule for dogs on the Superior Hiking Trail?",
+  "right": "Welcome, but must be leashed",
+  "wrong": [
+   "Not allowed at all",
+   "Allowed off leash if trained",
+   "Only allowed in winter"
+  ],
+  "fact": "Dogs are welcome on the Superior Hiking Trail, but they must stay on a leash.",
+  "source": "https://superiorhiking.org/?p=65"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "superior-hiking",
+  "q": "Where may you have a campfire on the Superior Hiking Trail?",
+  "right": "In fire rings at designated campsites",
+  "wrong": [
+   "Anywhere on bare rock",
+   "At any trailhead",
+   "In any clearing near water"
+  ],
+  "fact": "On the Superior Hiking Trail, fires are allowed only in the fire rings at designated campsites.",
+  "source": "https://superiorhiking.org/?p=65"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "superior-hiking",
+  "q": "On the Superior Hiking Trail, what color blazes mark spur trails and overlooks?",
+  "right": "White",
+  "wrong": [
+   "Yellow",
+   "Orange",
+   "Red"
+  ],
+  "fact": "On the Superior Hiking Trail, blue blazes mark the main path and white blazes mark spurs and overlooks.",
+  "source": "https://superiorhiking.org/?p=65"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "superior-hiking",
+  "q": "Which of these is NOT allowed on the Superior Hiking Trail?",
+  "right": "Mountain biking",
+  "wrong": [
+   "Backpacking",
+   "Day hiking",
+   "Leashed dogs"
+  ],
+  "fact": "The Superior Hiking Trail is for foot travel: no mountain bikes, horses or motors.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "superior-hiking",
+  "q": "In which decade did construction of the Superior Hiking Trail begin?",
+  "right": "1980s",
+  "wrong": [
+   "1930s",
+   "1950s",
+   "2000s"
+  ],
+  "fact": "Building of Minnesota's Superior Hiking Trail began in the mid-1980s.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "superior-hiking",
+  "q": "What is the name of the 100-mile ultramarathon held on the Superior Hiking Trail?",
+  "right": "Superior 100",
+  "wrong": [
+   "Sawtooth 100",
+   "North Shore Hundred",
+   "Gitchi Gami 100"
+  ],
+  "fact": "The Superior 100 ultramarathon has been run on the Superior Hiking Trail since 1991.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "superior-hiking",
+  "q": "Which range of jagged-looking hills can you see from the Superior Hiking Trail?",
+  "right": "Sawtooth Mountains",
+  "wrong": [
+   "Sawatch Mountains",
+   "Bearpaw Mountains",
+   "Blue Ridge Mountains"
+  ],
+  "fact": "The Sawtooth Mountains are among the views from Minnesota's Superior Hiking Trail.",
+  "source": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "superior-hiking",
+  "q": "Split Rock Lighthouse on Minnesota's North Shore stands on top of what?",
+  "right": "A tall, sheer cliff",
+  "wrong": [
+   "A sand dune",
+   "A wooden pier",
+   "A small marsh island"
+  ],
+  "fact": "Split Rock Lighthouse stands on a sheer cliff of about 130 feet above Lake Superior.",
+  "source": "https://en.wikipedia.org/wiki/Split_Rock_Lighthouse"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "superior-hiking",
+  "q": "Which 1905 event led to the building of Split Rock Lighthouse?",
+  "right": "A great storm that wrecked many ships",
+  "wrong": [
+   "A forest fire that hid the shore",
+   "A war with Canada",
+   "A flood on the St. Louis River"
+  ],
+  "fact": "Split Rock Lighthouse was built after the 1905 Mataafa Storm damaged or sank many ships.",
+  "source": "https://en.wikipedia.org/wiki/Split_Rock_Lighthouse"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "superior-hiking",
+  "q": "Each November 10, Split Rock Lighthouse shines in memory of which ship?",
+  "right": "SS Edmund Fitzgerald",
+  "wrong": [
+   "SS Carl D. Bradley",
+   "SS Daniel J. Morrell",
+   "SS Mataafa"
+  ],
+  "fact": "Split Rock Lighthouse is lit every November 10 to remember the Edmund Fitzgerald, lost in 1975.",
+  "source": "https://en.wikipedia.org/wiki/Split_Rock_Lighthouse"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "superior-hiking",
+  "q": "What kind of bridge crosses the St. Louis River in Jay Cooke State Park?",
+  "right": "A swinging suspension bridge",
+  "wrong": [
+   "A covered wooden bridge",
+   "A stone arch bridge",
+   "A floating bridge"
+  ],
+  "fact": "A swinging suspension bridge crosses the St. Louis River in Minnesota's Jay Cooke State Park.",
+  "source": "https://en.wikipedia.org/wiki/Jay_Cooke_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "eagle-mountain-brule",
+  "q": "What is the highest natural point in Minnesota?",
+  "right": "Eagle Mountain",
+  "wrong": [
+   "Carlton Peak",
+   "Britton Peak",
+   "Lookout Mountain"
+  ],
+  "fact": "Eagle Mountain, at 2,301 feet, is the highest natural point in Minnesota.",
+  "source": "https://en.wikipedia.org/wiki/Eagle_Mountain_(Minnesota)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "itasca-loop",
+  "q": "Which great river begins at Lake Itasca in Minnesota?",
+  "right": "Mississippi",
+  "wrong": [
+   "Missouri",
+   "Ohio",
+   "Red River"
+  ],
+  "fact": "The Mississippi River begins at Lake Itasca in Minnesota.",
+  "source": "https://en.wikipedia.org/wiki/Lake_Itasca"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "itasca-loop",
+  "q": "Who identified Lake Itasca as the Mississippi's main source in 1832?",
+  "right": "Henry Schoolcraft",
+  "wrong": [
+   "Zebulon Pike",
+   "Meriwether Lewis",
+   "Joseph Nicollet"
+  ],
+  "fact": "Henry Schoolcraft identified Lake Itasca as the source of the Mississippi in 1832.",
+  "source": "https://en.wikipedia.org/wiki/Lake_Itasca"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "grand-portage",
+  "q": "The Grand Portage footpath was a key route for which old trade?",
+  "right": "Fur trade",
+  "wrong": [
+   "Salt trade",
+   "Cotton trade",
+   "Whale oil trade"
+  ],
+  "fact": "The Grand Portage in Minnesota was a gateway for the fur trade.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "grand-portage",
+  "q": "The Ojibwe name Gichi-onigaming, for the Grand Portage, means what?",
+  "right": "The Great Carrying Place",
+  "wrong": [
+   "The River of Many Falls",
+   "The Long Quiet Water",
+   "The Meeting of Traders"
+  ],
+  "fact": "The Ojibwe call the Grand Portage Gichi-onigaming, the Great Carrying Place.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Portage_National_Monument"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "border-route",
+  "q": "About how many lakes are in the Boundary Waters Canoe Area Wilderness?",
+  "right": "More than 1,000",
+  "wrong": [
+   "About 50",
+   "About 150",
+   "About 300"
+  ],
+  "fact": "The Boundary Waters Canoe Area Wilderness in Minnesota has more than 1,100 lakes.",
+  "source": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "kekekabic",
+  "q": "What do you need for an overnight visit to the Boundary Waters Canoe Area Wilderness?",
+  "right": "A permit",
+  "wrong": [
+   "A hired guide",
+   "A fishing license",
+   "A park sticker"
+  ],
+  "fact": "Every overnight visit to the Boundary Waters Canoe Area Wilderness needs a permit.",
+  "source": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "kekekabic",
+  "q": "The Kekekabic Trail was built in the 1930s to reach what?",
+  "right": "A fire tower",
+  "wrong": [
+   "A gold mine",
+   "A trading post",
+   "A fishing resort"
+  ],
+  "fact": "Minnesota's Kekekabic Trail was built in the 1930s to reach a fire tower on Kekekabic Lake.",
+  "source": "https://northcountrytrail.org/everything-about-the-kekekabic-trail-presents-a-rewarding-challenge/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "ice-age-south-central",
+  "q": "The Ice Age National Scenic Trail lies entirely in which state?",
+  "right": "Wisconsin",
+  "wrong": [
+   "Minnesota",
+   "Michigan",
+   "Illinois"
+  ],
+  "fact": "The Ice Age National Scenic Trail lies entirely in Wisconsin.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "ice-age-southeast",
+  "q": "The Ice Age Trail roughly follows the edge of what left by ancient glaciers?",
+  "right": "A terminal moraine",
+  "wrong": [
+   "A lava flow",
+   "A coral reef",
+   "A river delta"
+  ],
+  "fact": "The Ice Age Trail roughly follows the edge of a terminal moraine left by the last glacier.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "ice-age-north-central",
+  "q": "About how long will the Ice Age Trail be when complete?",
+  "right": "About 1,200 miles",
+  "wrong": [
+   "About 300 miles",
+   "About 2,500 miles",
+   "About 4,800 miles"
+  ],
+  "fact": "Wisconsin's Ice Age Trail is planned to be about 1,200 miles long.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "ice-age-southeast",
+  "q": "Who proposed an Ice Age park and founded the group behind the Ice Age Trail in 1958?",
+  "right": "Ray Zillmer",
+  "wrong": [
+   "Aldo Leopold",
+   "Sigurd Olson",
+   "Benton MacKaye"
+  ],
+  "fact": "Conservationist Ray Zillmer founded the Ice Age Park and Trail Foundation in 1958.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "ice-age-south-central",
+  "q": "Which congressman sponsored the 1964 Ice Age National Scientific Reserve bill?",
+  "right": "Henry Reuss",
+  "wrong": [
+   "Gaylord Nelson",
+   "Melvin Laird",
+   "William Proxmire"
+  ],
+  "fact": "Congressman Henry Reuss sponsored the 1964 bill for the Ice Age National Scientific Reserve.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year did Congress establish the Ice Age National Scenic Trail?",
+  "right": "1980",
+  "wrong": [
+   "1958",
+   "1968",
+   "1995"
+  ],
+  "fact": "Congress established the Ice Age National Scenic Trail in 1980.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "ice-age-central",
+  "q": "What color blazes mark the main route of the Ice Age Trail?",
+  "right": "Yellow",
+  "wrong": [
+   "Blue",
+   "Red",
+   "Orange"
+  ],
+  "fact": "Yellow blazes mark the main route of Wisconsin's Ice Age Trail.",
+  "source": "https://iceagetrail.org/section-thru-hiking"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a hiker called after finishing the whole Ice Age Trail?",
+  "right": "Thousand-Miler",
+  "wrong": [
+   "Glacier Master",
+   "Moraine Marcher",
+   "Kettle King"
+  ],
+  "fact": "Hikers who finish the whole Ice Age Trail are honored as Thousand-Milers.",
+  "source": "https://iceagetrail.org/section-thru-hiking"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "ice-age-northwest",
+  "q": "On the Ice Age Trail, what is a kettle?",
+  "right": "A hollow left by a melted ice block",
+  "wrong": [
+   "A cone-shaped hill of gravel",
+   "A boulder carried by ice",
+   "A winding ridge of sand"
+  ],
+  "fact": "A kettle is a hollow left where a buried block of glacier ice melted. Many along the Ice Age Trail hold lakes.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ice-age-east",
+  "q": "What is the glacial term for a winding ridge of sand and gravel left by meltwater?",
+  "right": "Esker",
+  "wrong": [
+   "Drumlin",
+   "Kettle",
+   "Erratic"
+  ],
+  "fact": "An esker is a ridge of sand and gravel left by a stream that flowed in or under a glacier.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "ice-age-east",
+  "q": "What is a drumlin, a landform seen along the Ice Age Trail?",
+  "right": "A long, teardrop-shaped hill",
+  "wrong": [
+   "A deep round pond",
+   "A lone, far-traveled boulder",
+   "A narrow rock gorge"
+  ],
+  "fact": "A drumlin is a long, teardrop-shaped hill shaped by a glacier.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "ice-age-southeast",
+  "q": "What do geologists call a boulder carried far from home and dropped by a glacier?",
+  "right": "Erratic",
+  "wrong": [
+   "Kame",
+   "Esker",
+   "Talus"
+  ],
+  "fact": "A glacial erratic is a rock carried by ice and left far from where it formed.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ice-age-southeast",
+  "q": "What is a kame, one of the glacial features of the Kettle Moraine?",
+  "right": "A cone-shaped hill",
+  "wrong": [
+   "A flat dry lakebed",
+   "A U-shaped valley",
+   "A scratch in bedrock"
+  ],
+  "fact": "A kame is a cone-shaped hill left by a glacier. Wisconsin's Kettle Moraine is known for them.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ice-age-east",
+  "q": "Which esker in the Northern Kettle Moraine is a well-known one on the Ice Age Trail?",
+  "right": "Parnell Esker",
+  "wrong": [
+   "Dundee Kame",
+   "Lapham Esker",
+   "Greenbush Esker"
+  ],
+  "fact": "The Parnell Esker in the Northern Kettle Moraine is a well-known sight on the Ice Age Trail.",
+  "source": "https://iceagetrail.org/?p=103"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "ice-age-northwest",
+  "q": "At which park on the St. Croix River is the western end of the Ice Age Trail?",
+  "right": "Interstate State Park",
+  "wrong": [
+   "Potawatomi State Park",
+   "Pattison State Park",
+   "Perrot State Park"
+  ],
+  "fact": "The Ice Age Trail's western end is at Interstate State Park in St. Croix Falls, Wisconsin.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "ice-age-east",
+  "q": "The eastern end of the Ice Age Trail is in which state park near Sturgeon Bay?",
+  "right": "Potawatomi State Park",
+  "wrong": [
+   "Peninsula State Park",
+   "Newport State Park",
+   "Kohler-Andrae State Park"
+  ],
+  "fact": "The Ice Age Trail's eastern end is at Potawatomi State Park near Sturgeon Bay.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "ice-age-north-central",
+  "q": "A side trail links the Ice Age Trail to Wisconsin's highest point. What is it?",
+  "right": "Timms Hill",
+  "wrong": [
+   "Rib Mountain",
+   "Blue Mound",
+   "Holy Hill"
+  ],
+  "fact": "The Timms Hill National Trail links the Ice Age Trail to Wisconsin's highest point.",
+  "source": "https://en.wikipedia.org/wiki/Ice_Age_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ice-age-northwest",
+  "q": "The Glacial Gardens at Interstate Park are famous for what features drilled into rock?",
+  "right": "Potholes",
+  "wrong": [
+   "Arches",
+   "Geysers",
+   "Hoodoos"
+  ],
+  "fact": "Interstate Park on the St. Croix River has dozens of glacial potholes drilled by swirling sand and gravel.",
+  "source": "https://en.wikipedia.org/wiki/Interstate_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "ice-age-bifurcation-east",
+  "q": "Which lake near Baraboo sits between tall quartzite bluffs on the Ice Age Trail?",
+  "right": "Devil's Lake",
+  "wrong": [
+   "Crystal Lake",
+   "Green Lake",
+   "Lake of the Clouds"
+  ],
+  "fact": "The Ice Age Trail passes Devil's Lake, which sits between tall quartzite bluffs near Baraboo.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_(Wisconsin)"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "ice-age-bifurcation-west",
+  "q": "What kind of rock forms the tall bluffs at Devil's Lake?",
+  "right": "Quartzite",
+  "wrong": [
+   "Limestone",
+   "Granite",
+   "Slate"
+  ],
+  "fact": "The bluffs at Wisconsin's Devil's Lake are made of very old, hard quartzite.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_(Wisconsin)"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ice-age-bifurcation-west",
+  "q": "How was Devil's Lake formed?",
+  "right": "Glacial moraines dammed a gap at both ends",
+  "wrong": [
+   "A meteor struck the bluffs",
+   "A volcano's crater filled with rain",
+   "Miners dug a deep quarry"
+  ],
+  "fact": "Devil's Lake formed when a glacier left moraines that blocked both ends of a gap in the bluffs.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_(Wisconsin)"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "ice-age-bifurcation-east",
+  "q": "About how high do the bluffs at Devil's Lake rise above the water?",
+  "right": "About 500 feet",
+  "wrong": [
+   "About 50 feet",
+   "About 1,500 feet",
+   "About 3,000 feet"
+  ],
+  "fact": "The quartzite bluffs at Devil's Lake rise about 500 feet above the water.",
+  "source": "https://dnr.wisconsin.gov/topic/parks/devilslake/geology"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "ice-age-south-central",
+  "q": "Which sport, besides hiking, draws many people to the cliffs at Devil's Lake?",
+  "right": "Rock climbing",
+  "wrong": [
+   "Bungee jumping",
+   "Downhill skiing",
+   "Surfing"
+  ],
+  "fact": "Devil's Lake is one of the Midwest's top places for rock climbing.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_(Wisconsin)"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "ice-age-bifurcation-east",
+  "q": "Which famous naturalist grew up on a farm near Portage, Wisconsin, not far from the Ice Age Trail?",
+  "right": "John Muir",
+  "wrong": [
+   "John Burroughs",
+   "Henry David Thoreau",
+   "John James Audubon"
+  ],
+  "fact": "John Muir came from Scotland as a boy and grew up on a farm near Portage, Wisconsin.",
+  "source": "https://en.wikipedia.org/wiki/John_Muir"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "apostle-lakeshore",
+  "q": "The Apostle Islands National Lakeshore in Wisconsin lies in which lake?",
+  "right": "Lake Superior",
+  "wrong": [
+   "Lake Michigan",
+   "Lake Winnebago",
+   "Lake Huron"
+  ],
+  "fact": "The Apostle Islands National Lakeshore, with its sea caves, is on Wisconsin's Lake Superior shore.",
+  "source": "https://en.wikipedia.org/wiki/Apostle_Islands_National_Lakeshore"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "buckeye-hocking",
+  "q": "What color are the blazes of Ohio's Buckeye Trail?",
+  "right": "Blue",
+  "wrong": [
+   "White",
+   "Yellow",
+   "Red"
+  ],
+  "fact": "Ohio's Buckeye Trail is marked with blue blazes.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "buckeye-burton",
+  "q": "What shape does Ohio's Buckeye Trail mostly make?",
+  "right": "A loop around the state",
+  "wrong": [
+   "A straight north-south line",
+   "A figure eight",
+   "A line along the Ohio River"
+  ],
+  "fact": "The Buckeye Trail makes a long loop around Ohio.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "buckeye-akron",
+  "q": "On the Buckeye Trail, what does a double blaze with the upper one offset mean?",
+  "right": "A turn toward the offset side",
+  "wrong": [
+   "The trail ends here",
+   "Water is nearby",
+   "A campsite is ahead"
+  ],
+  "fact": "On the Buckeye Trail, an offset double blaze means a turn toward the side of the upper blaze.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": null,
+  "q": "About how long is the Buckeye Trail?",
+  "right": "About 1,400 miles",
+  "wrong": [
+   "About 300 miles",
+   "About 700 miles",
+   "About 3,000 miles"
+  ],
+  "fact": "Ohio's Buckeye Trail is more than 1,400 miles long.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "buckeye-burton",
+  "q": "The Buckeye Trail's northern end is at which Lake Erie beach?",
+  "right": "Headlands Beach",
+  "wrong": [
+   "Crane Creek Beach",
+   "East Harbor Beach",
+   "Geneva Beach"
+  ],
+  "fact": "The Buckeye Trail reaches Lake Erie at Headlands Beach State Park.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "buckeye-loveland",
+  "q": "In which Cincinnati park is the Buckeye Trail's southern end?",
+  "right": "Eden Park",
+  "wrong": [
+   "Ault Park",
+   "Mount Airy Forest",
+   "Alms Park"
+  ],
+  "fact": "The Buckeye Trail's southern end is in Cincinnati's Eden Park.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "buckeye-hocking",
+  "q": "In which county were the first miles of the Buckeye Trail built in 1959?",
+  "right": "Hocking County",
+  "wrong": [
+   "Hamilton County",
+   "Summit County",
+   "Lucas County"
+  ],
+  "fact": "The first miles of the Buckeye Trail were built in Hocking County in 1959.",
+  "source": "https://buckeyetrail.org/history.php"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "buckeye-hocking",
+  "q": "Who wrote the 1958 newspaper column that first floated the idea of a Buckeye Trail?",
+  "right": "Merrill Gilfillan",
+  "wrong": [
+   "Charles Goslin",
+   "Ralph Regula",
+   "Ralph Ramey"
+  ],
+  "fact": "In 1958, biologist Merrill Gilfillan floated the idea of a Buckeye Trail in a Columbus Dispatch column.",
+  "source": "https://buckeyetrail.org/history.php"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "buckeye-medina",
+  "q": "In what year was the Buckeye Trail dedicated as a complete statewide loop?",
+  "right": "1981",
+  "wrong": [
+   "1959",
+   "1970",
+   "2000"
+  ],
+  "fact": "The Buckeye Trail was dedicated as a continuous loop around Ohio in March 1981.",
+  "source": "https://buckeyetrail.org/history.php"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "buckeye-whipple",
+  "q": "Which 2005 addition took the Buckeye Trail through wilder country in southeast Ohio?",
+  "right": "Wilderness Loop",
+  "wrong": [
+   "Little Loop",
+   "Canal Loop",
+   "Forest Spur"
+  ],
+  "fact": "The Wilderness Loop was added to the Buckeye Trail in southeast Ohio in 2005.",
+  "source": "https://buckeyetrail.org/history.php"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "buckeye-hocking",
+  "q": "What was Emma Gatewood, a founder of the Buckeye Trail Association, nicknamed?",
+  "right": "Grandma Gatewood",
+  "wrong": [
+   "Trail Mama",
+   "Aunt Em",
+   "The Walking Widow"
+  ],
+  "fact": "Emma \"Grandma\" Gatewood helped found the Buckeye Trail Association.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "buckeye-hocking",
+  "q": "Grandma Gatewood was the first woman to hike which trail alone from end to end?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "Pacific Crest Trail",
+   "Long Trail",
+   "Continental Divide Trail"
+  ],
+  "fact": "In 1955, Ohio's Emma Gatewood became the first woman to thru-hike the Appalachian Trail solo.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "buckeye-hocking",
+  "q": "Starting in 1967, Grandma Gatewood led a yearly hike in Hocking Hills in which month?",
+  "right": "January",
+  "wrong": [
+   "April",
+   "July",
+   "October"
+  ],
+  "fact": "Grandma Gatewood started a yearly January hike in Ohio's Hocking Hills in 1967.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "buckeye-hocking",
+  "q": "The Grandma Gatewood Trail links Old Man's Cave and Cedar Falls with which spot?",
+  "right": "Ash Cave",
+  "wrong": [
+   "Rock House",
+   "Cantwell Cliffs",
+   "Conkle's Hollow"
+  ],
+  "fact": "The Grandma Gatewood Trail in Hocking Hills links Old Man's Cave, Cedar Falls and Ash Cave.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "buckeye-hocking",
+  "q": "How did Ash Cave in Hocking Hills get its name?",
+  "right": "Settlers found big piles of ash inside",
+  "wrong": [
+   "It is ringed by ash trees",
+   "Volcanic ash formed its walls",
+   "It was named for a man called Ash"
+  ],
+  "fact": "Ash Cave in Ohio's Hocking Hills is named for the piles of ash settlers found on its floor.",
+  "source": "https://en.wikipedia.org/wiki/Hocking_Hills_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "buckeye-hocking",
+  "q": "The Cedar Falls name is a mix-up. Which trees did settlers mistake for cedars?",
+  "right": "Hemlocks",
+  "wrong": [
+   "Pines",
+   "Spruces",
+   "Junipers"
+  ],
+  "fact": "Settlers named Cedar Falls in Hocking Hills after hemlocks they mistook for cedars.",
+  "source": "https://en.wikipedia.org/wiki/Hocking_Hills_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "buckeye-hocking",
+  "q": "What is the name of the sandstone that forms the cliffs and caves of Hocking Hills?",
+  "right": "Black Hand Sandstone",
+  "wrong": [
+   "Berea Sandstone",
+   "Sharon Conglomerate",
+   "Navajo Sandstone"
+  ],
+  "fact": "The cliffs and caves of Ohio's Hocking Hills are carved from Black Hand Sandstone.",
+  "source": "https://en.wikipedia.org/wiki/Hocking_Hills_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "buckeye-bedford",
+  "q": "Which national park does the Buckeye Trail pass through?",
+  "right": "Cuyahoga Valley",
+  "wrong": [
+   "Mammoth Cave",
+   "Indiana Dunes",
+   "Shenandoah"
+  ],
+  "fact": "The Buckeye Trail passes through Cuyahoga Valley National Park.",
+  "source": "https://en.wikipedia.org/wiki/Buckeye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "buckeye-bedford",
+  "q": "Along which old canal does the towpath trail in Cuyahoga Valley National Park run?",
+  "right": "Ohio and Erie Canal",
+  "wrong": [
+   "Miami and Erie Canal",
+   "Chesapeake and Ohio Canal",
+   "Wabash and Erie Canal"
+  ],
+  "fact": "Cuyahoga Valley's Towpath Trail follows the historic Ohio and Erie Canal.",
+  "source": "https://en.wikipedia.org/wiki/Cuyahoga_Valley_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "buckeye-akron",
+  "q": "What is the tallest waterfall in Cuyahoga Valley National Park?",
+  "right": "Brandywine Falls",
+  "wrong": [
+   "Blue Hen Falls",
+   "Great Falls of Tinkers Creek",
+   "Cedar Falls"
+  ],
+  "fact": "Brandywine Falls, at 65 feet, is the tallest waterfall in Cuyahoga Valley National Park.",
+  "source": "https://en.wikipedia.org/wiki/Cuyahoga_Valley_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "ozark-trail-taum-sauk",
+  "q": "What is the highest natural point in Missouri?",
+  "right": "Taum Sauk Mountain",
+  "wrong": [
+   "Bell Mountain",
+   "Mudlick Mountain",
+   "Buford Mountain"
+  ],
+  "fact": "Taum Sauk Mountain, at 1,772 feet, is the highest natural point in Missouri.",
+  "source": "https://en.wikipedia.org/wiki/Taum_Sauk_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "ozark-trail-taum-sauk",
+  "q": "What is Missouri's highest waterfall, found near Taum Sauk Mountain?",
+  "right": "Mina Sauk Falls",
+  "wrong": [
+   "Rocky Falls",
+   "Marble Creek Falls",
+   "Big Spring Falls"
+  ],
+  "fact": "Mina Sauk Falls near Taum Sauk Mountain is the highest waterfall in Missouri.",
+  "source": "https://en.wikipedia.org/wiki/Taum_Sauk_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "ozark-trail-north",
+  "q": "What color is the blaze of the Ozark Trail?",
+  "right": "Green and white",
+  "wrong": [
+   "Solid blue",
+   "Red and yellow",
+   "Orange and black"
+  ],
+  "fact": "The Ozark Trail in Missouri is marked with a green and white blaze.",
+  "source": "https://en.wikipedia.org/wiki/Ozark_Trail_(hiking_trail)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "ozark-trail-taum-sauk",
+  "q": "What damaged part of the Ozark Trail's Taum Sauk section in December 2005?",
+  "right": "A reservoir failure",
+  "wrong": [
+   "A wildfire",
+   "A tornado",
+   "An ice storm"
+  ],
+  "fact": "In 2005, the failure of the Taum Sauk reservoir sent a flood that destroyed part of the Ozark Trail.",
+  "source": "https://en.wikipedia.org/wiki/Ozark_Trail_(hiking_trail)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "ozark-trail-north",
+  "q": "In which Missouri park was the first Ozark Trail planning meeting held in 1976?",
+  "right": "Meramec State Park",
+  "wrong": [
+   "Ha Ha Tonka State Park",
+   "Onondaga Cave State Park",
+   "Sam A. Baker State Park"
+  ],
+  "fact": "The first planning meeting for the Ozark Trail was held at Meramec State Park in 1976.",
+  "source": "https://en.wikipedia.org/wiki/Ozark_Trail_(hiking_trail)"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ozark-trail-taum-sauk",
+  "q": "Which rock formation does the Ozark Trail pass below Taum Sauk Mountain?",
+  "right": "Devil's Tollgate",
+  "wrong": [
+   "Devil's Doorway",
+   "Elephant Rocks",
+   "Devil's Backbone"
+  ],
+  "fact": "The Ozark Trail passes through the Devil's Tollgate formation below Taum Sauk Mountain.",
+  "source": "https://en.wikipedia.org/wiki/Ozark_Trail_(hiking_trail)"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "ozark-trail-upper-current",
+  "q": "Ozark National Scenic Riverways protects the Current River and which other river?",
+  "right": "Jacks Fork",
+  "wrong": [
+   "Gasconade",
+   "Meramec",
+   "Big Piney"
+  ],
+  "fact": "Ozark National Scenic Riverways protects the Current and Jacks Fork rivers in Missouri.",
+  "source": "https://en.wikipedia.org/wiki/Ozark_National_Scenic_Riverways"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "river-to-river",
+  "q": "Illinois's River to River Trail links the Ohio River with which other river?",
+  "right": "Mississippi",
+  "wrong": [
+   "Illinois",
+   "Wabash",
+   "Missouri"
+  ],
+  "fact": "The River to River Trail crosses southern Illinois from the Ohio River to the Mississippi.",
+  "source": "https://en.wikipedia.org/wiki/River_to_River_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "river-to-river",
+  "q": "Which national forest does the River to River Trail serve?",
+  "right": "Shawnee",
+  "wrong": [
+   "Hoosier",
+   "Wayne",
+   "Mark Twain"
+  ],
+  "fact": "The River to River Trail runs through the Shawnee National Forest in southern Illinois.",
+  "source": "https://en.wikipedia.org/wiki/River_to_River_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "river-to-river",
+  "q": "Which town marks the western end of the River to River Trail?",
+  "right": "Grand Tower",
+  "wrong": [
+   "Cairo",
+   "Chester",
+   "Metropolis"
+  ],
+  "fact": "The River to River Trail ends in the west at Grand Tower on the Mississippi.",
+  "source": "https://en.wikipedia.org/wiki/River_to_River_Trail",
+  "at": [
+   -89.5108,
+   37.6389
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "river-to-river",
+  "q": "Which scenic wilderness on the River to River Trail shares its name with a Colorado park?",
+  "right": "Garden of the Gods",
+  "wrong": [
+   "Great Sand Dunes",
+   "Black Canyon",
+   "Mesa Verde"
+  ],
+  "fact": "The River to River Trail passes through the Garden of the Gods Wilderness in Illinois.",
+  "source": "https://en.wikipedia.org/wiki/River_to_River_Trail",
+  "at": [
+   -88.3839,
+   37.6025
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "river-to-river",
+  "q": "In which Shawnee forest spot did a creek carve a canyon more than 200 feet deep?",
+  "right": "Little Grand Canyon",
+  "wrong": [
+   "Bell Smith Springs",
+   "Jackson Falls",
+   "Pounds Hollow"
+  ],
+  "fact": "The Little Grand Canyon in the Shawnee National Forest is more than 200 feet deep.",
+  "source": "https://en.wikipedia.org/wiki/Shawnee_National_Forest"
+ },
+ {
+  "level": "easy",
+  "topic": "records",
+  "trail": "knobstone",
+  "q": "The Knobstone Trail is the longest hiking trail in which state?",
+  "right": "Indiana",
+  "wrong": [
+   "Illinois",
+   "Iowa",
+   "Kansas"
+  ],
+  "fact": "The Knobstone Trail is Indiana's longest hiking trail.",
+  "source": "https://en.wikipedia.org/wiki/Knobstone_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "knobstone",
+  "q": "The rugged Knobstone Trail is often used as training for which hike?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "Florida Trail",
+   "Natchez Trace",
+   "Katy Trail"
+  ],
+  "fact": "Many hikers train for the Appalachian Trail on Indiana's steep Knobstone Trail.",
+  "source": "https://en.wikipedia.org/wiki/Knobstone_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "knobstone",
+  "q": "What damaged miles of the Knobstone Trail in March 2012?",
+  "right": "A tornado",
+  "wrong": [
+   "A wildfire",
+   "A mudslide",
+   "An earthquake"
+  ],
+  "fact": "A tornado in March 2012 destroyed about 4.5 miles of Indiana's Knobstone Trail.",
+  "source": "https://en.wikipedia.org/wiki/Knobstone_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "knobstone",
+  "q": "Which escarpment does Indiana's Knobstone Trail run along?",
+  "right": "Knobstone Escarpment",
+  "wrong": [
+   "Niagara Escarpment",
+   "Pottsville Escarpment",
+   "Crawford Scarp"
+  ],
+  "fact": "The Knobstone Trail runs along the steep Knobstone Escarpment in southern Indiana.",
+  "source": "https://en.wikipedia.org/wiki/Knobstone_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "maah-daah-hey",
+  "q": "The Maah Daah Hey Trail crosses the badlands of which state?",
+  "right": "North Dakota",
+  "wrong": [
+   "South Dakota",
+   "Nebraska",
+   "Montana"
+  ],
+  "fact": "The Maah Daah Hey Trail crosses the badlands of western North Dakota.",
+  "source": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "maah-daah-hey",
+  "q": "The name Maah Daah Hey comes from the language of which people?",
+  "right": "Mandan",
+  "wrong": [
+   "Lakota",
+   "Cheyenne",
+   "Ojibwe"
+  ],
+  "fact": "The name Maah Daah Hey comes from the Mandan and means something that has lasted a long time.",
+  "source": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "maah-daah-hey",
+  "q": "The Maah Daah Hey Trail links units of which national park?",
+  "right": "Theodore Roosevelt",
+  "wrong": [
+   "Badlands",
+   "Wind Cave",
+   "Glacier"
+  ],
+  "fact": "The Maah Daah Hey Trail links the North and South Units of Theodore Roosevelt National Park.",
+  "source": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "maah-daah-hey",
+  "q": "Which users must leave the Maah Daah Hey route inside Theodore Roosevelt National Park?",
+  "right": "Bicycle riders",
+  "wrong": [
+   "Hikers",
+   "Horseback riders",
+   "Backpackers"
+  ],
+  "fact": "Bikes are banned inside Theodore Roosevelt National Park, so riders take detours off the Maah Daah Hey Trail.",
+  "source": "https://en.wikipedia.org/wiki/Maah_Daah_Hey_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "centennial-black-hills",
+  "q": "Which large animal is pictured by its skull on South Dakota's Centennial Trail marker?",
+  "right": "Bison",
+  "wrong": [
+   "Elk",
+   "Bighorn sheep",
+   "Moose"
+  ],
+  "fact": "The marker of South Dakota's Centennial Trail shows a bison skull and the number 89.",
+  "source": "https://en.wikipedia.org/wiki/Centennial_Trail_(South_Dakota)"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "centennial-black-hills",
+  "q": "South Dakota's Centennial Trail opened in 1989 to mark what?",
+  "right": "100 years of statehood",
+  "wrong": [
+   "100 years of Mount Rushmore",
+   "200 years of the Lewis and Clark trip",
+   "The first national park there"
+  ],
+  "fact": "South Dakota's Centennial Trail opened in 1989 for the state's 100th birthday.",
+  "source": "https://en.wikipedia.org/wiki/Centennial_Trail_(South_Dakota)"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "centennial-black-hills",
+  "q": "What number appears on the Centennial Trail's white diamond marker?",
+  "right": "89",
+  "wrong": [
+   "1",
+   "100",
+   "44"
+  ],
+  "fact": "The Centennial Trail in the Black Hills is marked with a white diamond showing 89 and a bison skull.",
+  "source": "https://en.wikipedia.org/wiki/Centennial_Trail_(South_Dakota)"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "centennial-black-hills",
+  "q": "At which butte does South Dakota's Centennial Trail reach its northern end?",
+  "right": "Bear Butte",
+  "wrong": [
+   "Crow Butte",
+   "Thunder Butte",
+   "Castle Butte"
+  ],
+  "fact": "The Centennial Trail runs from Wind Cave National Park north to Bear Butte.",
+  "source": "https://en.wikipedia.org/wiki/Centennial_Trail_(South_Dakota)"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "centennial-black-hills",
+  "q": "Geologically, what is South Dakota's Bear Butte?",
+  "right": "A laccolith of pushed-up magma",
+  "wrong": [
+   "An old volcano's lava cone",
+   "A pile left by a glacier",
+   "A meteor's rim"
+  ],
+  "fact": "Bear Butte is a laccolith, where magma pushed up under the ground and later wore into view.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Butte"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "centennial-black-hills",
+  "q": "What do pilgrims tie to trees at Bear Butte, a sacred site for Lakota and Cheyenne?",
+  "right": "Prayer cloths",
+  "wrong": [
+   "Brass bells",
+   "Eagle masks",
+   "Painted stones"
+  ],
+  "fact": "Bear Butte is sacred to many tribes. Please do not touch the prayer cloths tied to its trees.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Butte"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "horsethief-grizzly-centennial",
+  "q": "What was Black Elk Peak in the Black Hills called before 2016?",
+  "right": "Harney Peak",
+  "wrong": [
+   "Custer Peak",
+   "Terry Peak",
+   "Warren Peak"
+  ],
+  "fact": "South Dakota's Black Elk Peak was known as Harney Peak until 2016.",
+  "source": "https://en.wikipedia.org/wiki/Black_Elk_Peak"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "horsethief-grizzly-centennial",
+  "q": "What did the Civilian Conservation Corps build on top of Black Elk Peak?",
+  "right": "A stone fire lookout",
+  "wrong": [
+   "A wooden chapel",
+   "A weather balloon shed",
+   "A ski lodge"
+  ],
+  "fact": "The stone fire lookout on Black Elk Peak was built by the Civilian Conservation Corps.",
+  "source": "https://en.wikipedia.org/wiki/Black_Elk_Peak"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "highland-creek-wind-cave",
+  "q": "How did South Dakota's Wind Cave get its name?",
+  "right": "Air rushes in and out of its openings",
+  "wrong": [
+   "Settlers found windmills nearby",
+   "Its rocks whistle at night",
+   "It was found during a tornado"
+  ],
+  "fact": "Wind Cave is named for the air that rushes in and out as outside air pressure changes.",
+  "source": "https://en.wikipedia.org/wiki/Wind_Cave_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "highland-creek-wind-cave",
+  "q": "Wind Cave holds most of the world's known examples of which rare formation?",
+  "right": "Boxwork",
+  "wrong": [
+   "Flowstone",
+   "Soda straws",
+   "Lava tubes"
+  ],
+  "fact": "Wind Cave holds about 95% of the world's known boxwork, thin fins of calcite.",
+  "source": "https://en.wikipedia.org/wiki/Wind_Cave_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "highland-creek-wind-cave",
+  "q": "Wind Cave, made a national park in 1903, was the first in the world to protect what?",
+  "right": "A cave",
+  "wrong": [
+   "A desert",
+   "A coral reef",
+   "A glacier"
+  ],
+  "fact": "In 1903, Wind Cave became the first cave in the world to be made a national park.",
+  "source": "https://en.wikipedia.org/wiki/Wind_Cave_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "castle-trail-badlands",
+  "q": "Which endangered animal was returned to the wild in South Dakota's Badlands?",
+  "right": "Black-footed ferret",
+  "wrong": [
+   "Red wolf",
+   "California condor",
+   "Florida panther"
+  ],
+  "fact": "The rare black-footed ferret was brought back to the wild in Badlands National Park.",
+  "source": "https://en.wikipedia.org/wiki/Badlands_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "castle-trail-badlands",
+  "q": "The Badlands' English name echoes a name from which language?",
+  "right": "Lakota",
+  "wrong": [
+   "French Creole",
+   "Ojibwe",
+   "Mandan"
+  ],
+  "fact": "The Lakota name for the South Dakota badlands, mako sica, means land that is bad.",
+  "source": "https://en.wikipedia.org/wiki/Badlands_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "indian-cave-ne",
+  "q": "What ancient art gives Indian Cave State Park in Nebraska its fame?",
+  "right": "Rock carvings",
+  "wrong": [
+   "Clay pottery murals",
+   "Sand paintings",
+   "Mosaic floors"
+  ],
+  "fact": "Indian Cave State Park in Nebraska protects ancient rock carvings called petroglyphs.",
+  "source": "https://en.wikipedia.org/wiki/Indian_Cave_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "indian-cave-ne",
+  "q": "Indian Cave State Park in Nebraska lies along which river?",
+  "right": "Missouri",
+  "wrong": [
+   "Platte",
+   "Niobrara",
+   "Republican"
+  ],
+  "fact": "Indian Cave State Park, with its hiking trails, lies along the Missouri River in Nebraska.",
+  "source": "https://en.wikipedia.org/wiki/Indian_Cave_State_Park"
+ }
+]

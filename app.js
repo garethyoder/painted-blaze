@@ -22,15 +22,27 @@
   // What the pages beside the map (phone.js) want to be told or asked.
   const hooks = { letGo() {}, onMore() {}, turning: () => false, goal: () => null, trip: () => null, mine() {}, chartHome: () => null, onSelect() {}, onTurn() {}, cover: () => null };
 
-  const state = { shown: new Set(trails.map((t) => t.id)), selected: null, stretch: null, is3d: false, orbiting: false };
+  const state = { shown: new Set(trails.map((t) => t.id)), selected: null, whole: null, quiz: null, stretch: null, is3d: false, orbiting: false };
 
   trails.forEach((t, i) => {
-    t.color = COLORS[i % COLORS.length];
+    t.national = window.sections.national(t);
+    t.color = t.national ?? COLORS[i % COLORS.length];
     t.blaze = window.GUIDE.trails[t.id].blaze;
     t.paint = paint(t.blaze) ?? { line: "#7f9492", ink: "#455a59", pale: false, second: "" }; // gray, as side trails without a known color
     t.bounds = boundsOf(t.lines);
   });
   const HOME = boundsOf([trails.flatMap((t) => t.bounds)]); // all the trails
+  // Farther out than this there is no room for the names of hundreds of trails. Only the national scenic trails have one then,
+  // and the rest are thin gray lines. Not while someone looks at one trail, or has searched or filtered: then the map shows what
+  // they asked for.
+  const NATIONAL_BELOW = 5.5, far = () => map.getZoom() < NATIONAL_BELOW && !state.selected && !state.whole && !state.quiz?.members && !$("search").value.trim() && !window.filters.active(choice).length;
+  // The long trails, by name, with their sections from one end to the other. Someone can choose one as a whole.
+  const wholes = new Map();
+  for (const t of trails) { const name = window.sections.whole(t); if (name) wholes.set(name, [...(wholes.get(name) ?? []), t]); }
+  for (const [name, some] of wholes) if (some.length < 2 && !some[0].national) wholes.delete(name); else wholes.set(name, window.sections.order(some));
+  // One line for the whole route of a national scenic trail: data/national.js.
+  const routes = window.NATIONAL_LINES ?? {};
+  const routeData = () => collection(Object.entries(routes).map(([name, lines]) => shape("MultiLineString", lines, { name, own: window.sections.NATIONAL[name] })));
   const BLAZED_FROM = 10, blazed = () => Boolean(state.selected) || map.getZoom() >= BLAZED_FROM;
   const byId = new Map(trails.map((t) => [t.id, t]));
 
@@ -89,7 +101,9 @@
   for (const kind of [...Object.values(POINTS), ...LEVELS]) kind.icon = drawIcon(kind).toDataURL();
   const ICONS = { ...POINTS, ...Object.fromEntries(LEVELS.map((l) => [l.id, l])) };
   // Layers that are switched on, and kinds of water that are.
-  const on = new Set(Object.keys(POINTS).filter((k) => POINTS[k].on)), wet = new Set(LEVELS.map((l) => l.id));
+  // Every kind is on until someone turns it off. What is off is what is kept, so that a kind added later is on too.
+  const off = new Set(window.store.read("points-off", []));
+  const on = new Set(Object.keys(POINTS).filter((k) => !off.has(k))), wet = new Set(LEVELS.map((l) => l.id).filter((id) => !off.has(id)));
   const visible = (p) => on.has(p.layer) && (p.layer !== "water" || wet.has(levelOf(p))) && p.near.some(([id]) => state.shown.has(id));
   const pointData = () => ({
     type: "FeatureCollection",
@@ -128,14 +142,14 @@
   };
 
   // Only the main route. What else belongs to a trail is among the side trails.
-  const trailData = () => collection(trails.map((t) => shape("MultiLineString", t.lines.slice(0, t.legs.length), { id: t.id, own: t.color, ...t.paint })));
+  const trailData = () => collection(trails.map((t) => shape("MultiLineString", t.lines.slice(0, t.legs.length), { id: t.id, own: t.color, national: Boolean(t.national), ...t.paint })));
   const sideData = () => collection(sides.map(sideShape));
 
   let map, ready = false;
   const whenReady = (what) => { if (ready) what(); else map.once("style.load", what); };
   try {
     map = new maplibregl.Map({
-      container: "map", bounds: lately ? boundsOf(trails.filter((t) => isIn(t, lately)).flatMap((t) => t.lines)) : HOME, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: 4,
+      container: "map", bounds: lately ? boundsOf(trails.filter((t) => isIn(t, lately)).flatMap((t) => t.lines)) : HOME, fitBoundsOptions: { padding: phone.matches ? 24 : { top: 24, bottom: 24, left: 40, right: 70 } }, maxPitch: 80, maxZoom: 17, minZoom: phone.matches ? 2 : 4, // a long trail has to fit on a phone
       attributionControl: { compact: true },
       style: {
         version: 8,
@@ -149,6 +163,9 @@
           },
           sides: { type: "geojson", data: sideData() },
           picked: { type: "geojson", data: collection() },
+          national: { type: "geojson", data: routeData() },
+          quiz: { type: "geojson", data: collection() },
+          over: { type: "geojson", data: collection() },
           section: { type: "geojson", data: collection() },
           roadwalks: { type: "geojson", data: collection() },
           way: { type: "geojson", data: collection() },
@@ -178,6 +195,16 @@
           stroke("casing", "trails"),
           stroke("line", "trails"),
           stroke("bands", "trails", { "line-dasharray": [0.5, 2] }, FLAT),
+          // The whole route of a national scenic trail, from far away or when it is chosen. It covers the gaps between its sections.
+          stroke("national-casing", "national", { "line-width": 6 }, { layout: { visibility: "none", "line-join": "round", "line-cap": "round" } }),
+          stroke("national", "national", { "line-width": 4, "line-color": ["get", "own"] }, { layout: { visibility: "none", "line-join": "round", "line-cap": "round" } }),
+          // The four lines of a quiz question that is answered on the map.
+          stroke("quiz-casing", "quiz", { "line-width": 7 }, { layout: { "line-join": "round", "line-cap": "round" } }),
+          stroke("quiz", "quiz", { "line-width": 4.5, "line-color": ["get", "own"] }, { layout: { "line-join": "round", "line-cap": "round" } }),
+          stroke("quiz-hit", "quiz", { "line-opacity": 0, "line-width": 18 }),
+          // The section whose line in the list the mouse is on, over all trails so that it is seen from far.
+          stroke("over-casing", "over", { "line-color": "#0c2b2e", "line-width": 10 }, { layout: { "line-join": "round", "line-cap": "round" } }),
+          stroke("over", "over", { "line-color": "#5cc8ff", "line-width": 6 }, { layout: { "line-join": "round", "line-cap": "round" } }),
           stroke("section-halo", "section", { "line-color": "#fff", "line-width": 13 }),
           stroke("section-casing", "section", { "line-color": DARK, "line-width": 9 }),
           stroke("section-line", "section", { "line-color": ["get", "line"], "line-width": 6 }),
@@ -188,6 +215,7 @@
           // map drape everything over the hills a second time.
           stroke("sides-hit", "sides", { "line-opacity": 0, "line-width": 14 }),
           stroke("hit", "trails", { "line-opacity": 0, "line-width": 18 }),
+          stroke("national-hit", "national", { "line-opacity": 0, "line-width": 16 }, { layout: { visibility: "none" } }),
           // Arrowheads along the chosen trail show which way its miles run.
           // Where someone walked, and how sure the phone is of where they are.
           { id: "track-casing", type: "line", source: "track", layout: { "line-join": "round", "line-cap": "round" }, paint: { "line-color": "#fff", "line-width": 6, "line-opacity": 0.8 } },
@@ -272,15 +300,26 @@
   map.addControl(scale, "bottom-right");
 
   // Names are HTML labels, so the map needs no outside font server.
-  const labels = trails.map((t) => {
-    const longest = t.lines.reduce((a, b) => (b.length > a.length ? b : a));
+  function nameTag(t, name, spots, ids) {
     const el = document.createElement("div");
-    el.textContent = t.name;
+    el.textContent = name;
     el.className = "name";
-    // The middle of the trail is the best place for its name. The others are for when something is in the way there.
-    const spots = Array.from({ length: 19 }, (_, i) => longest[Math.floor((longest.length - 1) * (0.5 + (i % 2 ? 0.05 : -0.05) * Math.ceil(i / 2)))]);
-    return { trail: t, el, spots, marker: new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, -6] }).setLngLat(spots[0]), on: false };
-  });
+    return { trail: t, name, ids, el, spots, marker: new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, -6] }).setLngLat(spots[0]), on: false };
+  }
+  const longest = (t) => t.lines.reduce((a, b) => (b.length > a.length ? b : a));
+  const along = (line, share) => line[Math.floor((line.length - 1) * share)];
+  // The middle of the trail is the best place for its name. The others are for when something is in the way there.
+  const labels = trails.map((t) => nameTag(t, t.name, Array.from({ length: 19 }, (_, i) => along(longest(t), 0.5 + (i % 2 ? 0.05 : -0.05) * Math.ceil(i / 2))), [t.id]));
+  // One name for the whole of a long trail, in its middle section if there is room there. A tap on it chooses all of it.
+  const tags = new Map([...wholes].map(([name, some]) => {
+    const middle = (some.length - 1) / 2, near = some.map((t, i) => [Math.abs(i - middle), t]).sort((a, b) => a[0] - b[0]).map(([, t]) => t);
+    const tag = nameTag(near[0], name, near.flatMap((t) => [0.5, 0.25, 0.75].map((share) => along(longest(t), share))), some.map((t) => t.id));
+    tag.el.classList.add("all");
+    tag.el.addEventListener("click", (e) => { e.stopPropagation(); selectWhole(name); });
+    return [name, tag];
+  }));
+  const national = Object.keys(window.sections.NATIONAL).flatMap((name) => tags.get(name) ?? []);
+  const every_name = [...labels, ...tags.values()];
 
   const overlap = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   // The parts of the screen that mile markers take up.
@@ -298,11 +337,14 @@
     // Only what is on the screen or up to a screen away from it. The map moves every name on the page with each picture that it draws.
     const [[west, south], [east, north]] = map.getBounds().toArray(), wide = east - west, high = north - south;
     const close = ([x, y]) => x > west - wide && x < east + wide && y > south - high && y < north + high;
-    const order = [...labels].sort((a, b) => (b.trail.id === state.selected) - (a.trail.id === state.selected) || b.trail.mapped - a.trail.mapped);
+    // A chosen long trail has its one name from far, and the names of its sections closer in.
+    const out = far(), chosen = tags.get(state.whole), wanted = state.quiz ? [] : out ? national : !chosen ? labels : map.getZoom() < 7 ? [chosen] : labels.filter(({ trail }) => chosen.ids.includes(trail.id));
+    for (const label of every_name) if (label.on && !wanted.includes(label)) { label.marker.remove(); label.on = false; }
+    const order = [...wanted].sort((a, b) => (b.trail.id === state.selected) - (a.trail.id === state.selected) || (out ? b.ids.length - a.ids.length : b.trail.mapped - a.trail.mapped));
     for (const label of order) {
-      const { trail, el, marker, spots } = label;
-      const places = !$("names").checked || !state.shown.has(trail.id) ? [] : spots.filter(close).map((spot) => {
-        const p = map.project(spot), w = trail.name.length * 3.8;
+      const { name, ids, el, marker, spots } = label;
+      const places = !$("names").checked || !ids.some((id) => state.shown.has(id)) ? [] : spots.filter(close).map((spot) => {
+        const p = map.project(spot), w = name.length * 3.8;
         return { spot, box: [p.x - w, p.y - 26, p.x + w, p.y - 5] };
       }).filter(({ box }) => !taken.some((other) => overlap(box, other)));
       const best = places.find(({ box }) => !markers.some((other) => overlap(box, other))) ?? places[0];
@@ -317,13 +359,14 @@
     $("zoom-hint").hidden = zoom >= 12;
     $("zoom-hint").textContent = zoom < DOTS_FROM ? "Zoom in to see these." : "Zoom in more for the smallest streams.";
     if ($("miles-hint").textContent !== spacing().text) spaceMarkers();
-    if (dressed !== null && dressed !== blazed()) redraw();
+    if (dressed !== null && (dressed !== blazed() || distant !== far())) redraw();
   };
+  let distant = null; // whether the map now shows the national scenic trails only by name
   let dressed = null; // whether the map now shows the trails in their blazes
   map.on("zoom", showHint);
   // Decided here, not by zoom steps in the map's style, because in 3D those differ from one map tile to the next.
   function spaceMarkers() {
-    const { apart, posts, text } = spacing(), chosen = ["==", ["get", "id"], state.selected ?? ""], show = $("miles").checked && apart;
+    const { apart, posts, text } = spacing(), chosen = ["==", ["get", "id"], state.selected ?? ""], show = $("miles").checked && apart && !state.quiz;
     $("miles-hint").textContent = text;
     if (!ready) return;
     for (const [id, which] of [["miles", ["all", ["in", ["get", "id"], ["literal", [...state.shown]]], ["!", chosen]]], ["chosen-miles", chosen]]) {
@@ -338,8 +381,8 @@
   // ---------- light and dark ----------
   // The parts of the look that belong to the map. The rest is in style.css.
   const LOOKS = {
-    light: { ground: "#dfe8e5", shadow: "#3d5654", shine: "#ffffff", state: "#274345", edge: "#ffffff", plain: "#7f9492", rim: { dark: "#2f4648", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
-    dark: { ground: "#18302f", shadow: "#040d0e", shine: "#4a6866", state: "#a6bab8", edge: "#3a5654", plain: "#8ca19f", rim: { dark: "#081315", light: "#c0d0ce" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
+    light: { ground: "#dfe8e5", shadow: "#3d5654", shine: "#ffffff", state: "#274345", edge: "#ffffff", plain: "#7f9492", faint: "#566c6a", rim: { dark: "#2f4648", light: "#ffffff" }, topo: 1, sky: { "sky-color": "#8fbbe0", "horizon-color": "#e8eef0", "fog-color": "#e8eef0" } },
+    dark: { ground: "#18302f", shadow: "#040d0e", shine: "#4a6866", state: "#a6bab8", edge: "#3a5654", plain: "#8ca19f", faint: "#8ca19f", rim: { dark: "#081315", light: "#c0d0ce" }, topo: 0.72, sky: { "sky-color": "#0f1a26", "horizon-color": "#2c3a42", "fog-color": "#2c3a42" } },
   };
   const look = () => LOOKS[document.documentElement.dataset.look];
   function paintLook() {
@@ -373,7 +416,8 @@
   function redraw() {
     if (!ready) return;
     dressed = blazed();
-    const { edge, plain, rim } = look(), one = state.selected, shown = ["in", ["get", "id"], ["literal", [...state.shown]]], chosen = ["==", ["get", "id"], one ?? ""];
+    distant = far();
+    const { edge, plain, faint, rim } = look(), one = state.selected, shown = ["in", ["get", "id"], ["literal", [...state.shown]]], chosen = ["==", ["get", "id"], one ?? ""];
     const set = (id, looks) => { for (const [name, value] of Object.entries(looks)) map.setPaintProperty(id, name, value); };
     for (const id of ["halo", "casing", "line", "hit", "roadwalks"]) map.setFilter(id, shown);
     const second = ["!=", ["get", "second"], ""];
@@ -388,20 +432,35 @@
     set("casing", { "line-width": wide(3, bold ? 2.5 : 2), "line-color": ["case", chosen, DARK, one ? edge : bold ? DARK : "#fff"] });
     set("line", { "line-width": wide(0, 0), "line-color": fade(["to-color", ["get", dressed ? "line" : "own"]], chosen) });
     set("bands", { "line-width": wide(0, 0), "line-color": fade(["to-color", ["get", "second"]], chosen) });
+    // Far out the national scenic trails stand out, and a chosen long trail does anywhere: each in its one color, on top of the
+    // thin gray lines of the rest.
+    const members = state.quiz ? state.quiz.members : wholes.get(state.whole), drawn = state.quiz?.members ? [state.quiz.name].filter((name) => routes[name]) : state.whole ? [state.whole].filter((name) => routes[name]) : distant ? Object.keys(routes).filter((name) => wholes.get(name)?.some((t) => state.shown.has(t.id))) : [];
+    for (const id of ["national-casing", "national", "national-hit"]) {
+      map.setLayoutProperty(id, "visibility", drawn.length ? "visible" : "none");
+      map.setFilter(id, ["in", ["get", "name"], ["literal", drawn]]);
+    }
+    map.setPaintProperty("national-casing", "line-color", "#fff");
+    map.setPaintProperty("quiz-casing", "line-color", "#fff");
+    if (distant || members) {
+      const big = members ? ["in", ["get", "id"], ["literal", members.map((t) => t.id)]] : ["get", "national"];
+      for (const id of ["halo", "casing", "line", "bands"]) map.setLayoutProperty(id, "line-sort-key", ["case", big, 1, 0]);
+      set("casing", { "line-width": ["case", big, 5.5, 0] });
+      set("line", { "line-width": ["case", big, 3.5, 1.2], "line-color": ["case", big, ["to-color", ["get", "own"]], ["to-color", faint]] }); // the rest, in gray
+    }
     set("roadwalks", { "line-color": dressed ? ["case", ["get", "pale"], DARK, "#fff"] : "#fff" });
     // Side trails of the trails that are shown. The ones that do not belong to the chosen trail are pale as well.
     const near = state.shown.size === trails.length || ["any", ...[...state.shown].map((id) => ["in", `|${id}|`, ["get", "of"]])], mine = ["in", `|${one}|`, ["get", "of"]], known = ["has", "line"];
     const seen = dressed && $("sides").checked;
     for (const [id, which] of [["sides-rim", known], ["sides", known], ["sides-bands", ["all", known, second]], ["sides-plain", ["!", known]], ["sides-hit", true], ["side-names", one ? mine : true]]) {
       map.setFilter(id, ["all", near, which]);
-      map.setLayoutProperty(id, "visibility", seen && !(id === "side-names" && (!$("names").checked || flight.playing)) ? "visible" : "none");
+      map.setLayoutProperty(id, "visibility", seen && !(id === "side-names" && (!$("names").checked || flight.playing || state.quiz)) ? "visible" : "none");
     }
     set("sides-rim", { "line-color": fade(["case", ["to-boolean", ["get", "pale"]], ["to-color", rim.dark], ["to-color", rim.light]], mine) });
     set("sides", { "line-color": fade(["to-color", ["get", "line"]], mine) });
     set("sides-bands", { "line-color": fade(["to-color", ["get", "second"]], mine) });
     set("sides-plain", { "line-color": fade(["to-color", plain], mine) });
     map.setLayoutProperty("side-names", "icon-image", ["concat", "side ", document.documentElement.dataset.look, " ", ["get", "i"]]);
-    for (const { trail, el } of labels) el.style.setProperty("--trail", dressed ? trail.paint.ink : trail.color);
+    for (const { trail, el } of every_name) el.style.setProperty("--trail", dressed ? trail.paint.ink : trail.color);
     for (const [el, t] of swatches) el.style.background = dressed ? t.paint.line : t.color;
     drawKey();
     map.setPaintProperty("roadwalks", "line-width", ["case", chosen, 2, 1.3]);
@@ -461,7 +520,7 @@
 
   // Room for the layer box beside the trail, or for the sheet that covers the lower part of a phone's screen.
   // hooks.cover() says how much of each edge is covered.
-  const padding = () => (phone.matches ? { top: 78, bottom: hooks.cover().bottom + 24, left: hooks.cover().left + 30, right: 50 } : { top: 60, bottom: 40, left: (state.is3d ? 246 : 60) + (listOpen ? 0 : listButton + 10), right: $("settings").hidden ? 130 : 320 });
+  const padding = () => (state.quiz ? (phone.matches ? { top: 20, bottom: $("quiz").offsetHeight + 16, left: 24, right: 24 } : { top: 60, bottom: 40, left: 60, right: $("quiz").offsetWidth + 30 }) : phone.matches ? { top: 78, bottom: hooks.cover().bottom + 24, left: hooks.cover().left + 30, right: 50 } : { top: 60, bottom: 40, left: (state.is3d ? 246 : 60) + (listOpen ? 0 : listButton + 10), right: $("settings").hidden ? 130 : 320 });
   // In 3D the map library holds on to the height that the middle of the map had when a move began. If the ground there
   // loads later, the place we went to would be far too high on the screen. An empty move that is told to keep the camera
   // where it is makes the library let go. If the ground came in at the very end of the move, that takes a real one.
@@ -573,7 +632,7 @@
     if (on === !map.hasControl(scale)) return;
     if (on) map.removeControl(scale); else map.addControl(scale, "bottom-right");
     for (const marker of flags) if (on) marker.remove(); else marker.addTo(map);
-    if (on) for (const label of labels) { label.marker.remove(); label.on = false; } // placeLabels puts back the ones that fit
+    if (on) for (const label of every_name) { label.marker.remove(); label.on = false; } // placeLabels puts back the ones that fit
     map.setLayoutProperty("side-names", "visibility", !on && $("sides").checked && $("names").checked ? "visible" : "none");
     if (!on) { drawChosen(); placeLabels(); }
   }
@@ -664,38 +723,129 @@
       setTimeout(show, 300);
     }, 4000);
   }
+  // One line for a trail in the list. Under the line of its whole trail, it goes by the name of the section.
+  // One trail lit up on the map, or none.
+  const lightUp = (t) => map.getSource("over")?.setData(collection(t && [shape("MultiLineString", t.lines)]));
+
+  function trailRow(t, told, walked, name = t.name) {
+    const li = document.createElement("li");
+    li.className = t.id === state.selected ? "active" : "";
+    li.innerHTML = '<label class="tick"><input type="checkbox"></label><button class="open"><b><i></i><span></span></b><small class="mi"></small><small class="where"></small></button>';
+    const box = li.querySelector("input");
+    box.checked = state.shown.has(t.id);
+    box.setAttribute("aria-label", `Show ${t.name}`);
+    box.addEventListener("change", () => {
+      if (box.checked) state.shown.add(t.id); else state.shown.delete(t.id);
+      if (!box.checked && state.selected === t.id) return select(null);
+      redraw(); tickWholes();
+    });
+    swatches.set(li.querySelector("i"), t);
+    li.querySelector("i").style.background = dressed ? t.paint.line : t.color;
+    li.querySelector("b span").textContent = name;
+    li.querySelector(".mi").textContent = `${milesOf(t)} mi`;
+    li.querySelector(".where").textContent = t.where;
+    li.querySelector(".where").after(rating(t));
+    const { why, misses } = told.get(t.id), { inner, miles } = window.ask.facts().get(t.id);
+    // The list has the miles of all its paths, and the filter goes by the loop.
+    if (inner && !why.length && (choice.low || choice.high < window.filters.STOPS.length - 1)) why.push(`The loop on the map is ${Math.round(miles * 10) / 10} miles`);
+    if (why.length) li.querySelector(".open").append(window.el("small", { className: "why" }, why.join(" · ")));
+    if (misses.length) li.querySelector(".open").append(window.el("small", { className: "why" }, `Misses: ${misses.join(", ")}`));
+    if (walked.has(t.id)) li.querySelector(".open").append(window.el("small", { className: "walked" }, "✓ Walked"));
+    li.querySelector(".open").addEventListener("click", () => select(t.id, true));
+    li.append(heart(t));
+    return li;
+  }
+  const milesOf = (t) => t.miles.match(/^[\d.]+\+?( to \d+)?/)[0];
+
+  // ---------- long trails ----------
+  // sections.js says which trails are sections of one. `unfolded` keeps which of them someone has opened or closed.
+  const { sections } = window, unfolded = new Map(), wholeTicks = new Map();
+  const sizes = new Map();
+  for (const t of trails) { const name = sections.whole(t); if (name) sizes.set(name, (sizes.get(name) ?? 0) + 1); }
+  // The box of a whole trail is ticked if all its sections are on the map, and half ticked if some are.
+  function tickWholes() {
+    for (const [box, some] of wholeTicks) {
+      const on = some.filter((t) => state.shown.has(t.id)).length;
+      box.checked = on === some.length;
+      box.indeterminate = on > 0 && on < some.length;
+    }
+  }
+  // The line of a whole trail. The lines of its sections are only made while it is open, which keeps the list quick.
+  function wholeRow(name, some, told, walked) {
+    const { el } = window, lead = some[0], all = sizes.get(name);
+    const open = unfolded.get(name) ?? (Boolean($("search").value.trim()) || some.some((t) => t.id === state.selected));
+    const box = el("input", { type: "checkbox", ariaLabel: `Show all of the ${name}` });
+    box.addEventListener("change", () => {
+      for (const t of some) if (box.checked) state.shown.add(t.id); else state.shown.delete(t.id);
+      if (!box.checked && some.some((t) => t.id === state.selected)) return select(null);
+      redraw(); drawList();
+    });
+    wholeTicks.set(box, some);
+    const color = el("i");
+    swatches.set(color, lead);
+    color.style.background = dressed ? lead.paint.line : lead.color;
+    const sum = Math.round(some.reduce((total, t) => total + parseFloat(milesOf(t)), 0)).toLocaleString("en-US");
+    const popular = Math.max(...some.map((t) => Number(popularity(t) ?? 0))), most = some.find((t) => Number(popularity(t) ?? 0) === popular);
+    const done = some.filter((t) => walked.has(t.id)).length;
+    // Its line chooses the whole trail, and the arrow opens it.
+    const chosen = state.whole === name, line = el.button("", () => (chosen ? clearWhole() : selectWhole(name)), "all");
+    line.setAttribute("aria-pressed", chosen);
+    const fold = el.button("", () => unfold(fold, name), "fold");
+    fold.setAttribute("aria-expanded", open);
+    fold.setAttribute("aria-label", `Sections of the ${name}`);
+    line.append(el("b", {}, color, el("span", {}, name)), el("small", { className: "mi" }, `${sum} mi`),
+      el("small", { className: "where" }, some.length < all ? `${some.length} of ${all} sections` : `${all} sections`),
+      popular ? el("small", { className: "rank", title: `${popular.toFixed(1)} of 5, ${popularFrom(most)}` }, el.score(popular.toFixed(1), estimated(most.id) ? "guess" : "")) : "",
+      done ? el("small", { className: "walked" }, `✓ ${done} walked`) : "");
+    const parts = open && el("ul", { ariaLabel: `Sections of the ${name}` }, sections.order(some).map((t) => {
+      const row = trailRow(t, told, walked, sections.part(t));
+      // With a mouse or the keyboard. A finger has no way to be on a line without choosing it.
+      row.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") lightUp(t); });
+      row.addEventListener("pointerleave", () => lightUp());
+      row.addEventListener("focusin", (e) => { if (e.target.matches(":focus-visible")) lightUp(t); });
+      row.addEventListener("focusout", () => lightUp());
+      return row;
+    }));
+    const row = el("li", { className: chosen ? "whole active" : "whole" }, el("div", { className: "head" }, el("label", { className: "tick" }, box), line, fold), parts);
+    row.dataset.name = name;
+    return row;
+  }
+  // Opens or closes a whole trail, with its sections sliding out or in.
+  function unfold(fold, name) {
+    const open = fold.getAttribute("aria-expanded") !== "true";
+    unfolded.set(name, open);
+    const slide = (parts, out) => {
+      // No farther than the list is high, or the 26 sections of one trail would rush past.
+      const tall = `${Math.min(parts.scrollHeight, $("list").clientHeight)}px`, ends = [{ height: "0px", opacity: 0 }, { height: tall, opacity: 1 }];
+      parts.style.overflow = "hidden";
+      return parts.animate(out ? ends : ends.reverse(), { duration: 220, easing: "ease-out", fill: out ? "none" : "forwards" });
+    };
+    const shown = () => [...$("list").querySelectorAll("li.whole")].find((li) => li.dataset.name === name)?.querySelector("ul");
+    if (!open && !calm && shown()) {
+      fold.setAttribute("aria-expanded", "false");
+      slide(shown(), false).finished.then(drawList);
+      return;
+    }
+    drawList();
+    const parts = shown();
+    if (open && !calm && parts) slide(parts, true).finished.then(() => { parts.style.overflow = ""; });
+  }
+
   function drawList() {
+    lightUp(); // a line that goes away does not say that the mouse left it
     const walked = new Set(trips.completed().map((trip) => trip.trail)), found = answers(), rows = found.rows.map(({ id }) => byId.get(id)), told = new Map(found.rows.map((row) => [row.id, row]));
     drawAnswer(found);
     drawFilters(rows.length);
     swatches.clear();
-    window.el.put($("list"), rows.map((t) => {
-      const li = document.createElement("li");
-      li.className = t.id === state.selected ? "active" : "";
-      li.innerHTML = '<label class="tick"><input type="checkbox"></label><button class="open"><b><i></i><span></span></b><small class="mi"></small><small class="where"></small></button>';
-      const box = li.querySelector("input");
-      box.checked = state.shown.has(t.id);
-      box.setAttribute("aria-label", `Show ${t.name}`);
-      box.addEventListener("change", () => {
-        if (box.checked) state.shown.add(t.id); else state.shown.delete(t.id);
-        if (!box.checked && state.selected === t.id) select(null); else redraw();
-      });
-      swatches.set(li.querySelector("i"), t);
-      li.querySelector("i").style.background = dressed ? t.paint.line : t.color;
-      li.querySelector("b span").textContent = t.name;
-      li.querySelector(".mi").textContent = `${t.miles.match(/^[\d.]+\+?( to \d+)?/)[0]} mi`;
-      li.querySelector(".where").textContent = t.where;
-      li.querySelector(".where").after(rating(t));
-      const { why, misses } = told.get(t.id), { inner, miles } = window.ask.facts().get(t.id);
-      // The list has the miles of all its paths, and the filter goes by the loop.
-      if (inner && !why.length && (choice.low || choice.high < window.filters.STOPS.length - 1)) why.push(`The loop on the map is ${Math.round(miles * 10) / 10} miles`);
-      if (why.length) li.querySelector(".open").append(window.el("small", { className: "why" }, why.join(" · ")));
-      if (misses.length) li.querySelector(".open").append(window.el("small", { className: "why" }, `Misses: ${misses.join(", ")}`));
-      if (walked.has(t.id)) li.querySelector(".open").append(window.el("small", { className: "walked" }, "✓ Walked"));
-      li.querySelector(".open").addEventListener("click", () => select(t.id, true));
-      li.append(heart(t));
-      return li;
-    }));
+    wholeTicks.clear();
+    // A whole trail stands where the first of its sections would. One section by itself is a trail like any other.
+    const together = new Map();
+    for (const t of rows) {
+      const name = sections.whole(t), key = name && sizes.get(name) > 1 ? name : t;
+      together.set(key, [...(together.get(key) ?? []), t]);
+    }
+    window.el.put($("list"), [...together].map(([name, some]) => (some.length > 1 ? wholeRow(name, some, told, walked) : trailRow(some[0], told, walked))));
+    tickWholes();
     if (rows.length) return;
     const none = choice.on.has("own:heart") && !trips.favorites().trails.length, plain = !$("search").value.trim();
     $("list").replaceChildren(window.el("li", { className: "empty" },
@@ -778,8 +928,49 @@
   trips.watch((typing) => { if (!typing) wantMine(); });
   addEventListener("online", () => { if (state.selected) want([byId.get(state.selected)]); lookCloser(); wantMine(); });
 
+  // A long trail as a whole: all of it on the map, and its line marked in the list. It has no page of its own.
+  function selectWhole(name) {
+    const some = wholes.get(name);
+    if (!some || state.quiz) return;
+    flight.end();
+    if (state.selected) select(null);
+    state.whole = name;
+    for (const t of some) state.shown.add(t.id);
+    if (phone.matches) setPanel(true);
+    drawList(); redraw();
+    $("list").querySelector("li.whole.active")?.scrollIntoView({ block: "nearest" });
+    moveTo(around(some));
+  }
+  function clearWhole() {
+    if (!state.whole) return;
+    state.whole = null;
+    drawList(); redraw();
+  }
+
+  // The quiz. null ends it. Otherwise trails are the ones to mark, fit are ones only to bring into view, and at is a place.
+  let pickLine = null;
+  function quizShow(what) {
+    if (what && !state.quiz) { flight.end(); closePopup(); popup.remove(); state.whole = null; if (state.selected) select(null); }
+    const some = what?.trails ?? [];
+    for (const t of some) state.shown.add(t.id);
+    state.quiz = what && { members: what.trails, name: some.length > 1 ? window.sections.whole(some[0]) : null };
+    if (some.length) want(some);
+    // Water, shelters and the like would only be in the way.
+    whenReady(() => { for (const id of ["dots", "icons"]) map.setLayoutProperty(id, "visibility", what ? "none" : "visible"); });
+    drawList(); redraw(); spaceMarkers();
+    if (what?.at) { const [x, y] = what.at; moveTo([[x - 0.12, y - 0.09], [x + 0.12, y + 0.09]]); }
+    else if (some.length || what?.fit) moveTo(around(some.length ? some : what.fit));
+    else if (what) moveTo(overview()); // a question about no one trail
+  }
+  function quizLines(features, tap) {
+    pickLine = tap ?? null;
+    whenReady(() => map.getSource("quiz").setData(collection(features)));
+  }
+  map.on("click", "quiz-hit", (e) => pickLine?.(e.features[0].properties.i));
+
   function select(id, zoom = false) {
-    if (id) want([byId.get(id)]);
+    if (id && state.quiz) return;
+    if (id) { state.whole = null; want([byId.get(id)]); }
     if (id && phone.matches) setPanel(true);
     if (id !== state.selected) { flight.end(); state.stretch = null; here.remove(); closePopup(); }
     state.selected = id;
@@ -864,7 +1055,11 @@
     el.querySelector("span").textContent = label ?? row;
     const box = el.querySelector("input");
     box.checked = set.has(id);
-    box.addEventListener("change", () => { if (box.checked) set.add(id); else set.delete(id); drawPoints(); });
+    box.addEventListener("change", () => {
+      if (box.checked) { set.add(id); off.delete(id); } else { set.delete(id); off.add(id); }
+      window.store.write("points-off", [...off]);
+      drawPoints();
+    });
     return { el, box };
   }
   const boxes = new Map();
@@ -876,6 +1071,7 @@
     levels.className = "levels";
     levels.setAttribute("role", "group");
     levels.setAttribute("aria-label", "Water by how reliable it is");
+    levels.hidden = !on.has(id);
     for (const level of LEVELS) addRow(levels, level, wet, level.id);
     $("points").append(levels);
     boxes.get(id).addEventListener("change", (e) => { levels.hidden = !e.target.checked; });
@@ -925,7 +1121,7 @@
   });
   for (const event of ["mousedown", "touchstart", "wheel"]) map.on(event, stopOrbit);
   let typing = 0; // the map waits until someone pauses, and the list does not
-  $("search").addEventListener("input", () => { openFilters(false, false); drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
+  $("search").addEventListener("input", () => { openFilters(false, false); unfolded.clear(); if (state.whole) { state.whole = null; redraw(); } drawList(); clearTimeout(typing); typing = setTimeout(search, 250); });
   $("search").addEventListener("keydown", (e) => { if (e.key === "Enter") { clearTimeout(typing); search(); if (phone.matches) e.target.blur(); } });
   showExamples();
 
@@ -935,6 +1131,7 @@
   function change(what) {
     const place = choice.state;
     choice = { ...choice, ...what };
+    state.whole = null;
     if (state.selected) select(null);
     sift(); search(); redraw();
     if (choice.state !== place) moveTo(overview());
@@ -1068,7 +1265,7 @@
   for (const id of ["dots", "icons"]) map.on("mouseleave", id, () => { map.getCanvas().style.cursor = ""; popup.remove(); });
   const mineAt = ({ x, y }) => ready && map.queryRenderedFeatures([[x - 6, y - 6], [x + 6, y + 6]], { layers: ["mine"] })[0];
   // Main trails come before side trails, which start right beside them.
-  const sideAt = (e) => (flight.playing || hooks.turning() || pointAt(e.point) || mineAt(e.point) || map.queryRenderedFeatures(e.point, { layers: ["hit"] }).length ? null : sides[e.features[0].properties.i]);
+  const sideAt = (e) => (state.quiz || flight.playing || hooks.turning() || pointAt(e.point) || mineAt(e.point) || map.queryRenderedFeatures(e.point, { layers: ["hit"] }).length ? null : sides[e.features[0].properties.i]);
   map.on("click", (e) => {
     const own = mineAt(e.point), p = !own && pointAt(e.point);
     if (!p) closePopup();
@@ -1076,6 +1273,7 @@
     if (p) pick(p);
   });
   function pick(p) {
+    if (state.quiz) return;
     if (phone.matches) goTo(p.at, 0, 90);
     showPoint(p);
     if (!phone.matches) bringIn();
@@ -1089,8 +1287,25 @@
   map.on("mouseleave", "sides-hit", () => { map.getCanvas().style.cursor = ""; popup.remove(); });
   map.on("click", "sides-hit", (e) => { const s = sideAt(e); if (s) { showSide(s, e.lngLat.toArray()); bringIn(); } });
 
+  // From far away, or on another long trail than the chosen one, a click takes the whole of it. A click on the chosen one takes
+  // the section that is there.
+  const wholeAt = (point) => {
+    if (!ready || state.quiz || state.selected || flight.playing || map.getZoom() >= NATIONAL_BELOW && !state.whole) return null;
+    const route = map.getLayoutProperty("national-hit", "visibility") === "visible" && map.queryRenderedFeatures([[point.x - 3, point.y - 3], [point.x + 3, point.y + 3]], { layers: ["national-hit"] })[0];
+    const line = !route && map.queryRenderedFeatures(point, { layers: ["hit"] })[0];
+    const name = route ? route.properties.name : line ? window.sections.whole(byId.get(line.properties.id)) : null;
+    return name && name !== state.whole && wholes.has(name) ? name : null;
+  };
+  map.on("click", (e) => {
+    if (pointAt(e.point) || mineAt(e.point) || hooks.turning()) return;
+    const name = wholeAt(e.point);
+    if (name) { popup.remove(); selectWhole(name); }
+  });
+  map.on("mousemove", "national-hit", (e) => { if (state.quiz) return; map.getCanvas().style.cursor = "pointer"; popup.setLngLat(e.lngLat).setText(e.features[0].properties.name).addTo(map); });
+  map.on("mouseleave", "national-hit", () => { map.getCanvas().style.cursor = ""; popup.remove(); });
+
   map.on("mousemove", "hit", (e) => {
-    if (flight.playing || pointAt(e.point)) return;
+    if (state.quiz || flight.playing || pointAt(e.point) || wholeAt(e.point)) return;
     map.getCanvas().style.cursor = "pointer";
     const { id } = e.features[0].properties, { name, blaze } = byId.get(id), route = page.routeOf(id);
     // On the chosen trail, say which mile this is and point it out on the chart.
@@ -1101,7 +1316,8 @@
     popup.setLngLat(e.lngLat).setText(close ? `Mile ${found.mile.toFixed(1)}, ${Math.round(heightAt(route, found.mile)).toLocaleString("en-US")} ft${road ? `, along ${road}` : ""}` : `${name}: main trail, ${say(blaze)}`).addTo(map);
   });
   map.on("mouseleave", "hit", () => { map.getCanvas().style.cursor = ""; popup.remove(); if (!flight.on) page.hover(null); });
-  map.on("click", "hit", (e) => { if (pointAt(e.point) || mineAt(e.point) || hooks.turning()) return; popup.remove(); if (e.features[0].properties.id !== state.selected) select(e.features[0].properties.id); });
+  // Asked before the click above chooses anything, because MapLibre calls the listeners of a layer first.
+  map.on("click", "hit", (e) => { if (pointAt(e.point) || mineAt(e.point) || hooks.turning() || wholeAt(e.point)) return; popup.remove(); if (e.features[0].properties.id !== state.selected) select(e.features[0].properties.id); });
 
   // A layer whose server cannot be reached says so instead of silently staying blank.
   const NAMES = { satellite: "Satellite", topo: "Topo map", roads: "Road", dem: "3D terrain", shade: "Hill shading" };
@@ -1124,5 +1340,9 @@
   setPanel(!phone.matches);
   drawList();
   wantMine();
-  window.app = { openFilters, popularity, popularFrom, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
+  // A link to one trail, as the pages for search engines have. Once everything has loaded, so that the panels are there.
+  const linked = new URLSearchParams(location.search).get("trail");
+  if (linked && byId.has(linked)) addEventListener("load", () => whenReady(() => select(linked, true)));
+
+  window.app = { quizShow, quizLines, selectWhole, openFilters, popularity, popularFrom, map, page, state, trails, byId, points, phone, calm, hooks, flight, select, goTo, moveTo, setPanel, set3d, boundsOf, whenReady, placeLabels, placeChart, showPoint, pick, bringIn, heart, turnOn, shape, collection, pointPopup, levels: LEVELS, levelOf, icon: (p) => ICONS[iconOf(p)].icon };
 }

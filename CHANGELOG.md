@@ -9,6 +9,28 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.24.0 - 2027-01-01
+
+### Changed
+- Zoomed all the way out, the map names only the national scenic trails, once each, and the other trails are thin gray lines.
+  Each national scenic trail now has one color from end to end, also where it follows another trail
+- Each trail has a page of its own that search engines can find, with a list of all trails by state, linked from About
+- A link can open the map on one trail
+- All points of interest are shown until you turn them off, and your choice is kept on the device
+- Point at a section in the list, and it lights up on the map
+- On a phone the map zooms out further, so that all of a long trail fits on the screen
+- The Natchez Trace National Scenic Trail as a whole shows all five of its separate pieces
+- A long trail can be chosen as a whole, by its line in the list or on the zoomed-out map. The arrow beside it opens its sections
+- A long trail that is in sections, such as the Appalachian Trail, has one line in the list. Open it to see the sections, which slide out on a
+  tinted background
+
+### Added
+- Trail Trivia, in the settings: ten timed questions about trail facts and history, easy, medium or hard. The faster you are
+  right, the more points. Wrong answers fade away as the clock runs, the map goes to the trail, some questions are answered by
+  tapping a line on the map, and music plays, which you can turn off
+- *Trail groups and events*, near the bottom of a trail's page: the clubs and associations that look after it, with their events
+  that are still to come, their events pages, and calendar and news feeds to subscribe to. There are 226 groups, for 379 of the 580 trails
+
 ## 0.23.0 - 2026-12-31
 
 ### Added

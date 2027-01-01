@@ -3,8 +3,14 @@ const { test, expect } = require("@playwright/test");
 const { open } = require("./helpers.js");
 
 test("the list starts with the most popular trail, and shows how popular each one is as a number until hikers have rated it", async ({ page }, info) => {
-  const errors = await open(page, { id: null }), rows = page.locator("#list li"), names = () => page.locator("#list .open b span").allTextContents();
-  const wanted = await page.evaluate(() => [...TRAIL_DATA.trails].sort((a, b) => ask.readers(b.id) - ask.readers(a.id)).map((t) => t.name));
+  const errors = await open(page, { id: null }), rows = page.locator("#list li"), names = () => page.locator("#list > li > .open b span, #list > li > .head b span").allTextContents();
+  // A long trail has one line, where its most popular section would be.
+  const wanted = await page.evaluate(() => {
+    const ranked = [...TRAIL_DATA.trails].sort((a, b) => ask.readers(b.id) - ask.readers(a.id)), size = {};
+    for (const t of ranked) size[sections.whole(t)] = (size[sections.whole(t)] ?? 0) + 1;
+    // Trails of their own can share a name, so it is the trail that counts, not its name.
+    return [...new Set(ranked.map((t) => (size[sections.whole(t)] > 1 && sections.whole(t)) || t))].map((one) => one.name ?? one);
+  });
   if (await page.locator("#tabs").isVisible()) await page.locator("#tabs [data-tab=trails]").click(); // on a phone the list starts closed
   expect(await names()).toEqual(wanted);
   expect(wanted[0]).toBe("Appalachian Trail");
@@ -37,7 +43,8 @@ test("the list starts with the most popular trail, and shows how popular each on
   await page.locator("#filters-done").click();
   const kept = await names();
   expect(kept.length).toBeLessThan(wanted.length);
-  expect(kept).toEqual(wanted.filter((name) => kept.includes(name)));
+  const left = (await page.locator("#list .rank").allTextContents()).map(parseFloat);
+  expect(left).toEqual([...left].sort((a, b) => b - a));
   await expect(page.locator("#filters-on .chip")).toHaveText([/^Overnight trips/]);
   await expect(rows).toHaveCount(kept.length);
   // A question has an order of its own.

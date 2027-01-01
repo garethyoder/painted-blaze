@@ -4,7 +4,7 @@ What Painted Blaze has to do, for whom, and how far along each part is. This is 
 or changed requirement goes in here as it comes up. [README.md](README.md) explains how to use the map, and
 [AGENTS.md](AGENTS.md) how to work on it.
 
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 ## The problem
 
@@ -75,6 +75,19 @@ The wording follows the original requests. M1 is the first version of the map, f
 | M22 | 3D view has a height of 2.5 by default | Built | 2026-12-28 |
 | M23 | The options under the search are together in *Filters*, which opens and closes. They include length, loop or point to point, popularity and whatever else helps a backpacker to choose, react at once, and have a *Reset all* | Built | 2026-12-28 |
 | M24 | Every trail shows how popular it is, also those without an article on Wikipedia. An estimate can be told from the rest | Built | 2026-12-29 |
+| M25 | Near the bottom, a trail's page links to the organizations that look after it, shows their events that are still to come, never past ones, and offers their calendar or news feeds to subscribe to | Built | 2027-01-01 |
+| M26 | A long trail that is in sections has one line in the list, for the whole trail, which opens like an accordion to its sections | Built | 2027-01-01 |
+| M27 | Zoomed all the way out, only the national scenic trails are named, once each, and each has one color for its whole length | Built | 2027-01-01 |
+| M28 | A long trail can be selected as a whole, in the list or on the zoomed-out map. The map shows all of it, and its line in the list is marked | Built | 2027-01-01 |
+| M29 | A quiz called Trail Trivia in the settings, in a panel on the right, with easy, medium and hard: timed questions about trail facts and history, with more points for a faster right answer | Built | 2027-01-01 |
+| M30 | Each question has four answers, which disappear one after another until one is chosen | Built | 2027-01-01 |
+| M31 | The map takes part in the quiz: it goes to the whole trail or the part of it that a question is about | Built | 2027-01-01 |
+| M32 | Fun music plays while the quiz is going | Check on a phone | 2027-01-01 |
+| M33 | At least 1,000 different questions, which can also be used for social media posts | Built | 2027-01-01 |
+| M34 | An answer comes with an openly licensed picture where there is one, which can be used again in posts | Built | 2027-01-01 |
+| M35 | Pointing at a section of a long trail in the list highlights it on the map | Built | 2027-01-01 |
+| M36 | All points of interest are on at first, and the choice of them is kept on the device | Built | 2027-01-01 |
+| M37 | People can find the map with a search engine, also by the name of a trail | Built | 2027-01-01 |
 
 ### Trails on the map
 
@@ -187,6 +200,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | D13 | The project is in the GitHub repository `painted-blaze`, with its whole history | Built | 2026-12-29 |
 | D14 | A page in the project says for every trail where its data is from, so that it can be refreshed | Built | 2026-12-29 |
 | D15 | When the map opens, an animation of one to two seconds paints the logo | Built | 2026-12-30 |
+| D16 | Where the groups and events are from is written down, and refreshing them is easy | Built | 2027-01-01 |
 
 ## Done when
 
@@ -255,6 +269,26 @@ P1 and P3 are done when all of these are.
 Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 - No route is drawn by hand (M1).
+- Which trails are sections of one goes by their names. Trails that only share a name, and the two banks of the Snake River,
+  stay apart (M26).
+- The line of a whole trail adds up the miles of its sections, so alternates and shared stretches count too. Its sections are
+  in order from the south or west end. It opens by itself while someone types in the search box, and when one of its
+  sections is chosen. There is no page for the whole trail yet (M26).
+- The other trails stay on the map when zoomed out, as thin gray lines. Their names come back closer in, and also while
+  someone has a trail chosen or has searched or filtered. Each national scenic trail keeps its color closer in and in the
+  list, until the map shows the blazes (M27).
+- The one line for a whole national scenic trail comes from its route in OpenStreetMap, which has the stretches that it
+  shares with other trails. The Ice Age Trail has no such route, so its sections are drawn. A chosen whole trail has no page
+  of its own (M27, M28).
+- In the quiz only wrong answers disappear, at a third and two thirds of the 20 seconds, and the last when the time is up.
+  Two of the ten questions are four lines on the map. The map goes to a trail before the answer only if that does not give
+  it away. The music is made in the browser. Best scores stay on the device (M29, M30, M31, M32).
+- The events are read when the map is refreshed, not when a page is open, so that they work without service and as a file.
+  They are as new as the last refresh, and the page says when that was (M25).
+- A news feed is only a link, because its dates say when something was written, not when it happens. Events that repeat by
+  a rule in a calendar are left out. A group has at most 12 events, from the next 12 months (M25).
+- A national forest or state park is not listed as a group. It is already under *Maps and contacts* (M25).
+- The events are refreshed by hand, with the project skill `refresh-events`, and not on a timer (D16).
 - A trail's page has climb, walking time, water, camping rules, shelters, parking, food and lodging, connecting trails,
   notices and phone numbers (M3).
 - On the map of the whole state the points of interest are hidden, because they would bury the trails (M5).
@@ -509,3 +543,12 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-30 | D15 added: the logo gets painted when the map opens |
 | 2026-12-31 | T7 and T8 built: the last 14 states. T7 has holes where the public maps have none of the trail |
 | 2026-12-31 | T9 added: closing the gaps in what the pages of the new trails say |
+| 2027-01-01 | M25 and D16 added: trail groups with their coming events and feeds, and an easy refresh |
+| 2027-01-01 | M26 added: one line for each long trail, which opens to its sections |
+| 2027-01-01 | M27 added: fewer names zoomed out, and one color for each national scenic trail |
+| 2027-01-01 | M28 added: selecting a long trail as a whole |
+| 2027-01-01 | M29 to M34 added: the trail quiz |
+| 2027-01-01 | M29: the quiz is called Trail Trivia. It was “Trail quiz” |
+| 2027-01-01 | M35 added: a section lights up on the map when pointed at |
+| 2027-01-01 | M36 added: points of interest on by default and remembered. Before, only some kinds were on, and the choice was forgotten |
+| 2027-01-01 | M37 added: to be found by search engines |

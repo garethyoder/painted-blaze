@@ -1,0 +1,1760 @@
+[
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "The Continental Divide Trail runs between which two countries' borders?",
+  "right": "Mexico and Canada",
+  "wrong": [
+   "Canada and Alaska",
+   "Mexico and Guatemala",
+   "The US and Cuba"
+  ],
+  "fact": "The Continental Divide Trail crosses the country from the Mexican border to the Canadian border.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "How many US states does the Continental Divide Trail pass through?",
+  "right": "Five",
+  "wrong": [
+   "Three",
+   "Seven",
+   "Nine"
+  ],
+  "fact": "The Continental Divide Trail passes through New Mexico, Colorado, Wyoming, Idaho and Montana.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year did the Continental Divide Trail become a National Scenic Trail?",
+  "right": "1978",
+  "wrong": [
+   "1937",
+   "1968",
+   "2009"
+  ],
+  "fact": "The Continental Divide Trail was designated a National Scenic Trail in 1978.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "continental-divide-co-central",
+  "q": "What is the highest point on the Continental Divide Trail?",
+  "right": "Grays Peak",
+  "wrong": [
+   "Mount Elbert",
+   "Gannett Peak",
+   "Wheeler Peak"
+  ],
+  "fact": "Grays Peak in Colorado, at about 14,270 feet, is the highest point on the Continental Divide Trail.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which Baltimore lawyer founded the Continental Divide Trail Society in 1978?",
+  "right": "Jim Wolf",
+  "wrong": [
+   "Benton MacKaye",
+   "Clinton Clarke",
+   "Dale Shewalter"
+  ],
+  "fact": "Jim Wolf, a Baltimore lawyer who had hiked the Appalachian Trail, founded the Continental Divide Trail Society in 1978.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "continental-divide-nm-bootheel",
+  "q": "What is the official southern end of the Continental Divide Trail called?",
+  "right": "Crazy Cook Monument",
+  "wrong": [
+   "Lost Dutchman Monument",
+   "Coronado Cross",
+   "Four Corners Marker"
+  ],
+  "fact": "The official southern end of the Continental Divide Trail is the Crazy Cook Monument in New Mexico's bootheel.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "continental-divide-wy-basin",
+  "q": "What is the dry Wyoming area on the CDT where rain never reaches any ocean?",
+  "right": "Great Divide Basin",
+  "wrong": [
+   "Death Valley",
+   "Painted Desert",
+   "Alvord Desert"
+  ],
+  "fact": "In Wyoming's Great Divide Basin, crossed by the Continental Divide Trail, no water drains to any ocean.",
+  "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "continental-divide-wy-basin",
+  "q": "Which of these animals roams free in Wyoming's Great Divide Basin along the CDT?",
+  "right": "Wild horses",
+  "wrong": [
+   "Wild camels",
+   "Moose herds",
+   "Alligators"
+  ],
+  "fact": "Wild horses and pronghorn live in the Great Divide Basin, a dry stretch of the Continental Divide Trail in Wyoming.",
+  "source": "https://en.wikipedia.org/wiki/Great_Divide_Basin"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "continental-divide-mt-state-line",
+  "q": "At which pass on the CDT did Meriwether Lewis cross the Continental Divide in 1805?",
+  "right": "Lemhi Pass",
+  "wrong": [
+   "Marias Pass",
+   "South Pass",
+   "Togwotee Pass"
+  ],
+  "fact": "Meriwether Lewis crossed the Continental Divide at Lemhi Pass on August 12, 1805. The Continental Divide Trail goes through it today.",
+  "source": "https://en.wikipedia.org/wiki/Lemhi_Pass"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "continental-divide-mt-state-line",
+  "q": "Chief Joseph Pass on the CDT is named for a leader of which people?",
+  "right": "Nez Perce",
+  "wrong": [
+   "Blackfeet",
+   "Apache",
+   "Crow"
+  ],
+  "fact": "Chief Joseph Pass on the Montana and Idaho line is named for the Nez Perce leader. His people crossed it in 1877.",
+  "source": "https://en.wikipedia.org/wiki/Continental_Divide_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "continental-divide-mt-bob-marshall",
+  "q": "About how long is the Chinese Wall, the limestone cliff in the Bob Marshall Wilderness?",
+  "right": "22 miles",
+  "wrong": [
+   "2 miles",
+   "75 miles",
+   "140 miles"
+  ],
+  "fact": "The Chinese Wall in Montana's Bob Marshall Wilderness is a cliff about 1,000 feet high that runs for some 22 miles.",
+  "source": "https://en.wikipedia.org/wiki/Bob_Marshall_Wilderness"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "continental-divide-mt-bob-marshall",
+  "q": "What is the huge limestone cliff along the CDT in the Bob Marshall Wilderness called?",
+  "right": "The Chinese Wall",
+  "wrong": [
+   "The Great Wall of Zion",
+   "The Devil's Fence",
+   "The Iron Curtain"
+  ],
+  "fact": "The Chinese Wall is a giant limestone cliff that hikers pass under on the Continental Divide Trail in Montana.",
+  "source": "https://en.wikipedia.org/wiki/Bob_Marshall_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "continental-divide-mt-bob-marshall",
+  "q": "Bob Marshall, whose name is on a Montana wilderness, co-founded which group in 1935?",
+  "right": "The Wilderness Society",
+  "wrong": [
+   "The Sierra Club",
+   "The Boy Scouts",
+   "The Audubon Society"
+  ],
+  "fact": "Bob Marshall, a forester and tireless hiker, was a founder of The Wilderness Society in 1935.",
+  "source": "https://en.wikipedia.org/wiki/Bob_Marshall_(wilderness_activist)"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "continental-divide-mt-bob-marshall",
+  "q": "Which large bear should hikers in the Bob Marshall Wilderness be ready for?",
+  "right": "Grizzly bear",
+  "wrong": [
+   "Polar bear",
+   "Sloth bear",
+   "Sun bear"
+  ],
+  "fact": "The Bob Marshall Wilderness on the Continental Divide Trail is prime grizzly bear country.",
+  "source": "https://en.wikipedia.org/wiki/Bob_Marshall_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "continental-divide-mt-glacier",
+  "q": "From Triple Divide Peak in Glacier National Park, water can flow into how many drainages?",
+  "right": "Three",
+  "wrong": [
+   "One",
+   "Two",
+   "Five"
+  ],
+  "fact": "Rain that falls on Triple Divide Peak in Glacier National Park can flow into three different drainages.",
+  "source": "https://www.nps.gov/glac/learn/education/continental_divide.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which railway company built Sperry Chalet in Glacier National Park?",
+  "right": "Great Northern",
+  "wrong": [
+   "Northern Pacific",
+   "Santa Fe",
+   "Union Pacific"
+  ],
+  "fact": "The Great Northern Railway built Sperry Chalet, which hikers in Glacier National Park can still reach on the Gunsight Pass Trail.",
+  "source": "https://en.wikipedia.org/wiki/Sperry_Chalet"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "gunsight-pass",
+  "q": "Which backcountry chalet on the Gunsight Pass Trail was rebuilt after a 2017 wildfire?",
+  "right": "Sperry Chalet",
+  "wrong": [
+   "Granite Park Chalet",
+   "Phantom Ranch",
+   "LeConte Lodge"
+  ],
+  "fact": "Sperry Chalet, reached only by trail in Glacier National Park, was rebuilt after a wildfire burned it in 2017.",
+  "source": "https://en.wikipedia.org/wiki/Sperry_Chalet"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "continental-divide-wy-winds",
+  "q": "What is the highest mountain in Wyoming, found in the Wind River Range?",
+  "right": "Gannett Peak",
+  "wrong": [
+   "Grand Teton",
+   "Fremont Peak",
+   "Cloud Peak"
+  ],
+  "fact": "Gannett Peak, at 13,804 feet in the Wind River Range, is the highest mountain in Wyoming.",
+  "source": "https://en.wikipedia.org/wiki/Wind_River_Range"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "glacier-trail-wy",
+  "q": "The largest glacier in the US Rocky Mountains sits on which peak?",
+  "right": "Gannett Peak",
+  "wrong": [
+   "Longs Peak",
+   "Borah Peak",
+   "Granite Peak"
+  ],
+  "fact": "Gannett Glacier, on the north side of Gannett Peak in Wyoming, is the largest glacier in the US Rockies.",
+  "source": "https://en.wikipedia.org/wiki/Wind_River_Range"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "continental-divide-wy-winds",
+  "q": "The Oregon, California and Mormon trails crossed the Continental Divide at which Wyoming pass?",
+  "right": "South Pass",
+  "wrong": [
+   "Donner Pass",
+   "Lolo Pass",
+   "Raton Pass"
+  ],
+  "fact": "Wagons on the Oregon, California and Mormon trails crossed the divide at South Pass, which CDT hikers also pass.",
+  "source": "https://en.wikipedia.org/wiki/South_Pass_(Wyoming)"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "continental-divide-wy-yellowstone",
+  "q": "Which was the first national park, set up in 1872 and crossed by the CDT?",
+  "right": "Yellowstone",
+  "wrong": [
+   "Yosemite",
+   "Glacier",
+   "Grand Canyon"
+  ],
+  "fact": "Yellowstone, set aside by President Grant in 1872, is on the route of the Continental Divide Trail.",
+  "source": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "continental-divide-wy-yellowstone",
+  "q": "Which park on the CDT holds about two thirds of the world's geysers?",
+  "right": "Yellowstone",
+  "wrong": [
+   "Glacier",
+   "Rocky Mountain",
+   "Grand Teton"
+  ],
+  "fact": "About two thirds of all the geysers on Earth are in Yellowstone National Park.",
+  "source": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "continental-divide-wy-yellowstone",
+  "q": "Which Yellowstone lake on the Continental Divide drains toward two different oceans?",
+  "right": "Isa Lake",
+  "wrong": [
+   "Heart Lake",
+   "Shoshone Lake",
+   "Lewis Lake"
+  ],
+  "fact": "Isa Lake at Craig Pass in Yellowstone drains to the Pacific on one side and the Gulf of Mexico on the other.",
+  "source": "https://en.wikipedia.org/wiki/Isa_Lake"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "continental-divide-wy-yellowstone",
+  "q": "At Two Ocean Pass in Wyoming, what can fish do that is very unusual?",
+  "right": "Swim across the Continental Divide",
+  "wrong": [
+   "Live in water that is boiling",
+   "Swim from Canada to Mexico",
+   "Survive frozen solid all winter"
+  ],
+  "fact": "At Two Ocean Pass in Wyoming's Teton Wilderness, a creek splits in two, so fish can swim across the Continental Divide.",
+  "source": "https://www.usgs.gov/observatories/yvo/news/two-ocean-pass-place-where-fish-can-swim-over-continental-divide"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "colorado-trail-south",
+  "q": "The Colorado Trail runs from near Denver to near which town?",
+  "right": "Durango",
+  "wrong": [
+   "Aspen",
+   "Pueblo",
+   "Grand Junction"
+  ],
+  "fact": "The Colorado Trail links Waterton Canyon near Denver with Durango in the southwest.",
+  "source": "https://en.wikipedia.org/wiki/Colorado_Trail",
+  "at": [
+   -107.903,
+   37.332
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "colorado-trail-north",
+  "q": "Which pet is not allowed in Waterton Canyon at the start of the Colorado Trail?",
+  "right": "Dogs",
+  "wrong": [
+   "Horses",
+   "Donkeys",
+   "Mules"
+  ],
+  "fact": "Dogs are not allowed in Waterton Canyon near Denver, to protect its bighorn sheep. Colorado Trail hikers with dogs need another way.",
+  "source": "https://www.denverwater.org/recreation/waterton-canyon-strontia-springs-resevoir"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "colorado-trail-north",
+  "q": "Dogs are banned from Waterton Canyon to protect which animal?",
+  "right": "Bighorn sheep",
+  "wrong": [
+   "Mountain goats",
+   "Black-footed ferrets",
+   "Beavers"
+  ],
+  "fact": "Waterton Canyon, where the Colorado Trail begins, bans dogs to protect its bighorn sheep.",
+  "source": "https://www.denverwater.org/recreation/waterton-canyon-strontia-springs-resevoir"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "colorado-trail-south",
+  "q": "About how high is the highest point of the Colorado Trail?",
+  "right": "13,271 feet",
+  "wrong": [
+   "10,450 feet",
+   "11,900 feet",
+   "14,440 feet"
+  ],
+  "fact": "The Colorado Trail tops out at about 13,271 feet, in the San Juan Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Colorado_Trail",
+  "at": [
+   -107.346,
+   37.857
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "About how many feet of climbing does a Colorado Trail thru-hiker do in all?",
+  "right": "89,000",
+  "wrong": [
+   "19,000",
+   "42,000",
+   "210,000"
+  ],
+  "fact": "Hiking the whole Colorado Trail means climbing about 89,000 feet, roughly three times the height of Everest.",
+  "source": "https://en.wikipedia.org/wiki/Colorado_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "colorado-trail-north",
+  "q": "Who is best remembered as the driving force who got the Colorado Trail built?",
+  "right": "Gudy Gaskill",
+  "wrong": [
+   "Myron Avery",
+   "Catherine Montgomery",
+   "Emma Gatewood"
+  ],
+  "fact": "Gudy Gaskill led the volunteers who built the Colorado Trail and is widely credited as its driving force.",
+  "source": "https://en.wikipedia.org/wiki/Gudy_Gaskill"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "colorado-trail-north",
+  "q": "The Colorado Trail shares many miles with which long trail?",
+  "right": "Continental Divide Trail",
+  "wrong": [
+   "Pacific Crest Trail",
+   "Arizona Trail",
+   "American Discovery Trail"
+  ],
+  "fact": "The Colorado Trail and the Continental Divide Trail share more than 200 miles.",
+  "source": "https://en.wikipedia.org/wiki/Colorado_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which riding group is said to have come up with the idea of the Colorado Trail in 1973?",
+  "right": "Roundup Riders of the Rockies",
+  "wrong": [
+   "Pony Express Riders Club",
+   "Backcountry Horsemen of Montana",
+   "Rocky Mountain Rangers"
+  ],
+  "fact": "The Roundup Riders of the Rockies helped spark the idea of the Colorado Trail in 1973.",
+  "source": "https://en.wikipedia.org/wiki/Colorado_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "colorado-trail-north",
+  "q": "What is Colorado's highest peak, climbed by a route that starts on the Colorado Trail?",
+  "right": "Mount Elbert",
+  "wrong": [
+   "Mount Massive",
+   "Pikes Peak",
+   "Longs Peak"
+  ],
+  "fact": "Mount Elbert, about 14,440 feet, is the highest peak in Colorado and in all the Rockies. Its usual route starts on the Colorado Trail.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Elbert"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "continental-divide-co-central",
+  "q": "Grays Peak, high point of the CDT, is named for Asa Gray, who was what?",
+  "right": "A botanist",
+  "wrong": [
+   "A gold miner",
+   "A stagecoach driver",
+   "An army general"
+  ],
+  "fact": "Grays Peak in Colorado was named for the botanist Asa Gray by his fellow botanist Charles Parry.",
+  "source": "https://en.wikipedia.org/wiki/Grays_Peak"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "Which small mountain animal, related to rabbits, stacks \"haypiles\" to get through winter?",
+  "right": "Pika",
+  "wrong": [
+   "Marmot",
+   "Pine marten",
+   "Chipmunk"
+  ],
+  "fact": "Pikas, small relatives of rabbits, dry plants in haypiles under the rocks and live on them through winter.",
+  "source": "https://en.wikipedia.org/wiki/American_pika"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": null,
+  "q": "How do American pikas get through the mountain winter?",
+  "right": "They stay active and eat stored plants",
+  "wrong": [
+   "They hibernate until June",
+   "They fly south to warmer valleys",
+   "They live on fat alone in a deep sleep"
+  ],
+  "fact": "Pikas do not hibernate. They live through winter on the plants they gathered in summer.",
+  "source": "https://en.wikipedia.org/wiki/American_pika"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "A thunderstorm is building while you are above treeline. What should you do?",
+  "right": "Head down below the trees",
+  "wrong": [
+   "Climb to the summit to look around",
+   "Stand under the only tall tree",
+   "Lie down on the highest rock"
+  ],
+  "fact": "In a mountain storm, get off summits and exposed ground and head below treeline. Start early to beat the storms.",
+  "source": "https://www.nps.gov/romo/planyourvisit/lightning-safety.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "four-pass-loop",
+  "q": "What must backpackers on the Four Pass Loop carry to protect their food?",
+  "right": "A bear-resistant container",
+  "wrong": [
+   "A metal snake box",
+   "A smoke flare",
+   "A mosquito net tent"
+  ],
+  "fact": "Backpackers in the Maroon Bells-Snowmass Wilderness near Aspen must keep food in a bear-resistant container.",
+  "source": "https://aspenchamber.org/blog/four-pass-loop-know-you-go/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "elk-park-needleton",
+  "q": "How do many hikers reach the Needleton trailhead in the Weminuche Wilderness?",
+  "right": "By narrow gauge train",
+  "wrong": [
+   "By ski lift",
+   "By ferry across a reservoir",
+   "By a city bus from Denver"
+  ],
+  "fact": "Hikers can ride the Durango and Silverton narrow gauge train and step off at Needleton, deep in the San Juans.",
+  "source": "https://en.wikipedia.org/wiki/Needleton,_Colorado"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "elk-park-needleton",
+  "q": "In what year was the Durango to Silverton railway, which still carries hikers, built?",
+  "right": "1882",
+  "wrong": [
+   "1849",
+   "1911",
+   "1936"
+  ],
+  "fact": "The Durango and Silverton narrow gauge line was built in 1882 and today drops off hikers in the mountains.",
+  "source": "https://en.wikipedia.org/wiki/Needleton,_Colorado"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "barr-trail",
+  "q": "The Barr Trail climbs to the top of which famous Colorado mountain?",
+  "right": "Pikes Peak",
+  "wrong": [
+   "Longs Peak",
+   "Mount Elbert",
+   "Grays Peak"
+  ],
+  "fact": "The Barr Trail climbs from Manitou Springs to the summit of Pikes Peak, nearly 8,000 feet higher.",
+  "source": "https://en.wikipedia.org/wiki/Pikes_Peak"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "barr-trail",
+  "q": "Which song was inspired by the view from the top of Pikes Peak?",
+  "right": "America the Beautiful",
+  "wrong": [
+   "Rocky Mountain High",
+   "This Land Is Your Land",
+   "Home on the Range"
+  ],
+  "fact": "Katharine Lee Bates was inspired to write America the Beautiful by the view from Pikes Peak in 1893.",
+  "source": "https://en.wikipedia.org/wiki/Pikes_Peak"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "barr-trail",
+  "q": "Since 1922, what has the AdAmAn Club done on Pikes Peak each New Year's Eve?",
+  "right": "Set off fireworks from the summit",
+  "wrong": [
+   "Raised a giant flag on the summit",
+   "Rung a church bell at Barr Camp",
+   "Skied from the summit at dawn"
+  ],
+  "fact": "Every year since 1922 the AdAmAn Club has climbed the Barr Trail to set off fireworks on Pikes Peak at New Year.",
+  "source": "https://en.wikipedia.org/wiki/Pikes_Peak"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "barr-trail",
+  "q": "Who led the first recorded ascent of Pikes Peak, in July 1820?",
+  "right": "Edwin James",
+  "wrong": [
+   "Zebulon Pike",
+   "John Fremont",
+   "Kit Carson"
+  ],
+  "fact": "Botanist Edwin James reached the top of Pikes Peak in 1820. Zebulon Pike had turned back in 1806.",
+  "source": "https://en.wikipedia.org/wiki/Pikes_Peak"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "sand-ramp",
+  "q": "The Sand Ramp Trail runs beside the tallest what in North America?",
+  "right": "Sand dunes",
+  "wrong": [
+   "Waterfalls",
+   "Redwoods",
+   "Glaciers"
+  ],
+  "fact": "The Sand Ramp Trail skirts Great Sand Dunes, home of the tallest sand dunes in North America.",
+  "source": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "sand-ramp",
+  "q": "What is unusual about Medano Creek beside the Great Sand Dunes?",
+  "right": "It flows in small waves",
+  "wrong": [
+   "It runs uphill at night",
+   "It is hot enough to boil",
+   "It is salty like the sea"
+  ],
+  "fact": "Medano Creek at Great Sand Dunes sends little waves downstream as sand ridges build and break under the water.",
+  "source": "https://en.wikipedia.org/wiki/Great_Sand_Dunes_National_Park_and_Preserve"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which mountain with a cross-shaped snowfield did William Henry Jackson photograph in 1873?",
+  "right": "Mount of the Holy Cross",
+  "wrong": [
+   "Mount Massive",
+   "Crestone Needle",
+   "Snowmass Mountain"
+  ],
+  "fact": "William Henry Jackson's 1870s photo made Colorado's Mount of the Holy Cross and its snowy cross famous.",
+  "source": "https://en.wikipedia.org/wiki/Mount_of_the_Holy_Cross"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "continental-divide-loop",
+  "q": "What is the usual scramble route up Longs Peak called, after a notch it passes through?",
+  "right": "The Keyhole",
+  "wrong": [
+   "The Loophole",
+   "The Window Seat",
+   "The Mail Slot"
+  ],
+  "fact": "The standard way up Longs Peak in Rocky Mountain National Park is the Keyhole route, a long and serious scramble.",
+  "source": "https://en.wikipedia.org/wiki/Longs_Peak"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "arizona-trail-south",
+  "q": "The Arizona Trail runs from the Mexican border to the line of which state?",
+  "right": "Utah",
+  "wrong": [
+   "Nevada",
+   "Colorado",
+   "New Mexico"
+  ],
+  "fact": "The Arizona Trail crosses the whole state, from Mexico to Utah.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "About how long is the Arizona Trail?",
+  "right": "800 miles",
+  "wrong": [
+   "200 miles",
+   "1,500 miles",
+   "2,600 miles"
+  ],
+  "fact": "The Arizona National Scenic Trail runs about 800 miles from Mexico to Utah.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "arizona-trail-north",
+  "q": "Who is known as the father of the Arizona Trail?",
+  "right": "Dale Shewalter",
+  "wrong": [
+   "Edward Abbey",
+   "Gudy Gaskill",
+   "John Wesley Powell"
+  ],
+  "fact": "Dale Shewalter, a Flagstaff teacher, is called the father of the Arizona Trail.",
+  "source": "https://aztrail.org/in-memoriam-dale-shewalter/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "arizona-trail-south",
+  "q": "In what year did Dale Shewalter walk across Arizona to scout a route for the Arizona Trail?",
+  "right": "1985",
+  "wrong": [
+   "1952",
+   "1971",
+   "2001"
+  ],
+  "fact": "In 1985 Dale Shewalter walked from the Mexican border to Utah to scout what became the Arizona Trail.",
+  "source": "https://aztrail.org/in-memoriam-dale-shewalter/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "arizona-trail-grand-canyon",
+  "q": "Where did the first seven miles of the Arizona Trail open in 1988?",
+  "right": "Kaibab Plateau",
+  "wrong": [
+   "Huachuca Mountains",
+   "Superstition Mountains",
+   "Mogollon Rim"
+  ],
+  "fact": "The first seven miles of the Arizona Trail opened in 1988 on the Kaibab Plateau.",
+  "source": "https://aztrail.org/in-memoriam-dale-shewalter/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year did Congress make the Arizona Trail a National Scenic Trail?",
+  "right": "2009",
+  "wrong": [
+   "1968",
+   "1988",
+   "2019"
+  ],
+  "fact": "The Arizona Trail became a National Scenic Trail in March 2009.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year was the whole Arizona Trail completed?",
+  "right": "2011",
+  "wrong": [
+   "1994",
+   "2000",
+   "2020"
+  ],
+  "fact": "The last link of the Arizona Trail was finished in December 2011.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "arizona-trail-central",
+  "q": "The lowest point of the Arizona Trail is by which river?",
+  "right": "Gila River",
+  "wrong": [
+   "Verde River",
+   "Salt River",
+   "San Pedro River"
+  ],
+  "fact": "The Arizona Trail drops to its lowest point, about 1,700 feet, at the Gila River.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "arizona-trail-grand-canyon",
+  "q": "Which world-famous canyon does the Arizona Trail cross from rim to rim?",
+  "right": "Grand Canyon",
+  "wrong": [
+   "Bryce Canyon",
+   "Copper Canyon",
+   "Antelope Canyon"
+  ],
+  "fact": "The Arizona Trail goes right across the Grand Canyon, down one side and up the other.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "arizona-trail-central",
+  "q": "Which long escarpment does the Arizona Trail climb north of Payson?",
+  "right": "Mogollon Rim",
+  "wrong": [
+   "Book Cliffs",
+   "Hurricane Cliffs",
+   "Vermilion Cliffs"
+  ],
+  "fact": "North of Payson, the Arizona Trail climbs the Mogollon Rim.",
+  "source": "https://en.wikipedia.org/wiki/Arizona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "arizona-trail-south",
+  "q": "Which giant cactus is a symbol of the Sonoran Desert along the Arizona Trail?",
+  "right": "Saguaro",
+  "wrong": [
+   "Joshua tree",
+   "Yucca",
+   "Agave"
+  ],
+  "fact": "The saguaro is the giant cactus of the Sonoran Desert, and its blossom is Arizona's state flower.",
+  "source": "https://en.wikipedia.org/wiki/Saguaro"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "arizona-trail-south",
+  "q": "About how old is a saguaro cactus when it usually grows its first arm?",
+  "right": "75 to 100 years",
+  "wrong": [
+   "5 to 10 years",
+   "20 to 30 years",
+   "300 to 400 years"
+  ],
+  "fact": "A saguaro usually waits 75 to 100 years to grow its first arm, and some never grow one.",
+  "source": "https://en.wikipedia.org/wiki/Saguaro"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "arizona-trail-south",
+  "q": "What is a \"saguaro boot\"?",
+  "right": "A hard shell left from a bird's nest hole",
+  "wrong": [
+   "The thick root at the base of the cactus",
+   "A dried flower bud",
+   "A split in the trunk after rain"
+  ],
+  "fact": "A saguaro seals a woodpecker's nest hole with tough tissue. The shell that is left is called a saguaro boot.",
+  "source": "https://en.wikipedia.org/wiki/Saguaro"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "arizona-trail-central",
+  "q": "What is the venomous lizard of the Arizona desert called?",
+  "right": "Gila monster",
+  "wrong": [
+   "Komodo dragon",
+   "Horned toad",
+   "Chuckwalla"
+  ],
+  "fact": "The Gila monster is a venomous lizard of the Southwest. Its bite hurts but is rarely dangerous to healthy adults.",
+  "source": "https://en.wikipedia.org/wiki/Gila_monster"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "arizona-trail-central",
+  "q": "Where does a Gila monster store fat, so it can go long without food?",
+  "right": "In its tail",
+  "wrong": [
+   "In a hump on its back",
+   "In pouches in its cheeks",
+   "In its feet"
+  ],
+  "fact": "Gila monsters store fat in their tails, so they do not need to eat often.",
+  "source": "https://en.wikipedia.org/wiki/Gila_monster"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "arizona-trail-north",
+  "q": "What is the highest point in Arizona, in the peaks above Flagstaff?",
+  "right": "Humphreys Peak",
+  "wrong": [
+   "Mount Lemmon",
+   "Miller Peak",
+   "Four Peaks"
+  ],
+  "fact": "Humphreys Peak in the San Francisco Peaks, about 12,633 feet, is the highest point in Arizona.",
+  "source": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "arizona-trail-north",
+  "q": "Which rare plant lives only on the San Francisco Peaks?",
+  "right": "A groundsel",
+  "wrong": [
+   "A pitcher plant",
+   "A barrel cactus",
+   "A lady's slipper orchid"
+  ],
+  "fact": "The San Francisco Peaks groundsel grows on the tundra above Flagstaff and nowhere else on Earth.",
+  "source": "https://en.wikipedia.org/wiki/San_Francisco_Peaks"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "peralta-dutchman",
+  "q": "Which tall rock spire in the Superstitions is tied to the Lost Dutchman Mine legend?",
+  "right": "Weavers Needle",
+  "wrong": [
+   "Shiprock",
+   "Cathedral Spire",
+   "Chimney Rock"
+  ],
+  "fact": "Legend says the shadow of Weavers Needle in Arizona's Superstition Mountains points to lost gold.",
+  "source": "https://en.wikipedia.org/wiki/Weavers_Needle"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "peralta-dutchman",
+  "q": "Weavers Needle is named for which person?",
+  "right": "Mountain man Pauline Weaver",
+  "wrong": [
+   "A blanket weaver from Tortilla Flat",
+   "A miner named Jacob Waltz",
+   "Surveyor George Wheeler"
+  ],
+  "fact": "Weavers Needle, the spire in the Superstition Mountains, is named for mountain man Pauline Weaver.",
+  "source": "https://en.wikipedia.org/wiki/Weavers_Needle"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "grand-canyon-rim-to-rim",
+  "q": "Which river carved the Grand Canyon?",
+  "right": "Colorado River",
+  "wrong": [
+   "Rio Grande",
+   "Snake River",
+   "Missouri River"
+  ],
+  "fact": "The Colorado River runs through the bottom of the Grand Canyon.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Canyon"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "escalante-route",
+  "q": "Who led the 1869 river expedition through the Grand Canyon?",
+  "right": "John Wesley Powell",
+  "wrong": [
+   "Meriwether Lewis",
+   "John Muir",
+   "Kit Carson"
+  ],
+  "fact": "John Wesley Powell led a daring boat trip down the Colorado River through the Grand Canyon in 1869.",
+  "source": "https://en.wikipedia.org/wiki/Grand_Canyon"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "hermit-tonto",
+  "q": "Who charged hikers a $1 toll to use the Bright Angel Trail?",
+  "right": "Ralph Cameron",
+  "wrong": [
+   "John Hance",
+   "Emery Kolb",
+   "Fred Harvey"
+  ],
+  "fact": "Ralph Cameron once ran the Bright Angel Trail as a toll path, charging a dollar a head.",
+  "source": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "grand-canyon-rim-to-rim",
+  "q": "The upper Bright Angel Trail follows a path first built by which people?",
+  "right": "Havasupai",
+  "wrong": [
+   "Navajo",
+   "Hopi",
+   "Apache"
+  ],
+  "fact": "The Havasupai made the first path down what is now the Bright Angel Trail, to reach water at Garden Creek.",
+  "source": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "grand-canyon-rim-to-rim",
+  "q": "The Grand Canyon spot once called Indian Garden was renamed what in 2022?",
+  "right": "Havasupai Gardens",
+  "wrong": [
+   "Cameron Gardens",
+   "Powell Oasis",
+   "Phantom Meadows"
+  ],
+  "fact": "In 2022 Indian Garden on the Bright Angel Trail was renamed Havasupai Gardens.",
+  "source": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "arizona-trail-grand-canyon",
+  "q": "Why did the Park Service start building the South Kaibab Trail in 1924?",
+  "right": "To get around the Bright Angel toll",
+  "wrong": [
+   "To haul ore from a new mine",
+   "To lay a water pipe to Flagstaff",
+   "To carry mail to Supai"
+  ],
+  "fact": "The Park Service built the South Kaibab Trail so that visitors could reach the river without paying the Bright Angel toll.",
+  "source": "https://en.wikipedia.org/wiki/Bright_Angel_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "arizona-trail-grand-canyon",
+  "q": "Which tassel-eared squirrel lives only on the Kaibab Plateau?",
+  "right": "Kaibab squirrel",
+  "wrong": [
+   "Fox squirrel",
+   "Rock squirrel",
+   "Flying squirrel"
+  ],
+  "fact": "The Kaibab squirrel, with its tasseled ears, lives on the Grand Canyon's North Rim area and nowhere else in the world.",
+  "source": "https://www.nps.gov/parkhistory/online_books/pwro/wildlife_portfolio/mammal19.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "grand-canyon-rim-to-rim",
+  "q": "Which hours does the Park Service say to avoid hiking in the Grand Canyon in summer heat?",
+  "right": "10 a.m. to 4 p.m.",
+  "wrong": [
+   "4 a.m. to 7 a.m.",
+   "6 p.m. to 9 p.m.",
+   "Midnight to 3 a.m."
+  ],
+  "fact": "In Grand Canyon summer heat, rangers advise resting in shade from 10 a.m. to 4 p.m.",
+  "source": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "grand-canyon-rim-to-rim",
+  "q": "Drinking lots of water without eating salt can cause which danger for hikers?",
+  "right": "Low blood sodium",
+  "wrong": [
+   "Frostbite",
+   "Altitude blindness",
+   "High blood iron"
+  ],
+  "fact": "Drinking plenty of water without replacing salt can cause hyponatremia. Pack salty snacks on hot hikes.",
+  "source": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "havasu-falls",
+  "q": "How is mail still carried to Supai, the village near Havasu Falls?",
+  "right": "By mule",
+  "wrong": [
+   "By drone",
+   "By snowmobile",
+   "By river raft"
+  ],
+  "fact": "Mail still goes to Supai, at the bottom of a side canyon of the Grand Canyon, by mule train.",
+  "source": "https://en.wikipedia.org/wiki/Supai,_Arizona"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "havasu-falls",
+  "q": "About how long is the hike from Hualapai Hilltop to the village of Supai?",
+  "right": "8 miles",
+  "wrong": [
+   "1 mile",
+   "20 miles",
+   "35 miles"
+  ],
+  "fact": "The village of Supai is about an 8 mile walk from the nearest road. It can also be reached by mule, horse or helicopter.",
+  "source": "https://en.wikipedia.org/wiki/Supai,_Arizona"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "gila-west-fork",
+  "q": "Which New Mexico area became the world's first wilderness area in 1924?",
+  "right": "The Gila",
+  "wrong": [
+   "The Pecos",
+   "Bandelier",
+   "The Sandias"
+  ],
+  "fact": "In 1924 New Mexico's Gila became the first wilderness area in the world.",
+  "source": "https://en.wikipedia.org/wiki/Gila_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "gila-middle-fork",
+  "q": "Which forester pushed to protect the Gila as the first wilderness?",
+  "right": "Aldo Leopold",
+  "wrong": [
+   "Gifford Pinchot",
+   "John Muir",
+   "Bob Marshall"
+  ],
+  "fact": "Aldo Leopold, a Forest Service forester, argued for keeping roads out of the Gila, which became the first wilderness.",
+  "source": "https://en.wikipedia.org/wiki/Gila_Wilderness"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "gila-mogollon-crest",
+  "q": "Which endangered animal was brought back to the Gila region in 1998?",
+  "right": "Mexican wolf",
+  "wrong": [
+   "Jaguar",
+   "Whooping crane",
+   "Black-footed ferret"
+  ],
+  "fact": "The Mexican wolf was released back into the Gila region in 1998.",
+  "source": "https://en.wikipedia.org/wiki/Gila_Wilderness"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "gila-river-route",
+  "q": "What ancient homes can CDT hikers visit on the Gila River route?",
+  "right": "Cliff dwellings",
+  "wrong": [
+   "Log longhouses",
+   "Stone pyramids",
+   "Sod huts"
+  ],
+  "fact": "The Gila River route of the Continental Divide Trail passes the ancient Gila Cliff Dwellings.",
+  "source": "https://en.wikipedia.org/wiki/Gila_Cliff_Dwellings_National_Monument"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "gila-west-fork",
+  "q": "Tree rings show that the wood in the Gila Cliff Dwellings was cut in which century?",
+  "right": "The 1200s",
+  "wrong": [
+   "The 700s",
+   "The 1500s",
+   "The 1700s"
+  ],
+  "fact": "Tree ring dating shows the timbers of the Gila Cliff Dwellings were cut between 1276 and 1287.",
+  "source": "https://en.wikipedia.org/wiki/Gila_Cliff_Dwellings_National_Monument"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "continental-divide-nm-malpais",
+  "q": "Which New Mexico stop on the CDT is famous for a fall festival of pies?",
+  "right": "Pie Town",
+  "wrong": [
+   "Cake City",
+   "Apple Springs",
+   "Sugar Loaf"
+  ],
+  "fact": "Pie Town, New Mexico, on the Continental Divide Trail, holds a pie festival every September.",
+  "source": "https://en.wikipedia.org/wiki/Pie_Town,_New_Mexico"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "continental-divide-nm-malpais",
+  "q": "What is \"El Malpais\", the area the CDT passes near Grants, made of?",
+  "right": "Old lava flows",
+  "wrong": [
+   "White gypsum sand",
+   "Salt flats",
+   "Petrified logs"
+  ],
+  "fact": "El Malpais, Spanish for the badlands, is a rough landscape of old lava flows and lava tubes in New Mexico.",
+  "source": "https://en.wikipedia.org/wiki/El_Malpais_National_Monument"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "continental-divide-nm-chama",
+  "q": "Which painter made Ghost Ranch, on the CDT in New Mexico, famous in her art?",
+  "right": "Georgia O'Keeffe",
+  "wrong": [
+   "Frida Kahlo",
+   "Mary Cassatt",
+   "Grandma Moses"
+  ],
+  "fact": "Georgia O'Keeffe lived and painted at Ghost Ranch, which Continental Divide Trail hikers pass through.",
+  "source": "https://en.wikipedia.org/wiki/Ghost_Ranch"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "continental-divide-nm-chama",
+  "q": "Which small dinosaur was found in great numbers at Ghost Ranch?",
+  "right": "Coelophysis",
+  "wrong": [
+   "Stegosaurus",
+   "Triceratops",
+   "Allosaurus"
+  ],
+  "fact": "A quarry at Ghost Ranch in New Mexico holds many skeletons of Coelophysis, a small early dinosaur.",
+  "source": "https://en.wikipedia.org/wiki/Ghost_Ranch"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "bandelier-yapashi",
+  "q": "Bandelier National Monument is named for a scholar who studied what there?",
+  "right": "Ancient Pueblo cultures",
+  "wrong": [
+   "Volcanoes on the moon",
+   "Desert bats",
+   "Gold mining"
+  ],
+  "fact": "Bandelier National Monument honors Adolph Bandelier, who studied the ancient Pueblo sites of the area.",
+  "source": "https://en.wikipedia.org/wiki/Bandelier_National_Monument"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "bandelier-yapashi",
+  "q": "The cliff homes of Bandelier were carved into soft rock made of what?",
+  "right": "Volcanic ash",
+  "wrong": [
+   "River mud",
+   "Coral",
+   "Glacier gravel"
+  ],
+  "fact": "The soft cliffs of Bandelier are tuff, volcanic ash from a huge eruption about a million years ago.",
+  "source": "https://en.wikipedia.org/wiki/Bandelier_National_Monument"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "The real bear cub that became the living Smokey Bear was rescued in which state?",
+  "right": "New Mexico",
+  "wrong": [
+   "Montana",
+   "Michigan",
+   "Oregon"
+  ],
+  "fact": "The living Smokey Bear was a burned cub found after a 1950 fire in New Mexico's Capitan Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Smokey_Bear"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "guadalupe-ridge-nm",
+  "q": "What flies out of Carlsbad Cavern at sunset in the warm months?",
+  "right": "Bats",
+  "wrong": [
+   "Owls",
+   "Swallows",
+   "Parrots"
+  ],
+  "fact": "In the warm months, crowds of bats stream out of Carlsbad Cavern at dusk.",
+  "source": "https://en.wikipedia.org/wiki/Carlsbad_Caverns_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "guadalupe-ridge-nm",
+  "q": "The rock around Carlsbad Caverns was once part of what?",
+  "right": "An ancient reef in a sea",
+  "wrong": [
+   "A volcano's crater",
+   "A glacier's bed",
+   "A giant sand dune"
+  ],
+  "fact": "Carlsbad Caverns formed in limestone that was a reef along an inland sea about 250 million years ago.",
+  "source": "https://en.wikipedia.org/wiki/Carlsbad_Caverns_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "sandia-crest",
+  "q": "\"Sandia\", the name of the mountains above Albuquerque, is Spanish for what?",
+  "right": "Watermelon",
+  "wrong": [
+   "Sunset",
+   "Saint",
+   "Sandstone"
+  ],
+  "fact": "Sandia means watermelon in Spanish. The Sandia Mountains rise above Albuquerque.",
+  "source": "https://en.wikipedia.org/wiki/Sandia_Mountains"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "wheeler-peak-nm",
+  "q": "What is the highest point in New Mexico?",
+  "right": "Wheeler Peak",
+  "wrong": [
+   "Mount Taylor",
+   "Sierra Blanca",
+   "Truchas Peak"
+  ],
+  "fact": "Wheeler Peak, 13,167 feet, above Taos Ski Valley is the highest point in New Mexico.",
+  "source": "https://en.wikipedia.org/wiki/Wheeler_Peak_(New_Mexico)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "zion-narrows",
+  "q": "Which river do hikers wade in the Narrows of Zion National Park?",
+  "right": "Virgin River",
+  "wrong": [
+   "Colorado River",
+   "Green River",
+   "Bear River"
+  ],
+  "fact": "In the Narrows of Zion, hikers walk in the North Fork of the Virgin River between towering walls.",
+  "source": "https://en.wikipedia.org/wiki/Zion_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "zion-narrows",
+  "q": "What is the biggest weather danger in a slot canyon like the Zion Narrows?",
+  "right": "Flash floods",
+  "wrong": [
+   "Tornadoes",
+   "Heavy fog",
+   "Tidal waves"
+  ],
+  "fact": "A storm far away can send a flash flood through a slot canyon. Zion closes the Narrows during flood warnings.",
+  "source": "https://www.nps.gov/zion/planyourvisit/narrowssafety.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "zion-traverse",
+  "q": "Before it was Zion National Park, the canyon was a national monument with what name?",
+  "right": "Mukuntuweap",
+  "wrong": [
+   "Kolob",
+   "Paria",
+   "Kaiparowits"
+  ],
+  "fact": "Zion was first protected in 1909 as Mukuntuweap National Monument.",
+  "source": "https://en.wikipedia.org/wiki/Zion_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "zion-traverse",
+  "q": "What rock forms the tall cliffs of Zion Canyon?",
+  "right": "Navajo Sandstone",
+  "wrong": [
+   "Vishnu Schist",
+   "Redwall Limestone",
+   "Granite"
+  ],
+  "fact": "The great cliffs of Zion Canyon are Navajo Sandstone, up to about 2,200 feet thick.",
+  "source": "https://en.wikipedia.org/wiki/Zion_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "under-the-rim",
+  "q": "What are the tall, thin rock spires of Bryce Canyon called?",
+  "right": "Hoodoos",
+  "wrong": [
+   "Fumaroles",
+   "Moraines",
+   "Stalagmites"
+  ],
+  "fact": "Bryce Canyon is famous for hoodoos, rock spires up to about 200 feet tall.",
+  "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "under-the-rim",
+  "q": "Bryce Canyon is named for Ebenezer Bryce, a settler born in which country?",
+  "right": "Scotland",
+  "wrong": [
+   "Norway",
+   "Spain",
+   "Australia"
+  ],
+  "fact": "Bryce Canyon takes its name from Ebenezer Bryce, a Scottish settler who lived below its cliffs.",
+  "source": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "uinta-highline",
+  "q": "What is unusual about the direction the Uinta Mountains of Utah run?",
+  "right": "East to west",
+  "wrong": [
+   "North to south",
+   "In a full circle",
+   "Northeast from the ocean"
+  ],
+  "fact": "The Uintas are the highest range in the lower 48 states that runs east to west.",
+  "source": "https://en.wikipedia.org/wiki/Uinta_Mountains"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "henrys-fork",
+  "q": "What is the highest mountain in Utah?",
+  "right": "Kings Peak",
+  "wrong": [
+   "Mount Timpanogos",
+   "Mount Nebo",
+   "Wheeler Peak"
+  ],
+  "fact": "Kings Peak, about 13,528 feet in the Uinta Mountains, is the highest point in Utah.",
+  "source": "https://en.wikipedia.org/wiki/Uinta_Mountains"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "henrys-fork",
+  "q": "Kings Peak, Utah's highest, is named for whom?",
+  "right": "Clarence King",
+  "wrong": [
+   "King George III",
+   "Martin Luther King Jr.",
+   "King Ferdinand"
+  ],
+  "fact": "Kings Peak is named for Clarence King, not for any royal.",
+  "source": "https://en.wikipedia.org/wiki/Kings_Peak_(Utah)"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "uinta-highline",
+  "q": "The name \"Uinta\" comes from a Ute word with what meaning?",
+  "right": "Pine forest",
+  "wrong": [
+   "High water",
+   "Red stone",
+   "Sleeping bear"
+  ],
+  "fact": "Uinta, the name of Utah's east to west mountain range, comes from a Ute word for pine.",
+  "source": "https://en.wikipedia.org/wiki/Uinta_Mountains"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "hayduke-ut",
+  "q": "The Hayduke Trail is named for a character in which Edward Abbey novel?",
+  "right": "The Monkey Wrench Gang",
+  "wrong": [
+   "Desert Solitaire",
+   "Lonesome Dove",
+   "The Brave Cowboy"
+  ],
+  "fact": "The Hayduke Trail through canyon country is named for George Hayduke of Edward Abbey's The Monkey Wrench Gang.",
+  "source": "https://en.wikipedia.org/wiki/Hayduke_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "hayduke-az",
+  "q": "About how long is the whole Hayduke Trail across Utah and Arizona?",
+  "right": "800 miles",
+  "wrong": [
+   "100 miles",
+   "300 miles",
+   "2,000 miles"
+  ],
+  "fact": "The Hayduke Trail is a rough route of about 800 miles through the canyons of southern Utah and northern Arizona.",
+  "source": "https://en.wikipedia.org/wiki/Hayduke_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "buckskin-gulch",
+  "q": "Buckskin Gulch, on the Utah and Arizona line, is famous as what kind of canyon?",
+  "right": "A very long slot canyon",
+  "wrong": [
+   "A crater lake canyon",
+   "A glacier valley",
+   "A sea cave"
+  ],
+  "fact": "Buckskin Gulch is one of the longest continuous slot canyons in the world, about 16 miles.",
+  "source": "https://www.blm.gov/visit/buckskin-gulch"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "coyote-gulch",
+  "q": "What must hikers in Coyote Gulch do with their solid human waste?",
+  "right": "Pack it out",
+  "wrong": [
+   "Bury it in the creek bed",
+   "Burn it in a campfire",
+   "Leave it under a rock"
+  ],
+  "fact": "In Coyote Gulch near Escalante, Utah, hikers must carry out their solid human waste.",
+  "source": "https://www.nps.gov/glca/planyourvisit/coyote-gulch.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "syncline-loop",
+  "q": "What do scientists now favor as the cause of Canyonlands' Upheaval Dome?",
+  "right": "A meteorite strike",
+  "wrong": [
+   "A collapsed volcano",
+   "A glacier",
+   "An ancient mine"
+  ],
+  "fact": "Upheaval Dome in Canyonlands puzzled geologists for years. Recent findings support a meteorite strike, though questions remain.",
+  "source": "https://www.nps.gov/articles/cany-upheaval-dome.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "idaho-centennial-salmon",
+  "q": "The Idaho Centennial Trail was named a state trail in 1990 to mark what?",
+  "right": "100 years of statehood",
+  "wrong": [
+   "100 years of the Forest Service",
+   "The Lewis and Clark centennial",
+   "100 years of Yellowstone"
+  ],
+  "fact": "The Idaho Centennial Trail marks the state's 100th birthday in 1990.",
+  "source": "https://en.wikipedia.org/wiki/Idaho_Centennial_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "snake-river-hells-canyon-id",
+  "q": "What is the deepest river gorge in North America?",
+  "right": "Hells Canyon",
+  "wrong": [
+   "Grand Canyon",
+   "Black Canyon",
+   "Royal Gorge"
+  ],
+  "fact": "Hells Canyon on the Idaho and Oregon line is North America's deepest river gorge, deeper than the Grand Canyon.",
+  "source": "https://en.wikipedia.org/wiki/Hells_Canyon"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "alice-toxaway",
+  "q": "Redfish Lake in Idaho got its name from which fish?",
+  "right": "Sockeye salmon",
+  "wrong": [
+   "Rainbow trout",
+   "Goldfish",
+   "Brook trout"
+  ],
+  "fact": "Redfish Lake is named for the sockeye salmon that once turned its waters red at spawning time.",
+  "source": "https://en.wikipedia.org/wiki/Redfish_Lake"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "middle-fork-salmon",
+  "q": "Which Idaho area is the largest unbroken wilderness in the lower 48 states?",
+  "right": "Frank Church-River of No Return",
+  "wrong": [
+   "Selway-Bitterroot",
+   "Bob Marshall",
+   "Gospel Hump"
+  ],
+  "fact": "The Frank Church-River of No Return Wilderness, about 2.4 million acres, is the largest unbroken one outside Alaska.",
+  "source": "https://en.wikipedia.org/wiki/Frank_Church%E2%80%93River_of_No_Return_Wilderness"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "big-creek-frank-church",
+  "q": "Frank Church, whose name is on an Idaho wilderness, held what office?",
+  "right": "US Senator",
+  "wrong": [
+   "Forest ranger",
+   "Governor of Montana",
+   "Secretary of War"
+  ],
+  "fact": "Senator Frank Church of Idaho helped pass the Wilderness Act of 1964 on the Senate floor.",
+  "source": "https://en.wikipedia.org/wiki/Frank_Church%E2%80%93River_of_No_Return_Wilderness"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "bighorn-crags",
+  "q": "The \"River of No Return\" is a nickname for which Idaho river?",
+  "right": "Salmon River",
+  "wrong": [
+   "Snake River",
+   "Lochsa River",
+   "Selway River"
+  ],
+  "fact": "The Salmon River is called the River of No Return, from how hard its current made going upstream.",
+  "source": "https://en.wikipedia.org/wiki/Frank_Church%E2%80%93River_of_No_Return_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": null,
+  "q": "What is the highest point in Idaho?",
+  "right": "Borah Peak",
+  "wrong": [
+   "He Devil",
+   "Castle Peak",
+   "Granite Peak"
+  ],
+  "fact": "Borah Peak in the Lost River Range, 12,666 feet, is the highest point in Idaho.",
+  "source": "https://en.wikipedia.org/wiki/Borah_Peak"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "What happened to Idaho's Borah Peak in the 1983 earthquake?",
+  "right": "It rose about a foot",
+  "wrong": [
+   "It split into two summits",
+   "It lost its whole top",
+   "It became a volcano"
+  ],
+  "fact": "The 1983 Idaho earthquake raised Borah Peak about a foot and dropped the valley beside it.",
+  "source": "https://en.wikipedia.org/wiki/Borah_Peak"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "lochsa-river-historic",
+  "q": "In 1805, which explorers crossed the Lolo Trail above Idaho's Lochsa River?",
+  "right": "Lewis and Clark",
+  "wrong": [
+   "Pike and Long",
+   "Fremont and Carson",
+   "Powell and Dutton"
+  ],
+  "fact": "Lewis and Clark struggled over the snowy Lolo route above the Lochsa River in September 1805.",
+  "source": "https://en.wikipedia.org/wiki/Lolo_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "state-line-bitterroot",
+  "q": "In what year did the huge \"Big Burn\" fire sweep Idaho and Montana?",
+  "right": "1910",
+  "wrong": [
+   "1871",
+   "1933",
+   "1988"
+  ],
+  "fact": "The Big Burn of 1910 swept about three million acres of Idaho and Montana.",
+  "source": "https://en.wikipedia.org/wiki/Great_Fire_of_1910"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "state-line-mt",
+  "q": "Which ranger of the 1910 fire gave his name to a firefighting tool?",
+  "right": "Ed Pulaski",
+  "wrong": [
+   "Aldo Leopold",
+   "Ray Bell",
+   "Elers Koch"
+  ],
+  "fact": "Ranger Ed Pulaski sheltered his crew in a mine tunnel in 1910. The Pulaski tool is named for him.",
+  "source": "https://en.wikipedia.org/wiki/Great_Fire_of_1910"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "beaten-path",
+  "q": "What is the highest point in Montana, found in the Beartooth Mountains?",
+  "right": "Granite Peak",
+  "wrong": [
+   "Glacier Peak",
+   "Borah Peak",
+   "Lone Peak"
+  ],
+  "fact": "Granite Peak, about 12,800 feet in the Beartooths, is the highest point in Montana.",
+  "source": "https://en.wikipedia.org/wiki/Beartooth_Mountains"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "baker-johnson-lakes",
+  "q": "Great Basin National Park in Nevada is known for which very old trees?",
+  "right": "Bristlecone pines",
+  "wrong": [
+   "Coast redwoods",
+   "Bald cypresses",
+   "Sugar maples"
+  ],
+  "fact": "Great Basin National Park protects bristlecone pines, among the oldest living things on Earth.",
+  "source": "https://en.wikipedia.org/wiki/Great_Basin_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "baker-johnson-lakes",
+  "q": "Which cave system can visitors tour in Great Basin National Park?",
+  "right": "Lehman Caves",
+  "wrong": [
+   "Carlsbad Cavern",
+   "Timpanogos Cave",
+   "Wind Cave"
+  ],
+  "fact": "Lehman Caves in Nevada's Great Basin National Park have had guided tours since 1885.",
+  "source": "https://en.wikipedia.org/wiki/Great_Basin_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "ruby-crest",
+  "q": "Which bird from Asia lives wild in North America only in Nevada's Ruby Mountains?",
+  "right": "Himalayan snowcock",
+  "wrong": [
+   "Golden pheasant",
+   "Red junglefowl",
+   "Mandarin duck"
+  ],
+  "fact": "The Himalayan snowcock, brought from Pakistan, lives in the Ruby Mountains and nowhere else in North America.",
+  "source": "https://en.wikipedia.org/wiki/Ruby_Mountains"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "jarbidge-river",
+  "q": "What was Nevada's first protected wilderness area, set up in 1964?",
+  "right": "Jarbidge",
+  "wrong": [
+   "Arc Dome",
+   "Mount Moriah",
+   "Santa Rosa-Paradise Peak"
+  ],
+  "fact": "The Jarbidge Wilderness, set up in 1964, was the first wilderness area in Nevada.",
+  "source": "https://en.wikipedia.org/wiki/Jarbidge_Wilderness"
+ }
+]

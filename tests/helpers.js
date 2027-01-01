@@ -38,6 +38,10 @@ async function open(page, { id = "old-loggers", path = "./" } = {}) {
   return errors;
 }
 // Where someone is, some metres to the side of a mile.
+// Long trails are closed in the list, and their sections are not on the page until then. This opens all of them.
+const unfold = (page) => page.evaluate(() => { let one; while ((one = document.querySelector("#list .fold[aria-expanded=false]"))) one.click(); });
+// The names of all trails that have a line in the list, sections by their whole names.
+const listed = (page) => page.locator("#list li > .tick input").evaluateAll((all) => all.map((box) => box.ariaLabel.replace("Show ", "")));
 const service = (page, on) => page.evaluate((yes) => { window.noService = !yes; localStorage.setItem("no-service", yes ? "0" : "1"); }, on);
 const spot = (page, mile, aside = 0) => page.evaluate(([m, off]) => { const [lon, lat] = measure.spotAt(app.page.routeOf(app.walker.id ?? app.state.selected), m); return { longitude: lon + off / 84000, latitude: lat }; }, [mile, aside]);
 async function stand(page, mile, aside = 0, accuracy = 8) { await page.context().setGeolocation({ ...(await spot(page, mile, aside)), accuracy }); }
@@ -59,4 +63,4 @@ async function startWalk(page, mile) {
   await page.getByText(/^Start: /).click();
   await expect(page.locator(".tile")).toHaveCount(3);
 }
-module.exports = { open, service, spot, stand, face, tile, startWalk };
+module.exports = { open, service, spot, stand, face, tile, startWalk, unfold, listed };

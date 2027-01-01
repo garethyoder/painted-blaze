@@ -1,0 +1,1752 @@
+[
+ {
+  "level": "easy",
+  "topic": "records",
+  "trail": "mid-state",
+  "q": "Which is the longest hiking trail in Pennsylvania?",
+  "right": "Mid State Trail",
+  "wrong": [
+   "Laurel Highlands Hiking Trail",
+   "Loyalsock Trail",
+   "Black Forest Trail"
+  ],
+  "fact": "The Mid State Trail is the longest hiking trail in Pennsylvania, crossing the state from Maryland to New York.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "mid-state",
+  "q": "What color blazes mark the main route of the Mid State Trail?",
+  "right": "Orange",
+  "wrong": [
+   "White",
+   "Red",
+   "Yellow"
+  ],
+  "fact": "The main route of Pennsylvania's Mid State Trail is marked with orange blazes, and its side spurs are blazed blue.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "mid-state",
+  "q": "Which college outdoor group helped start work on the Mid State Trail in 1969?",
+  "right": "Penn State Outing Club",
+  "wrong": [
+   "Pitt Outing Club",
+   "Bucknell Outdoor Club",
+   "Temple Hiking Society"
+  ],
+  "fact": "Work on the Mid State Trail began in 1969 with help from the Penn State Outing Club and other groups.",
+  "source": "https://kta-hike.org/mid-state-trail.html"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "mid-state",
+  "q": "What is unusual about how the Mid State Trail is measured?",
+  "right": "It uses the metric system",
+  "wrong": [
+   "It is measured in paces",
+   "It has no measured distances",
+   "It uses surveyor's chains"
+  ],
+  "fact": "The Mid State Trail in Pennsylvania uses metric distances and elevations in its guidebook and maps.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "mid-state",
+  "q": "Which founder of the Mid State Trail was a supporter of the metric system?",
+  "right": "Tom Thwaites",
+  "wrong": [
+   "William Fish Jr.",
+   "Ray Gerard",
+   "Ralph Seeley"
+  ],
+  "fact": "Mid State Trail founder Tom Thwaites backed metric measurement, so the trail is marked out in kilometers.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "mid-state",
+  "q": "What is the highest point on the Mid State Trail?",
+  "right": "Martin Hill",
+  "wrong": [
+   "Mount Davis",
+   "Blue Knob",
+   "High Knob"
+  ],
+  "fact": "The highest point of the Mid State Trail is Martin Hill in Bedford County, about 2,720 feet up.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "mid-state",
+  "q": "Which rail trail does the Mid State Trail follow beside the Frankstown Branch of the Juniata River?",
+  "right": "Lower Trail",
+  "wrong": [
+   "Pine Creek Rail Trail",
+   "Great Allegheny Passage",
+   "Ghost Town Trail"
+  ],
+  "fact": "The Mid State Trail shares about 11 miles with the Lower Trail along the Frankstown Branch of the Juniata River.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "mid-state",
+  "q": "In which state park does the Mid State Trail cross Penns Creek on an old railroad bridge and use a rail tunnel?",
+  "right": "Poe Paddy State Park",
+  "wrong": [
+   "Little Pine State Park",
+   "Ravensburg State Park",
+   "Hills Creek State Park"
+  ],
+  "fact": "At Poe Paddy State Park, the Mid State Trail uses a former railroad bridge over Penns Creek and an old rail tunnel.",
+  "source": "https://en.wikipedia.org/wiki/Mid_State_Trail_(Pennsylvania)"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "mid-state",
+  "q": "Which National Natural Landmark bog does the Mid State Trail circle on three sides?",
+  "right": "Bear Meadows",
+  "wrong": [
+   "Tannersville Bog",
+   "Black Moshannon Bog",
+   "Cranberry Swamp"
+  ],
+  "fact": "The Mid State Trail passes around Bear Meadows, a bog in Rothrock State Forest named a National Natural Landmark.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Meadows_Natural_Area"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "mid-state",
+  "q": "About how long has the bog at Bear Meadows been forming?",
+  "right": "About 10,000 years",
+  "wrong": [
+   "About 200 years",
+   "About 1,000 years",
+   "About 10 million years"
+  ],
+  "fact": "The bog at Bear Meadows in central Pennsylvania has been forming since the last glacial period, about 10,000 years ago.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Meadows_Natural_Area"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "susquehannock",
+  "q": "Which is described as the oldest backpacking trail in Pennsylvania?",
+  "right": "Susquehannock Trail System",
+  "wrong": [
+   "Quehanna Trail",
+   "Donut Hole Trail",
+   "Allegheny Front Trail"
+  ],
+  "fact": "The Susquehannock Trail System, founded in 1966, is known as Pennsylvania's oldest backpacking trail.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "susquehannock",
+  "q": "Who founded the Susquehannock Trail System in 1966?",
+  "right": "William Fish Jr.",
+  "wrong": [
+   "Tom Thwaites",
+   "Horace Forbes Baker",
+   "Bob Webber"
+  ],
+  "fact": "William Fish Jr. founded the Susquehannock Trail System in 1966 by linking old paths, logging roads and rail grades.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "susquehannock",
+  "q": "What shape is the Susquehannock Trail System's main route?",
+  "right": "A loop",
+  "wrong": [
+   "A straight point-to-point line",
+   "A single out-and-back spur",
+   "A spoke-shaped star"
+  ],
+  "fact": "The Susquehannock Trail System is a loop of about 83 miles, mostly in Potter County, Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "susquehannock",
+  "q": "What is the steep climb on the Susquehannock Trail out of the West Branch of Pine Creek nicknamed?",
+  "right": "Cardiac Climb",
+  "wrong": [
+   "Heartbreak Hill",
+   "Knee Breaker",
+   "Devil's Staircase"
+  ],
+  "fact": "Hikers on the Susquehannock Trail System know one steep climb back to the plateau as Cardiac Climb.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "susquehannock",
+  "q": "Which state park is the Southern Gateway to the Susquehannock Trail System?",
+  "right": "Ole Bull State Park",
+  "wrong": [
+   "Parker Dam State Park",
+   "Sizerville State Park",
+   "Poe Valley State Park"
+  ],
+  "fact": "Ole Bull State Park on Route 144 is the Southern Gateway to the Susquehannock Trail System.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "susquehannock",
+  "q": "With which long trail does the Susquehannock Trail System share about 8.6 miles?",
+  "right": "Donut Hole Trail",
+  "wrong": [
+   "West Rim Trail",
+   "Bucktail Path",
+   "Quehanna Trail"
+  ],
+  "fact": "The Susquehannock Trail System and the Donut Hole Trail share the same path for about 8.6 miles.",
+  "source": "https://en.wikipedia.org/wiki/Susquehannock_Trail_System"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "susquehannock",
+  "q": "Which wild area on the Susquehannock Trail is the largest area in Pennsylvania without a road?",
+  "right": "Hammersley Wild Area",
+  "wrong": [
+   "Burns Run Wild Area",
+   "Square Timber Wild Area",
+   "Quehanna Wild Area"
+  ],
+  "fact": "The Susquehannock Trail System crosses the Hammersley Wild Area, the largest roadless area in Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Hammersley_Wild_Area"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "susquehannock",
+  "q": "Cherry Springs State Park, in Susquehannock State Forest, is famous for what?",
+  "right": "Very dark night skies",
+  "wrong": [
+   "Giant sequoias",
+   "Hot springs",
+   "Sea cliffs"
+  ],
+  "fact": "Cherry Springs State Park in the Susquehannock State Forest earned Gold Level Dark Sky Park status in 2008.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/cherry-springs-state-park/history"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "laurel-highlands",
+  "q": "What color blazes mark the main Laurel Highlands Hiking Trail?",
+  "right": "Yellow",
+  "wrong": [
+   "Orange",
+   "White",
+   "Red"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail is marked with yellow blazes, with blue blazes leading to parking and shelters.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/laurel-highlands-hiking-trail.html"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "laurel-highlands",
+  "q": "The Laurel Highlands Hiking Trail begins at Ohiopyle beside which river?",
+  "right": "Youghiogheny River",
+  "wrong": [
+   "Susquehanna River",
+   "Delaware River",
+   "Lehigh River"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail starts at Ohiopyle State Park and follows the Youghiogheny River for its first miles.",
+  "source": "https://en.wikipedia.org/wiki/Laurel_Highlands_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "laurel-highlands",
+  "q": "Near which city does the Laurel Highlands Hiking Trail end, at the Conemaugh Gorge?",
+  "right": "Johnstown",
+  "wrong": [
+   "Scranton",
+   "Erie",
+   "Reading"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail runs about 70 miles from Ohiopyle to the Conemaugh Gorge near Johnstown.",
+  "source": "https://en.wikipedia.org/wiki/Laurel_Highlands_Hiking_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "laurel-highlands",
+  "q": "The Laurel Highlands Hiking Trail mostly follows which mountain ridge?",
+  "right": "Laurel Hill",
+  "wrong": [
+   "Tussey Mountain",
+   "Blue Mountain",
+   "Jacks Mountain"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail largely follows Laurel Hill in southwestern Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Laurel_Highlands_Hiking_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "laurel-highlands",
+  "q": "In what year was the first part of the Laurel Highlands Hiking Trail officially opened?",
+  "right": "1974",
+  "wrong": [
+   "1936",
+   "1956",
+   "1998"
+  ],
+  "fact": "The first part of the Laurel Highlands Hiking Trail was dedicated and opened on May 15, 1974.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/laurel-ridge-state-park/history.html"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "laurel-highlands",
+  "q": "How many overnight shelter areas serve the Laurel Highlands Hiking Trail?",
+  "right": "Eight",
+  "wrong": [
+   "Two",
+   "Fifteen",
+   "Twenty-five"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail has eight overnight shelter areas, and hikers must reserve them ahead.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/laurel-highlands-hiking-trail.html"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "laurel-highlands",
+  "q": "What must you do before staying overnight at a Laurel Highlands Hiking Trail shelter area?",
+  "right": "Make a reservation",
+  "wrong": [
+   "Nothing, just arrive",
+   "Hire a licensed guide",
+   "Pass a fitness test"
+  ],
+  "fact": "Overnight stays at Laurel Highlands Hiking Trail shelter areas require a reservation before you go.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/laurel-highlands-hiking-trail.html"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "laurel-highlands",
+  "q": "The Laurel Highlands Trail's footbridge over which highway closed in 2009 and reopened in 2012?",
+  "right": "Pennsylvania Turnpike",
+  "wrong": [
+   "Interstate 80",
+   "U.S. Route 6",
+   "Interstate 99"
+  ],
+  "fact": "The Laurel Highlands Trail footbridge over the Pennsylvania Turnpike closed in 2009 and reopened in 2012.",
+  "source": "https://en.wikipedia.org/wiki/Laurel_Highlands_Hiking_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "laurel-highlands",
+  "q": "The Laurel Highlands Trail is part of which National Scenic Trail?",
+  "right": "Potomac Heritage",
+  "wrong": [
+   "North Country",
+   "New England",
+   "Natchez Trace"
+  ],
+  "fact": "The Laurel Highlands Hiking Trail is part of the Potomac Heritage National Scenic Trail.",
+  "source": "https://en.wikipedia.org/wiki/Laurel_Highlands_Hiking_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "loyalsock",
+  "q": "Who first laid out the Loyalsock Trail in 1951?",
+  "right": "Explorer Scouts from Williamsport",
+  "wrong": [
+   "Civilian Conservation Corps crews",
+   "Penn State forestry students",
+   "Railroad surveyors"
+  ],
+  "fact": "The Loyalsock Trail was first laid out in 1951 by Explorer Scouts from Williamsport.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "loyalsock",
+  "q": "Which club maintains the Loyalsock Trail?",
+  "right": "Alpine Club of Williamsport",
+  "wrong": [
+   "Lancaster Hiking Club",
+   "Susquehanna Appalachian Trail Club",
+   "York Hiking Club"
+  ],
+  "fact": "The Alpine Club of Williamsport maintains the Loyalsock Trail in north-central Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "loyalsock",
+  "q": "What two letters appear on the Loyalsock Trail's disc markers?",
+  "right": "LT",
+  "wrong": [
+   "LS",
+   "LO",
+   "WT"
+  ],
+  "fact": "The Loyalsock Trail is known for its round markers bearing the letters LT.",
+  "source": "https://en.wikipedia.org/wiki/Worlds_End_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "loyalsock",
+  "q": "What were the first Loyalsock Trail markers made from?",
+  "right": "The tops of tin cans",
+  "wrong": [
+   "Old license plates",
+   "Slate roofing tiles",
+   "Bottle caps nailed in pairs"
+  ],
+  "fact": "The first Loyalsock Trail markers were made from tin can tops painted with the letters LT.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "loyalsock",
+  "q": "What does the Loyalsock Trail use to get hikers up one short cliff?",
+  "right": "A ladder",
+  "wrong": [
+   "A cable car",
+   "A rope tow",
+   "A stone elevator"
+  ],
+  "fact": "The Loyalsock Trail has a ladder up a short cliff, a rare feature on a Pennsylvania hiking trail.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "loyalsock",
+  "q": "Which waterfall, about 80 feet high, is reached by a short side trail from the Loyalsock Trail?",
+  "right": "Angel Falls",
+  "wrong": [
+   "Yost Run Falls",
+   "Choke Creek Falls",
+   "Dutchman Falls"
+  ],
+  "fact": "A short side trail from the Loyalsock Trail leads to Angel Falls, about 80 feet high.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "loyalsock",
+  "q": "What is the name of the rock formation in the middle of Loyalsock Creek that the Loyalsock Trail passes?",
+  "right": "The Haystacks",
+  "wrong": [
+   "The Organ Pipes",
+   "The Stepping Stones",
+   "The Turtle Backs"
+  ],
+  "fact": "The Loyalsock Trail passes the Haystacks, a rock formation sitting in the middle of Loyalsock Creek.",
+  "source": "https://en.wikipedia.org/wiki/Loyalsock_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "loyalsock",
+  "q": "Which state park with an unusual name does the Loyalsock Trail pass through?",
+  "right": "Worlds End",
+  "wrong": [
+   "Journeys Edge",
+   "Lands Reach",
+   "Skys Limit"
+  ],
+  "fact": "The Loyalsock Trail passes through Worlds End State Park in Sullivan County, Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Worlds_End_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "loyalsock",
+  "q": "In 1936 there was a push to rename Worlds End. What was the other name?",
+  "right": "Whirls End",
+  "wrong": [
+   "Rivers Bend",
+   "Loggers Rest",
+   "Eagle Gorge"
+  ],
+  "fact": "Worlds End State Park has also been called Whirls End, a name some people still use informally.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/worlds-end-state-park/history"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "black-forest",
+  "q": "Pennsylvania's Black Forest Trail takes its name from loggers who were reminded of a forest in which country?",
+  "right": "Germany",
+  "wrong": [
+   "Norway",
+   "Scotland",
+   "Poland"
+  ],
+  "fact": "The Black Forest Trail is named for the original dark forest that reminded immigrant loggers of Germany's Black Forest.",
+  "source": "https://en.wikipedia.org/wiki/Black_Forest_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "black-forest",
+  "q": "From which village does the Black Forest Trail traditionally start?",
+  "right": "Slate Run",
+  "wrong": [
+   "Blackwell",
+   "Ansonia",
+   "Cross Fork"
+  ],
+  "fact": "The Black Forest Trail starts in the village of Slate Run in the Pine Creek Gorge.",
+  "source": "https://en.wikipedia.org/wiki/Black_Forest_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "black-forest",
+  "q": "Which direction is the Black Forest Trail traditionally hiked?",
+  "right": "Counterclockwise",
+  "wrong": [
+   "Clockwise",
+   "North to south",
+   "Downstream only"
+  ],
+  "fact": "The Black Forest Trail, a loop near Slate Run, is traditionally hiked counterclockwise.",
+  "source": "https://en.wikipedia.org/wiki/Black_Forest_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "black-forest",
+  "q": "What structure, opened in 2014, spares Black Forest Trail hikers from wading Slate Run?",
+  "right": "A footbridge",
+  "wrong": [
+   "A tunnel",
+   "A hand-pulled ferry",
+   "A stone causeway"
+  ],
+  "fact": "A footbridge opened in 2014 lets Black Forest Trail hikers cross Slate Run without wading.",
+  "source": "https://en.wikipedia.org/wiki/Black_Forest_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "quehanna",
+  "q": "The name Quehanna was made from the end of which word?",
+  "right": "Susquehanna",
+  "wrong": [
+   "Lackawanna",
+   "Tunkhannock",
+   "Wyalusing"
+  ],
+  "fact": "The name Quehanna was coined in the 1950s from the last part of the word Susquehanna.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "quehanna",
+  "q": "In the 1950s, what did Curtiss-Wright research in what is now the Quehanna Wild Area?",
+  "right": "Nuclear-powered jet engines",
+  "wrong": [
+   "Steam locomotives",
+   "Submarine periscopes",
+   "Weather balloons"
+  ],
+  "fact": "In 1955, Curtiss-Wright began nuclear jet engine research on land now known as the Quehanna Wild Area.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "quehanna",
+  "q": "What natural disaster cut a path across the Quehanna Wild Area on May 31, 1985?",
+  "right": "A tornado",
+  "wrong": [
+   "An earthquake",
+   "An ice storm",
+   "A landslide"
+  ],
+  "fact": "A powerful tornado tore across the Quehanna area on May 31, 1985, and trail sections were later rerouted.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "quehanna",
+  "q": "The Marion Brooks Natural Area near the Quehanna Trail protects a large stand of which tree?",
+  "right": "White birch",
+  "wrong": [
+   "Redwood",
+   "Bald cypress",
+   "Sweetgum"
+  ],
+  "fact": "The Marion Brooks Natural Area holds the largest stand of white birch in Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "quehanna",
+  "q": "Which large animal, wiped out in Pennsylvania in the 1800s and brought back, can be seen around Quehanna?",
+  "right": "Elk",
+  "wrong": [
+   "Moose",
+   "Bison",
+   "Caribou"
+  ],
+  "fact": "Elk were gone from Pennsylvania by 1867. The Game Commission brought elk back from the Rockies starting in 1913.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "quehanna",
+  "q": "Between 1913 and 1926, Pennsylvania brought in elk from which region?",
+  "right": "The Rocky Mountains",
+  "wrong": [
+   "Northern Maine",
+   "The Florida panhandle",
+   "Northern Europe"
+  ],
+  "fact": "Between 1913 and 1926, the Pennsylvania Game Commission brought 177 elk from the Rocky Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "quehanna",
+  "q": "After heavy logging and fires, cleared land in this part of Pennsylvania became known as what?",
+  "right": "The Pennsylvania Desert",
+  "wrong": [
+   "The Black Barrens",
+   "The Big Empty",
+   "The Ash Country"
+  ],
+  "fact": "Logging and fires left so much bare land around Quehanna that it was called the Pennsylvania Desert.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Wild_Area"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "quehanna",
+  "q": "The Quehanna Trail's main trailhead is at which state park?",
+  "right": "Parker Dam State Park",
+  "wrong": [
+   "Presque Isle State Park",
+   "Ricketts Glen State Park",
+   "French Creek State Park"
+  ],
+  "fact": "The Quehanna Trail loop is usually started at Parker Dam State Park in Clearfield County.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "quehanna",
+  "q": "In which years was the Quehanna Trail built?",
+  "right": "1976 and 1977",
+  "wrong": [
+   "1933 and 1934",
+   "1951 and 1952",
+   "1998 and 1999"
+  ],
+  "fact": "The Quehanna Trail was built in 1976 and 1977 by workers from job and conservation corps programs.",
+  "source": "https://en.wikipedia.org/wiki/Quehanna_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "west-rim",
+  "q": "The West Rim Trail overlooks what is often called the Grand Canyon of which state?",
+  "right": "Pennsylvania",
+  "wrong": [
+   "New York",
+   "Ohio",
+   "West Virginia"
+  ],
+  "fact": "The West Rim Trail follows the rim of Pine Creek Gorge, often called the Grand Canyon of Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/West_Rim_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "west-rim",
+  "q": "Which creek carved the gorge that the West Rim Trail follows?",
+  "right": "Pine Creek",
+  "wrong": [
+   "Kettle Creek",
+   "Loyalsock Creek",
+   "Penns Creek"
+  ],
+  "fact": "Pine Creek carved the deep gorge that Pennsylvania's West Rim Trail follows.",
+  "source": "https://en.wikipedia.org/wiki/West_Rim_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "west-rim",
+  "q": "Much of the West Rim Trail follows old grades built for what?",
+  "right": "Logging railroads",
+  "wrong": [
+   "Canal barges",
+   "Stagecoaches",
+   "Mine carts"
+  ],
+  "fact": "Parts of the West Rim Trail follow logging railroad grades from the late 1800s, when the gorge was stripped of trees.",
+  "source": "https://en.wikipedia.org/wiki/West_Rim_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "west-rim",
+  "q": "Which magazine picked the West Rim Trail as its Best Hike in Pennsylvania in 1996?",
+  "right": "Outside",
+  "wrong": [
+   "Backpacker",
+   "National Geographic",
+   "Field and Stream"
+  ],
+  "fact": "In 1996, Outside magazine named the West Rim Trail its best hike in Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/West_Rim_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "donut-hole",
+  "q": "The Donut Hole Trail runs roughly parallel to which river?",
+  "right": "West Branch Susquehanna",
+  "wrong": [
+   "Allegheny",
+   "Lehigh",
+   "Monongahela"
+  ],
+  "fact": "The Donut Hole Trail runs through Sproul State Forest alongside the West Branch of the Susquehanna River.",
+  "source": "https://en.wikipedia.org/wiki/Donut_Hole_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "donut-hole",
+  "q": "Which Pennsylvania backpacking trail shares its name with part of a bakery treat?",
+  "right": "Donut Hole Trail",
+  "wrong": [
+   "Pretzel Path",
+   "Muffin Top Trail",
+   "Pie Crust Trail"
+  ],
+  "fact": "The Donut Hole Trail is one of Pennsylvania's most remote and challenging backpacking routes.",
+  "source": "https://en.wikipedia.org/wiki/Donut_Hole_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "donut-hole",
+  "q": "What is Ted's Truss on the Donut Hole and Susquehannock trails?",
+  "right": "A high footbridge",
+  "wrong": [
+   "A rock arch",
+   "A fire tower",
+   "A hanging shelter"
+  ],
+  "fact": "Ted's Truss is a high footbridge over a branch of Young Womans Creek, named for a state forester.",
+  "source": "https://en.wikipedia.org/wiki/Donut_Hole_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "donut-hole",
+  "q": "Which ghost town does the Donut Hole Trail pass?",
+  "right": "Whetham",
+  "wrong": [
+   "Masten",
+   "Pithole",
+   "Centralia"
+  ],
+  "fact": "The Donut Hole Trail passes Whetham, a ghost town in Pennsylvania's Sproul State Forest.",
+  "source": "https://en.wikipedia.org/wiki/Donut_Hole_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "old-loggers",
+  "q": "The Old Loggers Path gets much of its route from what?",
+  "right": "Old logging railroad grades",
+  "wrong": [
+   "Abandoned airport runways",
+   "Canal towpaths",
+   "Old trolley lines"
+  ],
+  "fact": "The Old Loggers Path uses abandoned logging railroad grades from the late 1800s.",
+  "source": "https://en.wikipedia.org/wiki/Old_Loggers_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "old-loggers",
+  "q": "Which logging ghost town is the most used starting point for the Old Loggers Path?",
+  "right": "Masten",
+  "wrong": [
+   "Whetham",
+   "Ricketts",
+   "Laquin"
+  ],
+  "fact": "The Old Loggers Path is usually started at Masten, once a busy logging town and now nearly empty.",
+  "source": "https://en.wikipedia.org/wiki/Old_Loggers_Path"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "old-loggers",
+  "q": "What New Deal program had a camp at Masten and built roads the Old Loggers Path now uses?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Peace Corps",
+   "AmeriCorps",
+   "Works Navy Brigade"
+  ],
+  "fact": "A Civilian Conservation Corps camp at Masten built roads in the 1930s that the Old Loggers Path now follows.",
+  "source": "https://en.wikipedia.org/wiki/Old_Loggers_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "standing-stone",
+  "q": "What was the Standing Stone Trail called before 2007?",
+  "right": "Link Trail",
+  "wrong": [
+   "Ridge Path",
+   "Quarry Trail",
+   "Juniata Way"
+  ],
+  "fact": "The Standing Stone Trail was called the Link Trail until 2007, because it linked two longer trails.",
+  "source": "https://en.wikipedia.org/wiki/Standing_Stone_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "standing-stone",
+  "q": "What famous stone stairway climbs Jacks Mountain along the Standing Stone Trail?",
+  "right": "The Thousand Steps",
+  "wrong": [
+   "The Hundred Stairs",
+   "Jacob's Ladder",
+   "The Giant's Staircase"
+  ],
+  "fact": "The Thousand Steps, a stone stairway on Jacks Mountain, is a highlight of the Standing Stone Trail.",
+  "source": "https://en.wikipedia.org/wiki/Standing_Stone_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "records",
+  "trail": "standing-stone",
+  "q": "About how many steps are in the Thousand Steps on the Standing Stone Trail?",
+  "right": "Somewhat over 1,000",
+  "wrong": [
+   "About 100",
+   "About 300",
+   "About 5,000"
+  ],
+  "fact": "The Thousand Steps on the Standing Stone Trail really do number more than a thousand.",
+  "source": "https://en.wikipedia.org/wiki/Standing_Stone_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "standing-stone",
+  "q": "Workers on Jacks Mountain near the Thousand Steps quarried ganister rock to make what?",
+  "right": "Silica brick",
+  "wrong": [
+   "Window glass",
+   "Roofing slate",
+   "Cement"
+  ],
+  "fact": "Quarry workers on Jacks Mountain dug ganister, a hard rock used to make silica brick.",
+  "source": "https://standingstonetrail.org/_files/ugd/30a84d_1082ae3d40a442f1b302bd9f663df986.pdf"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "standing-stone",
+  "q": "Which two trails does the Standing Stone Trail connect at its ends?",
+  "right": "Tuscarora and Mid State",
+  "wrong": [
+   "Loyalsock and West Rim",
+   "Horse-Shoe and Conestoga",
+   "Baker and Warrior"
+  ],
+  "fact": "The Standing Stone Trail runs from the Tuscarora Trail at Cowans Gap to the Mid State Trail.",
+  "source": "https://en.wikipedia.org/wiki/Standing_Stone_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "standing-stone",
+  "q": "What royal-sounding name does a talus vista and side trail on the Standing Stone Trail carry?",
+  "right": "Throne Room",
+  "wrong": [
+   "Queen's Parlor",
+   "Crown Vault",
+   "King's Pantry"
+  ],
+  "fact": "The Standing Stone Trail has a rocky viewpoint called the Throne Room, near the Hall of the Mountain King.",
+  "source": "https://en.wikipedia.org/wiki/Standing_Stone_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "tuscarora",
+  "q": "The Tuscarora Trail was first planned as an alternate route for which trail?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "North Country Trail",
+   "Long Trail",
+   "Finger Lakes Trail"
+  ],
+  "fact": "The Tuscarora Trail was conceived as a backup route for the Appalachian Trail when landowners closed sections.",
+  "source": "https://en.wikipedia.org/wiki/Tuscarora_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "tuscarora",
+  "q": "The Tuscarora Trail's name reflects what feature of the ridges it follows?",
+  "right": "A sandstone layer",
+  "wrong": [
+   "A species of pine",
+   "A Civil War fort",
+   "A railroad company"
+  ],
+  "fact": "The Tuscarora Trail takes its name in part from Tuscarora sandstone, the rock along many of its ridgetops.",
+  "source": "https://en.wikipedia.org/wiki/Tuscarora_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "tuscarora",
+  "q": "Which was the first trail created entirely under the Keystone Trails Association, in 1973?",
+  "right": "Tuscarora Trail",
+  "wrong": [
+   "Baker Trail",
+   "Horse-Shoe Trail",
+   "Loyalsock Trail"
+  ],
+  "fact": "In 1973, the Tuscarora Trail became the first trail built entirely under the Keystone Trails Association.",
+  "source": "https://kta-hike.org/our-story.html"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "horse-shoe",
+  "q": "The Horse-Shoe Trail begins at which Revolutionary War site?",
+  "right": "Valley Forge",
+  "wrong": [
+   "Gettysburg",
+   "Fort Necessity",
+   "Yorktown"
+  ],
+  "fact": "The Horse-Shoe Trail starts at Valley Forge and heads west to meet the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Horse-Shoe_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "horse-shoe",
+  "q": "Besides hikers, who else is the Horse-Shoe Trail made for?",
+  "right": "Horseback riders",
+  "wrong": [
+   "Dirt bikers",
+   "Snowplow drivers",
+   "Race car drivers"
+  ],
+  "fact": "The Horse-Shoe Trail in southeastern Pennsylvania is open to both hikers and horseback riders.",
+  "source": "https://en.wikipedia.org/wiki/Horse-Shoe_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "horse-shoe",
+  "q": "In what decade was the Horse-Shoe Trail Club founded?",
+  "right": "1930s",
+  "wrong": [
+   "1860s",
+   "1970s",
+   "1990s"
+  ],
+  "fact": "The Horse-Shoe Trail Club was founded in 1935 to link the Philadelphia area with the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Horse-Shoe_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "horse-shoe",
+  "q": "Which iron-making National Historic Site does the Horse-Shoe Trail pass?",
+  "right": "Hopewell Furnace",
+  "wrong": [
+   "Saugus Iron Works",
+   "Carrie Furnaces",
+   "Cornwall Mine"
+  ],
+  "fact": "The Horse-Shoe Trail passes Hopewell Furnace National Historic Site, an early ironworks.",
+  "source": "https://en.wikipedia.org/wiki/Horse-Shoe_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "baker",
+  "q": "The Baker Trail is named for Horace Forbes Baker. What was his profession?",
+  "right": "Attorney",
+  "wrong": [
+   "Sea captain",
+   "Surgeon",
+   "Railroad engineer"
+  ],
+  "fact": "The Baker Trail in western Pennsylvania is named for Pittsburgh attorney and philanthropist Horace Forbes Baker.",
+  "source": "https://en.wikipedia.org/wiki/Baker_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "baker",
+  "q": "The Baker Trail passes through which state park known for old trees?",
+  "right": "Cook Forest",
+  "wrong": [
+   "Ricketts Glen",
+   "Alan Seeger",
+   "Caledonia"
+  ],
+  "fact": "The Baker Trail runs through Cook Forest State Park on its way north.",
+  "source": "https://en.wikipedia.org/wiki/Baker_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "baker",
+  "q": "About 15 miles of the Baker Trail are shared with which National Scenic Trail?",
+  "right": "North Country Trail",
+  "wrong": [
+   "Appalachian Trail",
+   "Potomac Heritage Trail",
+   "New England Trail"
+  ],
+  "fact": "About 15 miles of the Baker Trail are also part of the North Country National Scenic Trail.",
+  "source": "https://en.wikipedia.org/wiki/Baker_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "rachel-carson",
+  "q": "The Rachel Carson Trail near Pittsburgh honors a woman famous for what?",
+  "right": "Conservation",
+  "wrong": [
+   "Aviation",
+   "Opera singing",
+   "Boxing"
+  ],
+  "fact": "The Rachel Carson Trail honors conservationist Rachel Carson, who was born and raised in the area.",
+  "source": "https://en.wikipedia.org/wiki/Rachel_Carson_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "rachel-carson",
+  "q": "The Rachel Carson Trail passes Rachel Carson's homestead in which town?",
+  "right": "Springdale",
+  "wrong": [
+   "Oil City",
+   "Lock Haven",
+   "Jim Thorpe"
+  ],
+  "fact": "The Rachel Carson Trail passes the Rachel Carson Homestead in Springdale, Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Rachel_Carson_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "rachel-carson",
+  "q": "The yearly Rachel Carson Trail Challenge asks walkers to finish within what span?",
+  "right": "Sunrise to sunset",
+  "wrong": [
+   "One full week",
+   "Midnight to noon",
+   "Exactly one hour"
+  ],
+  "fact": "Since 1996, the Rachel Carson Trail Challenge has asked hikers to cover a long stretch between sunrise and sunset.",
+  "source": "https://en.wikipedia.org/wiki/Rachel_Carson_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "chuck-keiper",
+  "q": "Chuck Keiper, namesake of a trail in Sproul State Forest, worked as what?",
+  "right": "Wildlife conservation officer",
+  "wrong": [
+   "Country doctor",
+   "Steamboat captain",
+   "Newspaper editor"
+  ],
+  "fact": "The Chuck Keiper Trail is named for a longtime Pennsylvania Game Commission wildlife conservation officer.",
+  "source": "https://en.wikipedia.org/wiki/Chuck_Keiper_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "chuck-keiper",
+  "q": "Which waterfall, about 12 feet tall, is a highlight of the Chuck Keiper Trail?",
+  "right": "Yost Run Falls",
+  "wrong": [
+   "Angel Falls",
+   "Raymondskill Falls",
+   "Bushkill Falls"
+  ],
+  "fact": "Yost Run Falls, about 12 feet tall, is a highlight of the Chuck Keiper Trail.",
+  "source": "https://en.wikipedia.org/wiki/Chuck_Keiper_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "chuck-keiper",
+  "q": "Which pair of wild areas does the Chuck Keiper Trail cross?",
+  "right": "Russell P. Letterman and Burns Run",
+  "wrong": [
+   "Hammersley and Quehanna",
+   "Square Timber and Algerine",
+   "McConnells Narrows and Reeds Gap"
+  ],
+  "fact": "The Chuck Keiper Trail passes through the Russell P. Letterman and Burns Run Wild Areas.",
+  "source": "https://en.wikipedia.org/wiki/Chuck_Keiper_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "gerard",
+  "q": "Oil Creek State Park, home of the Gerard Trail, is famous for the 1859 start of what industry?",
+  "right": "Oil",
+  "wrong": [
+   "Steel",
+   "Glass",
+   "Rubber"
+  ],
+  "fact": "The Gerard Hiking Trail runs through Oil Creek State Park, where the oil industry was born in 1859.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/oil-creek-state-park/history"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "gerard",
+  "q": "Who struck oil beside Oil Creek near Titusville in August 1859?",
+  "right": "Edwin Drake",
+  "wrong": [
+   "John Rockefeller",
+   "Andrew Carnegie",
+   "George Westinghouse"
+  ],
+  "fact": "In August 1859, Edwin Drake struck oil along Oil Creek near Titusville.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/oil-creek-state-park/history"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "gerard",
+  "q": "How deep was Drake's famous 1859 oil strike near Oil Creek?",
+  "right": "69.5 feet",
+  "wrong": [
+   "5 feet",
+   "695 feet",
+   "6,950 feet"
+  ],
+  "fact": "Edwin Drake's 1859 well struck oil at just 69.5 feet.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/oil-creek-state-park/history"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "gerard",
+  "q": "The Gerard Hiking Trail is named for Ray Gerard, who was what?",
+  "right": "A state park volunteer",
+  "wrong": [
+   "An oil tycoon",
+   "A U.S. senator",
+   "A frontier soldier"
+  ],
+  "fact": "The Gerard Hiking Trail is named for Ray Gerard, a park volunteer who developed most of it in the 1970s.",
+  "source": "https://en.wikipedia.org/wiki/Gerard_Hiking_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "gerard",
+  "q": "What color blazes mark the main loop of the Gerard Hiking Trail?",
+  "right": "Yellow",
+  "wrong": [
+   "Orange",
+   "Red",
+   "Purple"
+  ],
+  "fact": "The Gerard Hiking Trail in Oil Creek State Park is marked with yellow blazes.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/oil-creek-state-park/hiking.html"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "saylor",
+  "q": "John P. Saylor, honored by a trail in Gallitzin State Forest, was a what?",
+  "right": "U.S. congressman",
+  "wrong": [
+   "Governor of Ohio",
+   "Lumber baron",
+   "Olympic runner"
+  ],
+  "fact": "The John P. Saylor Trail honors a Pennsylvania congressman who championed wilderness and trails.",
+  "source": "https://en.wikipedia.org/wiki/John_P._Saylor_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "saylor",
+  "q": "John P. Saylor sponsored which law that created a national system of long trails?",
+  "right": "National Scenic Trails Act",
+  "wrong": [
+   "Homestead Act",
+   "Antiquities Act",
+   "Lacey Act"
+  ],
+  "fact": "Congressman John P. Saylor, honored by a trail in Gallitzin State Forest, sponsored the National Scenic Trails Act.",
+  "source": "https://en.wikipedia.org/wiki/John_P._Saylor_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "lost-turkey",
+  "q": "What color blazes mark the Lost Turkey Trail?",
+  "right": "Red",
+  "wrong": [
+   "White",
+   "Orange",
+   "Purple"
+  ],
+  "fact": "The Lost Turkey Trail between Babcock Picnic Area and Blue Knob is marked with red blazes.",
+  "source": "https://kta-hike.org/lost-turkey-trail.html"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "lost-turkey",
+  "q": "Which youth program built the Lost Turkey Trail in the mid-1970s?",
+  "right": "Youth Conservation Corps",
+  "wrong": [
+   "Boys Brigade",
+   "4-H Foresters",
+   "Junior ROTC"
+  ],
+  "fact": "The Youth Conservation Corps built the Lost Turkey Trail in the mid-1970s.",
+  "source": "https://en.wikipedia.org/wiki/Lost_Turkey_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "lost-turkey",
+  "q": "The Lost Turkey Trail ends near the top of which mountain with a state park?",
+  "right": "Blue Knob",
+  "wrong": [
+   "Camelback",
+   "Big Pocono",
+   "Mount Nittany"
+  ],
+  "fact": "The Lost Turkey Trail climbs to Herman Point near the top of Blue Knob.",
+  "source": "https://en.wikipedia.org/wiki/Lost_Turkey_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "pinchot",
+  "q": "Gifford Pinchot, namesake of the Pinchot Trail, was the first chief of which agency?",
+  "right": "U.S. Forest Service",
+  "wrong": [
+   "National Park Service",
+   "Postal Service",
+   "Coast Guard"
+  ],
+  "fact": "The Pinchot Trail honors Gifford Pinchot, first director of the U.S. Forest Service and a Pennsylvania governor.",
+  "source": "https://en.wikipedia.org/wiki/Pinchot_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "pinchot",
+  "q": "Which waterfall is found on the south part of the Pinchot Trail?",
+  "right": "Choke Creek Falls",
+  "wrong": [
+   "Yost Run Falls",
+   "Angel Falls",
+   "Glen Onoko Falls"
+  ],
+  "fact": "Choke Creek Falls is a highlight on the southern part of the Pinchot Trail in Lackawanna County.",
+  "source": "https://en.wikipedia.org/wiki/Pinchot_Trail_System"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "bucktail",
+  "q": "The Bucktail Regiment, remembered in place names near the Bucktail Path, fought in which war?",
+  "right": "Civil War",
+  "wrong": [
+   "War of 1812",
+   "World War I",
+   "Revolutionary War"
+  ],
+  "fact": "Several places near the Bucktail Path are named for the Bucktail Regiment, a local Civil War unit.",
+  "source": "https://en.wikipedia.org/wiki/Bucktail_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "thunder-swamp",
+  "q": "Is there really a Thunder Swamp on the Thunder Swamp Trail?",
+  "right": "No, trail builders made the name up",
+  "wrong": [
+   "Yes, it is the largest lake there",
+   "Yes, it is a bog at the start",
+   "It was drained for a reservoir"
+  ],
+  "fact": "There is no actual Thunder Swamp. Workers who built the Thunder Swamp Trail made up the name for fun.",
+  "source": "https://en.wikipedia.org/wiki/Thunder_Swamp_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "thunder-swamp",
+  "q": "The Thunder Swamp Trail is in which mountain region?",
+  "right": "The Poconos",
+  "wrong": [
+   "The Laurel Highlands",
+   "The Endless Mountains",
+   "The Allegheny Forest"
+  ],
+  "fact": "The Thunder Swamp Trail runs through Delaware State Forest in the Poconos.",
+  "source": "https://en.wikipedia.org/wiki/Thunder_Swamp_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "allegheny-front",
+  "q": "The Allegheny Front Trail loop roughly circles which state park?",
+  "right": "Black Moshannon",
+  "wrong": [
+   "Ricketts Glen",
+   "Presque Isle",
+   "Nockamixon"
+  ],
+  "fact": "The Allegheny Front Trail is a loop of about 42 miles that roughly circles Black Moshannon State Park.",
+  "source": "https://en.wikipedia.org/wiki/Allegheny_Front_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "allegheny-front",
+  "q": "The Allegheny Front Trail grew out of a trail network first built for what?",
+  "right": "Cross-country skiing",
+  "wrong": [
+   "Dog sled racing",
+   "Mule trains",
+   "Mountain biking"
+  ],
+  "fact": "The Allegheny Front Trail grew out of the Rock Run trails, built for cross-country skiers in the early 1980s.",
+  "source": "https://en.wikipedia.org/wiki/Allegheny_Front_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "allegheny-front",
+  "q": "Two vistas on the Allegheny Front Trail are named for its founder. Who was that?",
+  "right": "Ralph Seeley",
+  "wrong": [
+   "Frank Gantz",
+   "Tom Thwaites",
+   "Bob Webber"
+  ],
+  "fact": "Two overlooks on the Allegheny Front Trail are named for trail founder Ralph Seeley.",
+  "source": "https://en.wikipedia.org/wiki/Allegheny_Front_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "allegheny-front",
+  "q": "Which animals built the ponds where Black Moshannon's lake began?",
+  "right": "Beavers",
+  "wrong": [
+   "Otters",
+   "Muskrats",
+   "Alligators"
+  ],
+  "fact": "The lake at Black Moshannon State Park began as a series of beaver ponds.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/black-moshannon-state-park/history"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "allegheny-front",
+  "q": "At Black Moshannon, who built the current dam to provide swimming, boating and fishing?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "A railroad company",
+   "Army cavalry troops",
+   "A coal mining firm"
+  ],
+  "fact": "The Civilian Conservation Corps built the current dam at Black Moshannon State Park.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/black-moshannon-state-park/history"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "conestoga",
+  "q": "The Conestoga Trail runs mainly through which county?",
+  "right": "Lancaster",
+  "wrong": [
+   "Erie",
+   "Wayne",
+   "Somerset"
+  ],
+  "fact": "The Conestoga Trail crosses Lancaster County between the Susquehanna River and the Horse-Shoe Trail.",
+  "source": "https://en.wikipedia.org/wiki/Conestoga_Trail_System"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "conestoga",
+  "q": "Which classic Lancaster County structures does the Conestoga Trail pass and cross?",
+  "right": "Covered bridges",
+  "wrong": [
+   "Lighthouses",
+   "Grain elevators",
+   "Windmills"
+  ],
+  "fact": "The Conestoga Trail passes Lancaster County covered bridges such as the one at Zook's Mill.",
+  "source": "https://en.wikipedia.org/wiki/Conestoga_Trail_System"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "conestoga",
+  "q": "At its southern end the Conestoga Trail joins the Mason-Dixon Trail by which canal lock?",
+  "right": "Lock 12",
+  "wrong": [
+   "Lock 3",
+   "Lock 29",
+   "Lock 50"
+  ],
+  "fact": "The Conestoga Trail's southern end is at Lock 12 of the old Susquehanna and Tidewater Canal.",
+  "source": "https://en.wikipedia.org/wiki/Conestoga_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "conestoga",
+  "q": "What is the name of the Susquehanna River overlook near the south end of the Conestoga Trail?",
+  "right": "The Pinnacle",
+  "wrong": [
+   "Hawk's Nest",
+   "Eagle's Perch",
+   "Chimney Rocks"
+  ],
+  "fact": "The Pinnacle is a well-known overlook of the Susquehanna River along the Conestoga Trail.",
+  "source": "https://en.wikipedia.org/wiki/Conestoga_Trail_System"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "warrior",
+  "q": "The Warrior Trail follows a route first used by whom?",
+  "right": "Native Americans",
+  "wrong": [
+   "Roman soldiers",
+   "Viking traders",
+   "Pony Express riders"
+  ],
+  "fact": "The Warrior Trail roughly follows a Native American route at least 5,000 years old.",
+  "source": "https://en.wikipedia.org/wiki/Warrior_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "warrior",
+  "q": "About how old is the Native American route behind the Warrior Trail said to be?",
+  "right": "At least 5,000 years",
+  "wrong": [
+   "About 100 years",
+   "About 300 years",
+   "About 500,000 years"
+  ],
+  "fact": "The route behind the Warrior Trail is at least 5,000 years old, one of the oldest known footpaths in the country.",
+  "source": "https://en.wikipedia.org/wiki/Warrior_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "warrior",
+  "q": "The Warrior Trail starts beside which river at Greensboro, Pennsylvania?",
+  "right": "Monongahela River",
+  "wrong": [
+   "Juniata River",
+   "Clarion River",
+   "Schuylkill River"
+  ],
+  "fact": "The Warrior Trail starts at Greensboro on the Monongahela River and heads west toward the Ohio River.",
+  "source": "https://en.wikipedia.org/wiki/Warrior_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "mason-dixon",
+  "q": "The Mason-Dixon Trail passes through Pennsylvania, Maryland and which other state?",
+  "right": "Delaware",
+  "wrong": [
+   "New Jersey",
+   "West Virginia",
+   "Virginia"
+  ],
+  "fact": "The Mason-Dixon Trail runs through Pennsylvania, Maryland and Delaware.",
+  "source": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "mason-dixon",
+  "q": "At which spring on South Mountain does the Mason-Dixon Trail meet the Appalachian Trail?",
+  "right": "Whisky Spring",
+  "wrong": [
+   "Cherry Spring",
+   "Yellow Springs",
+   "Bedford Spring"
+  ],
+  "fact": "The Mason-Dixon Trail leaves the Appalachian Trail at Whisky Spring near Boiling Springs, Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "tracy-ridge",
+  "q": "The Tracy Ridge trails are in which National Forest?",
+  "right": "Allegheny",
+  "wrong": [
+   "Monongahela",
+   "Wayne",
+   "Green Mountain"
+  ],
+  "fact": "The Tracy Ridge trail system is in the Allegheny National Forest in northwestern Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Tracy_Ridge_Hiking_Trail_System"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "tracy-ridge",
+  "q": "Which of these is a named trail in the Tracy Ridge system?",
+  "right": "Johnnycake Trail",
+  "wrong": [
+   "Flapjack Trail",
+   "Biscuit Run Trail",
+   "Hardtack Trail"
+  ],
+  "fact": "The Johnnycake Trail and Tracy Ridge Trail form the heart of a trail system above the Allegheny Reservoir.",
+  "source": "https://en.wikipedia.org/wiki/Tracy_Ridge_Hiking_Trail_System"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "raccoon",
+  "q": "What color blazes mark the Raccoon Loop backpacking trail?",
+  "right": "Green",
+  "wrong": [
+   "Orange",
+   "Pink",
+   "White"
+  ],
+  "fact": "The Raccoon Loop backpacking trail at Raccoon Creek State Park is marked with green blazes.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/raccoon-creek-state-park/hiking"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "The Keystone Trails Association was founded in 1956 by clubs that cared for which trail?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "Baker Trail",
+   "Horse-Shoe Trail",
+   "Laurel Highlands Trail"
+  ],
+  "fact": "The Keystone Trails Association began in 1956 as a group of clubs caring for the Appalachian Trail in Pennsylvania.",
+  "source": "https://kta-hike.org/our-story.html"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "In Pennsylvania state forests, how far must you camp from a stream or open water?",
+  "right": "At least 100 feet",
+  "wrong": [
+   "At least 2 feet",
+   "At least 10 feet",
+   "At least 1 mile"
+  ],
+  "fact": "In Pennsylvania state forests, primitive campers must stay at least 100 feet from streams and open water.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "How close to a trail may you camp in a Pennsylvania state forest?",
+  "right": "No closer than 25 feet",
+  "wrong": [
+   "Right on the treadway",
+   "No closer than 500 feet",
+   "No closer than 1 mile"
+  ],
+  "fact": "Pennsylvania state forest rules say not to camp within 25 feet of a trail.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "In Pennsylvania state forests, how many nights can backpackers stay at one spot without a permit?",
+  "right": "One",
+  "wrong": [
+   "Five",
+   "Seven",
+   "Fourteen"
+  ],
+  "fact": "Backpackers in Pennsylvania state forests need a free permit to stay more than one night at the same spot.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "From March 1 to which date do you need state forest permission for a campfire in Pennsylvania?",
+  "right": "May 25",
+  "wrong": [
+   "March 15",
+   "August 31",
+   "December 1"
+  ],
+  "fact": "In Pennsylvania state forests, campfires need permission from March 1 through May 25, the spring wildfire season.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "Backpacking groups bigger than how many people need a letter of authorization in PA state forests?",
+  "right": "10",
+  "wrong": [
+   "2",
+   "40",
+   "100"
+  ],
+  "fact": "Groups of more than 10 need a letter of authorization to camp in Pennsylvania state forests.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "In Pennsylvania state parks that allow backpacking, where may you pitch a tent?",
+  "right": "Only at designated sites",
+  "wrong": [
+   "Anywhere you like",
+   "Only in parking lots",
+   "On any picnic table"
+  ],
+  "fact": "In Pennsylvania state parks, backpackers camp only at designated sites and must register ahead.",
+  "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/stay-overnight/backpacking-and-primitive-camping"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What color must hikers wear on PA state game lands from Nov. 15 to Dec. 15?",
+  "right": "Fluorescent orange",
+  "wrong": [
+   "Neon purple",
+   "Bright white",
+   "Sky blue"
+  ],
+  "fact": "From November 15 to December 15, hikers on Pennsylvania state game lands must wear fluorescent orange.",
+  "source": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-141-20"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "What is Pennsylvania's state tree, common in shady hollows along its trails?",
+  "right": "Eastern hemlock",
+  "wrong": [
+   "Sugar maple",
+   "Live oak",
+   "Quaking aspen"
+  ],
+  "fact": "Pennsylvania's state tree is the eastern hemlock.",
+  "source": "https://www.pa.gov/guides/state-symbols"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "What is Pennsylvania's state flower, which blooms along many of its trails?",
+  "right": "Mountain laurel",
+  "wrong": [
+   "Sunflower",
+   "Bluebonnet",
+   "Poppy"
+  ],
+  "fact": "Mountain laurel is Pennsylvania's state flower.",
+  "source": "https://www.pa.gov/guides/state-symbols"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "Which bird is Pennsylvania's state bird, known to startle hikers as it bursts from cover?",
+  "right": "Ruffed grouse",
+  "wrong": [
+   "Wild turkey",
+   "Blue jay",
+   "American robin"
+  ],
+  "fact": "The ruffed grouse is Pennsylvania's state bird.",
+  "source": "https://www.pa.gov/guides/state-symbols"
+ }
+]

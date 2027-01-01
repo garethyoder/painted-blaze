@@ -14,6 +14,18 @@ trail where its data is from, and [DATA.md](DATA.md) how to refresh it.
   shelters and campsites, parking, food and lodging, connecting trails, notices and phone numbers.
   Drag across the chart, or type two miles, and everything on the page is worked out again for that
   stretch.
+- **Long trails** such as the Appalachian Trail have one line in the list, which opens to their sections. Its box shows or
+  hides all of them on the map.
+- **Zoomed out,** the map names only the national scenic trails, each in one color. The rest show as thin gray lines, and get
+  their names as you come closer.
+- **A whole long trail:** click its line in the list, or its name or line on the zoomed-out map, to see all of it. The arrow
+  opens its sections, and pointing at a
+  section lights it up on the map.
+- **Trail Trivia:** *Settings*, then *Trail Trivia*. Ten questions, 20 seconds each, on easy, medium or hard. A faster right answer is
+  worth more points, up to 1,000. Wrong answers fade one by one. Some questions are answered by tapping a line on the map. After
+  each answer there is a short fact with its source, and a photo where there is one. On a computer the keys 1 to 4 answer.
+- **Join in:** near the bottom of a trail's page, *Trail groups and events* lists the clubs that look after it, their events
+  that are still to come, and their calendar and news feeds to subscribe to.
 - **Pick a state** under *Filters* to see only its trails. You can also ask for "a loop in West Virginia".
 - **For a shorter route,** open *Side trails and connectors* and *Paths off the side trails* on a trail's page. The second list has
   paths that do not touch the main trail, but one of its side trails. The map shows them, but it does not add up a loop for you.
@@ -131,6 +143,7 @@ Things to know:
 | Whose land it is | Pennsylvania DCNR and Game Commission, US Forest Service, National Park Service. In the other states, USGS PAD-US |
 | State borders | US Census Bureau |
 | Trail notes, rules and notices | The trails' and agencies' own pages, copied by hand into `data/guide.js` |
+| Trail groups and their events | The groups' own pages and calendars, listed with their addresses in [scripts/groups/](scripts/groups/) |
 | Popularity | Wikimedia page views (CC0): reads of each trail's English Wikipedia article in 12 months, without robots |
 | Estimated popularity | The number of people with records along the trail in iNaturalist Research-grade Observations, by way of [GBIF](https://doi.org/10.15468/ab3s5x) (CC BY-NC 4.0) |
 | Preferred direction | Trail clubs, agencies and guidebooks. The trail's page links to the one used |
@@ -219,6 +232,9 @@ which can be refreshed on its own. `build_sides.py` finds the side trails and us
 question can name, from the same source. `build_popularity.py` counts the last 12 full months, so run it again now and then.
 Replies that rarely change are kept in `scripts/cache/replies/`; delete that folder to ask again. If the
 Overture release in `fetch_sources.py` has expired, set `OVERTURE_RELEASE` to a current one.
+
+`python scripts/build_groups.py` reads the calendars of the trail groups again and writes `data/groups.js`. It needs only Python.
+In Claude Code, `/refresh-events` does it with all its steps.
 
 `data/guide.js` and `scripts/blazes.py` are written by hand. After checking the trails' pages again, change
 the `read` date in the guide. Miles run the way its `way` says, so if you change that, turn the trail's

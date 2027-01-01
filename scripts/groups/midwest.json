@@ -1,0 +1,1144 @@
+{
+  "checked": "2027-01-01",
+  "groups": {
+    "ice-age-trail-alliance": {
+      "name": "Ice Age Trail Alliance",
+      "web": "https://www.iceagetrail.org/",
+      "source": "https://www.iceagetrail.org/get-involved/volunteer/chapters/",
+      "events": "https://www.iceagetrail.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.iceagetrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "ice-age-central",
+        "ice-age-bifurcation-east",
+        "ice-age-bifurcation-west",
+        "ice-age-south-central",
+        "ice-age-southeast",
+        "ice-age-east",
+        "ice-age-northwest",
+        "ice-age-north-central"
+      ],
+      "listed": [
+        {
+          "title": "2027 First Day Hike - Portage/Waupaca County Chapter",
+          "start": "2027-01-01",
+          "link": "https://www.iceagetrail.org/event/2027-first-day-hike-portage-waupaca-county-chapter/"
+        },
+        {
+          "title": "First Day Hike - Washington/Oz Co Chapter",
+          "start": "2027-01-01",
+          "where": "Pike Lake State Park",
+          "link": "https://www.iceagetrail.org/event/2027-first-day-hike-washington-oz-co-chapter/"
+        },
+        {
+          "title": "First Day Hike - Waushara County Chapter",
+          "start": "2027-01-01",
+          "where": "WAUS, Metoyer-Brown Farms",
+          "link": "https://www.iceagetrail.org/event/annual-first-day-hike-waushara-county-chapter-2/"
+        },
+        {
+          "title": "First Day Hike-Lodi Valley Chapter",
+          "start": "2027-01-01",
+          "where": "LOVA, Gibraltar Rock Road Parking Lot",
+          "link": "https://www.iceagetrail.org/event/first-day-hike-lodi-valley-chapter-2/"
+        },
+        {
+          "title": "Sole Seekers New Years Day Hike - Dane County Chapter",
+          "start": "2027-01-01",
+          "where": "Dane, Indian Lake County Park, east lot",
+          "link": "https://www.iceagetrail.org/event/sole-seekers-hike-dane-county-chapter-20270101/"
+        },
+        {
+          "title": "Waukesha/Milwaukee Chapter First Day Hike: Lapham Peak",
+          "start": "2027-01-01",
+          "where": "Kettle Moraine State Forest – Lapham Peak Unit",
+          "link": "https://www.iceagetrail.org/event/waukesha-milwaukee-chapter-first-day-hike-lapham-peak-4/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Lodi Marsh - Dane County Chapter",
+          "start": "2027-01-02",
+          "where": "Dane, Lodi Marsh SWA, Robertson Trailhead, Kiosk",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-restoration-lodi-marsh-dane-county-chapter-8/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Montrose - Dane County Chapter",
+          "start": "2027-01-03",
+          "where": "Dane, Montrose, Hwy D Crossing",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-restoration-montrose-dane-county-chapter-3/"
+        },
+        {
+          "title": "Weekly Tuesday Hike, Walworth/Jefferson Chapter",
+          "start": "2027-01-05",
+          "where": "Blackhawk Segment Trailhead, Hwy 12",
+          "link": "https://www.iceagetrail.org/event/weekly-tuesday-hike-walworth-jefferson-chapter-26/"
+        },
+        {
+          "title": "Weekly Wednesday Hike, Walworth/Jefferson Chapter",
+          "start": "2027-01-06",
+          "where": "Blackhawk Segment Trailhead, Hwy 12",
+          "link": "https://www.iceagetrail.org/event/weekly-wednesday-hike-walworth-jefferson-chapter-27/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Table Bluff - Dane County Chapter",
+          "start": "2027-01-09",
+          "where": "Dane, Table Bluff, Table Bluff Rd.",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-restoration-table-bluff-dane-county-chapter-8/"
+        },
+        {
+          "title": "Waukesha/Milwaukee County Chapter Outreach - Delafield Delafreeze",
+          "start": "2027-01-09",
+          "where": "Downtown Delafield",
+          "link": "https://www.iceagetrail.org/event/waukesha-milwaukee-county-chapter-outreach-delafield-delafreeze/"
+        },
+        {
+          "title": "Land Stewardship: Oak Savanna Restoration, Cross Plains Reserve - Dane County Chapter",
+          "start": "2027-01-10",
+          "where": "Dane, Cross Plains, Ice Age Reserve Wildlife Area Parking Lot (CPIANSR) on Old Sauk Road",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-savanna-restoration-cross-plains-reserve-dane-county-chapter-7/"
+        },
+        {
+          "title": "Habitat Improvement: Invasive Species Removal At SwampLover’s Preserve",
+          "start": "2027-01-15",
+          "end": "2027-01-16",
+          "link": "https://www.iceagetrail.org/event/habitat-improvement-invasive-species-removal-at-swamplovers-preserve/"
+        },
+        {
+          "title": "2027 Bald Eagle Watching Days",
+          "start": "2027-01-16",
+          "link": "https://www.iceagetrail.org/event/2027-bald-eagle-watching-days/"
+        },
+        {
+          "title": "Land Stewardship: Prairie Restoration, Montrose - Dane County Chapter",
+          "start": "2027-01-16",
+          "where": "Dane, Montrose, Butts Road",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-prairie-restoration-montrose-dane-county-chapter/"
+        },
+        {
+          "title": "Land Stewardship: Oak Prairie Restoration, Prairie Moraine - Dane County Chapter",
+          "start": "2027-01-17",
+          "where": "Dane, Verona, Prairie Moraine County Park",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-prairie-restoration-prairie-moraine-dane-county-chapter/"
+        },
+        {
+          "title": "Land Stewardship: Prairie Restoration, Montrose - Dane County Chapter",
+          "start": "2027-01-18",
+          "where": "Dane, Montrose, Hwy D Crossing",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-prairie-restoration-montrose-dane-county-chapter-2/"
+        },
+        {
+          "title": "Monthly Meeting Walworth/Jefferson Chapter",
+          "start": "2027-01-19",
+          "where": "WAJE, Town Bank Community Center",
+          "link": "https://www.iceagetrail.org/event/monthly-meeting-walworth-jefferson-chapter-6/"
+        },
+        {
+          "title": "Waukesha/Milwaukee County Chapter - Annual Meeting 2027",
+          "start": "2027-01-21",
+          "where": "Trecker Lodge at Lapham Peak Park",
+          "link": "https://www.iceagetrail.org/event/waukesha-milwaukee-county-chapter-annual-meeting-2027/"
+        },
+        {
+          "title": "Annual Meeting - Baraboo Hills/Heritage Chapter",
+          "start": "2027-01-23",
+          "where": "Portage Public Library",
+          "link": "https://www.iceagetrail.org/event/annual-meeting-baraboo-hills-heritage-chapter-2/"
+        },
+        {
+          "title": "Land Stewardship: Oak Savanna Restoration, Springfield Hill - Dane County Chapter",
+          "start": "2027-01-23",
+          "where": "Springfield Hill — 8189 Ballweg Rd",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-savanna-restoration-springfield-hill-dane-county-chapter/"
+        },
+        {
+          "title": "Dane County Chapter Annual Meeting, Cross Plains",
+          "start": "2027-01-24",
+          "where": "Dane, Cross Plains Rosemary Garfoot Public Library",
+          "link": "https://www.iceagetrail.org/event/dane-county-chapter-annual-meeting-cross-plains-2/"
+        },
+        {
+          "title": "Land Stewardship: Oak Prairie Restoration, Prairie Moraine - Dane County Chapter",
+          "start": "2027-01-24",
+          "where": "Dane, Verona, Prairie Moraine County Park",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-prairie-restoration-prairie-moraine-dane-county-chapter-2/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Clearing, Table Bluff - Dane County Chapter",
+          "start": "2027-01-27",
+          "where": "Dane, Table Bluff, Table Bluff Rd.",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-clearing-table-bluff-dane-county-chapter-3/"
+        },
+        {
+          "title": "Habitat Improvement: Invasive Species Removal at Merrimac Preserve",
+          "start": "2027-01-29",
+          "end": "2027-01-30",
+          "link": "https://www.iceagetrail.org/event/habitat-improvement-invasive-species-removal/"
+        },
+        {
+          "title": "Land Stewardship: Oak Woodland Restoration, Liebetrau Prairie - Dane County Chapter",
+          "start": "2027-01-30",
+          "where": "Dane, Table Bluff, Liebetrau Prairie",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-woodland-restoration-liebetrau-prairie-dane-county-chapter-5/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Lodi Marsh - Dane County Chapter",
+          "start": "2027-01-31",
+          "where": "Dane, Lodi Marsh SWA, Robertson Trailhead, Kiosk",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-restoration-lodi-marsh-dane-county-chapter-9/"
+        },
+        {
+          "title": "Land Stewardship: Oak Savanna Restoration, Cross Plains Reserve - Dane County Chapter",
+          "start": "2027-02-06",
+          "where": "Dane, Cross Plains, Ice Age Reserve Wildlife Area Parking Lot (CPIANSR) on Old Sauk Road",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-savanna-restoration-cross-plains-reserve-dane-county-chapter-8/"
+        },
+        {
+          "title": "Land Stewardship: Prairie Restoration, Montrose - Dane County Chapter",
+          "start": "2027-02-07",
+          "where": "Dane, Montrose, Hwy D Crossing",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-prairie-restoration-montrose-dane-county-chapter-3/"
+        },
+        {
+          "title": "Habitat Improvement: Invasive Species Removal at Steenbock Preserve",
+          "start": "2027-02-12",
+          "end": "2027-02-13",
+          "link": "https://www.iceagetrail.org/event/habitat-improvement-invasive-species-removal-at-steenbock-preserve/"
+        },
+        {
+          "title": "Land Stewardship: Trail Corridor Shrub Clearing, Lodi Marsh - Dane County Chapter",
+          "start": "2027-02-13",
+          "where": "Dane, Lodi Marsh SWA, Robertson Trailhead, Kiosk",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-trail-corridor-shrub-clearing-lodi-marsh-dane-county-chapter-3/"
+        },
+        {
+          "title": "Land Stewardship: Oak Savanna Restoration, Cross Plains Reserve - Dane County Chapter",
+          "start": "2027-02-14",
+          "where": "Dane, Cross Plains, Ice Age Reserve Wildlife Area Parking Lot (CPIANSR) on Old Sauk Road",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-savanna-restoration-cross-plains-reserve-dane-county-chapter-9/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Hickory Hill - Dane County Chapter",
+          "start": "2027-02-15",
+          "where": "Dane, Cross Plains, Anderson Preserve, Hickory Hill",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-savanna-restoration-cross-plains-reserve-dane-county-chapter-10/"
+        },
+        {
+          "title": "Land Stewardship: Invasive Shrub & Tree Removal, Liebetrau Prairie - Dane County Chapter",
+          "start": "2027-02-20",
+          "where": "Dane, Table Bluff, Liebetrau Prairie",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-invasive-shrub-tree-removal-liebetrau-prairie-dane-county-chapter/"
+        },
+        {
+          "title": "Land Stewardship: Oak Woodland Restoration, Liebetrau Prairie - Dane County Chapter",
+          "start": "2027-02-21",
+          "where": "Dane, Table Bluff, Liebetrau Prairie",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-oak-woodland-restoration-liebetrau-prairie-dane-county-chapter-6/"
+        },
+        {
+          "title": "Land Stewardship: Savanna Restoration, Table Bluff - Dane County Chapter",
+          "start": "2027-02-27",
+          "where": "Dane, Table Bluff, Table Bluff Rd.",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-savanna-restoration-table-bluff-dane-county-chapter-9/"
+        },
+        {
+          "title": "Land Stewardship: Prairie Restoration, Montrose - Dane County Chapter",
+          "start": "2027-02-28",
+          "where": "Dane, Montrose, Butts Road",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-prairie-restoration-montrose-dane-county-chapter-4/"
+        },
+        {
+          "title": "Land Stewardship: Spring Workday - Dane County Chapter",
+          "start": "2027-03-06",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-spring-workday-dane-county-chapter-49/"
+        },
+        {
+          "title": "Land Stewardship: Spring Workday - Dane County Chapter",
+          "start": "2027-03-07",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-spring-workday-dane-county-chapter-50/"
+        },
+        {
+          "title": "Land Stewardship: Spring Workday - Dane County Chapter",
+          "start": "2027-03-13",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-spring-workday-dane-county-chapter-51/"
+        },
+        {
+          "title": "Land Stewardship: Spring Workday - Dane County Chapter",
+          "start": "2027-03-14",
+          "link": "https://www.iceagetrail.org/event/land-stewardship-spring-workday-dane-county-chapter-52/"
+        },
+        {
+          "title": "Annual Conference 2027",
+          "start": "2027-04-08",
+          "end": "2027-04-11",
+          "link": "https://www.iceagetrail.org/event/annual-conference-2027/"
+        }
+      ]
+    },
+    "buckeye-trail-association": {
+      "name": "Buckeye Trail Association",
+      "web": "https://www.buckeyetrail.org/",
+      "source": "https://buckeyetrail.org/sections/williamsburg",
+      "events": "https://www.buckeyetrail.org/events",
+      "feeds": [],
+      "trails": [
+        "buckeye-hocking",
+        "buckeye-straitsville",
+        "buckeye-whipple",
+        "buckeye-stockport",
+        "buckeye-scioto-trail",
+        "buckeye-sinking-spring",
+        "buckeye-shawnee",
+        "buckeye-west-union",
+        "buckeye-williamsburg",
+        "buckeye-loveland",
+        "buckeye-caesar-creek",
+        "buckeye-mogadore",
+        "buckeye-massillon",
+        "buckeye-bowerston",
+        "buckeye-belle-valley",
+        "buckeye-road-fork",
+        "buckeye-troy",
+        "buckeye-st-marys",
+        "buckeye-delphos",
+        "buckeye-defiance",
+        "buckeye-norwalk",
+        "buckeye-medina",
+        "buckeye-akron",
+        "buckeye-burton",
+        "buckeye-pemberville",
+        "buckeye-bedford",
+        "east-fork"
+      ],
+      "listed": [
+        {
+          "title": "New Straitsville Point 1-10 hike (10.6 mi)",
+          "start": "2027-01-01",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-1-10-hike-10-6-mi"
+        },
+        {
+          "title": "Ohio River Chapter First Day 2027 Hike ADT(Non BT)",
+          "start": "2027-01-01",
+          "where": "Dearborn Trail Parking,1 AEP Street, Lawrenceburg, IN 47025",
+          "link": "https://www.buckeyetrail.org/events/ohio-river-chapter-first-day-2027-hike-adt-non-bt"
+        },
+        {
+          "title": "Little Loop Circuit Hike #16 -Massillon 11 to Akron 26",
+          "start": "2027-01-02",
+          "where": "Franklin Trailhead, 2328 Center Road, New Franklin, Ohio 44216",
+          "link": "https://www.buckeyetrail.org/events/little-loop-circuit-hike-16"
+        },
+        {
+          "title": "New Straitsville Point 10-15 hike (10 mi)",
+          "start": "2027-01-02",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-10-15-hike-10-mi"
+        },
+        {
+          "title": "New Straitsville Point 15-20 (11.7 mi)",
+          "start": "2027-01-03",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-15-20-11-7-mi"
+        },
+        {
+          "title": "Ohio River Chapter Hike - Caesar Creek pt12 to pt15",
+          "start": "2027-01-09",
+          "where": "Glady Spur parking, GPS 39.66040004515202, -83.96767972935105, use the google pin in eventbrite",
+          "link": "https://www.buckeyetrail.org/events/ohio-river-chapter-hike-caesar-creek-pt12-to-pt15"
+        },
+        {
+          "title": "CRC Virtual Membership Meeting",
+          "start": "2027-01-12",
+          "where": "Online",
+          "link": "https://www.buckeyetrail.org/events/crc-virtual-membership-meeting"
+        },
+        {
+          "title": "Winter Crooked River Chapter Hike",
+          "start": "2027-01-23",
+          "where": "5730 Hopkins Road, Mentor, Ohio 44060",
+          "link": "https://www.buckeyetrail.org/events/winter-crooked-river-chapter-hike"
+        },
+        {
+          "title": "New Straitsville Point 20-23 (9.2 mi)",
+          "start": "2027-01-23",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-20-23-9-2-mi-2"
+        },
+        {
+          "title": "New Straitsville Point 23-30 (9.2 mi)",
+          "start": "2027-02-06",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-23-30-9-2-mi"
+        },
+        {
+          "title": "Little Loop Circuit Hike #17 Akron 26 to 21",
+          "start": "2027-02-06",
+          "where": "392 W Wilbeth Rd, Akron Ohio",
+          "link": "https://www.buckeyetrail.org/events/little-loop-circuit-hike-17-a-akron-26-to-21"
+        },
+        {
+          "title": "BRRRRR Oak Winter Hike Saturday, February 6, 2027",
+          "start": "2027-02-06",
+          "where": "Burr Oak State Park Lodge & Conference Center, 10660 Burr Oak Lodge Rd, Glouster, OH 45732",
+          "link": "https://www.buckeyetrail.org/events/brrrrr-oak-winter-hike-saturday-february-6-2027"
+        },
+        {
+          "title": "New Straitsville Point 30-34 (9.8 mi)",
+          "start": "2027-02-07",
+          "link": "https://www.buckeyetrail.org/events/new-straitsville-point-30-34-9-8-mi"
+        },
+        {
+          "title": "Little Loop Circuit Hike #18 Akron 21 to 13+",
+          "start": "2027-03-06",
+          "where": "Shadoweld Picnic Area, 1198 Sand Run Parkway, Akron Ohio 44313",
+          "link": "https://www.buckeyetrail.org/events/little-loop-circuit-hike-18"
+        },
+        {
+          "title": "Little Loop Circuit Hike #19 Akron 13+ to 8",
+          "start": "2027-04-03",
+          "where": "1648 Mill St W, Peninsula, OH 44264",
+          "link": "https://www.buckeyetrail.org/events/little-loop-circuit-hike-19"
+        },
+        {
+          "title": "Crooked River Chapter Virtual Annual Membership Meeting",
+          "start": "2027-04-13",
+          "where": "Online",
+          "link": "https://www.buckeyetrail.org/events/crooked-river-chapter-virtual-annual-membership-meeting"
+        },
+        {
+          "title": "MorelFest",
+          "start": "2027-04-29",
+          "end": "2027-05-02",
+          "where": "BTA Beall Farmstead, 83949 Beall Rd, Cadiz / Deersville, OH 43907",
+          "link": "https://www.buckeyetrail.org/events/morelfest"
+        },
+        {
+          "title": "Little Loop Circuit Hike #20 Akron 8 to 3",
+          "start": "2027-05-01",
+          "where": "Jaite Trailhead, 10168 Riverview Road, Brecksville Ohio",
+          "link": "https://www.buckeyetrail.org/events/little-loop-circuit-hike-20"
+        },
+        {
+          "title": "Photo Exploration Hike on the BT",
+          "start": "2027-05-13",
+          "where": "Frazee House 7733 Canal Road, Valley View Ohio 44125",
+          "link": "https://www.buckeyetrail.org/events/photo-exploration-hike-on-the-bt"
+        },
+        {
+          "title": "TrailFest 2027",
+          "start": "2027-09-09",
+          "end": "2027-09-12",
+          "where": "Hueston Woods State Park",
+          "link": "https://www.buckeyetrail.org/events/trailfest-2027"
+        }
+      ]
+    },
+    "north-country-trail-association": {
+      "name": "North Country Trail Association",
+      "web": "https://northcountrytrail.org/",
+      "source": "https://northcountrytrail.org/the-trail/michigan/",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://northcountrytrail.org/events.ics",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://northcountrytrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "north-country-mi-lower-west",
+        "north-country-mi-lower-south",
+        "north-country-mi-upper-east",
+        "north-country-mi-lower-north",
+        "north-country-mi-upper-west",
+        "north-country-mn-west",
+        "north-country-mn-central",
+        "north-country-mn-east",
+        "north-country-oh-little-miami",
+        "north-country-oh-east",
+        "north-country-oh-northwest",
+        "north-country-wi",
+        "kekekabic"
+      ]
+    },
+    "ncta-spirit-of-the-woods-chapter": {
+      "name": "North Country Trail Association, Spirit of the Woods Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/spw/",
+      "source": "https://northcountrytrail.org/trail/michigan/spw/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-west",
+        "manistee-river"
+      ]
+    },
+    "ncta-western-michigan-chapter": {
+      "name": "North Country Trail Association, Western Michigan Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/wmi/",
+      "source": "https://northcountrytrail.org/trail/michigan/wmi/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-west"
+      ]
+    },
+    "ncta-chief-noonday-chapter": {
+      "name": "North Country Trail Association, Chief Noonday Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/cnd/",
+      "source": "https://northcountrytrail.org/trail/michigan/cnd/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-south"
+      ]
+    },
+    "ncta-chief-baw-beese-chapter": {
+      "name": "North Country Trail Association, Chief Baw Beese Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/baw/",
+      "source": "https://northcountrytrail.org/trail/michigan/baw/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-south"
+      ]
+    },
+    "ncta-harbor-springs-chapter": {
+      "name": "North Country Trail Association, Harbor Springs Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/hrb/",
+      "source": "https://northcountrytrail.org/trail/michigan/hrb/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-north"
+      ]
+    },
+    "ncta-jordan-valley-45-chapter": {
+      "name": "North Country Trail Association, Jordan Valley 45 Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/j45/",
+      "source": "https://northcountrytrail.org/trail/michigan/j45/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-lower-north",
+        "jordan-river"
+      ]
+    },
+    "ncta-grand-traverse-chapter": {
+      "name": "North Country Trail Association, Grand Traverse Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/gtc/",
+      "source": "https://northcountrytrail.org/trail/michigan/gtc/",
+      "events": "https://www.meetup.com/grand-traverse-chapter-north-country-trail-association/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/grand-traverse-chapter-north-country-trail-association/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-mi-lower-north",
+        "fife-lake"
+      ]
+    },
+    "ncta-hiawatha-shore-to-shore-chapter": {
+      "name": "North Country Trail Association, Hiawatha Shore-to-Shore Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/hss/",
+      "source": "https://northcountrytrail.org/trail/michigan/hss/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-upper-east"
+      ]
+    },
+    "ncta-superior-shoreline-chapter": {
+      "name": "North Country Trail Association, Superior Shoreline Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/ssc/",
+      "source": "https://northcountrytrail.org/trail/michigan/ssc/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-upper-east"
+      ]
+    },
+    "ncta-marquette-area-chapter": {
+      "name": "North Country Trail Association, Marquette Area Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/mac/",
+      "source": "https://northcountrytrail.org/trail/michigan/mac/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-upper-east",
+        "north-country-mi-upper-west"
+      ]
+    },
+    "ncta-peter-wolfe-chapter": {
+      "name": "North Country Trail Association, Peter Wolfe Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/pwc/",
+      "source": "https://northcountrytrail.org/trail/michigan/pwc/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-upper-west"
+      ]
+    },
+    "ncta-ni-miikanaake-chapter": {
+      "name": "North Country Trail Association, Ni-Miikanaake Chapter",
+      "web": "https://northcountrytrail.org/trail/michigan/nmk/",
+      "source": "https://northcountrytrail.org/trail/michigan/nmk/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mi-upper-west"
+      ]
+    },
+    "ncta-minnesota-waters-and-prairie-chapter": {
+      "name": "North Country Trail Association, Minnesota Waters and Prairie Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/mwp/",
+      "source": "https://northcountrytrail.org/trail/minnesota/mwp/",
+      "events": "https://www.meetup.com/Otter-Tail-Outdoors/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/Otter-Tail-Outdoors/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-mn-west"
+      ]
+    },
+    "ncta-laurentian-lakes-chapter": {
+      "name": "North Country Trail Association, Laurentian Lakes Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/llc/",
+      "source": "https://northcountrytrail.org/trail/minnesota/llc/",
+      "events": "https://www.meetup.com/HikeNCTinMN/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/HikeNCTinMN/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-mn-west"
+      ]
+    },
+    "ncta-itasca-moraine-chapter": {
+      "name": "North Country Trail Association, Itasca Moraine Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/itm/",
+      "source": "https://northcountrytrail.org/trail/minnesota/itm/",
+      "events": "https://www.meetup.com/Chip-NCT-hikers/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/Chip-NCT-hikers/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-mn-central"
+      ]
+    },
+    "ncta-star-of-the-north-chapter": {
+      "name": "North Country Trail Association, Star of the North Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/stn/",
+      "source": "https://northcountrytrail.org/trail/minnesota/stn/",
+      "events": "https://www.meetup.com/Chip-NCT-hikers/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/Chip-NCT-hikers/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-mn-central"
+      ]
+    },
+    "ncta-arrowhead-chapter": {
+      "name": "North Country Trail Association, Arrowhead Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/arw/",
+      "source": "https://northcountrytrail.org/trail/minnesota/arw/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mn-east"
+      ]
+    },
+    "ncta-ely-northwoods-chapter": {
+      "name": "North Country Trail Association, Ely Northwoods Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/ely/",
+      "source": "https://northcountrytrail.org/trail/minnesota/ely/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-mn-east"
+      ]
+    },
+    "ncta-kekekabic-trail-chapter": {
+      "name": "North Country Trail Association, Kekekabic Trail Chapter",
+      "web": "https://northcountrytrail.org/trail/minnesota/kek/",
+      "source": "https://northcountrytrail.org/trail/minnesota/kek/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "kekekabic"
+      ]
+    },
+    "ncta-brule-st-croix-chapter": {
+      "name": "North Country Trail Association, Brule-St. Croix Chapter",
+      "web": "https://northcountrytrail.org/trail/wisconsin/bsc/",
+      "source": "https://northcountrytrail.org/trail/wisconsin/bsc/",
+      "events": "https://www.meetup.com/SSCBHikers/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/SSCBHikers/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-wi"
+      ]
+    },
+    "ncta-chequamegon-chapter": {
+      "name": "North Country Trail Association, Chequamegon Chapter",
+      "web": "https://northcountrytrail.org/trail/wisconsin/che/",
+      "source": "https://northcountrytrail.org/trail/wisconsin/che/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country-wi"
+      ]
+    },
+    "ncta-heritage-chapter": {
+      "name": "North Country Trail Association, Heritage Chapter",
+      "web": "https://northcountrytrail.org/trail/wisconsin/htg/",
+      "source": "https://northcountrytrail.org/trail/wisconsin/htg/",
+      "events": "https://www.meetup.com/PenokeeHikers/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/PenokeeHikers/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-wi"
+      ]
+    },
+    "superior-hiking-trail-association": {
+      "name": "Superior Hiking Trail Association",
+      "web": "https://superiorhiking.org/",
+      "source": "https://superiorhiking.org/know-before-you-go/",
+      "events": "https://superiorhiking.org/calendar/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://superiorhiking.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "superior-hiking"
+      ]
+    },
+    "river-to-river-trail-society": {
+      "name": "River to River Trail Society",
+      "web": "https://rivertorivertrail.net/",
+      "source": "https://rivertorivertrail.net/home/society-information/trail-society-volunteer-efforts/",
+      "events": "https://rivertorivertrail.net/home/blog/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://rivertorivertrail.net/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "river-to-river"
+      ]
+    },
+    "hoosier-hikers-council": {
+      "name": "Hoosier Hikers Council",
+      "web": "https://www.hoosierhikerscouncil.org/",
+      "source": "https://www.hoosierhikerscouncil.org/tecumseh-trail/",
+      "events": "https://www.hoosierhikerscouncil.org/third-saturday-work-days/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.hoosierhikerscouncil.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.hoosierhikerscouncil.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "tecumseh",
+        "knobstone",
+        "adena-trace"
+      ]
+    },
+    "knobstone-hiking-trail-association": {
+      "name": "Knobstone Hiking Trail Association",
+      "web": "https://www.knobstonehikingtrail.org/",
+      "source": "https://www.knobstonehikingtrail.org/",
+      "events": "https://www.meetup.com/knobstone-hiking-trail-association-of-indiana-meetup/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/knobstone-hiking-trail-association-of-indiana-meetup/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "knobstone",
+        "tecumseh"
+      ]
+    },
+    "hoosier-heritage-trail": {
+      "name": "Hoosier Heritage Trail",
+      "web": "https://hoosierheritagetrail.org/",
+      "source": "https://hoosierheritagetrail.org/",
+      "events": "https://hoosierheritagetrail.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://hoosierheritagetrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "hoosier-heritage"
+      ]
+    },
+    "border-route-trail-association": {
+      "name": "Border Route Trail Association",
+      "web": "https://www.borderroutetrail.org/",
+      "source": "https://www.borderroutetrail.org/about-the-trail",
+      "events": "https://www.borderroutetrail.org/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.borderroutetrail.org/events",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/friends-of-the-border-route-trail/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "border-route"
+      ]
+    },
+    "boundary-waters-advisory-committee": {
+      "name": "Boundary Waters Advisory Committee",
+      "web": "https://www.boundarywaterstrails.org/",
+      "source": "https://www.boundarywaterstrails.org/volunteers",
+      "events": "https://www.boundarywaterstrails.org/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.boundarywaterstrails.org/events",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/boundarywatersadvisorycommittee/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "powwow",
+        "sioux-hustler",
+        "eagle-mountain-brule"
+      ]
+    },
+    "potawatomi-mountain-biking-association": {
+      "name": "Potawatomi Mountain Biking Association",
+      "web": "https://www.potomba.org/",
+      "source": "https://www.potomba.org/trails/potawatomi-trail/",
+      "events": "https://www.potomba.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.potomba.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.potomba.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "potawatomi-mi"
+      ]
+    },
+    "michigan-trail-riders-association": {
+      "name": "Michigan Trail Riders Association",
+      "web": "https://mtra.org/",
+      "source": "https://www.michigan.gov/recsearch/trails/shore-to-shore-trail",
+      "events": "https://mtra.org/trails-and-camps",
+      "feeds": [],
+      "trails": [
+        "shore-to-shore-mi"
+      ]
+    },
+    "friends-of-the-high-country-pathway": {
+      "name": "Friends of the High Country Pathway",
+      "web": "https://trailscouncil.org/high-country-pathway/",
+      "source": "https://www.michigan.gov/recsearch/trails/high-country-pathway",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "high-country-pathway"
+      ]
+    },
+    "friends-of-the-porkies": {
+      "name": "Friends of the Porkies",
+      "web": "https://porkies.org/",
+      "source": "https://porkies.org/about-the-friends/",
+      "events": "https://porkies.org/events/",
+      "feeds": [],
+      "trails": [
+        "porcupine-mountains"
+      ]
+    },
+    "golden-hills-rc-d": {
+      "name": "Golden Hills RC&D",
+      "web": "https://www.goldenhillsrcd.org/",
+      "source": "https://www.goldenhillsrcd.org/brentstrail.html",
+      "events": "https://www.goldenhillsrcd.org/events.html",
+      "feeds": [
+        {
+          "type": "google",
+          "url": "https://www.goldenhillsrcd.org/events.html",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "brents"
+      ]
+    },
+    "friends-of-yellow-river-state-forest": {
+      "name": "Friends of Yellow River State Forest",
+      "web": "https://friendsofyellowriverstateforest.org/",
+      "source": "https://friendsofyellowriverstateforest.org/what-we-do.html",
+      "events": "https://friendsofyellowriverstateforest.org/calendar-events.html",
+      "feeds": [],
+      "trails": [
+        "yellow-river-backpack"
+      ]
+    },
+    "friends-of-governor-dodge-state-park": {
+      "name": "Friends of Governor Dodge State Park",
+      "web": "https://www.friendsofgovernordodge.org/",
+      "source": "https://www.friendsofgovernordodge.org/about-us",
+      "events": "https://www.friendsofgovernordodge.org/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.friendsofgovernordodge.org/events",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "governor-dodge"
+      ]
+    },
+    "friends-of-rock-island-state-park": {
+      "name": "Friends of Rock Island State Park",
+      "web": "https://fori.squarespace.com/",
+      "source": "https://fori.squarespace.com/",
+      "events": "https://fori.squarespace.com/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://fori.squarespace.com/events",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "thordarson-loop"
+      ]
+    },
+    "newport-wilderness-society": {
+      "name": "Newport Wilderness Society",
+      "web": "https://friendsofnewport.org/",
+      "source": "https://friendsofnewport.org/2022-2023-fern-trail-boardwalk-restoration/",
+      "events": "https://friendsofnewport.org/activities-and-events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://friendsofnewport.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "newport-wi"
+      ]
+    }
+  },
+  "none": [
+    [
+      "river-ridge-backpack",
+      "Vermilion County Conservation District looks after it; no volunteer group was found"
+    ],
+    [
+      "red-cedar-giant-city",
+      "No group was found that works on this trail; the park's Friends group describes other work"
+    ],
+    [
+      "kinkaid-lake",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "chief-illini",
+      "Only old accounts of scout and other volunteer upkeep were found; no current group"
+    ],
+    [
+      "adventure-hiking-in",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "low-gap-in",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "two-lakes-in",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "deam-wilderness",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "waterloo-pinckney",
+      "No group found for the hiking trail as a whole"
+    ],
+    [
+      "nordhouse-dunes",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "fox-river",
+      "State forest pathway; no group was found"
+    ],
+    [
+      "bay-de-noc-grand-island",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "grand-island",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "greenstone-ridge",
+      "National park trail; no volunteer trail group was found"
+    ],
+    [
+      "minong-ridge",
+      "National park trail; no volunteer trail group was found"
+    ],
+    [
+      "feldtmann-loop",
+      "National park trail; no volunteer trail group was found"
+    ],
+    [
+      "crosby-manitou",
+      "No group found on a page that shows it works on these park trails"
+    ],
+    [
+      "itasca-loop",
+      "State park trail; no group was found"
+    ],
+    [
+      "north-shore-state-trail",
+      "State trail; no hiking group was found"
+    ],
+    [
+      "angleworm",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "snowbank",
+      "No group found that says it works on these trails"
+    ],
+    [
+      "herriman",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "kab-ash",
+      "National park trail; no volunteer trail group was found"
+    ],
+    [
+      "cruiser-lake",
+      "National park trail; no volunteer trail group was found"
+    ],
+    [
+      "grand-portage",
+      "National monument trail; no volunteer group was found"
+    ],
+    [
+      "shawnee-backpack",
+      "State forest trail; no group found that says it works on it"
+    ],
+    [
+      "burr-oak",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "wildcat-hollow",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "zaleski",
+      "State forest trail; no group was found"
+    ],
+    [
+      "logan-trail",
+      "No group found that says it works on this trail"
+    ],
+    [
+      "vesuvius",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "archers-fork",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "hidden-lakes-wi",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "lauterman",
+      "Forest Service trail; no volunteer group for this trail was found"
+    ],
+    [
+      "apostle-lakeshore",
+      "National lakeshore trail; no group found that works on it"
+    ]
+  ],
+  "to_check": [
+    "iceagetrail.org answers 403 to its calendar (/events/?ical=1), so Ice Age events are typed from its events pages; type them again at each refresh",
+    "Buckeye Trail Association has no calendar feed or news feed that was found; its events are typed from its events pages",
+    "The North Country Trail Association calendar (events.ics) is for the whole trail, so it shows outings in other states too",
+    "manistee-river and jordan-river are listed for North Country chapters whose section runs there; no page was seen that names the Manistee River Loop or Jordan River Pathway as theirs",
+    "Friends of Yellow River State Forest gives work dates (Jan 16, Feb 20, Mar 20, Apr 17) without a year, so they are left out",
+    "Michigan Trail Riders Association has a 2027 ride calendar whose dates could not be read without a browser",
+    "friendsoftheapostleislands.org closed the connection, so nobody saw whether that group works on the lakeshore trails",
+    "The none list rests on a short search; local scout troops or clubs may look after some of those trails"
+  ]
+}

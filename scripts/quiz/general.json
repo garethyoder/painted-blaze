@@ -1,0 +1,1752 @@
+[
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "What did the National Trails System Act of 1968 create?",
+  "right": "A national system of trails",
+  "wrong": [
+   "The National Park Service",
+   "The national forests",
+   "The interstate highway system"
+  ],
+  "fact": "The National Trails System Act of 1968 set up a national system of trails across the United States.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "Which president signed the National Trails System Act in 1968?",
+  "right": "Lyndon B. Johnson",
+  "wrong": [
+   "Richard Nixon",
+   "John F. Kennedy",
+   "Theodore Roosevelt"
+  ],
+  "fact": "President Lyndon B. Johnson signed the National Trails System Act on October 2, 1968.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "Which two trails were the first national scenic trails, named in 1968?",
+  "right": "Appalachian and Pacific Crest",
+  "wrong": [
+   "Continental Divide and Florida",
+   "Ice Age and North Country",
+   "Arizona and New England"
+  ],
+  "fact": "The Appalachian Trail and the Pacific Crest Trail became the first national scenic trails in 1968.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-system-act-legislation.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "National historic trails were added to the trails system in which year?",
+  "right": "1978",
+  "wrong": [
+   "1968",
+   "1988",
+   "2000"
+  ],
+  "fact": "National historic trails were added in 1978, ten years after the National Trails System Act.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which senator introduced the bill that became the National Trails System Act?",
+  "right": "Henry M. Jackson",
+  "wrong": [
+   "Gaylord Nelson",
+   "Edmund Muskie",
+   "Barry Goldwater"
+  ],
+  "fact": "Senator Henry M. Jackson introduced the bill that became the National Trails System Act of 1968.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What kind of trail is a national recreation trail?",
+  "right": "An existing local or regional trail given recognition",
+  "wrong": [
+   "A route that crosses the whole country",
+   "A trail only for horses",
+   "A route followed by explorers"
+  ],
+  "fact": "National recreation trails are existing local or regional trails that the federal government has recognized.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-system-act-legislation.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a national historic trail meant to recognize?",
+  "right": "Travel routes of national historic importance",
+  "wrong": [
+   "The longest hiking paths",
+   "Trails older than 100 years in parks",
+   "Paths near national monuments"
+  ],
+  "fact": "National historic trails mark past routes of travel, such as exploration, migration and military action.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-system-act-legislation.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "About how many national recreation trails were there as of 2025?",
+  "right": "More than 1,300",
+  "wrong": [
+   "About 100",
+   "About 400",
+   "More than 10,000"
+  ],
+  "fact": "By 2025 the United States had about 1,300 national recreation trails, found in all 50 states.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-system-act-legislation.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "As of 2026, how many national scenic trails did the United States have?",
+  "right": "11",
+  "wrong": [
+   "5",
+   "20",
+   "50"
+  ],
+  "fact": "As of 2026 there were 11 national scenic trails, from the Appalachian Trail to the Arizona Trail.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which agency looks after the Pacific Crest National Scenic Trail as lead administrator?",
+  "right": "U.S. Forest Service",
+  "wrong": [
+   "National Park Service",
+   "Bureau of Land Management",
+   "U.S. Fish and Wildlife Service"
+  ],
+  "fact": "The U.S. Forest Service is the lead agency for the Pacific Crest National Scenic Trail.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which agency is the lead for the Iditarod National Historic Trail?",
+  "right": "Bureau of Land Management",
+  "wrong": [
+   "National Park Service",
+   "U.S. Forest Service",
+   "U.S. Coast Guard"
+  ],
+  "fact": "The Iditarod National Historic Trail is administered by the Bureau of Land Management.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-historic-trails.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "What does railbanking, added to trail law in 1983, allow?",
+  "right": "Unused rail lines to serve as trails",
+  "wrong": [
+   "Trains to carry hikers' food",
+   "Banks to sponsor trail shelters",
+   "Trails to be sold to railroads"
+  ],
+  "fact": "Railbanking, added to the National Trails System Act in 1983, lets an unused rail line become a trail while the route is saved.",
+  "source": "https://www.railstotrails.org/experience-trails/railbanking/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The Rails-to-Trails Conservancy opened its doors in which year?",
+  "right": "1986",
+  "wrong": [
+   "1956",
+   "1971",
+   "2004"
+  ],
+  "fact": "The Rails-to-Trails Conservancy, which helps turn old rail lines into trails, opened in 1986.",
+  "source": "https://www.railstotrails.org/about/history/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "National Trails Day falls on which day each year?",
+  "right": "The first Saturday in June",
+  "wrong": [
+   "The last Sunday in April",
+   "The first Monday in September",
+   "The second Saturday in October"
+  ],
+  "fact": "National Trails Day is held on the first Saturday in June.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-day.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which group started National Trails Day in 1993?",
+  "right": "American Hiking Society",
+  "wrong": [
+   "Sierra Club",
+   "Rails-to-Trails Conservancy",
+   "The Wilderness Society"
+  ],
+  "fact": "The American Hiking Society started National Trails Day in 1993, 25 years after the National Trails System Act.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-trails-day.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": null,
+  "q": "Which of these is a national scenic trail that follows the crest of the Rocky Mountains?",
+  "right": "Continental Divide Trail",
+  "wrong": [
+   "Natchez Trace Trail",
+   "Ice Age Trail",
+   "New England Trail"
+  ],
+  "fact": "The Continental Divide National Scenic Trail runs along the backbone of the Rocky Mountains.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "ice-age-central",
+  "q": "The Ice Age National Scenic Trail lies entirely within which state?",
+  "right": "Wisconsin",
+  "wrong": [
+   "Minnesota",
+   "Michigan",
+   "Montana"
+  ],
+  "fact": "The Ice Age National Scenic Trail runs entirely within Wisconsin.",
+  "source": "https://www.nps.gov/iatr/faqs.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "ice-age-northwest",
+  "q": "What natural feature does Wisconsin's Ice Age Trail generally follow?",
+  "right": "The edges of the last glacier",
+  "wrong": [
+   "The shore of an ancient sea",
+   "An old lava flow",
+   "The Mississippi River bluffs"
+  ],
+  "fact": "The Ice Age Trail in Wisconsin generally follows the edges of the last great glacier.",
+  "source": "https://www.nps.gov/iatr/faqs.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "north-country-mi-upper-west",
+  "q": "Which is the longest national scenic trail?",
+  "right": "North Country Trail",
+  "wrong": [
+   "Pacific Crest Trail",
+   "Appalachian Trail",
+   "Continental Divide Trail"
+  ],
+  "fact": "The North Country National Scenic Trail is the longest of the national scenic trails, at well over 4,000 miles.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "florida-trail-north",
+  "q": "In which national forest was the first blaze of the Florida Trail marked in 1966?",
+  "right": "Ocala National Forest",
+  "wrong": [
+   "Apalachicola National Forest",
+   "Osceola National Forest",
+   "De Soto National Forest"
+  ],
+  "fact": "The first blaze of the Florida Trail was painted in the Ocala National Forest in 1966.",
+  "source": "https://www.fs.usda.gov/trails/florida-nst/about-trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "florida-trail-north",
+  "q": "In what year did the Florida Trail become a national scenic trail?",
+  "right": "1983",
+  "wrong": [
+   "1966",
+   "1975",
+   "2009"
+  ],
+  "fact": "The Florida Trail was started in 1966 and became a national scenic trail in 1983.",
+  "source": "https://www.fs.usda.gov/trails/florida-nst/about-trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which of these became a national scenic trail in 2009?",
+  "right": "Pacific Northwest Trail",
+  "wrong": [
+   "Potomac Heritage Trail",
+   "Ice Age Trail",
+   "North Country Trail"
+  ],
+  "fact": "In 2009 the Pacific Northwest Trail, the New England Trail and the Arizona Trail became national scenic trails.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The Ice Age and North Country trails became national scenic trails in which year?",
+  "right": "1980",
+  "wrong": [
+   "1968",
+   "1995",
+   "2009"
+  ],
+  "fact": "The Ice Age Trail and the North Country Trail both became national scenic trails in 1980.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "pacific-crest-or-south",
+  "q": "Which national scenic trail runs from Mexico to Canada through California, Oregon and Washington?",
+  "right": "Pacific Crest Trail",
+  "wrong": [
+   "Continental Divide Trail",
+   "Arizona Trail",
+   "Pacific Northwest Trail"
+  ],
+  "fact": "The Pacific Crest National Scenic Trail runs from Mexico to Canada through California, Oregon and Washington.",
+  "source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "The Pony Express, now a national historic trail, was famous for carrying what?",
+  "right": "Mail on horseback",
+  "wrong": [
+   "Gold by wagon",
+   "Cattle to market",
+   "Furs by canoe"
+  ],
+  "fact": "The Pony Express National Historic Trail follows the route of riders who carried mail on horseback in 1860 and 1861.",
+  "source": "https://www.nps.gov/poex/learn/other-national-historic-trails.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "About how long did the Pony Express mail service operate?",
+  "right": "About two years or less",
+  "wrong": [
+   "About ten years",
+   "About 25 years",
+   "About 50 years"
+  ],
+  "fact": "The famous Pony Express only operated in 1860 and 1861.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-historic-trails.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "The Selma to Montgomery National Historic Trail honors a 1965 march for what?",
+  "right": "Voting rights",
+  "wrong": [
+   "Women's right to own land",
+   "An eight-hour work day",
+   "Clean water laws"
+  ],
+  "fact": "The Selma to Montgomery National Historic Trail honors the 1965 march for voting rights in Alabama.",
+  "source": "https://www.nps.gov/places/selma-to-montgomery-national-historic-trail.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": null,
+  "q": "About how long is the Selma to Montgomery National Historic Trail?",
+  "right": "54 miles",
+  "wrong": [
+   "12 miles",
+   "210 miles",
+   "500 miles"
+  ],
+  "fact": "The Selma to Montgomery National Historic Trail follows the 1965 voting rights march for 54 miles.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": null,
+  "q": "The Trail of Tears National Historic Trail marks the forced removal of which people?",
+  "right": "The Cherokee",
+  "wrong": [
+   "The Nez Perce",
+   "The Lakota",
+   "The Navajo"
+  ],
+  "fact": "The Trail of Tears National Historic Trail marks the forced removal of the Cherokee to what is now Oklahoma in 1838 and 1839.",
+  "source": "https://www.nps.gov/places/trail-of-tears-national-historic-trail.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The Nee-Me-Poo National Historic Trail follows the 1877 journey of which people?",
+  "right": "The Nez Perce",
+  "wrong": [
+   "The Cherokee",
+   "The Apache",
+   "The Shoshone"
+  ],
+  "fact": "The Nez Perce (Nee-Me-Poo) National Historic Trail follows the route the Nez Perce were forced to take in 1877.",
+  "source": "https://www.nps.gov/nepe/learn/historyculture/1877.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The Overmountain Victory trail traces militia marching to which 1780 battle?",
+  "right": "Kings Mountain",
+  "wrong": [
+   "Saratoga",
+   "Yorktown",
+   "Cowpens"
+  ],
+  "fact": "The Overmountain Victory National Historic Trail traces the 1780 march to the Battle of Kings Mountain.",
+  "source": "https://www.nps.gov/blri/learn/historyculture/overmountain-men.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": null,
+  "q": "The Mormon Pioneer National Historic Trail leads from Illinois to which place?",
+  "right": "Utah",
+  "wrong": [
+   "Oregon",
+   "California",
+   "New Mexico"
+  ],
+  "fact": "The Mormon Pioneer National Historic Trail follows the 1846 and 1847 treks from Illinois to Utah.",
+  "source": "https://www.nps.gov/places/mormon-pioneer-national-historic-trail.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The Santa Fe National Historic Trail covers a trade route used from 1821 to about when?",
+  "right": "1880",
+  "wrong": [
+   "1835",
+   "1849",
+   "1925"
+  ],
+  "fact": "The Santa Fe Trail, now a national historic trail, was in use from 1821 to 1880.",
+  "source": "https://www.nps.gov/subjects/nationaltrailssystem/national-historic-trails.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The royal road El Camino Real de Tierra Adentro began in which city?",
+  "right": "Mexico City",
+  "wrong": [
+   "Havana",
+   "San Diego",
+   "St. Louis"
+  ],
+  "fact": "El Camino Real de Tierra Adentro was a royal road running north from Mexico City into today's New Mexico.",
+  "source": "https://www.nps.gov/articles/000/history-and-significance-of-el-camino-real-de-tierra-adentro.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Which was one of the first national historic trails, named in 1978?",
+  "right": "Lewis and Clark",
+  "wrong": [
+   "Pony Express",
+   "Trail of Tears",
+   "Santa Fe"
+  ],
+  "fact": "The Lewis and Clark, Oregon, Mormon Pioneer and Iditarod trails became national historic trails in 1978.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": null,
+  "q": "Who proposed the Appalachian Trail in a 1921 magazine article?",
+  "right": "Benton MacKaye",
+  "wrong": [
+   "John Muir",
+   "Aldo Leopold",
+   "Gifford Pinchot"
+  ],
+  "fact": "Forester and planner Benton MacKaye proposed the Appalachian Trail in an article published in 1921.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-ga",
+  "q": "Who is generally credited as the first to thru-hike the Appalachian Trail, in 1948?",
+  "right": "Earl Shaffer",
+  "wrong": [
+   "Myron Avery",
+   "Benton MacKaye",
+   "Eric Ryback"
+  ],
+  "fact": "Earl Shaffer is generally credited with the first Appalachian Trail thru-hike, in 1948.",
+  "source": "https://www.smithsonianmag.com/history/tales-from-the-appalachian-trail-34902244/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-me",
+  "q": "Who became the first woman to hike the Appalachian Trail solo, in 1955?",
+  "right": "Emma Gatewood",
+  "wrong": [
+   "Rachel Carson",
+   "Mary Harriman",
+   "Isabella Bird"
+  ],
+  "fact": "Emma \"Grandma\" Gatewood, then 67, became the first woman to hike the Appalachian Trail solo in 1955.",
+  "source": "https://www.smithsonianmag.com/history/tales-from-the-appalachian-trail-34902244/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which three trails make up hiking's Triple Crown?",
+  "right": "Appalachian, Pacific Crest, Continental Divide",
+  "wrong": [
+   "Appalachian, Florida, Arizona",
+   "Pacific Crest, John Muir, Wonderland",
+   "North Country, Ice Age, Long Trail"
+  ],
+  "fact": "Hiking's Triple Crown means walking all of the Appalachian, Pacific Crest and Continental Divide trails.",
+  "source": "https://en.wikipedia.org/wiki/Triple_Crown_of_Hiking"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "In what year did the Wilderness Act become law?",
+  "right": "1964",
+  "wrong": [
+   "1916",
+   "1935",
+   "1980"
+  ],
+  "fact": "President Lyndon B. Johnson signed the Wilderness Act on September 3, 1964.",
+  "source": "https://wilderness.org/article/wilderness-act"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "gila-west-fork",
+  "q": "Which area was approved as the first U.S. Forest Service wilderness in 1924?",
+  "right": "The Gila",
+  "wrong": [
+   "The Boundary Waters",
+   "The Bob Marshall",
+   "The Great Smokies"
+  ],
+  "fact": "The Gila in New Mexico was approved as wilderness in 1924, an idea put forward by Aldo Leopold.",
+  "source": "https://www.fs.usda.gov/features/gila-wilderness"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a thru-hike?",
+  "right": "Walking a whole long trail within 12 months",
+  "wrong": [
+   "A hike that passes through a tunnel",
+   "A walk done only at night",
+   "A hike with no backpack"
+  ],
+  "fact": "A thru-hike means walking an entire long trail within 12 months.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a section hike?",
+  "right": "A trip that covers part of a long trail",
+  "wrong": [
+   "A hike led by a trail crew",
+   "A walk around one campsite",
+   "A race between two shelters"
+  ],
+  "fact": "A section hike covers part of a long trail, lasting one or more nights.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What do hikers call unexpected acts of kindness, like free food on the trail?",
+  "right": "Trail magic",
+  "wrong": [
+   "Trail mix",
+   "Trail tax",
+   "Trail luck"
+  ],
+  "fact": "Trail magic is an unexpected kindness on the trail, such as a cold drink or a snack.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What do hikers call a person who provides trail magic?",
+  "right": "A trail angel",
+  "wrong": [
+   "A trail boss",
+   "A ridge runner",
+   "A camp host"
+  ],
+  "fact": "A trail angel is someone who helps hikers with kindness, often called trail magic.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a trail name?",
+  "right": "A nickname used by a long-distance hiker",
+  "wrong": [
+   "The official name of a footpath",
+   "The number painted on a blaze",
+   "A password for a shelter"
+  ],
+  "fact": "Many long-distance hikers take or are given a nickname, called a trail name.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "On the Appalachian Trail, what does NOBO mean?",
+  "right": "Hiking northbound",
+  "wrong": [
+   "No overnight backpacking",
+   "Nobody home at the shelter",
+   "Hiking without boots"
+  ],
+  "fact": "NOBO is short for northbound, such as hiking the Appalachian Trail from Georgia to Maine.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a flip-flop thru-hike?",
+  "right": "Starting mid-trail and finishing in two directions",
+  "wrong": [
+   "Hiking the whole trail in sandals",
+   "Switching packs with a partner",
+   "Hiking by day one week, by night the next"
+  ],
+  "fact": "In a flip-flop hike, you start partway, walk to one end, then go back and walk to the other.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": null,
+  "q": "Hiker slang: what does LASH stand for?",
+  "right": "Long section hike",
+  "wrong": [
+   "Last shelter",
+   "Light and short hike",
+   "Late afternoon stop to hydrate"
+  ],
+  "fact": "LASH is short for long section hike, used for hikers who cover big pieces of a trail at once.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What do hikers call a close group formed on a long hike?",
+  "right": "A tramily",
+  "wrong": [
+   "A switchback",
+   "A cairn crew",
+   "A bushwhack"
+  ],
+  "fact": "A tramily, short for trail family, is a close group that forms during a long hike.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What do hikers call a rest day with no miles at all?",
+  "right": "A zero",
+  "wrong": [
+   "A nero",
+   "A slack day",
+   "A base day"
+  ],
+  "fact": "A zero day is a rest day on which a hiker covers no trail miles.",
+  "source": "https://www.halfwayanywhere.com/pacific-crest-trail/hiker-trash-pacific-crest-trail-glossary/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a nero on a long hike?",
+  "right": "A day with very few miles",
+  "wrong": [
+   "A night without a tent",
+   "A day over 30 miles",
+   "A hike without a map"
+  ],
+  "fact": "A nero, short for nearly zero, is a day with very few miles, often around a town stop.",
+  "source": "https://www.halfwayanywhere.com/pacific-crest-trail/hiker-trash-pacific-crest-trail-glossary/"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": null,
+  "q": "What does a hiker do when yellow blazing?",
+  "right": "Skips trail by following a road or getting a ride",
+  "wrong": [
+   "Takes every side trail",
+   "Hikes only at sunrise",
+   "Repaints faded trail marks"
+  ],
+  "fact": "Yellow blazing is slang for skipping trail by road, named after the yellow lines painted on highways.",
+  "source": "https://www.halfwayanywhere.com/pacific-crest-trail/hiker-trash-pacific-crest-trail-glossary/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a privy on a backpacking trail?",
+  "right": "A small backcountry toilet",
+  "wrong": [
+   "A private campsite",
+   "A food storage box",
+   "A trail permit"
+  ],
+  "fact": "A privy is a small toilet building, often found near trail shelters.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-ga",
+  "q": "What does a 2,000-Miler title mean on the Appalachian Trail?",
+  "right": "Someone who has hiked the whole trail",
+  "wrong": [
+   "Someone who walked 2,000 miles in a week",
+   "A volunteer with 2,000 work hours",
+   "A hiker with 2,000 nights outside"
+  ],
+  "fact": "A 2,000-Miler has hiked the whole Appalachian Trail, either at once or in sections over years.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "On a hiking trail, what is a blaze?",
+  "right": "A mark that shows the route",
+  "wrong": [
+   "A small campfire",
+   "A wildfire warning",
+   "A mountain shelter"
+  ],
+  "fact": "A blaze is a mark, often paint on a tree or rock, that shows where a trail goes.",
+  "source": "https://en.wikipedia.org/wiki/Trail_blazing"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "What color are the blazes that mark the main route of the Appalachian Trail?",
+  "right": "White",
+  "wrong": [
+   "Blue",
+   "Red",
+   "Yellow"
+  ],
+  "fact": "The Appalachian Trail is marked with white paint blazes from Georgia to Maine.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": null,
+  "q": "On the Appalachian Trail, what do blue blazes usually mark?",
+  "right": "Side trails",
+  "wrong": [
+   "The main route",
+   "Hunting zones",
+   "Private land"
+  ],
+  "fact": "On the Appalachian Trail, blue blazes usually lead to side trails.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": null,
+  "q": "On the Appalachian Trail, about how big is a standard white blaze?",
+  "right": "2 inches wide by 6 inches tall",
+  "wrong": [
+   "6 inches wide by 2 inches tall",
+   "4 inches by 4 inches",
+   "1 inch wide by 12 inches tall"
+  ],
+  "fact": "A standard Appalachian Trail blaze is a white rectangle about 2 inches wide and 6 inches tall.",
+  "source": "https://appalachiantrail.org/wp-content/uploads/2022/11/Marking-the-Trail-Student-w.pdf"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "What does a pile of stones placed to mark a route go by?",
+  "right": "A cairn",
+  "wrong": [
+   "A blaze",
+   "A scree",
+   "A col"
+  ],
+  "fact": "Cairns are stacks of stones that mark a route, often where there are no trees to paint.",
+  "source": "https://en.wikipedia.org/wiki/Trail_blazing"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": null,
+  "q": "In an offset double blaze, what does the higher mark tell you?",
+  "right": "Which way the trail turns",
+  "wrong": [
+   "How far to the next shelter",
+   "That water is nearby",
+   "That the trail ends"
+  ],
+  "fact": "In an offset double blaze, the upper mark points the way the trail is about to turn.",
+  "source": "https://appalachiantrail.org/wp-content/uploads/2022/11/Marking-the-Trail-Student-w.pdf"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": null,
+  "q": "On some trails, what does a triangle of blazes pointing up or down mark?",
+  "right": "The start or end of a trail",
+  "wrong": [
+   "A bear area",
+   "A water source",
+   "A steep drop"
+  ],
+  "fact": "Some trails mark their beginning or end with three blazes set in a triangle.",
+  "source": "https://en.wikipedia.org/wiki/Trail_blazing"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "How many principles does Leave No Trace have?",
+  "right": "Seven",
+  "wrong": [
+   "Three",
+   "Ten",
+   "Twelve"
+  ],
+  "fact": "Leave No Trace has seven principles for caring for the outdoors.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "Which phrase sums up the Leave No Trace advice on trash?",
+  "right": "Pack it in, pack it out",
+  "wrong": [
+   "Burn it before you leave",
+   "Bury it deep",
+   "Leave it at the shelter"
+  ],
+  "fact": "Leave No Trace asks hikers to pack out all trash and leftover food: pack it in, pack it out.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "How far from lakes and streams does Leave No Trace say to camp?",
+  "right": "At least 200 feet",
+  "wrong": [
+   "At least 20 feet",
+   "At least 50 feet",
+   "At least 2 miles"
+  ],
+  "fact": "Leave No Trace advises camping at least 200 feet from lakes and streams.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "Without a toilet, how deep should a cathole for human waste be?",
+  "right": "6 to 8 inches",
+  "wrong": [
+   "1 to 2 inches",
+   "12 to 15 inches",
+   "2 to 3 feet"
+  ],
+  "fact": "Leave No Trace says to dig catholes 6 to 8 inches deep, at least 200 feet from water, camp and trails.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "Where should you wash dishes in the backcountry?",
+  "right": "At least 200 feet from water",
+  "wrong": [
+   "In the stream, without soap",
+   "At the water's edge",
+   "Right beside the tent"
+  ],
+  "fact": "Wash dishes at least 200 feet from water, use little soap, and scatter the strained water.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "For a Leave No Trace campfire, what wood should you burn?",
+  "right": "Dead, downed wood you can break by hand",
+  "wrong": [
+   "Branches cut from live trees",
+   "Standing dead trees",
+   "Bark peeled from trunks"
+  ],
+  "fact": "Where fires are allowed, Leave No Trace says to burn only dead, downed wood you can break by hand.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "You find an old arrowhead on a trail. What does Leave No Trace ask you to do?",
+  "right": "Leave it where it is",
+  "wrong": [
+   "Take it home for safekeeping",
+   "Hide it under your tent",
+   "Move it to the trailhead"
+  ],
+  "fact": "Leave No Trace asks hikers to look at and photograph historic items but leave them where they are.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "The national Leave No Trace program was launched in 1990 by the Forest Service working with whom?",
+  "right": "NOLS, an outdoor leadership school",
+  "wrong": [
+   "The Boy Scouts",
+   "The Sierra Club",
+   "The American Red Cross"
+  ],
+  "fact": "The Forest Service and NOLS launched the national Leave No Trace program in 1990.",
+  "source": "https://en.wikipedia.org/wiki/Leave_No_Trace"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": null,
+  "q": "Where is the nonprofit Leave No Trace Center for Outdoor Ethics based?",
+  "right": "Boulder, Colorado",
+  "wrong": [
+   "Missoula, Montana",
+   "Asheville, North Carolina",
+   "Portland, Oregon"
+  ],
+  "fact": "The Leave No Trace Center for Outdoor Ethics, formed in 1994, is based in Boulder, Colorado.",
+  "source": "https://en.wikipedia.org/wiki/Leave_No_Trace"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "By common trail etiquette, who yields when a cyclist meets a hiker?",
+  "right": "The cyclist",
+  "wrong": [
+   "The hiker",
+   "Whoever is slower",
+   "Whoever arrived last"
+  ],
+  "fact": "On shared trails, cyclists are expected to yield to hikers and to horses.",
+  "source": "https://www.nps.gov/articles/hikingetiquette.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "When a hiker meets a horse on the trail, who should yield?",
+  "right": "The hiker",
+  "wrong": [
+   "The horse and rider",
+   "Neither one",
+   "Whoever is going downhill"
+  ],
+  "fact": "Hikers yield to horses and pack animals, stepping calmly off the trail on the downhill side.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "By usual trail etiquette, who has the right of way on a steep path?",
+  "right": "The hiker going uphill",
+  "wrong": [
+   "The hiker going downhill",
+   "The larger group",
+   "The faster hiker"
+  ],
+  "fact": "The usual rule is that hikers coming uphill have the right of way.",
+  "source": "https://www.nps.gov/articles/hikingetiquette.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "Which of these is on the Ten Essentials list for hikers?",
+  "right": "A headlamp or flashlight",
+  "wrong": [
+   "A folding chair",
+   "A speaker",
+   "A camp pillow"
+  ],
+  "fact": "A headlamp or flashlight with spare batteries is one of the Ten Essentials.",
+  "source": "https://www.nps.gov/articles/10essentials.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Besides a phone or GPS, what navigation backup does the Park Service list of essentials include?",
+  "right": "A paper map",
+  "wrong": [
+   "A second phone case",
+   "A trail brochure photo",
+   "A star chart"
+  ],
+  "fact": "The Park Service's Ten Essentials include a backup paper map in case electronics fail.",
+  "source": "https://www.nps.gov/articles/10essentials.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Why does the Park Service suggest bright-colored extra layers for hikers?",
+  "right": "So rescuers can spot you",
+  "wrong": [
+   "So insects stay away",
+   "So bears are attracted elsewhere",
+   "So they dry faster"
+  ],
+  "fact": "Bright extra layers keep you warm and help rescuers spot you.",
+  "source": "https://www.nps.gov/articles/10essentials.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "Before a hike, what should you leave with someone at home?",
+  "right": "Your trip plan and return time",
+  "wrong": [
+   "Your spare boots",
+   "Your water filter",
+   "Your first-aid kit"
+  ],
+  "fact": "Leave your route, parking spot and return time with someone at home, so a search can start quickly.",
+  "source": "https://www.nps.gov/noca/planyourvisit/wtp-plan-for-safety.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "With a whistle, what signal does Park Service planning advice give for help?",
+  "right": "Three blasts, pause, then three again",
+  "wrong": [
+   "One long blast every hour",
+   "Two short blasts only",
+   "Constant blowing without a break"
+  ],
+  "fact": "If you need help, blow your whistle three times, pause, and repeat.",
+  "source": "https://home.nps.gov/subjects/healthandsafety/upload/Trip-Planning-Guide-Package-508c.pdf"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "When does the National Weather Service say to head back out after a storm?",
+  "right": "30 minutes after the last thunder",
+  "wrong": [
+   "As soon as the rain stops",
+   "5 minutes after the last flash",
+   "When the sun appears"
+  ],
+  "fact": "Wait 30 minutes after the last lightning or thunder before going back out.",
+  "source": "https://www.weather.gov/safety/lightning-safety-overview"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "A thunderstorm builds while you're on a ridge. What should you do?",
+  "right": "Get down off high ground right away",
+  "wrong": [
+   "Shelter under a lone tree",
+   "Stand on the highest rock",
+   "Wait on the summit for it to pass"
+  ],
+  "fact": "In a thunderstorm, get off ridges and peaks right away and never shelter under a lone tree.",
+  "source": "https://www.weather.gov/rnk/outdoorslightning"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "What does the Weather Service say about safe places outdoors in a thunderstorm?",
+  "right": "No place outside is safe",
+  "wrong": [
+   "Open picnic shelters are safe",
+   "Tents are safe",
+   "Under tall trees is safe"
+  ],
+  "fact": "No place outside is safe in a thunderstorm. Open rain shelters and small sheds do not protect you.",
+  "source": "https://www.weather.gov/safety/lightning-safety-overview"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "Is it safe to touch someone who has just been struck by lightning?",
+  "right": "Yes, they carry no electric charge",
+  "wrong": [
+   "No, wait 30 minutes",
+   "Only with rubber gloves",
+   "Only after pouring water on them"
+  ],
+  "fact": "A lightning victim carries no electric charge, so it is safe to help: call 911 and start CPR if needed.",
+  "source": "https://www.weather.gov/safety/lightning-safety-overview"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What is a sure way to kill germs, including Giardia, in trail water?",
+  "right": "Bring it to a rolling boil",
+  "wrong": [
+   "Let it sit in the sun for an hour",
+   "Add a pinch of salt",
+   "Stir it with a clean stick"
+  ],
+  "fact": "Boiling kills viruses, bacteria and parasites, including Giardia.",
+  "source": "https://www.cdc.gov/healthywater/drinking/travel/backcountry_water_treatment.html"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Above 6,500 feet, how long does the CDC say to boil water?",
+  "right": "3 minutes",
+  "wrong": [
+   "10 seconds",
+   "30 seconds",
+   "20 minutes"
+  ],
+  "fact": "The CDC says to boil water for 1 minute, or 3 minutes above 6,500 feet.",
+  "source": "https://www.cdc.gov/healthywater/drinking/travel/backcountry_water_treatment.html"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "Which germ is especially hard to kill with iodine or chlorine?",
+  "right": "Cryptosporidium",
+  "wrong": [
+   "E. coli",
+   "Salmonella",
+   "Cholera bacteria"
+  ],
+  "fact": "Cryptosporidium resists iodine and chlorine, so filtering or boiling is a better answer for it.",
+  "source": "https://www.cdc.gov/healthywater/drinking/travel/backcountry_water_treatment.html"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "Shivering, confusion and fumbling hands are warning signs of what?",
+  "right": "Hypothermia",
+  "wrong": [
+   "Sunburn",
+   "Dehydration only",
+   "Altitude sickness"
+  ],
+  "fact": "Shivering, confusion, fumbling hands and slurred speech are warning signs of hypothermia.",
+  "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Skin that turns white or grayish-yellow, firm or waxy and numb suggests what?",
+  "right": "Frostbite",
+  "wrong": [
+   "Poison ivy",
+   "Heat rash",
+   "A blister"
+  ],
+  "fact": "White or grayish-yellow, waxy, numb skin can be a sign of frostbite.",
+  "source": "https://www.cdc.gov/winter-weather/prevention/index.html"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Which sign points to heat stroke, an emergency, on a hot hike?",
+  "right": "Confusion or slurred speech",
+  "wrong": [
+   "Thirst",
+   "Light sweating",
+   "Sore calves"
+  ],
+  "fact": "Confusion, slurred speech or passing out in the heat can mean heat stroke. Treat it as an emergency.",
+  "source": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "What causes hyponatremia in hot-weather hikers?",
+  "right": "Too little sodium in the blood",
+  "wrong": [
+   "Too much sugar in the blood",
+   "Too little oxygen at height",
+   "Too much sun on the skin"
+  ],
+  "fact": "Hyponatremia is low blood sodium, often from drinking lots of water without replacing salt.",
+  "source": "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "What is the key treatment for serious altitude illness while hiking?",
+  "right": "Go down to lower elevation",
+  "wrong": [
+   "Keep climbing slowly",
+   "Sleep higher that night",
+   "Drink coffee and rest on top"
+  ],
+  "fact": "The main treatment for altitude illness is to descend to a lower elevation.",
+  "source": "https://www.nps.gov/seki/planyourvisit/backpacking-safety.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Why should you never run a camp stove inside a zipped tent?",
+  "right": "It can cause carbon monoxide poisoning",
+  "wrong": [
+   "It dries out the tent fabric",
+   "It attracts lightning",
+   "It wastes extra fuel"
+  ],
+  "fact": "Fuel-burning gear can fill a tent with deadly carbon monoxide, even with the flaps open.",
+  "source": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4832a1.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "Before wading a river with a backpack, what should you do with the hip belt?",
+  "right": "Unbuckle it",
+  "wrong": [
+   "Tighten it",
+   "Tie it to a tree",
+   "Loop it around your knees"
+  ],
+  "fact": "Unbuckle your hip belt before a river crossing, so you can drop the pack if you fall.",
+  "source": "https://www.nps.gov/kaww/stream-crossing-safety.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "How deep can moving water be and still knock a person off their feet?",
+  "right": "6 inches",
+  "wrong": [
+   "3 feet",
+   "5 feet",
+   "Only chest deep"
+  ],
+  "fact": "Just six inches of moving water can knock a person off their feet.",
+  "source": "https://www.nps.gov/zion/planyourvisit/flash-flood.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "In a narrow canyon, which change can warn of a coming flash flood?",
+  "right": "Clear water suddenly turning muddy",
+  "wrong": [
+   "Birds singing at dawn",
+   "A drop in the wind",
+   "Dry sand underfoot"
+  ],
+  "fact": "Muddy water, floating debris or rising flow in a canyon can warn of a flash flood. Get to high ground.",
+  "source": "https://www.nps.gov/zion/planyourvisit/flash-flood.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What should you NOT do when you meet a bear?",
+  "right": "Run away",
+  "wrong": [
+   "Stay calm",
+   "Back away slowly",
+   "Keep your group together"
+  ],
+  "fact": "Never run from a bear. Back away calmly instead.",
+  "source": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "If a black bear attacks you, what does the Park Service advise?",
+  "right": "Fight back",
+  "wrong": [
+   "Play dead",
+   "Climb the nearest tree",
+   "Throw it your food"
+  ],
+  "fact": "If a black bear attacks, the Park Service says to fight back with whatever you have.",
+  "source": "https://www.nps.gov/blri/planyourvisit/bear-safety.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "At what range does Yellowstone say to spray bear spray at a charging bear?",
+  "right": "30 to 60 feet",
+  "wrong": [
+   "3 to 5 feet",
+   "100 to 200 feet",
+   "Only after contact"
+  ],
+  "fact": "Yellowstone advises using bear spray when a charging bear is about 30 to 60 feet away.",
+  "source": "https://www.nps.gov/yell/planyourvisit/safety.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "Where should you carry bear spray on a hike?",
+  "right": "Where you can grab it at once",
+  "wrong": [
+   "At the bottom of your pack",
+   "In your tent",
+   "In the car"
+  ],
+  "fact": "Carry bear spray on your body where you can reach it at once, not buried in your pack.",
+  "source": "https://www.nps.gov/articles/bearsprayfirearms.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Besides food, which of these should be stored away from bears at camp?",
+  "right": "Toothpaste and other scented items",
+  "wrong": [
+   "Tent stakes",
+   "A paper map",
+   "Trekking poles"
+  ],
+  "fact": "Bears follow their noses, so store toiletries and other scented items the same way as food.",
+  "source": "https://www.nps.gov/voya/planyourvisit/bears-and-food-storage.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "You meet a mountain lion. What should you do?",
+  "right": "Face it and make yourself look big",
+  "wrong": [
+   "Crouch down and hide",
+   "Run downhill",
+   "Lie flat and stay still"
+  ],
+  "fact": "If you meet a mountain lion, don't run. Stand tall, face it and try to look bigger.",
+  "source": "https://www.nps.gov/romo/planyourvisit/wildlife-safety.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "Rocky Mountain National Park asks you to stay at least how far from a moose?",
+  "right": "120 feet",
+  "wrong": [
+   "10 feet",
+   "25 feet",
+   "1 mile"
+  ],
+  "fact": "Rocky Mountain National Park asks visitors to stay at least 120 feet from moose.",
+  "source": "https://www.nps.gov/romo/planyourvisit/wildlife-safety.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "Why shouldn't hikers feed wild animals?",
+  "right": "It harms them and changes how they act",
+  "wrong": [
+   "It makes them sleep all winter",
+   "It scares away every bird",
+   "It is only a problem in zoos"
+  ],
+  "fact": "Leave No Trace says never to feed wildlife. Watch from a distance and keep food and trash secure.",
+  "source": "https://www.nps.gov/articles/leave-no-trace-seven-principles.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What tool does the CDC advise for removing a tick?",
+  "right": "Fine-tipped tweezers",
+  "wrong": [
+   "A lit match",
+   "Nail polish",
+   "A butter knife"
+  ],
+  "fact": "Remove a tick with fine-tipped tweezers, close to the skin, pulling straight up with steady pressure.",
+  "source": "https://www.cdc.gov/ticks/after-a-tick-bite/index.html"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": null,
+  "q": "Which insect-killing treatment can hikers put on clothing to guard against ticks?",
+  "right": "0.5% permethrin",
+  "wrong": [
+   "Rubbing alcohol",
+   "Citrus juice",
+   "Petroleum jelly"
+  ],
+  "fact": "Clothing and gear treated with 0.5% permethrin help protect against ticks, even after several washes.",
+  "source": "https://www.cdc.gov/ticks/prevention/index.html"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "What should you do for a venomous snakebite on the trail?",
+  "right": "Keep still and get medical help",
+  "wrong": [
+   "Cut the wound and suck out venom",
+   "Tie a tourniquet",
+   "Pack the bite in ice"
+  ],
+  "fact": "For a snakebite, keep calm and still and get medical help. Don't cut, suck, ice or use a tourniquet.",
+  "source": "https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "A rattlesnake's rattle is made of the same material as what?",
+  "right": "Your fingernails",
+  "wrong": [
+   "Your teeth",
+   "Your bones",
+   "Tree bark"
+  ],
+  "fact": "A rattlesnake's rattle is made of keratin, the same material as hair and fingernails.",
+  "source": "https://home.nps.gov/tuzi/learn/nature/snakes.htm/index.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": null,
+  "q": "When does a rattlesnake get a new segment on its rattle?",
+  "right": "Each time it sheds its skin",
+  "wrong": [
+   "Once every birthday",
+   "After each meal",
+   "Each spring only"
+  ],
+  "fact": "A rattlesnake adds a rattle segment each time it sheds, so the count does not show its age.",
+  "source": "https://www.nps.gov/sagu/learn/nature/snakes.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "How does the American pika get through a mountain winter?",
+  "right": "It eats plants it stored in haypiles",
+  "wrong": [
+   "It hibernates for eight months",
+   "It flies south",
+   "It lives on fat from its tail"
+  ],
+  "fact": "Pikas don't hibernate. In summer they build haypiles of plants to eat through the winter.",
+  "source": "https://www.nps.gov/articles/pikas-brief.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": null,
+  "q": "What is the American pika's closest kind of relative among these?",
+  "right": "Rabbits",
+  "wrong": [
+   "Squirrels",
+   "Mice",
+   "Weasels"
+  ],
+  "fact": "The American pika of the high mountains is a small relative of rabbits and hares.",
+  "source": "https://home.nps.gov/mora/learn/nature/rabbits.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "The old saying \"leaves of three, let it be\" warns about which plant?",
+  "right": "Poison ivy",
+  "wrong": [
+   "Stinging pine",
+   "Sugar maple",
+   "Wild rose"
+  ],
+  "fact": "\"Leaves of three, let it be\" helps hikers spot poison ivy and poison oak.",
+  "source": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "What is the oil in poison ivy and poison oak that causes the rash?",
+  "right": "Urushiol",
+  "wrong": [
+   "Chlorophyll",
+   "Tannin",
+   "Menthol"
+  ],
+  "fact": "The rash from poison ivy, oak and sumac comes from an oily sap called urushiol.",
+  "source": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": null,
+  "q": "How many leaflets does a poison sumac leaf usually have?",
+  "right": "7 to 13",
+  "wrong": [
+   "Always 3",
+   "Exactly 5",
+   "More than 30"
+  ],
+  "fact": "Poison sumac usually has 7 to 13 leaflets, so \"leaves of three\" won't help you spot it.",
+  "source": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": null,
+  "q": "Why is it dangerous to burn poison ivy in a campfire?",
+  "right": "The smoke can irritate your lungs",
+  "wrong": [
+   "It makes the fire explode",
+   "It draws snakes to camp",
+   "It puts the fire out"
+  ],
+  "fact": "Burning poison ivy releases its irritating oil into the smoke, which can harm your lungs.",
+  "source": "https://www.cdc.gov/niosh/outdoor-workers/about/poisonous-plants.html"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "mount-whitney",
+  "q": "Where in California grow the bristlecone pines that are over 4,000 years old?",
+  "right": "The White Mountains",
+  "wrong": [
+   "The Santa Monica Mountains",
+   "The Coast Range redwoods",
+   "Catalina Island"
+  ],
+  "fact": "Bristlecone pines in California's White Mountains are among the oldest living trees, over 4,000 years old.",
+  "source": "https://www.nps.gov/grba/learn/historyculture/the-prometheus-story.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": null,
+  "q": "The synchronous fireflies of the Great Smokies are known for doing what?",
+  "right": "Flashing together in patterns",
+  "wrong": [
+   "Glowing all night without a break",
+   "Flashing only in winter",
+   "Glowing blue underwater"
+  ],
+  "fact": "In the Great Smoky Mountains, one kind of firefly flashes together in bursts, usually in late spring.",
+  "source": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What color should hikers wear during hunting season to be seen?",
+  "right": "Blaze orange",
+  "wrong": [
+   "White",
+   "Brown",
+   "Dark green"
+  ],
+  "fact": "Wear blaze orange in hunting season, and avoid white, which can look like a deer's tail.",
+  "source": "https://www.fs.usda.gov/r09/hoosier/safety-ethics"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": null,
+  "q": "Which way does a compass needle point?",
+  "right": "Toward magnetic north",
+  "wrong": [
+   "Toward the sun",
+   "Toward true east",
+   "Toward the nearest peak"
+  ],
+  "fact": "A compass needle points to magnetic north, which is not quite the same as true north.",
+  "source": "https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": null,
+  "q": "On a map, what is the angle between true north and magnetic north called?",
+  "right": "Declination",
+  "wrong": [
+   "Elevation",
+   "Azimuth drift",
+   "Contour interval"
+  ],
+  "fact": "Declination is the angle between true north and magnetic north, and it changes with place and time.",
+  "source": "https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-me",
+  "q": "The northern end of the Appalachian Trail is in which state?",
+  "right": "Maine",
+  "wrong": [
+   "New Hampshire",
+   "Vermont",
+   "New York"
+  ],
+  "fact": "The northern end of the Appalachian Trail is in Baxter State Park, Maine.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": null,
+  "q": "What is the treeless area high on a mountain called?",
+  "right": "The alpine zone",
+  "wrong": [
+   "The tidal zone",
+   "The wetland",
+   "The understory"
+  ],
+  "fact": "The alpine zone is the treeless ground above treeline. Its plants are fragile, so stay on the trail.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": null,
+  "q": "What is a bear canister used for?",
+  "right": "Keeping food away from bears",
+  "wrong": [
+   "Making noise to scare bears",
+   "Carrying spare water",
+   "Storing stove fuel"
+  ],
+  "fact": "A bear canister is a hard-sided container that keeps a backpacker's food away from bears.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is a typical Appalachian Trail shelter like?",
+  "right": "A roofed hut with three walls",
+  "wrong": [
+   "A hotel with private rooms",
+   "A heated cabin with a cook",
+   "A tent set up by rangers"
+  ],
+  "fact": "Appalachian Trail shelters are usually three-walled, roofed huts, open first come, first served.",
+  "source": "https://appalachiantrail.org/news-stories/decoding-the-appalachian-trail-volume-1/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "pacific-crest-ca-campo",
+  "q": "Who is known as the Father of the Pacific Crest Trail?",
+  "right": "Clinton C. Clarke",
+  "wrong": [
+   "Benton MacKaye",
+   "Myron Avery",
+   "Earl Shaffer"
+  ],
+  "fact": "Clinton C. Clarke, who pushed the idea from 1932, is known as the Father of the Pacific Crest Trail.",
+  "source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "pacific-crest-ca-walker-pass",
+  "q": "What is the highest point on the Pacific Crest Trail?",
+  "right": "Forester Pass",
+  "wrong": [
+   "Donner Pass",
+   "Sonora Pass",
+   "Muir Pass"
+  ],
+  "fact": "The highest point on the Pacific Crest Trail is Forester Pass in California's Sierra Nevada, over 13,000 feet.",
+  "source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+ }
+]

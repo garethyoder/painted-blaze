@@ -1,11 +1,12 @@
 "use strict";
 const { test, expect } = require("@playwright/test");
-const { open } = require("./helpers.js");
+const { open, unfold } = require("./helpers.js");
 
 test("filters: each button says what it leaves, the map follows at once, and one click resets all", async ({ page }, info) => {
   const errors = await open(page, { id: null }), rows = page.locator("#list li .open"), sheet = page.locator("#filters"), done = page.locator("#filters-done");
   const total = await page.evaluate(() => TRAIL_DATA.trails.length), shown = () => page.evaluate(() => app.state.shown.size), number = async (what) => Number((await what.innerText()).match(/\d+/)[0]);
   if (await page.locator("#tabs").isVisible()) await page.locator("#tabs [data-tab=trails]").click();
+  await unfold(page);
   await page.locator("#filters-open").click();
   await expect(page.locator("#list")).toBeHidden();
   await expect(done).toHaveText(`Show ${total} trails`);
@@ -77,6 +78,7 @@ test("filters: each button says what it leaves, the map follows at once, and one
   await done.click();
   await expect(page.locator("#list")).toContainText("No trail passes all of these filters.");
   await page.getByRole("button", { name: "Reset all filters" }).click();
+  await unfold(page);
   await expect(rows).toHaveCount(total);
   expect(errors).toEqual([]);
 });

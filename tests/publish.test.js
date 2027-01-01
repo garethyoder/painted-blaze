@@ -31,11 +31,11 @@ test("publishing takes everything the map needs, and nothing else", () => {
   const { files, version } = collect("prod"), names = [...files.keys()];
   const kept = [...read("sw.js").match(/const FILES = \[([^\]]+)\]/)[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]);
   for (const name of kept) if (name !== "./") assert.ok(files.has(name), `${name} is not published`);
-  assert.deepEqual(names.filter((name) => !/^(data|icons|photos|vendor)\/[\w.-]+$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest|favicon\.ico)$/.test(name)), []);
+  assert.deepEqual(names.filter((name) => !/^(data|icons|photos|photos\/quiz|vendor|trails)\/[\w.-]+$|^(sitemap\.xml|robots\.txt)$|^[\w-]+\.js$|^(index\.html|style\.css|manifest\.webmanifest|favicon\.ico)$/.test(name)), []);
   assert.ok(!files.has("playwright.config.js"));
   assert.match(version, /^[0-9a-f]{12}$/);
   assert.ok(files.get("sw.js").toString().includes(`const VERSION = "${version}";`));
-  for (const name of names) if (name !== "sw.js") assert.deepEqual(files.get(name), fs.readFileSync(path.join(__dirname, "..", name)), name);
+  for (const name of names) if (name !== "sw.js" && !/^trails\/|^sitemap\.xml$|^robots\.txt$/.test(name)) assert.deepEqual(files.get(name), fs.readFileSync(path.join(__dirname, "..", name)), name);
   // The same files are the same version, so phones are not asked to update for nothing.
   assert.equal(collect("prod").version, version);
 });
@@ -51,7 +51,7 @@ test("the copy in test says that it is one, and leads to itself", () => {
   const window = {};
   new Function("window", files.get("cloud.js").toString())(window);
   assert.deepEqual(window.CLOUD, { env: "test", ...cloud });
-  assert.ok(!real.files.has("robots.txt") && !real.files.get("manifest.webmanifest").toString().includes("test"));
+  assert.ok(!real.files.get("robots.txt").toString().includes("Disallow") && !real.files.get("manifest.webmanifest").toString().includes("test"));
 });
 
 test("the sign-in page has the logo and the icon of the map", () => {
@@ -64,4 +64,13 @@ test("the map learns roughly where its visitor is, and nothing more", () => {
   const from = (headers) => { const { statusCode, body } = ask({ request: { headers: Object.fromEntries(Object.entries(headers).map(([k, value]) => [k, { value }])) } }); assert.equal(statusCode, 200); return JSON.parse(body.data); };
   assert.deepEqual(from({ "cloudfront-viewer-country": "US", "cloudfront-viewer-country-region": "PA", "cloudfront-viewer-latitude": "40.94321", "cloudfront-viewer-longitude": "-77.21987", "cloudfront-viewer-city": "Somewhere" }), { country: "US", region: "PA", at: [-77.2, 40.9] });
   assert.deepEqual(from({}), { country: "", region: "", at: null });
+});
+
+test("each trail has a page that search engines can find and that leads to the map", () => {
+  const { files } = collect("prod"), map = files.get("sitemap.xml").toString(), one = files.get("trails/old-loggers.html").toString();
+  assert.ok([...files.keys()].filter((name) => name.startsWith("trails/")).length > 500);
+  assert.ok(map.includes("/trails/old-loggers.html</loc>"));
+  assert.ok(files.get("robots.txt").toString().includes("sitemap.xml"));
+  assert.ok(![...files].some(([name, bytes]) => name.startsWith("trails/") && /NaN|undefined/.test(bytes.toString())));
+  assert.ok(one.includes('<link rel="canonical" href="https://') && one.includes('href="../?trail=old-loggers"'));
 });

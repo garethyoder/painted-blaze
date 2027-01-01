@@ -116,7 +116,7 @@
       </details>
       <details id="points" open><summary>Points of interest</summary>
         <p id="zoom-hint">Zoom in to see these.</p></details>
-      <p class="tell"><button id="wish-open" class="link">Request a feature</button> <button id="report-map" class="link">Report a problem</button> <button class="link" data-opens="about">About Painted Blaze</button></p>
+      <p class="tell"><button id="quiz-open">Trail Trivia</button> <button id="wish-open" class="link">Request a feature</button> <button id="report-map" class="link">Report a problem</button> <button class="link" data-opens="about">About Painted Blaze</button></p>
       <p class="legal"><button class="link" data-opens="terms">Terms and conditions</button> <button class="link" data-opens="privacy">Privacy policy</button> <span class="version"></span></p>
     </section>
     <section id="flight" aria-label="Flyover" hidden>
@@ -182,6 +182,7 @@
   <h2 id="about-title" tabindex="-1" autofocus>About Painted Blaze</h2>
   <figure><img src="photos/allegheny-front.jpg" width="1100" height="495" loading="lazy" alt="Smiling beside the trailhead sign of the Allegheny Front Trail in Moshannon State Forest."><figcaption>Allegheny Front Trail, Pennsylvania</figcaption></figure>
   <p>Backpacking is a favorite hobby of mine, and I have hiked many of Pennsylvania’s multi-day trails. I created this site as a resource to help other backpackers discover, plan, hike new trails, and lower the anxiety of trying something new. Plan your trip, get outside and follow the blaze.</p>
+  <p><a href="https://paintedblaze.com/trails/index.html">All trails, by state</a></p>
   <h3>Feedback and ideas</h3>
   <p>Please let me know your feedback. I welcome new feature requests.</p>
   <div class="acts"><button id="about-wish">Request a feature</button> <button id="about-report">Report a problem</button></div>
@@ -220,12 +221,16 @@
   <p>Reports and requests you send are public. Send only what is true as far as you know, and nothing private. These terms can change, and the date at the top shows when they last did.</p>
   <div class="row"><button class="shut">Close</button></div>
 </dialog>
+<aside id="quiz" aria-label="Trail Trivia" hidden>
+  <header><h2>Trail Trivia</h2><button id="quiz-sound" type="button" aria-pressed="true">Music on</button><button id="quiz-close" type="button">Close</button></header>
+  <div id="quiz-body"></div>
+</aside>
 <dialog id="privacy" class="text" aria-labelledby="privacy-title">
   <h2 id="privacy-title" tabindex="-1" autofocus>Privacy policy</h2>
-  <p class="small">Last changed December 29, 2026</p>
+  <p class="small">Last changed January 1, 2027</p>
   <p>This map has no ads and no tracking, and you do not need an account. Without one, the people who make it do not receive anything you save in it. They never receive your location.</p>
   <h3>What stays on your device</h3>
-  <p>Your settings, trips with their dates and notes, what you think of the trails you walked, favorites, markers, recorded hikes and saved maps are kept in this browser or app. Without an account they are nowhere else. To remove them, delete them in the app, or clear this site’s data in your browser. The last ratings of all trails are kept too, for when there is no service. Goals from before version 0.10.0 became trips. A copy of those goals stays until you clear this site’s data.</p>
+  <p>Your settings, trips with their dates and notes, what you think of the trails you walked, favorites, markers, recorded hikes, saved maps, your best trivia scores, which trivia questions you have had and whether its music is on are kept in this browser or app. Without an account they are nowhere else. To remove them, delete them in the app, or clear this site’s data in your browser. The last ratings of all trails are kept too, for when there is no service. Goals from before version 0.10.0 became trips. A copy of those goals stays until you clear this site’s data.</p>
   <h3>If you make an account</h3>
   <p>Amazon Web Services keeps your email address and your password for us, in the United States. We cannot see the password. Your trips with their dates, notes and goals, your stars and comments for the trails you walked, your favorites and your markers are kept there too, so that all your devices have them. Except for what you post, we use them for nothing else, and give them to nobody. We can technically look at them, but do so only to fix a problem or if the law requires it. Hikes and saved maps are never sent.</p>
   <p>We use your email address only for codes, such as for a new password. The sign-in page belongs to Amazon and sets cookies that it needs to work. The map itself sets none.</p>
@@ -285,6 +290,8 @@
 <script src="data/sides.js"></script>
 <script src="data/states.js"></script>
 <script src="data/guide.js"></script>
+<script src="data/groups.js"></script>
+<script src="data/national.js"></script>
 <script src="data/towns.js"></script>
 <script src="data/popularity.js"></script>
 <script src="data/people.js"></script>
@@ -309,8 +316,12 @@
 <script src="report.js"></script>
 <script src="ask.js"></script>
 <script src="filters.js"></script>
+<script src="sections.js"></script>
 <script src="app.js"></script>
 <script src="settings.js"></script>
+<script src="quizrules.js"></script>
+<script src="quizmusic.js"></script>
+<script src="quiz.js"></script>
 <script src="record.js"></script>
 <script src="plan.js"></script>
 <script src="walk.js"></script>

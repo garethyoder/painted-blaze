@@ -1,0 +1,1760 @@
+[
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-ga",
+  "q": "Which Georgia mountain is the southern end of the Appalachian Trail?",
+  "right": "Springer Mountain",
+  "wrong": [
+   "Blood Mountain",
+   "Brasstown Bald",
+   "Stone Mountain"
+  ],
+  "fact": "Springer Mountain in north Georgia is the southern end of the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Springer_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Before 1958, which mountain was the southern end of the Appalachian Trail?",
+  "right": "Mount Oglethorpe",
+  "wrong": [
+   "Blood Mountain",
+   "Rabun Bald",
+   "Brasstown Bald"
+  ],
+  "fact": "Mount Oglethorpe was the southern end of the Appalachian Trail until 1958, when it moved to Springer Mountain.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Oglethorpe"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Why did the Appalachian Trail's southern end move to Springer Mountain in 1958?",
+  "right": "Development around the old summit",
+  "wrong": [
+   "A new dam flooded it",
+   "A volcano alert",
+   "The old peak was renamed"
+  ],
+  "fact": "In 1958 the Appalachian Trail's southern end moved to remote Springer Mountain because of development around Mount Oglethorpe.",
+  "source": "https://en.wikipedia.org/wiki/Springer_Mountain"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Some locals still called Springer Mountain by what other name as late as 1959?",
+  "right": "Penitentiary Mountain",
+  "wrong": [
+   "Lookout Mountain",
+   "Chimney Mountain",
+   "Sawmill Mountain"
+  ],
+  "fact": "As late as 1959, some people in Gilmer County, Georgia, still called Springer Mountain \"Penitentiary Mountain.\"",
+  "source": "https://en.wikipedia.org/wiki/Springer_Mountain"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-ga",
+  "q": "The approach to Springer often starts at which state park with a very tall waterfall?",
+  "right": "Amicalola Falls",
+  "wrong": [
+   "Vogel",
+   "Tallulah Gorge",
+   "Cloudland Canyon"
+  ],
+  "fact": "Amicalola Falls, about 729 feet tall, is Georgia's tallest waterfall. Many hikers start their walk to Springer Mountain there.",
+  "source": "https://en.wikipedia.org/wiki/Amicalola_Falls",
+  "at": [
+   -84.2444,
+   34.5675
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "appalachian-ga",
+  "q": "About how tall is Amicalola Falls in Georgia?",
+  "right": "About 730 feet",
+  "wrong": [
+   "About 130 feet",
+   "About 330 feet",
+   "About 1,400 feet"
+  ],
+  "fact": "Amicalola Falls drops about 729 feet and is the tallest waterfall in Georgia.",
+  "source": "https://en.wikipedia.org/wiki/Amicalola_Falls",
+  "at": [
+   -84.2444,
+   34.5675
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-ga",
+  "q": "The name Amicalola comes from a Cherokee term often translated as what?",
+  "right": "Tumbling waters",
+  "wrong": [
+   "Blue smoke",
+   "Noonday sun",
+   "High meadow"
+  ],
+  "fact": "The name of Amicalola Falls in Georgia comes from a Cherokee term often translated as \"tumbling waters.\"",
+  "source": "https://en.wikipedia.org/wiki/Amicalola_Falls"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-ga",
+  "q": "What is the highest point of the Appalachian Trail in Georgia?",
+  "right": "Blood Mountain",
+  "wrong": [
+   "Springer Mountain",
+   "Tray Mountain",
+   "Yonah Mountain"
+  ],
+  "fact": "Blood Mountain, about 4,460 feet, is the highest point on the Appalachian Trail in Georgia.",
+  "source": "https://en.wikipedia.org/wiki/Blood_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Who built the stone shelter on top of Blood Mountain in 1934?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Army Corps of Engineers",
+   "Tennessee Valley Authority",
+   "Boy Scouts of America"
+  ],
+  "fact": "The two-room stone shelter on Blood Mountain in Georgia was built by the Civilian Conservation Corps in 1934.",
+  "source": "https://en.wikipedia.org/wiki/Blood_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-ga",
+  "q": "At Neel Gap, what unusual thing does the Appalachian Trail pass through?",
+  "right": "The breezeway of a building",
+  "wrong": [
+   "A railroad tunnel",
+   "A hollow tree",
+   "A covered bridge"
+  ],
+  "fact": "At Neel Gap, Georgia, the Appalachian Trail runs through the breezeway of the Walasi-Yi building, which has a hiker store and hostel.",
+  "source": "https://en.wikipedia.org/wiki/Blood_Mountain"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-ga",
+  "q": "On a clear day, which city skyline can hikers see from Blood Mountain?",
+  "right": "Atlanta",
+  "wrong": [
+   "Chattanooga",
+   "Birmingham",
+   "Charlotte"
+  ],
+  "fact": "On a clear day you can see the Atlanta skyline, about 70 miles away, from the top of Blood Mountain in Georgia.",
+  "source": "https://en.wikipedia.org/wiki/Blood_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-ga",
+  "q": "How many walls does a typical Appalachian Trail shelter have?",
+  "right": "Three",
+  "wrong": [
+   "Two",
+   "Four",
+   "Six"
+  ],
+  "fact": "A typical shelter on the Appalachian Trail has three walls, a wooden floor and an open front.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "appalachian-ga",
+  "q": "Starting in 2027, how must campers along Georgia's Appalachian Trail store their food?",
+  "right": "In hard-sided bear canisters",
+  "wrong": [
+   "In plastic grocery bags",
+   "Inside their tents",
+   "Under the shelter floor"
+  ],
+  "fact": "Starting January 1, 2027, campers along the Appalachian Trail in Georgia must store food and scented items in hard-sided bear canisters.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/georgia/"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-ga",
+  "q": "About how much of Georgia's Appalachian Trail runs through federal wilderness?",
+  "right": "Almost half",
+  "wrong": [
+   "None of it",
+   "Less than a tenth",
+   "All of it"
+  ],
+  "fact": "Almost half of Georgia's part of the Appalachian Trail passes through federally protected wilderness.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/georgia/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-ga",
+  "q": "In what Georgia town was the Georgia Appalachian Trail Club founded in 1930?",
+  "right": "Dahlonega",
+  "wrong": [
+   "Helen",
+   "Blue Ridge",
+   "Clayton"
+  ],
+  "fact": "The Georgia Appalachian Trail Club, which cares for the trail in the state, was founded in 1930 in Dahlonega.",
+  "source": "https://en.wikipedia.org/wiki/Georgia_Appalachian_Trail_Club"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": null,
+  "q": "What is the highest point in Georgia?",
+  "right": "Brasstown Bald",
+  "wrong": [
+   "Rabun Bald",
+   "Blood Mountain",
+   "Springer Mountain"
+  ],
+  "fact": "Brasstown Bald, about 4,784 feet, is the highest point in Georgia.",
+  "source": "https://en.wikipedia.org/wiki/Brasstown_Bald"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Who first proposed the Appalachian Trail in 1921?",
+  "right": "Benton MacKaye",
+  "wrong": [
+   "John Muir",
+   "Gifford Pinchot",
+   "Theodore Roosevelt"
+  ],
+  "fact": "Benton MacKaye, a forester and planner from New England, proposed the Appalachian Trail in 1921.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "MacKaye's 1921 article proposing the trail appeared in the journal of which group?",
+  "right": "American Institute of Architects",
+  "wrong": [
+   "National Geographic Society",
+   "American Medical Association",
+   "Smithsonian Institution"
+  ],
+  "fact": "Benton MacKaye's 1921 plan for the Appalachian Trail appeared in the Journal of the American Institute of Architects.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-ga",
+  "q": "Which national conservation group did Benton MacKaye help found?",
+  "right": "The Wilderness Society",
+  "wrong": [
+   "The Sierra Club",
+   "The Nature Conservancy",
+   "The Audubon Society"
+  ],
+  "fact": "Benton MacKaye, father of the Appalachian Trail idea, was also a co-founder of The Wilderness Society.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "In which year was the Appalachian Trail first connected from Maine to Georgia?",
+  "right": "1937",
+  "wrong": [
+   "1921",
+   "1948",
+   "1968"
+  ],
+  "fact": "The Appalachian Trail was first fully connected from Maine to Georgia in 1937.",
+  "source": "https://appalachiantrail.org/about/atc-history/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "In which city was the Appalachian Trail Conference formed in 1925?",
+  "right": "Washington, D.C.",
+  "wrong": [
+   "Boston",
+   "New York City",
+   "Atlanta"
+  ],
+  "fact": "The group that became the Appalachian Trail Conservancy was formed at a meeting in Washington, D.C., in March 1925.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_Conservancy"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-va-north",
+  "q": "Which lawyer led the Appalachian Trail Conference from the early 1930s until 1952?",
+  "right": "Myron Avery",
+  "wrong": [
+   "Horace Kephart",
+   "Stanley Murray",
+   "Raymond Torrey"
+  ],
+  "fact": "Myron Avery, a lawyer from Maine, led the Appalachian Trail Conference for about two decades and pushed the trail to completion.",
+  "source": "https://en.wikipedia.org/wiki/Myron_Avery"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-va-north",
+  "q": "Which Washington-area trail club did Myron Avery lead from 1927 to 1941?",
+  "right": "Potomac Appalachian Trail Club",
+  "wrong": [
+   "Carolina Mountain Club",
+   "Mountain Club of Maryland",
+   "Smoky Mountain Hiking Club"
+  ],
+  "fact": "Myron Avery was president of the Potomac Appalachian Trail Club from 1927 to 1941 while also driving the Appalachian Trail forward.",
+  "source": "https://en.wikipedia.org/wiki/Myron_Avery"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "In 1948, who became known as the first to report a full one-trip hike of the Appalachian Trail?",
+  "right": "Earl Shaffer",
+  "wrong": [
+   "Myron Avery",
+   "Benton MacKaye",
+   "Bill Bryson"
+  ],
+  "fact": "In 1948 Earl Shaffer walked north from Georgia to Maine and was recognized as the first to thru-hike the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-ga",
+  "q": "What was the title of Earl Shaffer's book about his 1948 Appalachian Trail hike?",
+  "right": "Walking With Spring",
+  "wrong": [
+   "A Walk in the Woods",
+   "Wild",
+   "North to Katahdin"
+  ],
+  "fact": "Earl Shaffer told the story of his 1948 Appalachian Trail hike in the book Walking With Spring.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian-ga",
+  "q": "How old was Earl Shaffer when he hiked the Appalachian Trail again in 1998?",
+  "right": "79",
+  "wrong": [
+   "59",
+   "69",
+   "89"
+  ],
+  "fact": "Fifty years after his first trip, Earl Shaffer hiked the Appalachian Trail again in 1998, at age 79.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "appalachian-ga",
+  "q": "Which Ohio hiker, nicknamed \"Grandma,\" walked the whole Appalachian Trail in 1955?",
+  "right": "Emma Gatewood",
+  "wrong": [
+   "Mildred Norman",
+   "Heather Anderson",
+   "Ruth Blackburn"
+  ],
+  "fact": "Emma \"Grandma\" Gatewood hiked the whole Appalachian Trail solo in 1955, at age 67.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian-ga",
+  "q": "Grandma Gatewood was the first person to hike the Appalachian Trail how many times?",
+  "right": "Three",
+  "wrong": [
+   "Five",
+   "Seven",
+   "Ten"
+  ],
+  "fact": "By 1964 Emma \"Grandma\" Gatewood had become the first person to hike the Appalachian Trail three times.",
+  "source": "https://en.wikipedia.org/wiki/Emma_Gatewood"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Which 1968 law made the Appalachian Trail a National Scenic Trail?",
+  "right": "National Trails System Act",
+  "wrong": [
+   "Wilderness Act",
+   "Antiquities Act",
+   "Weeks Act"
+  ],
+  "fact": "The National Trails System Act, signed in 1968, made the Appalachian Trail one of the first two National Scenic Trails.",
+  "source": "https://en.wikipedia.org/wiki/National_Trails_System"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-ga",
+  "q": "Which president signed the law that made the Appalachian Trail a National Scenic Trail?",
+  "right": "Lyndon B. Johnson",
+  "wrong": [
+   "John F. Kennedy",
+   "Richard Nixon",
+   "Jimmy Carter"
+  ],
+  "fact": "President Lyndon B. Johnson signed the National Trails System Act in 1968, making the Appalachian Trail a National Scenic Trail.",
+  "source": "https://appalachiantrail.org/about/atc-history/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "In which year did the Appalachian Trail Conference rename itself a Conservancy?",
+  "right": "2005",
+  "wrong": [
+   "1985",
+   "1995",
+   "2015"
+  ],
+  "fact": "The Appalachian Trail Conference became the Appalachian Trail Conservancy in 2005.",
+  "source": "https://appalachiantrail.org/about/atc-history/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-ga",
+  "q": "What color are the blazes that mark the Appalachian Trail?",
+  "right": "White",
+  "wrong": [
+   "Blue",
+   "Yellow",
+   "Red"
+  ],
+  "fact": "The Appalachian Trail is marked with white paint blazes, about 2 inches wide and 6 inches tall.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-ga",
+  "q": "On the Appalachian Trail, what do blue blazes usually mark?",
+  "right": "Side trails",
+  "wrong": [
+   "Dangerous cliffs",
+   "The main route",
+   "Closed sections"
+  ],
+  "fact": "On the Appalachian Trail, blue blazes lead to side trails such as shelters, views and parking areas.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-nc",
+  "q": "The Appalachian Trail's 100-mile mark is on which North Carolina summit with a fire tower?",
+  "right": "Albert Mountain",
+  "wrong": [
+   "Standing Indian",
+   "Wesser Bald",
+   "Siler Bald"
+  ],
+  "fact": "The 100-mile mark of the Appalachian Trail, counted from Georgia, is on top of Albert Mountain in North Carolina, home of a steel fire tower.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Albert_(North_Carolina)"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-nc",
+  "q": "Who built the stone tower on Wayah Bald in 1937?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Cherokee stonemasons",
+   "Duke Power Company",
+   "U.S. Army"
+  ],
+  "fact": "The stone tower on Wayah Bald near Franklin, North Carolina, was built by the Civilian Conservation Corps in 1937 to watch for fires.",
+  "source": "https://en.wikipedia.org/wiki/Wayah_Bald"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-nc",
+  "q": "The name Wayah, as in Wayah Bald, comes from the Cherokee word for what animal?",
+  "right": "Wolf",
+  "wrong": [
+   "Bear",
+   "Deer",
+   "Eagle"
+  ],
+  "fact": "Wayah Bald in North Carolina takes its name from the Cherokee word for wolf.",
+  "source": "https://en.wikipedia.org/wiki/Wayah_Bald"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-nc",
+  "q": "The Cherokee word Nantahala is often translated as what?",
+  "right": "Land of the Noonday Sun",
+  "wrong": [
+   "River of Many Rocks",
+   "Place of Blue Smoke",
+   "Home of the Black Bear"
+  ],
+  "fact": "Nantahala means \"Land of the Noonday Sun\": in parts of the steep gorge, sunlight reaches the bottom only around midday.",
+  "source": "https://en.wikipedia.org/wiki/Nantahala_River"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-nc",
+  "q": "What nickname do hikers give the well-equipped shelter at Fontana Dam?",
+  "right": "The Fontana Hilton",
+  "wrong": [
+   "The Smoky Ritz",
+   "The Dam Motel",
+   "The Tin Palace"
+  ],
+  "fact": "The shelter at Fontana Dam, North Carolina, is so comfortable by trail standards that hikers call it the \"Fontana Hilton.\"",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-smokies",
+  "q": "How does the Appalachian Trail cross the Little Tennessee River at Fontana?",
+  "right": "Across the top of Fontana Dam",
+  "wrong": [
+   "By hand-pulled ferry",
+   "Through a road tunnel",
+   "By wading a ford"
+  ],
+  "fact": "The Appalachian Trail walks right across the top of Fontana Dam in North Carolina.",
+  "source": "https://en.wikipedia.org/wiki/Fontana_Dam"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-smokies",
+  "q": "Fontana Dam is the tallest dam in the eastern U.S. About how tall is it?",
+  "right": "480 feet",
+  "wrong": [
+   "180 feet",
+   "280 feet",
+   "880 feet"
+  ],
+  "fact": "Fontana Dam, crossed by the Appalachian Trail, is about 480 feet high, the tallest dam in the eastern United States.",
+  "source": "https://en.wikipedia.org/wiki/Fontana_Dam"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-smokies",
+  "q": "Which agency built Fontana Dam during World War II?",
+  "right": "Tennessee Valley Authority",
+  "wrong": [
+   "Bureau of Reclamation",
+   "National Park Service",
+   "Duke Power Company"
+  ],
+  "fact": "The Tennessee Valley Authority built Fontana Dam in the 1940s, largely to power wartime industry such as aluminum making.",
+  "source": "https://en.wikipedia.org/wiki/Fontana_Dam"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-nc",
+  "q": "The town of Hot Springs, North Carolina, used to have what name?",
+  "right": "Warm Springs",
+  "wrong": [
+   "Boiling Springs",
+   "Healing Springs",
+   "Sulphur Springs"
+  ],
+  "fact": "The trail town of Hot Springs, North Carolina, was called Warm Springs until a hotter spring was found. It was renamed in 1886.",
+  "source": "https://en.wikipedia.org/wiki/Hot_Springs,_North_Carolina"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-nc",
+  "q": "Which river does the Appalachian Trail meet at Hot Springs, North Carolina?",
+  "right": "French Broad",
+  "wrong": [
+   "Potomac",
+   "Chattahoochee",
+   "New"
+  ],
+  "fact": "At Hot Springs, North Carolina, the Appalachian Trail runs through town beside the French Broad River.",
+  "source": "https://en.wikipedia.org/wiki/Hot_Springs,_North_Carolina"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-nc",
+  "q": "Max Patch, a grassy summit on the Appalachian Trail, was first cleared for what?",
+  "right": "Cattle and sheep pasture",
+  "wrong": [
+   "A ski resort",
+   "A radar station",
+   "A coal mine"
+  ],
+  "fact": "The open top of Max Patch in North Carolina was cleared by farmers in the 1800s to graze cattle and sheep.",
+  "source": "https://en.wikipedia.org/wiki/Max_Patch"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-nc",
+  "q": "In which year was the Appalachian Trail moved onto the summit of Max Patch?",
+  "right": "1984",
+  "wrong": [
+   "1937",
+   "1958",
+   "2005"
+  ],
+  "fact": "A project to move the Appalachian Trail over the summit of Max Patch, North Carolina, was finished in 1984.",
+  "source": "https://en.wikipedia.org/wiki/Max_Patch"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": "appalachian-nc",
+  "q": "After heavy use, a 2021 Forest Service order banned what on Max Patch?",
+  "right": "Overnight camping",
+  "wrong": [
+   "Daytime hiking",
+   "Taking photos",
+   "Carrying backpacks"
+  ],
+  "fact": "To help Max Patch recover from crowds, a 2021 Forest Service order banned overnight camping and fires on the bald.",
+  "source": "https://en.wikipedia.org/wiki/Max_Patch"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-smokies",
+  "q": "Which author of \"Camping and Woodcraft\" campaigned to create the Smokies park?",
+  "right": "Horace Kephart",
+  "wrong": [
+   "John Burroughs",
+   "Aldo Leopold",
+   "Henry David Thoreau"
+  ],
+  "fact": "Horace Kephart, author of Camping and Woodcraft, campaigned for Great Smoky Mountains National Park and helped plot the trail's route there.",
+  "source": "https://en.wikipedia.org/wiki/Horace_Kephart"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-smokies",
+  "q": "What is the highest point on the whole Appalachian Trail?",
+  "right": "Kuwohi",
+  "wrong": [
+   "Mount Washington",
+   "Mount Mitchell",
+   "Katahdin"
+  ],
+  "fact": "Kuwohi, 6,643 feet, on the Tennessee and North Carolina line, is the highest point on the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Kuwohi"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-smokies",
+  "q": "Kuwohi got its Cherokee name back in 2024. What had it been called before?",
+  "right": "Clingmans Dome",
+  "wrong": [
+   "Guyot Peak",
+   "Chimney Tops",
+   "Roan High Knob"
+  ],
+  "fact": "In 2024 the highest peak in the Great Smokies, long known as Clingmans Dome, was officially renamed Kuwohi.",
+  "source": "https://en.wikipedia.org/wiki/Kuwohi"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-smokies",
+  "q": "The Cherokee name Kuwohi is often translated as what?",
+  "right": "Mulberry place",
+  "wrong": [
+   "Bear's den",
+   "Cloud mountain",
+   "Standing rock"
+  ],
+  "fact": "Kuwohi, the highest point of the Great Smokies, has a Cherokee name often translated as \"mulberry place.\"",
+  "source": "https://en.wikipedia.org/wiki/Kuwohi"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-smokies",
+  "q": "The concrete observation tower on Kuwohi opened in 1959 as part of which program?",
+  "right": "Mission 66",
+  "wrong": [
+   "New Deal",
+   "Great Society",
+   "Project Skyline"
+  ],
+  "fact": "The tower on Kuwohi, with its long spiral ramp, was finished in 1959 under the National Park Service's Mission 66 program.",
+  "source": "https://en.wikipedia.org/wiki/Kuwohi"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-smokies",
+  "q": "Who dedicated Great Smoky Mountains National Park at Newfound Gap in 1940?",
+  "right": "President Franklin D. Roosevelt",
+  "wrong": [
+   "President Calvin Coolidge",
+   "President Harry Truman",
+   "President Herbert Hoover"
+  ],
+  "fact": "President Franklin D. Roosevelt dedicated Great Smoky Mountains National Park in 1940 from the memorial at Newfound Gap.",
+  "source": "https://s3.amazonaws.com/sharetngov.tnsosfiles.com/tsla/exhibits/parks/smokies.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "appalachian-smokies",
+  "q": "Can you hike the Appalachian Trail in the Great Smokies with a pet dog?",
+  "right": "No, pet dogs are not allowed",
+  "wrong": [
+   "Yes, with no rules",
+   "Yes, but only off leash",
+   "Yes, on weekends only"
+  ],
+  "fact": "Pet dogs are not allowed on the Appalachian Trail in Great Smoky Mountains National Park. Service animals are an exception.",
+  "source": "https://www.nps.gov/grsm/planyourvisit/pets.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "appalachian-smokies",
+  "q": "How many days does a Smokies A.T. thru-hiker permit give you to cross the park?",
+  "right": "8",
+  "wrong": [
+   "3",
+   "15",
+   "30"
+  ],
+  "fact": "An Appalachian Trail thru-hiker permit gives hikers 8 days to get through Great Smoky Mountains National Park.",
+  "source": "https://www.nps.gov/grsm/planyourvisit/backcountry-camping.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-smokies",
+  "q": "The Great Smokies are nicknamed the capital of the world for which animal?",
+  "right": "Salamanders",
+  "wrong": [
+   "Rattlesnakes",
+   "Moose",
+   "Alligators"
+  ],
+  "fact": "Great Smoky Mountains National Park, crossed by the Appalachian Trail, is often called the \"Salamander Capital of the World.\"",
+  "source": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-smokies",
+  "q": "Which insects put on a synchronized light show in the Smokies in early summer?",
+  "right": "Fireflies",
+  "wrong": [
+   "Glow worms",
+   "Cicadas",
+   "Luna moths"
+  ],
+  "fact": "In early summer, Great Smoky Mountains National Park has fireflies that flash in unison, especially near Elkmont.",
+  "source": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-smokies",
+  "q": "Which large animal was brought back to the Great Smokies in 2001 and 2002?",
+  "right": "Elk",
+  "wrong": [
+   "Bison",
+   "Moose",
+   "Caribou"
+  ],
+  "fact": "Elk were returned to Great Smoky Mountains National Park in 2001 and 2002. The Cataloochee area is a good place to see them.",
+  "source": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-smokies",
+  "q": "The rocky Charlies Bunion in the Smokies was named after a guide's what?",
+  "right": "Swollen foot",
+  "wrong": [
+   "Favorite mule",
+   "Bald head",
+   "Lost hat"
+  ],
+  "fact": "Charlies Bunion, a rocky outcrop beside the Appalachian Trail in the Smokies, was named after a hiking guide's swollen foot.",
+  "source": "https://en.wikipedia.org/wiki/Charlies_Bunion"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian-smokies",
+  "q": "What left Charlies Bunion as bare rock in the 1920s?",
+  "right": "A fire, then a cloudburst",
+  "wrong": [
+   "A volcano",
+   "Strip mining",
+   "A glacier"
+  ],
+  "fact": "A 1925 fire and a 1929 cloudburst stripped the soil from Charlies Bunion in the Great Smokies, leaving it bare rock.",
+  "source": "https://en.wikipedia.org/wiki/Charlies_Bunion"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-smokies",
+  "q": "What restored building sits on the summit of Mount Cammerer in the Smokies?",
+  "right": "A fire lookout",
+  "wrong": [
+   "A gristmill",
+   "A log chapel",
+   "A weather radar"
+  ],
+  "fact": "A restored fire lookout, first built in 1937, sits on Mount Cammerer near the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Cammerer"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-smokies",
+  "q": "Mount Cammerer is named for a director of which agency?",
+  "right": "National Park Service",
+  "wrong": [
+   "U.S. Forest Service",
+   "U.S. Geological Survey",
+   "Tennessee Valley Authority"
+  ],
+  "fact": "Mount Cammerer in the Great Smokies honors Arno B. Cammerer, director of the National Park Service from 1933 to 1940.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Cammerer"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-tn",
+  "q": "Roan Highlands on the Appalachian Trail are famous for what kind of open summit?",
+  "right": "Grassy balds",
+  "wrong": [
+   "Sand dunes",
+   "Salt flats",
+   "Lava fields"
+  ],
+  "fact": "The Roan Highlands on the Tennessee and North Carolina line have a famous stretch of grassy balds with huge views.",
+  "source": "https://en.wikipedia.org/wiki/Roan_Mountain_(Roan_Highlands)"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-tn",
+  "q": "Which flowering shrub forms a famous natural garden on Roan Mountain?",
+  "right": "Rhododendron",
+  "wrong": [
+   "Lilac",
+   "Forsythia",
+   "Hydrangea"
+  ],
+  "fact": "Roan Mountain, on the Appalachian Trail, is known for a huge natural rhododendron garden that draws crowds in early summer.",
+  "source": "https://en.wikipedia.org/wiki/Roan_Mountain_(Roan_Highlands)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-tn",
+  "q": "In 1780, which group crossed the Roan Highlands on the way to the Battle of Kings Mountain?",
+  "right": "The Overmountain Men",
+  "wrong": [
+   "The Green Mountain Boys",
+   "The Rough Riders",
+   "The Buffalo Soldiers"
+  ],
+  "fact": "In 1780 the Overmountain Men crossed the Roan Highlands on their way to fight the Battle of Kings Mountain.",
+  "source": "https://en.wikipedia.org/wiki/Roan_Mountain_(Roan_Highlands)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-tn",
+  "q": "What large building did John T. Wilder open on top of Roan Mountain in the 1880s?",
+  "right": "A hotel",
+  "wrong": [
+   "A sawmill",
+   "A sanatorium",
+   "An observatory"
+  ],
+  "fact": "In 1885 John T. Wilder completed the Cloudland Hotel high on Roan Mountain. Only traces of it remain.",
+  "source": "https://en.wikipedia.org/wiki/Roan_Mountain_(Roan_Highlands)"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian-tn",
+  "q": "The highest backcountry shelter on the Appalachian Trail is near which summit?",
+  "right": "Roan High Knob",
+  "wrong": [
+   "Kuwohi",
+   "Mount Rogers",
+   "Blood Mountain"
+  ],
+  "fact": "The Roan High Knob Shelter, over 6,000 feet up, is the highest backcountry shelter on the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Roan_Mountain_(Roan_Highlands)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-va-southwest",
+  "q": "Which state has the most miles of the Appalachian Trail?",
+  "right": "Virginia",
+  "wrong": [
+   "Maine",
+   "North Carolina",
+   "Pennsylvania"
+  ],
+  "fact": "Virginia has about 545 miles of the Appalachian Trail, more than any other state and nearly a quarter of the whole.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/virginia/"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-va-southwest",
+  "q": "Which Virginia town on the Appalachian Trail is known as \"Trail Town USA\"?",
+  "right": "Damascus",
+  "wrong": [
+   "Marion",
+   "Pearisburg",
+   "Front Royal"
+  ],
+  "fact": "Damascus, Virginia, where the Appalachian Trail runs right through, calls itself Trail Town USA.",
+  "source": "https://en.wikipedia.org/wiki/Damascus,_Virginia"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-va-southwest",
+  "q": "What is the name of the big hiker festival held in Damascus, Virginia, each May?",
+  "right": "Trail Days",
+  "wrong": [
+   "Boot Fest",
+   "Blaze Bash",
+   "Summit Week"
+  ],
+  "fact": "Trail Days in Damascus, Virginia, held around mid-May, is a huge yearly gathering of Appalachian Trail hikers.",
+  "source": "https://en.wikipedia.org/wiki/Damascus,_Virginia"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-va-southwest",
+  "q": "The Virginia Creeper Trail, which meets the A.T. near Damascus, follows an old what?",
+  "right": "Railroad line",
+  "wrong": [
+   "Canal towpath",
+   "Wagon toll road",
+   "Logging flume"
+  ],
+  "fact": "The Virginia Creeper Trail is a rail trail of about 35 miles from Abingdon through Damascus to Whitetop.",
+  "source": "https://en.wikipedia.org/wiki/Virginia_Creeper_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-va-southwest",
+  "q": "What is the highest natural point in Virginia?",
+  "right": "Mount Rogers",
+  "wrong": [
+   "Hawksbill Mountain",
+   "Humpback Mountain",
+   "Apple Orchard Mountain"
+  ],
+  "fact": "Mount Rogers, 5,729 feet, is the highest point in Virginia. The Appalachian Trail passes within half a mile of the summit.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Rogers"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-va-southwest",
+  "q": "Mount Rogers honors Virginia's first state geologist, who later founded what school?",
+  "right": "MIT",
+  "wrong": [
+   "Caltech",
+   "Virginia Tech",
+   "Johns Hopkins"
+  ],
+  "fact": "Mount Rogers is named for William Barton Rogers, Virginia's first state geologist and later the founder of MIT.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Rogers"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian-va-southwest",
+  "q": "Which fir grows high on Mount Rogers in southern Virginia?",
+  "right": "Fraser fir",
+  "wrong": [
+   "Douglas fir",
+   "Noble fir",
+   "Subalpine fir"
+  ],
+  "fact": "Mount Rogers has Southern Appalachian spruce-fir forest, with Fraser firs near the top.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Rogers"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-va-southwest",
+  "q": "Which free-roaming animals do hikers often meet in Grayson Highlands?",
+  "right": "Ponies",
+  "wrong": [
+   "Bison",
+   "Mountain goats",
+   "Llamas"
+  ],
+  "fact": "Wild ponies roam Grayson Highlands in Virginia, where the Appalachian Trail crosses open meadows.",
+  "source": "https://en.wikipedia.org/wiki/Grayson_Highlands_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "appalachian-va-southwest",
+  "q": "What does Grayson Highlands State Park ask visitors not to do with its ponies?",
+  "right": "Feed or touch them",
+  "wrong": [
+   "Look at them",
+   "Photograph them",
+   "Walk past them"
+  ],
+  "fact": "The ponies of Grayson Highlands, Virginia, are used to people, but park rules say not to feed them.",
+  "source": "https://en.wikipedia.org/wiki/Grayson_Highlands_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-va-southwest",
+  "q": "What happens to extra colts after the yearly pony roundup in Grayson Highlands?",
+  "right": "They are sold at auction",
+  "wrong": [
+   "They are sent to zoos",
+   "They join police units",
+   "They are moved out West"
+  ],
+  "fact": "Each year the Grayson Highlands ponies are rounded up for a health check, and extra colts are sold at auction.",
+  "source": "https://en.wikipedia.org/wiki/Grayson_Highlands_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-va-central",
+  "q": "Which Virginia overlook is called the most photographed spot on the Appalachian Trail?",
+  "right": "McAfee Knob",
+  "wrong": [
+   "Spy Rock",
+   "Hanging Rock",
+   "Stony Man"
+  ],
+  "fact": "McAfee Knob, a rock ledge on Catawba Mountain near Roanoke, is often called the most photographed spot on the Appalachian Trail.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/virginia/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-va-central",
+  "q": "Which three places make up the hikers' \"Virginia Triple Crown\"?",
+  "right": "Dragon's Tooth, McAfee Knob, Tinker Cliffs",
+  "wrong": [
+   "Mount Rogers, Hawksbill, Humpback Rocks",
+   "Blood Mountain, Max Patch, Roan",
+   "Spy Rock, The Priest, Cold Mountain"
+  ],
+  "fact": "Dragon's Tooth, McAfee Knob and Tinker Cliffs near Roanoke are known together as Virginia's Triple Crown.",
+  "source": "https://www.visitroanokeva.com/things-to-do/outdoor-adventure/hiking-trails/triple-crown/"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-va-central",
+  "q": "The Appalachian Trail's longest foot-only bridge crosses which Virginia river?",
+  "right": "James River",
+  "wrong": [
+   "New River",
+   "Shenandoah River",
+   "Roanoke River"
+  ],
+  "fact": "The James River Foot Bridge in Virginia, about 625 feet long, is the longest foot-only bridge on the Appalachian Trail.",
+  "source": "https://thenews-gazette.com/article/9891,james-river-foot-bridge-talk-topic"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian-va-central",
+  "q": "The Keffer Oak, a giant old tree beside the A.T. in Virginia, is what kind of oak?",
+  "right": "White oak",
+  "wrong": [
+   "Red oak",
+   "Live oak",
+   "Pin oak"
+  ],
+  "fact": "The Keffer Oak beside the Appalachian Trail in Virginia is a white oak thought to be about 300 years old.",
+  "source": "https://www.theoutbound.com/virginia/hiking/hike-to-the-keffer-oak-on-the-appalachian-trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-va-north",
+  "q": "Which national park in Virginia has about 100 miles of the Appalachian Trail?",
+  "right": "Shenandoah",
+  "wrong": [
+   "Acadia",
+   "Mammoth Cave",
+   "New River Gorge"
+  ],
+  "fact": "About 101 miles of the Appalachian Trail run through Shenandoah National Park in Virginia.",
+  "source": "https://www.nps.gov/shen/learn/historyculture/at.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-va-north",
+  "q": "What is the scenic road that runs along the ridge of Shenandoah National Park?",
+  "right": "Skyline Drive",
+  "wrong": [
+   "Blue Ridge Parkway",
+   "Cherohala Skyway",
+   "Newfound Gap Road"
+  ],
+  "fact": "Skyline Drive runs about 105 miles along the ridge of Shenandoah National Park, close to the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "What forced much of the original trail in today's Shenandoah park to be moved?",
+  "right": "Building Skyline Drive",
+  "wrong": [
+   "Coal mining",
+   "A new reservoir",
+   "A volcanic eruption"
+  ],
+  "fact": "Skyline Drive was built along the same crest as the first Appalachian Trail, so much of the trail was rebuilt lower on the slopes.",
+  "source": "https://www.nps.gov/shen/learn/historyculture/at.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "Which president formally opened Shenandoah National Park in 1936?",
+  "right": "Franklin D. Roosevelt",
+  "wrong": [
+   "Herbert Hoover",
+   "Calvin Coolidge",
+   "Harry Truman"
+  ],
+  "fact": "President Franklin D. Roosevelt formally opened Shenandoah National Park on July 3, 1936.",
+  "source": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-va-north",
+  "q": "What is the highest peak in Shenandoah National Park?",
+  "right": "Hawksbill",
+  "wrong": [
+   "Old Rag",
+   "Stony Man",
+   "Mount Marshall"
+  ],
+  "fact": "Hawksbill, 4,051 feet, is the highest peak in Shenandoah National Park.",
+  "source": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian-va-north",
+  "q": "Which bird of prey was reintroduced to Shenandoah in the mid-1990s?",
+  "right": "Peregrine falcon",
+  "wrong": [
+   "California condor",
+   "Snowy owl",
+   "Swallow-tailed kite"
+  ],
+  "fact": "Peregrine falcons were reintroduced to Shenandoah National Park in the mid-1990s.",
+  "source": "https://en.wikipedia.org/wiki/Shenandoah_National_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-va-north",
+  "q": "In which historic town is the Appalachian Trail Conservancy's headquarters?",
+  "right": "Harpers Ferry",
+  "wrong": [
+   "Williamsburg",
+   "Gettysburg",
+   "Lexington"
+  ],
+  "fact": "The Appalachian Trail Conservancy has its headquarters in Harpers Ferry, West Virginia.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_Conservancy"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-va-north",
+  "q": "Which two rivers meet at Harpers Ferry?",
+  "right": "Potomac and Shenandoah",
+  "wrong": [
+   "James and New",
+   "Susquehanna and Juniata",
+   "Ohio and Kanawha"
+  ],
+  "fact": "At Harpers Ferry on the Appalachian Trail, the Shenandoah River joins the Potomac.",
+  "source": "https://en.wikipedia.org/wiki/Harpers_Ferry,_West_Virginia"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "Which abolitionist led a raid on the Harpers Ferry armory in 1859?",
+  "right": "John Brown",
+  "wrong": [
+   "Frederick Douglass",
+   "William Lloyd Garrison",
+   "Nat Turner"
+  ],
+  "fact": "In 1859 John Brown led a raid on the federal armory at Harpers Ferry, now a historic stop on the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Harpers_Ferry,_West_Virginia"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "Which future president admired the river view at Harpers Ferry in 1783?",
+  "right": "Thomas Jefferson",
+  "wrong": [
+   "George Washington",
+   "Abraham Lincoln",
+   "James Madison"
+  ],
+  "fact": "Thomas Jefferson called the view at Harpers Ferry worth a trip across the Atlantic. The spot is now called Jefferson Rock.",
+  "source": "https://en.wikipedia.org/wiki/Harpers_Ferry,_West_Virginia"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "Which historically Black college in Harpers Ferry operated until 1955?",
+  "right": "Storer College",
+  "wrong": [
+   "Howard College",
+   "Fisk College",
+   "Shaw College"
+  ],
+  "fact": "Storer College opened in Harpers Ferry in the years after the Civil War. Its campus is now part of the national historical park.",
+  "source": "https://en.wikipedia.org/wiki/Harpers_Ferry,_West_Virginia"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-va-north",
+  "q": "In which year did the Appalachian Trail Conference move to Harpers Ferry?",
+  "right": "1972",
+  "wrong": [
+   "1937",
+   "1955",
+   "1999"
+  ],
+  "fact": "The Appalachian Trail Conference moved its headquarters to Harpers Ferry, West Virginia, in 1972.",
+  "source": "https://appalachiantrail.org/about/atc-history/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-md",
+  "q": "Along which ridge does most of the Appalachian Trail run in Maryland?",
+  "right": "South Mountain",
+  "wrong": [
+   "Sugarloaf Mountain",
+   "Catoctin Mountain",
+   "Big Savage Mountain"
+  ],
+  "fact": "Maryland's roughly 40 miles of the Appalachian Trail mostly follow the ridge of South Mountain.",
+  "source": "https://dnr.maryland.gov/publiclands/Pages/at.aspx"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "appalachian-md",
+  "q": "Where may Appalachian Trail hikers camp overnight in Maryland?",
+  "right": "Only at designated sites",
+  "wrong": [
+   "Anywhere on the ridge",
+   "Only in parking lots",
+   "Beside any road"
+  ],
+  "fact": "In Maryland, Appalachian Trail hikers may camp only at designated overnight sites.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maryland/"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "The first completed monument to George Washington stands near the A.T. by which Maryland town?",
+  "right": "Boonsboro",
+  "wrong": [
+   "Annapolis",
+   "Ocean City",
+   "Rockville"
+  ],
+  "fact": "A stone tower near Boonsboro, Maryland, right by the Appalachian Trail, was the first completed monument to George Washington.",
+  "source": "https://en.wikipedia.org/wiki/Washington_Monument_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "How did the Union Army use the Washington Monument on South Mountain?",
+  "right": "As a signal station",
+  "wrong": [
+   "As a gold vault",
+   "As a hospital",
+   "As a prison"
+  ],
+  "fact": "During the Civil War the Union Army used the stone Washington Monument on Maryland's South Mountain as a signal station.",
+  "source": "https://en.wikipedia.org/wiki/Washington_Monument_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "The unusual stone arch at Gathland State Park honors which people?",
+  "right": "War correspondents",
+  "wrong": [
+   "Canal boatmen",
+   "Railroad builders",
+   "Trail volunteers"
+  ],
+  "fact": "The stone arch at Gathland State Park, beside the Appalachian Trail, is a memorial to war correspondents.",
+  "source": "https://en.wikipedia.org/wiki/War_Correspondents_Memorial_Arch"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-md",
+  "q": "Which pen name did George Alfred Townsend, builder of Gathland's arch, write under?",
+  "right": "Gath",
+  "wrong": [
+   "Nym",
+   "Boz",
+   "Saki"
+  ],
+  "fact": "Gathland State Park takes its name from \"Gath,\" the pen name of Civil War correspondent George Alfred Townsend.",
+  "source": "https://en.wikipedia.org/wiki/Gathland_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "In which year was the War Correspondents Memorial Arch completed?",
+  "right": "1896",
+  "wrong": [
+   "1865",
+   "1918",
+   "1934"
+  ],
+  "fact": "The War Correspondents Memorial Arch on South Mountain, Maryland, was completed in 1896.",
+  "source": "https://en.wikipedia.org/wiki/Gathland_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "Which Civil War fight took place at gaps along today's Maryland A.T. in 1862?",
+  "right": "Battle of South Mountain",
+  "wrong": [
+   "Battle of Bull Run",
+   "Battle of Shiloh",
+   "Battle of Chickamauga"
+  ],
+  "fact": "In 1862 soldiers fought at Crampton's, Fox's and Turner's gaps on South Mountain, where the Appalachian Trail now runs.",
+  "source": "https://en.wikipedia.org/wiki/South_Mountain_(Maryland_and_Pennsylvania)"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-md",
+  "q": "Which Maryland cliffs near the Potomac are a popular Appalachian Trail day hike?",
+  "right": "Weverton Cliffs",
+  "wrong": [
+   "Calvert Cliffs",
+   "Seneca Rocks",
+   "Hanging Hills"
+  ],
+  "fact": "Weverton Cliffs, a popular Appalachian Trail hike in Maryland, look out over the Potomac River.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maryland/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-md",
+  "q": "Which rocky Maryland overlook on the A.T. is known for its western views?",
+  "right": "Annapolis Rock",
+  "wrong": [
+   "Chimney Rock",
+   "Sugarloaf Rock",
+   "Pulpit Rock"
+  ],
+  "fact": "Annapolis Rock is a well-loved ridge-top overlook with western views on Maryland's Appalachian Trail.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maryland/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-md",
+  "q": "Which Baltimore-based hiking club, founded in 1934, helps care for the A.T.?",
+  "right": "Mountain Club of Maryland",
+  "wrong": [
+   "Chesapeake Ramblers",
+   "Old Line Hikers",
+   "Catoctin Mountain Club"
+  ],
+  "fact": "The Mountain Club of Maryland, founded in 1934 and based in Baltimore, is one of the groups that care for the Appalachian Trail.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maryland/"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "benton-mackaye",
+  "q": "The Benton MacKaye Trail is named for the man who first proposed which trail?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "Pacific Crest Trail",
+   "Long Trail",
+   "Florida Trail"
+  ],
+  "fact": "The Benton MacKaye Trail honors the man who proposed the Appalachian Trail in 1921.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "benton-mackaye",
+  "q": "Where does the Benton MacKaye Trail begin in Georgia?",
+  "right": "Springer Mountain",
+  "wrong": [
+   "Amicalola Falls",
+   "Brasstown Bald",
+   "Rabun Bald"
+  ],
+  "fact": "The Benton MacKaye Trail starts on Springer Mountain, Georgia, the same place the Appalachian Trail does.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "benton-mackaye",
+  "q": "At which spot in the Great Smokies does the Benton MacKaye Trail end?",
+  "right": "Big Creek",
+  "wrong": [
+   "Cades Cove",
+   "Elkmont",
+   "Cataloochee"
+  ],
+  "fact": "The Benton MacKaye Trail runs from Springer Mountain, Georgia, to Big Creek in Great Smoky Mountains National Park.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "benton-mackaye",
+  "q": "What shape are the white blazes on the Benton MacKaye Trail?",
+  "right": "Diamond",
+  "wrong": [
+   "Circle",
+   "Triangle",
+   "Star"
+  ],
+  "fact": "Unlike the upright rectangles of the Appalachian Trail, the Benton MacKaye Trail is marked with white diamonds.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "benton-mackaye",
+  "q": "What is the highest point on the Benton MacKaye Trail?",
+  "right": "Mount Sterling",
+  "wrong": [
+   "Big Frog Mountain",
+   "Springer Mountain",
+   "Gregory Bald"
+  ],
+  "fact": "Mount Sterling in the Great Smokies, 5,843 feet, is the highest point on the Benton MacKaye Trail.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "benton-mackaye",
+  "q": "The lowest point of the Benton MacKaye Trail is where it crosses which Tennessee river?",
+  "right": "Hiwassee",
+  "wrong": [
+   "Cumberland",
+   "Holston",
+   "Clinch"
+  ],
+  "fact": "The Benton MacKaye Trail's lowest point, about 765 feet, is at the Hiwassee River in Tennessee.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "benton-mackaye",
+  "q": "In which year was the full Benton MacKaye Trail officially opened?",
+  "right": "2005",
+  "wrong": [
+   "1937",
+   "1968",
+   "1988"
+  ],
+  "fact": "The full Benton MacKaye Trail officially opened on July 16, 2005.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "bartram",
+  "q": "The Bartram Trail honors William Bartram, who was known as what?",
+  "right": "A naturalist and explorer",
+  "wrong": [
+   "A railroad baron",
+   "A Civil War general",
+   "A gold prospector"
+  ],
+  "fact": "The Bartram Trail honors William Bartram, an 18th-century naturalist who explored the Southeast.",
+  "source": "https://en.wikipedia.org/wiki/William_Bartram"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "bartram",
+  "q": "What color are the blazes on the Bartram Trail in Georgia and North Carolina?",
+  "right": "Yellow",
+  "wrong": [
+   "White",
+   "Red",
+   "Green"
+  ],
+  "fact": "The Bartram Trail through the mountains of Georgia and North Carolina is marked with yellow blazes.",
+  "source": "https://blueridgebartram.org/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "bartram",
+  "q": "At which North Carolina bald does the Bartram Trail meet the Appalachian Trail at a stone tower?",
+  "right": "Wayah Bald",
+  "wrong": [
+   "Max Patch",
+   "Round Bald",
+   "Gregory Bald"
+  ],
+  "fact": "The Bartram Trail and the Appalachian Trail meet at Wayah Bald in North Carolina.",
+  "source": "https://en.wikipedia.org/wiki/Bartram_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "bartram",
+  "q": "What is the lowest point of the Bartram Trail in Georgia and North Carolina?",
+  "right": "At the Chattooga River",
+  "wrong": [
+   "At Lake Nantahala",
+   "At Warwoman Dell",
+   "At the Tallulah River"
+  ],
+  "fact": "The Bartram Trail's lowest point, about 1,500 feet, is at the Chattooga River.",
+  "source": "https://en.wikipedia.org/wiki/Bartram_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "bartram",
+  "q": "What nickname did Seminole people in Florida give William Bartram?",
+  "right": "Puc Puggy",
+  "wrong": [
+   "Long Walker",
+   "Leaf Reader",
+   "River Owl"
+  ],
+  "fact": "William Bartram was nicknamed \"Puc Puggy\" by Seminole people during his travels in Florida.",
+  "source": "https://en.wikipedia.org/wiki/William_Bartram"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "bartram",
+  "q": "Which flowering tree, saved by Bartram's seeds, is now gone from the wild?",
+  "right": "The Franklin tree",
+  "wrong": [
+   "The Jefferson pine",
+   "The Washington elm",
+   "The Adams holly"
+  ],
+  "fact": "The Franklin tree is no longer found in the wild. Living trees descend from seeds William Bartram collected.",
+  "source": "https://en.wikipedia.org/wiki/Franklinia"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "foothills",
+  "q": "The Foothills Trail runs between Oconee State Park and which other state park?",
+  "right": "Table Rock",
+  "wrong": [
+   "Caesars Head",
+   "Hunting Island",
+   "Devils Fork"
+  ],
+  "fact": "The Foothills Trail links Table Rock State Park and Oconee State Park along the South Carolina and North Carolina line.",
+  "source": "https://en.wikipedia.org/wiki/Foothills_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "foothills",
+  "q": "What is the highest point in South Carolina, crossed by the Foothills Trail?",
+  "right": "Sassafras Mountain",
+  "wrong": [
+   "Table Rock",
+   "Pinnacle Mountain",
+   "Glassy Mountain"
+  ],
+  "fact": "Sassafras Mountain, 3,554 feet, is the highest point in South Carolina, and the Foothills Trail goes over it.",
+  "source": "https://en.wikipedia.org/wiki/Sassafras_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "foothills",
+  "q": "Which power company built the middle part of the Foothills Trail?",
+  "right": "Duke Power",
+  "wrong": [
+   "Georgia Power",
+   "Alcoa Power",
+   "Dominion Energy"
+  ],
+  "fact": "Duke Power built the middle part of the Foothills Trail as a recreation feature tied to its hydroelectric projects.",
+  "source": "https://en.wikipedia.org/wiki/Foothills_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "foothills",
+  "q": "In which year was the group now called the Foothills Trail Conservancy formed?",
+  "right": "1974",
+  "wrong": [
+   "1934",
+   "1958",
+   "1996"
+  ],
+  "fact": "The Foothills Trail Conservancy began as the Foothills Trail Conference in 1974.",
+  "source": "https://foothillstrail.org/history/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "foothills",
+  "q": "Who built Table Rock State Park, the Foothills Trail's eastern end, in the 1930s?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Duke Power line crews",
+   "Army cavalry troops",
+   "Local lumber companies"
+  ],
+  "fact": "Table Rock State Park in South Carolina was built by the Civilian Conservation Corps and opened in 1938.",
+  "source": "https://en.wikipedia.org/wiki/Table_Rock_State_Park_(South_Carolina)"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "foothills",
+  "q": "The Cherokee name of Lake Jocassee, beside the Foothills Trail, is said to mean what?",
+  "right": "Place of the Lost One",
+  "wrong": [
+   "Mirror of the Sky",
+   "Home of the Trout",
+   "Deep Green Water"
+  ],
+  "fact": "Lake Jocassee, beside the Foothills Trail, takes its name from a Cherokee legend. The name is said to mean \"Place of the Lost One.\"",
+  "source": "https://en.wikipedia.org/wiki/Lake_Jocassee"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "foothills",
+  "q": "Which 1972 film has a scene shot at a site now under Lake Jocassee?",
+  "right": "Deliverance",
+  "wrong": [
+   "The Yearling",
+   "Cold Mountain",
+   "Nell"
+  ],
+  "fact": "A cemetery seen in the 1972 film Deliverance now lies deep under Lake Jocassee, near the Foothills Trail.",
+  "source": "https://en.wikipedia.org/wiki/Lake_Jocassee"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "art-loeb",
+  "q": "The Art Loeb Trail passes the base of which mountain made famous by a novel and film?",
+  "right": "Cold Mountain",
+  "wrong": [
+   "Brokeback Mountain",
+   "Magic Mountain",
+   "Iron Mountain"
+  ],
+  "fact": "North Carolina's Art Loeb Trail passes the foot of Cold Mountain, made famous by a novel and a film.",
+  "source": "https://en.wikipedia.org/wiki/Art_Loeb_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "chattooga",
+  "q": "In which year did the Chattooga River become a national Wild and Scenic River?",
+  "right": "1974",
+  "wrong": [
+   "1924",
+   "1950",
+   "2001"
+  ],
+  "fact": "The Chattooga River, on the line of Georgia and South Carolina, has been a national Wild and Scenic River since 1974.",
+  "source": "https://en.wikipedia.org/wiki/Chattooga_River"
+ }
+]

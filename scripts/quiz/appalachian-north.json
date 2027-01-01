@@ -1,0 +1,2020 @@
+[
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian",
+  "q": "What nickname do hikers give Pennsylvania because its part of the Appalachian Trail is so rocky?",
+  "right": "Rocksylvania",
+  "wrong": [
+   "Stonesylvania",
+   "Boulder State",
+   "The Gravel Mile"
+  ],
+  "fact": "Hikers call Pennsylvania \"Rocksylvania\" for the sharp rocks on the Appalachian Trail, mostly on the ridges north of the Susquehanna River.",
+  "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian",
+  "q": "Which big river does the Appalachian Trail cross at the Clarks Ferry Bridge near Duncannon?",
+  "right": "Susquehanna River",
+  "wrong": [
+   "Schuylkill River",
+   "Juniata River",
+   "Allegheny River"
+  ],
+  "fact": "The Appalachian Trail crosses the Susquehanna River on the Clarks Ferry Bridge in Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -77.0206,
+   40.3939
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian",
+  "q": "What do thru-hikers famously try to eat at Pine Grove Furnace State Park?",
+  "right": "A half gallon of ice cream",
+  "wrong": [
+   "A whole large pizza",
+   "A dozen hot dogs",
+   "A three-pound burger"
+  ],
+  "fact": "Near the middle of the Appalachian Trail, hikers at Pine Grove Furnace, Pennsylvania, try to eat a half gallon of ice cream in one sitting.",
+  "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania",
+  "at": [
+   -77.3047,
+   40.033
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian",
+  "q": "What do hikers get for finishing the half gallon ice cream challenge at Pine Grove Furnace?",
+  "right": "A wooden spoon",
+  "wrong": [
+   "A brass trail tag",
+   "A free trail map",
+   "An embroidered patch"
+  ],
+  "fact": "Hikers who finish the half gallon challenge at Pine Grove Furnace on the Appalachian Trail are awarded a wooden spoon.",
+  "source": "https://en.wikipedia.org/wiki/Pine_Grove_Furnace_State_Park",
+  "at": [
+   -77.3047,
+   40.033
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian",
+  "q": "Which Appalachian Trail milestone is celebrated around Pine Grove Furnace State Park?",
+  "right": "The halfway point",
+  "wrong": [
+   "The northern end",
+   "The highest point",
+   "The lowest point"
+  ],
+  "fact": "Pine Grove Furnace State Park in Pennsylvania is known as the midpoint of the Appalachian Trail.",
+  "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania",
+  "at": [
+   -77.3047,
+   40.033
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian",
+  "q": "The Appalachian Trail Museum at Pine Grove Furnace is housed in what kind of old building?",
+  "right": "A grist mill",
+  "wrong": [
+   "A train depot",
+   "A one-room school",
+   "A fire station"
+  ],
+  "fact": "The Appalachian Trail Museum at Pine Grove Furnace, Pennsylvania, sits in an old grist mill.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_Museum",
+  "at": [
+   -77.3047,
+   40.033
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian",
+  "q": "In what year did the Appalachian Trail Museum open in Pennsylvania?",
+  "right": "2010",
+  "wrong": [
+   "1976",
+   "1992",
+   "2019"
+  ],
+  "fact": "The Appalachian Trail Museum opened in 2010 at Pine Grove Furnace State Park, the first museum in the US devoted to a hiking trail.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_Museum",
+  "at": [
+   -77.3047,
+   40.033
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian",
+  "q": "When the trail was finished in 1937, which Pennsylvania high spot was its halfway point?",
+  "right": "Center Point Knob",
+  "wrong": [
+   "Table Rock",
+   "Bake Oven Knob",
+   "Wolf Rocks"
+  ],
+  "fact": "Center Point Knob in Pennsylvania marked the original halfway point of the Appalachian Trail in 1937.",
+  "source": "https://n2backpacking.com/hikes/pennsylvania/center-point-knob/"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "appalachian",
+  "q": "On Pennsylvania game lands, what must hikers wear from November 15 to December 15?",
+  "right": "Fluorescent orange",
+  "wrong": [
+   "A bear bell",
+   "A headlamp",
+   "Reflective yellow shoes"
+  ],
+  "fact": "In Pennsylvania, hikers on game lands must wear fluorescent orange from November 15 to December 15, which covers much of the A.T. north of the Cumberland Valley.",
+  "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian",
+  "q": "Hawk Mountain, next to the trail, became a sanctuary in 1934 to stop what?",
+  "right": "The shooting of hawks",
+  "wrong": [
+   "Strip mining for coal",
+   "Logging of old pines",
+   "A dam on the river"
+  ],
+  "fact": "Hawk Mountain in Pennsylvania was once a popular place to shoot hawks. It became a sanctuary in 1934.",
+  "source": "https://en.wikipedia.org/wiki/Hawk_Mountain_Sanctuary",
+  "at": [
+   -75.9922,
+   40.6408
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian",
+  "q": "Which conservationist leased Hawk Mountain in 1934 and hired wardens to keep hunters away?",
+  "right": "Rosalie Edge",
+  "wrong": [
+   "Rachel Carson",
+   "Mira Lloyd Dock",
+   "Margaret Mead"
+  ],
+  "fact": "Rosalie Edge leased land on Pennsylvania's Hawk Mountain in 1934 and hired wardens to protect the hawks.",
+  "source": "https://en.wikipedia.org/wiki/Hawk_Mountain_Sanctuary",
+  "at": [
+   -75.9922,
+   40.6408
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian",
+  "q": "The bare slopes at Lehigh Gap near Palmerton were damaged mainly by pollution from what?",
+  "right": "Zinc smelting",
+  "wrong": [
+   "Paper making",
+   "Leather tanning",
+   "Oil refining"
+  ],
+  "fact": "At Lehigh Gap, the Appalachian Trail crosses land damaged by zinc smelting that has been replanted as part of a Superfund cleanup.",
+  "source": "https://www.nps.gov/appa/learn/management/upload/May-2010-LehighGapProject-FactSheet.pdf",
+  "at": [
+   -75.6083,
+   40.7767
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian",
+  "q": "At which landmark on a river does the Appalachian Trail leave Pennsylvania for New Jersey?",
+  "right": "Delaware Water Gap",
+  "wrong": [
+   "Lehigh Gap",
+   "Harpers Ferry",
+   "Bear Mountain"
+  ],
+  "fact": "The Appalachian Trail leaves Pennsylvania at the Delaware Water Gap and enters New Jersey.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -75.1199,
+   40.9677
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian",
+  "q": "About how many miles of the Appalachian Trail are in Pennsylvania?",
+  "right": "About 230",
+  "wrong": [
+   "About 60",
+   "About 120",
+   "About 550"
+  ],
+  "fact": "Pennsylvania has about 230 miles of the Appalachian Trail, from Pen Mar to the Delaware Water Gap.",
+  "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-nj",
+  "q": "How do Appalachian Trail hikers cross the Delaware River into New Jersey?",
+  "right": "On a walkway of the I-80 bridge",
+  "wrong": [
+   "By a hiker canoe ferry",
+   "Through a rail tunnel",
+   "By wading at a shallow ford"
+  ],
+  "fact": "Appalachian Trail hikers cross the Delaware River on a walkway along the Interstate 80 bridge.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail",
+  "at": [
+   -75.1199,
+   40.9677
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-nj",
+  "q": "Which two mountains face each other across the Delaware Water Gap?",
+  "right": "Mount Tammany and Mount Minsi",
+  "wrong": [
+   "Mount Everett and Mount Race",
+   "Killington and Pico",
+   "Old Speck and Baldpate"
+  ],
+  "fact": "Mount Tammany in New Jersey and Mount Minsi in Pennsylvania face each other across the Delaware Water Gap.",
+  "source": "https://en.wikipedia.org/wiki/Delaware_Water_Gap",
+  "at": [
+   -75.1199,
+   40.9677
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-nj",
+  "q": "What formed Sunfish Pond, beside the Appalachian Trail in New Jersey?",
+  "right": "An Ice Age glacier",
+  "wrong": [
+   "A beaver dam",
+   "An old quarry",
+   "A meteor strike"
+  ],
+  "fact": "Sunfish Pond, on the Appalachian Trail in New Jersey, was carved during the last Ice Age.",
+  "source": "https://en.wikipedia.org/wiki/Sunfish_Pond",
+  "at": [
+   -75.0731,
+   41.0028
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-nj",
+  "q": "A 1965 plan threatened to flood Sunfish Pond for what purpose?",
+  "right": "A power company reservoir",
+  "wrong": [
+   "A new ski resort lake",
+   "A fish hatchery",
+   "A canal for coal barges"
+  ],
+  "fact": "Protest hikes helped save New Jersey's Sunfish Pond from a 1965 plan to turn it into a power company reservoir.",
+  "source": "https://en.wikipedia.org/wiki/Sunfish_Pond",
+  "at": [
+   -75.0731,
+   41.0028
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian-nj",
+  "q": "Which Supreme Court Justice joined a 1967 hike to help save Sunfish Pond?",
+  "right": "William O. Douglas",
+  "wrong": [
+   "Earl Warren",
+   "Hugo Black",
+   "Thurgood Marshall"
+  ],
+  "fact": "Justice William O. Douglas joined more than a thousand people on a 1967 hike to New Jersey's Sunfish Pond.",
+  "source": "https://en.wikipedia.org/wiki/Sunfish_Pond",
+  "at": [
+   -75.0731,
+   41.0028
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-nj",
+  "q": "What is the highest point in New Jersey, reached by a side trail from the A.T.?",
+  "right": "High Point",
+  "wrong": [
+   "Mount Tammany",
+   "Bearfort Peak",
+   "Sunrise Mountain"
+  ],
+  "fact": "High Point, 1,803 feet, is New Jersey's highest spot, a short side trip from the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Kittatinny_Mountain",
+  "at": [
+   -74.6616,
+   41.321
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-nj",
+  "q": "What kind of structure stands on top of High Point in New Jersey?",
+  "right": "A tall stone obelisk",
+  "wrong": [
+   "A lighthouse",
+   "A domed observatory",
+   "A wooden windmill"
+  ],
+  "fact": "A 220-foot obelisk, finished in 1930 as a war memorial, stands at High Point, New Jersey, near the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/High_Point_(New_Jersey)",
+  "at": [
+   -74.6616,
+   41.321
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-nj",
+  "q": "The name Kittatinny, for New Jersey's long trail ridge, comes from which language?",
+  "right": "Lenape",
+  "wrong": [
+   "Dutch",
+   "Welsh",
+   "Swedish"
+  ],
+  "fact": "Kittatinny, the ridge the Appalachian Trail follows in New Jersey, comes from a Lenape word for endless hill or great mountain.",
+  "source": "https://en.wikipedia.org/wiki/Kittatinny_Mountain"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-nj",
+  "q": "New Jersey's Kittatinny Mountain is called what once it crosses into Pennsylvania?",
+  "right": "Blue Mountain",
+  "wrong": [
+   "South Mountain",
+   "Peters Mountain",
+   "Tuscarora Mountain"
+  ],
+  "fact": "New Jersey's Kittatinny Mountain continues into Pennsylvania as Blue Mountain.",
+  "source": "https://en.wikipedia.org/wiki/Kittatinny_Mountain",
+  "at": [
+   -75.1199,
+   40.9677
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "appalachian-nj",
+  "q": "What do New Jersey's Appalachian Trail shelters have to keep food from bears?",
+  "right": "Metal bear boxes",
+  "wrong": [
+   "Electric fences",
+   "Underground cellars",
+   "Guard dogs"
+  ],
+  "fact": "Appalachian Trail shelters in New Jersey have metal bear-proof food boxes.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-ny",
+  "q": "Which river does the Appalachian Trail cross on the Bear Mountain Bridge?",
+  "right": "Hudson River",
+  "wrong": [
+   "East River",
+   "Mohawk River",
+   "Delaware River"
+  ],
+  "fact": "The Appalachian Trail crosses the Hudson River on the Bear Mountain Bridge in New York.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -73.9803,
+   41.32
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-ny",
+  "q": "The lowest point of the whole Appalachian Trail is inside what New York attraction?",
+  "right": "A zoo",
+  "wrong": [
+   "A cave",
+   "A canal lock",
+   "A botanical garden"
+  ],
+  "fact": "The lowest point on the Appalachian Trail, 124 feet, is in the Bear Mountain zoo in New York.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -73.9803,
+   41.32
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-ny",
+  "q": "The first section built for the Appalachian Trail, in 1923, was in which New York area?",
+  "right": "Bear Mountain",
+  "wrong": [
+   "The Catskills",
+   "The Adirondacks",
+   "Niagara Gorge"
+  ],
+  "fact": "The first section built for the Appalachian Trail opened in 1923 at Bear Mountain, New York.",
+  "source": "https://appalachiantrail.org/home/explore-the-trail/explore-by-state/new-york",
+  "at": [
+   -73.9803,
+   41.32
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-ny",
+  "q": "From parts of Harriman State Park, A.T. hikers can see the skyline of which city?",
+  "right": "New York City",
+  "wrong": [
+   "Boston",
+   "Philadelphia",
+   "Hartford"
+  ],
+  "fact": "From the Appalachian Trail in New York's Harriman State Park, hikers can see the Manhattan skyline in the distance.",
+  "source": "https://appalachiantrail.org/home/explore-the-trail/explore-by-state/new-york"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-ny",
+  "q": "What is the name of the very narrow rock crack the A.T. goes through in Harriman State Park?",
+  "right": "The Lemon Squeezer",
+  "wrong": [
+   "The Fat Man's Pinch",
+   "The Needle's Eye",
+   "The Sardine Can"
+  ],
+  "fact": "The Lemon Squeezer is a tight rock passage on the Appalachian Trail in Harriman State Park, New York.",
+  "source": "https://www.njhiking.com/best-hikes-lemon-squeezer-appalachian-trail/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-ny",
+  "q": "Near Pawling, New York, what unusual stop sits right on the Appalachian Trail?",
+  "right": "A train station",
+  "wrong": [
+   "A ferry terminal",
+   "A drive-in theater",
+   "A subway entrance"
+  ],
+  "fact": "The Appalachian Trail near Pawling, New York, has its own train stop with service to New York City.",
+  "source": "https://appalachiantrail.org/home/explore-the-trail/explore-by-state/new-york"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-ny",
+  "q": "What is the highest point of the Appalachian Trail in New York?",
+  "right": "Prospect Rock",
+  "wrong": [
+   "Slide Mountain",
+   "Storm King",
+   "Anthony's Nose"
+  ],
+  "fact": "Prospect Rock, about 1,433 feet, is the highest point of the Appalachian Trail in New York.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-ct",
+  "q": "What is the highest peak the Appalachian Trail crosses in Connecticut?",
+  "right": "Bear Mountain",
+  "wrong": [
+   "Lions Head",
+   "Talcott Mountain",
+   "Sleeping Giant"
+  ],
+  "fact": "Bear Mountain, about 2,316 feet, is the highest summit on the Appalachian Trail in Connecticut.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Mountain_(Connecticut)",
+  "at": [
+   -73.4545,
+   42.0449
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-ct",
+  "q": "Connecticut's highest ground is not a summit but a spot on the slope of which mountain?",
+  "right": "Mount Frissell",
+  "wrong": [
+   "Mount Greylock",
+   "Mount Everett",
+   "Mount Race"
+  ],
+  "fact": "Connecticut's highest point is on the south slope of Mount Frissell, whose summit is in Massachusetts.",
+  "source": "https://en.wikipedia.org/wiki/Bear_Mountain_(Connecticut)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-ct",
+  "q": "Which river valley does the Appalachian Trail run beside in Connecticut?",
+  "right": "Housatonic",
+  "wrong": [
+   "Naugatuck",
+   "Farmington",
+   "Quinebaug"
+  ],
+  "fact": "In Connecticut the Appalachian Trail runs along the ridges and banks of the Housatonic River valley.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-ct",
+  "q": "Which farmer from Sherman mapped and blazed the first Appalachian Trail route in Connecticut?",
+  "right": "Ned Anderson",
+  "wrong": [
+   "Arthur Comey",
+   "Raymond Torrey",
+   "Frank Place"
+  ],
+  "fact": "Ned Anderson, a farmer from Sherman, mapped and blazed Connecticut's first Appalachian Trail route from 1929 to 1933.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-ma",
+  "q": "What is the highest mountain in Massachusetts, crossed by the Appalachian Trail?",
+  "right": "Mount Greylock",
+  "wrong": [
+   "Mount Wachusett",
+   "Mount Tom",
+   "Mount Monadnock"
+  ],
+  "fact": "The Appalachian Trail crosses Mount Greylock, about 3,490 feet, the highest point in Massachusetts.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Greylock",
+  "at": [
+   -73.166,
+   42.6373
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-ma",
+  "q": "The tower on top of Mount Greylock is a memorial to whom?",
+  "right": "War veterans",
+  "wrong": [
+   "Lost sailors",
+   "Early pilots",
+   "Mill workers"
+  ],
+  "fact": "The tower on Mount Greylock, finished in 1932, is the Massachusetts Veterans War Memorial Tower.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Greylock",
+  "at": [
+   -73.166,
+   42.6373
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-ma",
+  "q": "Which Moby-Dick author is said to have drawn on Mount Greylock's snowy shape?",
+  "right": "Herman Melville",
+  "wrong": [
+   "Nathaniel Hawthorne",
+   "Mark Twain",
+   "Jack London"
+  ],
+  "fact": "Herman Melville is said to have drawn on the snowy shape of Mount Greylock for Moby-Dick.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Greylock",
+  "at": [
+   -73.166,
+   42.6373
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-ma",
+  "q": "What is the name of the famous ski trail cut on Mount Greylock in 1934?",
+  "right": "Thunderbolt",
+  "wrong": [
+   "Nose Dive",
+   "Lightning Bolt",
+   "Wildcat Run"
+  ],
+  "fact": "The Thunderbolt ski trail on Mount Greylock was cut by the Civilian Conservation Corps in 1934.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Greylock",
+  "at": [
+   -73.166,
+   42.6373
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-ma",
+  "q": "Which 19th-century writer spent a night on Mount Greylock in 1844 and wrote about it?",
+  "right": "Henry David Thoreau",
+  "wrong": [
+   "Ralph Waldo Emerson",
+   "Walt Whitman",
+   "Washington Irving"
+  ],
+  "fact": "Henry David Thoreau spent a night on Mount Greylock in July 1844.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Greylock",
+  "at": [
+   -73.166,
+   42.6373
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-ma",
+  "q": "What breakfast do caretakers cook for A.T. hikers at the Upper Goose Pond cabin?",
+  "right": "Pancakes",
+  "wrong": [
+   "Omelets",
+   "Waffles and bacon",
+   "Oatmeal with maple"
+  ],
+  "fact": "At the Upper Goose Pond cabin in Massachusetts, volunteer caretakers serve Appalachian Trail hikers pancakes in season.",
+  "source": "https://westernmasshilltownhikers.com/2024/06/19/upper-goose-pond-caretaker-john-purbrick"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-ma",
+  "q": "Mount Everett, on the A.T. in southern Massachusetts, is the top peak of which small range?",
+  "right": "Taconic Mountains",
+  "wrong": [
+   "Hoosac Range",
+   "Holyoke Range",
+   "Green Mountains"
+  ],
+  "fact": "Mount Everett, about 2,600 feet, is the highest peak of the southern Taconic Mountains and is crossed by the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -73.4325,
+   42.1019
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-ma",
+  "q": "The Appalachian Trail in Massachusetts runs through which hill region?",
+  "right": "The Berkshires",
+  "wrong": [
+   "Cape Cod",
+   "The North Shore",
+   "The Blue Hills"
+  ],
+  "fact": "All of the Appalachian Trail in Massachusetts lies in Berkshire County.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-vt",
+  "q": "Which older long trail shares its route with the A.T. in southern Vermont?",
+  "right": "The Long Trail",
+  "wrong": [
+   "The Colorado Trail",
+   "The Long Path",
+   "The Superior Trail"
+  ],
+  "fact": "The Appalachian Trail and Vermont's Long Trail share about 100 miles in the south of the state.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-vt",
+  "q": "Vermont's part of the Appalachian Trail runs through which mountains?",
+  "right": "Green Mountains",
+  "wrong": [
+   "White Mountains",
+   "Catskill Mountains",
+   "Blue Ridge"
+  ],
+  "fact": "The Appalachian Trail follows the Green Mountains through southern Vermont.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-vt",
+  "q": "On which Vermont mountain did James P. Taylor dream up the Long Trail in 1909?",
+  "right": "Stratton Mountain",
+  "wrong": [
+   "Camel's Hump",
+   "Mount Mansfield",
+   "Jay Peak"
+  ],
+  "fact": "James P. Taylor conceived Vermont's Long Trail on Stratton Mountain in 1909.",
+  "source": "https://en.wikipedia.org/wiki/Stratton_Mountain_(Vermont)",
+  "at": [
+   -72.9252,
+   43.0862
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "Which club was formed in 1910 to build Vermont's Long Trail?",
+  "right": "Green Mountain Club",
+  "wrong": [
+   "Vermont Alpine Club",
+   "Catamount Trail Club",
+   "Champlain Hikers Union"
+  ],
+  "fact": "The Green Mountain Club was founded in 1910 to build and care for Vermont's Long Trail.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "long-trail",
+  "q": "Who was the schoolmaster that first proposed Vermont's Long Trail?",
+  "right": "James P. Taylor",
+  "wrong": [
+   "Will Monroe",
+   "Louis Paris",
+   "Clarence Cowles"
+  ],
+  "fact": "James P. Taylor, an assistant headmaster at Vermont Academy, proposed the Long Trail in 1909.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-vt",
+  "q": "In Killington, what name marks where the A.T. and Long Trail split?",
+  "right": "Maine Junction",
+  "wrong": [
+   "Canada Corners",
+   "Boston Fork",
+   "Hanover Gate"
+  ],
+  "fact": "At Maine Junction in Killington, Vermont, the Appalachian Trail leaves the Long Trail and turns east.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail",
+  "at": [
+   -72.8201,
+   43.6045
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-vt",
+  "q": "Which river do northbound A.T. hikers cross to get from Vermont into New Hampshire?",
+  "right": "Connecticut River",
+  "wrong": [
+   "Merrimack River",
+   "Winooski River",
+   "Saco River"
+  ],
+  "fact": "The Appalachian Trail crosses the Connecticut River from Norwich, Vermont, into Hanover, New Hampshire.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail_by_state",
+  "at": [
+   -72.1911,
+   43.7156
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-nh",
+  "q": "The Appalachian Trail crosses which famous mountains in New Hampshire?",
+  "right": "White Mountains",
+  "wrong": [
+   "Green Mountains",
+   "Adirondacks",
+   "Smoky Mountains"
+  ],
+  "fact": "In New Hampshire the Appalachian Trail runs through the White Mountains.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/new-hampshire/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-nh",
+  "q": "What is the highest peak in the northeastern United States?",
+  "right": "Mount Washington",
+  "wrong": [
+   "Mount Marcy",
+   "Katahdin",
+   "Mount Mansfield"
+  ],
+  "fact": "Mount Washington in New Hampshire, about 6,288 feet, is the highest peak in the Northeast.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-nh",
+  "q": "Mount Washington is famous for measuring an extreme gust of what, in 1934?",
+  "right": "Wind",
+  "wrong": [
+   "Snowfall",
+   "Rain",
+   "Hail"
+  ],
+  "fact": "On April 12, 1934, the summit of Mount Washington recorded a wind gust of 231 miles per hour.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-nh",
+  "q": "How fast was the famous 1934 wind gust on Mount Washington?",
+  "right": "231 mph",
+  "wrong": [
+   "131 mph",
+   "181 mph",
+   "331 mph"
+  ],
+  "fact": "Mount Washington's 231 mph gust of 1934 was the world record until 1996.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-nh",
+  "q": "What kind of railway has carried riders up Mount Washington since 1869?",
+  "right": "A cog railway",
+  "wrong": [
+   "A cable car line",
+   "A narrow mine train",
+   "A monorail"
+  ],
+  "fact": "The Mount Washington Cog Railway has carried riders to the summit since 1869.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-nh",
+  "q": "Which opened first on Mount Washington, and when?",
+  "right": "The Auto Road, in 1861",
+  "wrong": [
+   "The Cog Railway, in 1850",
+   "The observatory, in 1855",
+   "A cable car, in 1860"
+  ],
+  "fact": "The road up Mount Washington opened in 1861, eight years before the Cog Railway.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-nh",
+  "q": "Who claimed the first recorded climb of Mount Washington, in 1642?",
+  "right": "Darby Field",
+  "wrong": [
+   "Ethan Allen Crawford",
+   "Captain John Smith",
+   "Charles Turner Jr."
+  ],
+  "fact": "Darby Field claimed the first recorded climb of Mount Washington in June 1642.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Washington",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-nh",
+  "q": "Which historic path, often called America's oldest maintained hiking trail, carries the A.T.?",
+  "right": "Crawford Path",
+  "wrong": [
+   "Boott Spur Trail",
+   "Lion Head Trail",
+   "Tuckerman Path"
+  ],
+  "fact": "The Appalachian Trail follows part of the Crawford Path below Mount Washington, considered the oldest maintained hiking path in the country.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/new-hampshire/",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "appalachian-nh",
+  "q": "Which state has the most miles of the Appalachian Trail above treeline?",
+  "right": "New Hampshire",
+  "wrong": [
+   "Vermont",
+   "North Carolina",
+   "Massachusetts"
+  ],
+  "fact": "New Hampshire has about 15 miles of the Appalachian Trail above treeline, more than any other trail state.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/new-hampshire/"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "appalachian-nh",
+  "q": "The peaks of New Hampshire's Presidential Range are mostly named for whom?",
+  "right": "US presidents",
+  "wrong": [
+   "Early mountain guides",
+   "Colonial governors",
+   "Revolutionary spies"
+  ],
+  "fact": "The Presidential Range has peaks named for Washington, Adams, Jefferson, Madison and others.",
+  "source": "https://en.wikipedia.org/wiki/Presidential_Range",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-nh",
+  "q": "What is the second-highest peak of the Presidential Range?",
+  "right": "Mount Adams",
+  "wrong": [
+   "Mount Jefferson",
+   "Mount Monroe",
+   "Mount Madison"
+  ],
+  "fact": "Mount Adams, about 5,793 feet, is the second-highest peak in New Hampshire's Presidential Range.",
+  "source": "https://en.wikipedia.org/wiki/Presidential_Range"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "appalachian-nh",
+  "q": "About how long is a Presidential Traverse over the major peaks of the range?",
+  "right": "About 19 miles",
+  "wrong": [
+   "About 7 miles",
+   "About 35 miles",
+   "About 50 miles"
+  ],
+  "fact": "A Presidential Traverse in New Hampshire covers roughly 19 miles and more than 8,500 feet of climbing.",
+  "source": "https://en.wikipedia.org/wiki/Presidential_Range",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-nh",
+  "q": "What are the Appalachian Mountain Club's White Mountain lodges for hikers called?",
+  "right": "Huts",
+  "wrong": [
+   "Hostels",
+   "Yurts",
+   "Chalets"
+  ],
+  "fact": "The Appalachian Mountain Club runs a chain of huts for hikers in New Hampshire's White Mountains.",
+  "source": "https://en.wikipedia.org/wiki/High_Huts_of_the_White_Mountains"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-nh",
+  "q": "What nickname is given to the crews who staff the AMC's White Mountain huts?",
+  "right": "The croo",
+  "wrong": [
+   "The pack",
+   "The posse",
+   "The den"
+  ],
+  "fact": "The young staff of the AMC huts in New Hampshire are known as the croo.",
+  "source": "https://en.wikipedia.org/wiki/High_Huts_of_the_White_Mountains"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-nh",
+  "q": "Which is the highest of the AMC huts in the White Mountains?",
+  "right": "Lakes of the Clouds",
+  "wrong": [
+   "Zealand Falls",
+   "Carter Notch",
+   "Lonesome Lake"
+  ],
+  "fact": "Lakes of the Clouds, about 5,000 feet up near Mount Washington, is the highest AMC hut.",
+  "source": "https://en.wikipedia.org/wiki/High_Huts_of_the_White_Mountains",
+  "at": [
+   -71.3033,
+   44.2705
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "appalachian-nh",
+  "q": "Which college's Outing Club looks after a long stretch of the A.T. near Hanover?",
+  "right": "Dartmouth",
+  "wrong": [
+   "Middlebury",
+   "Bowdoin",
+   "Williams"
+  ],
+  "fact": "The Dartmouth Outing Club maintains about 54 miles of the Appalachian Trail in New Hampshire.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/new-hampshire/",
+  "at": [
+   -72.1911,
+   43.7156
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-nh",
+  "q": "Heading north, which mountain is the Appalachian Trail's first alpine environment?",
+  "right": "Mount Moosilauke",
+  "wrong": [
+   "Mount Washington",
+   "Mount Lafayette",
+   "Bigelow Mountain"
+  ],
+  "fact": "For northbound hikers, Mount Moosilauke in New Hampshire is the first alpine environment on the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail",
+  "at": [
+   -71.8309,
+   44.0245
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-nh",
+  "q": "The Abenaki-derived name Moosilauke is most often translated as what?",
+  "right": "Bald place",
+  "wrong": [
+   "Great river",
+   "Home of moose",
+   "Cloud maker"
+  ],
+  "fact": "Moosilauke, the name of a New Hampshire mountain on the Appalachian Trail, is most often translated as bald place.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Moosilauke",
+  "at": [
+   -71.8309,
+   44.0245
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "appalachian-nh",
+  "q": "What is the highest summit on Franconia Ridge?",
+  "right": "Mount Lafayette",
+  "wrong": [
+   "Mount Lincoln",
+   "Mount Flume",
+   "Mount Liberty"
+  ],
+  "fact": "Mount Lafayette, about 5,249 feet, is the highest point of the Franconia Range in New Hampshire.",
+  "source": "https://en.wikipedia.org/wiki/Franconia_Ridge",
+  "at": [
+   -71.6444,
+   44.1607
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "Which mountain is the northern end of the Appalachian Trail?",
+  "right": "Katahdin",
+  "wrong": [
+   "Mount Washington",
+   "Cadillac Mountain",
+   "Sugarloaf"
+  ],
+  "fact": "The Appalachian Trail ends in the north on Katahdin, Maine's highest mountain.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "appalachian-me",
+  "q": "What is the name of the summit where the Appalachian Trail ends?",
+  "right": "Baxter Peak",
+  "wrong": [
+   "Avery Peak",
+   "Pamola Peak",
+   "Hamlin Peak"
+  ],
+  "fact": "Baxter Peak, the highest point of Katahdin, is the northern end of the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "appalachian-me",
+  "q": "The Penobscot name Katahdin is usually translated as what?",
+  "right": "Greatest mountain",
+  "wrong": [
+   "Sleeping bear",
+   "Place of snow",
+   "Home of the sun"
+  ],
+  "fact": "Katahdin, where the Appalachian Trail ends in Maine, comes from a Penobscot name meaning greatest mountain.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "What is the narrow ridge between Pamola Peak and Baxter Peak called?",
+  "right": "The Knife Edge",
+  "wrong": [
+   "The Razorback",
+   "The Dragon's Spine",
+   "The Catwalk"
+  ],
+  "fact": "The Knife Edge is a thin, exposed ridge linking Pamola Peak and Baxter Peak on Katahdin.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-me",
+  "q": "In Penobscot tradition, what is Pamola, who was said to live on Katahdin?",
+  "right": "A storm god",
+  "wrong": [
+   "A river serpent",
+   "A giant bear",
+   "A trickster fox"
+  ],
+  "fact": "Pamola, a storm god in Native tradition, was said to live on Maine's Katahdin, and a peak there bears the name.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "Which writer climbed toward Katahdin's summit in the 1840s and called it 'Ktaadn'?",
+  "right": "Henry David Thoreau",
+  "wrong": [
+   "John Muir",
+   "Henry W. Longfellow",
+   "James Fenimore Cooper"
+  ],
+  "fact": "Henry David Thoreau climbed Katahdin in the 1840s and wrote about it as Ktaadn in The Maine Woods.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "In what year did surveyors make the first recorded climb of Katahdin?",
+  "right": "1804",
+  "wrong": [
+   "1642",
+   "1869",
+   "1921"
+  ],
+  "fact": "Massachusetts surveyors, including Charles Turner Jr., made the first recorded climb of Katahdin in August 1804.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Katahdin",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "Baxter State Park is named for which former Maine governor who gave the land?",
+  "right": "Percival Baxter",
+  "wrong": [
+   "Joshua Chamberlain",
+   "Hannibal Hamlin",
+   "Owen Brewster"
+  ],
+  "fact": "Former Governor Percival Baxter bought the land around Katahdin and gave it to the people of Maine.",
+  "source": "https://en.wikipedia.org/wiki/Percival_P._Baxter",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "Percival Baxter gave Katahdin's land on the condition that it be kept how?",
+  "right": "Forever wild",
+  "wrong": [
+   "Open to logging",
+   "Free of all hikers",
+   "Ready for ski lifts"
+  ],
+  "fact": "Percival Baxter gave Maine the land around Katahdin on the condition that it stay forever wild.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "From which company did Percival Baxter buy his first Katahdin land in 1930?",
+  "right": "Great Northern Paper",
+  "wrong": [
+   "Bangor Granite",
+   "Penobscot Railroad",
+   "Boston Ice"
+  ],
+  "fact": "In 1930 Percival Baxter bought about 6,000 acres around Katahdin from the Great Northern Paper Company.",
+  "source": "https://en.wikipedia.org/wiki/Percival_P._Baxter",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "appalachian-me",
+  "q": "Which popular hiking companion is not allowed in Baxter State Park?",
+  "right": "Dogs",
+  "wrong": [
+   "Children",
+   "Trekking poles",
+   "Cameras"
+  ],
+  "fact": "Dogs are not allowed in Maine's Baxter State Park, home of the Appalachian Trail's northern end.",
+  "source": "https://www.nps.gov/appa/planyourvisit/pets.htm",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "appalachian-me",
+  "q": "What must long-distance A.T. hikers get before climbing Katahdin from the trail?",
+  "right": "A free permit card",
+  "wrong": [
+   "A climbing license",
+   "A paid summit ticket",
+   "A guide's signature"
+  ],
+  "fact": "Long-distance Appalachian Trail hikers need a free permit card, picked up in person, before climbing Katahdin.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-me",
+  "q": "What is Baxter State Park's campsite for long-distance A.T. hikers called?",
+  "right": "The Birches",
+  "wrong": [
+   "The Pines",
+   "The Maples",
+   "The Hemlocks"
+  ],
+  "fact": "The Birches is the Baxter State Park campsite set aside for long-distance Appalachian Trail hikers in Maine.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "What is the remote stretch of the A.T. south of Baxter State Park called?",
+  "right": "100-Mile Wilderness",
+  "wrong": [
+   "The Great Empty Quarter",
+   "The Lonely Fifty",
+   "The Moose Barrens"
+  ],
+  "fact": "The 100-Mile Wilderness is the most remote part of the Appalachian Trail, just south of Maine's Baxter State Park.",
+  "source": "https://en.wikipedia.org/wiki/Hundred-Mile_Wilderness"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "Which town is the southern gateway to Maine's 100-Mile Wilderness?",
+  "right": "Monson",
+  "wrong": [
+   "Rangeley",
+   "Bethel",
+   "Millinocket"
+  ],
+  "fact": "The 100-Mile Wilderness on the Appalachian Trail starts near the town of Monson, Maine.",
+  "source": "https://en.wikipedia.org/wiki/Hundred-Mile_Wilderness",
+  "at": [
+   -69.5011,
+   45.2869
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "appalachian-me",
+  "q": "What is the highest point in the 100-Mile Wilderness?",
+  "right": "White Cap Mountain",
+  "wrong": [
+   "Old Speck",
+   "Saddleback",
+   "Barren Mountain"
+  ],
+  "fact": "White Cap Mountain, about 3,650 feet, is the high point of Maine's 100-Mile Wilderness.",
+  "source": "https://en.wikipedia.org/wiki/Hundred-Mile_Wilderness"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "appalachian-me",
+  "q": "Which large antlered animal are A.T. hikers more likely to see in Maine?",
+  "right": "Moose",
+  "wrong": [
+   "Elk",
+   "Caribou",
+   "Bison"
+  ],
+  "fact": "Maine's stretch of the Appalachian Trail is known for moose and loons.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "How does the official A.T. route cross the wide Kennebec River?",
+  "right": "By canoe ferry",
+  "wrong": [
+   "By suspension bridge",
+   "By a chain of rocks",
+   "By zip line"
+  ],
+  "fact": "The official Appalachian Trail crossing of the Kennebec River in Maine is a free canoe ferry run in hiking season.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/",
+  "at": [
+   -69.99,
+   45.2339
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "appalachian-me",
+  "q": "What trail marking appears inside the Kennebec River ferry canoe?",
+  "right": "A white blaze",
+  "wrong": [
+   "A blue blaze",
+   "A moose stencil",
+   "A red arrow"
+  ],
+  "fact": "The Kennebec River ferry canoe carries a white blaze, making the boat ride part of the Appalachian Trail.",
+  "source": "https://bangordailynews.com/2016/10/13/outdoors/new-appalachian-trail-ferryman-helps-take-hikers-across-dangerous-river",
+  "at": [
+   -69.99,
+   45.2339
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "appalachian-me",
+  "q": "Which boulder-filled gap in western Maine is called the A.T.'s hardest mile?",
+  "right": "Mahoosuc Notch",
+  "wrong": [
+   "Grafton Notch",
+   "Pinkham Notch",
+   "Crawford Notch"
+  ],
+  "fact": "Mahoosuc Notch in Maine is a jumble of boulders often called the hardest or slowest mile of the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Mahoosuc_Notch"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "appalachian-me",
+  "q": "What can hikers find under the boulders of Mahoosuc Notch even in July?",
+  "right": "Ice",
+  "wrong": [
+   "Warm springs",
+   "Glowworms",
+   "Quicksand"
+  ],
+  "fact": "Pockets of ice can linger under the boulders of Mahoosuc Notch, on the Appalachian Trail in Maine, into July.",
+  "source": "https://en.wikipedia.org/wiki/Mahoosuc_Notch"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "Bigelow Mountain is named for an officer who climbed it during whose 1775 march?",
+  "right": "Benedict Arnold",
+  "wrong": [
+   "George Rogers Clark",
+   "Henry Knox",
+   "Ethan Allen"
+  ],
+  "fact": "Maine's Bigelow Mountain is named for Major Timothy Bigelow, who climbed it in 1775 on Benedict Arnold's march to Canada.",
+  "source": "https://en.wikipedia.org/wiki/Bigelow_Mountain",
+  "at": [
+   -70.2879,
+   45.1468
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "The Bigelow Preserve was created in 1976 in response to plans for what?",
+  "right": "A huge ski resort",
+  "wrong": [
+   "A nuclear power plant",
+   "A paper mill",
+   "A military range"
+  ],
+  "fact": "Maine's Bigelow Preserve was created in 1976 after plans for a massive ski resort on the mountain.",
+  "source": "https://en.wikipedia.org/wiki/Bigelow_Mountain",
+  "at": [
+   -70.2879,
+   45.1468
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian-me",
+  "q": "A peak on Bigelow Mountain honors which Maine-born trail leader?",
+  "right": "Myron Avery",
+  "wrong": [
+   "Arthur Perkins",
+   "Clarence Stein",
+   "Harvey Broome"
+  ],
+  "fact": "Avery Peak on Bigelow Mountain honors Myron Avery of Lubec, Maine, a longtime leader of the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Myron_Avery",
+  "at": [
+   -70.2879,
+   45.1468
+  ]
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "appalachian-me",
+  "q": "Which all-volunteer club, organized in 1935, manages the A.T. across Maine?",
+  "right": "Maine A.T. Club",
+  "wrong": [
+   "Katahdin Iron Club",
+   "Penobscot Paddle Club",
+   "Pine Tree Alpine Club"
+  ],
+  "fact": "The Maine Appalachian Trail Club, organized in 1935, looks after the Appalachian Trail in Maine with volunteers.",
+  "source": "https://appalachiantrail.org/explore/explore-by-state/maine/"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "appalachian",
+  "q": "Who is credited as the first person to report hiking the whole A.T. in one trip, in 1948?",
+  "right": "Earl Shaffer",
+  "wrong": [
+   "John Muir",
+   "Bill Bryson",
+   "Daniel Boone"
+  ],
+  "fact": "Earl Shaffer of York, Pennsylvania, hiked the Appalachian Trail in one trip in 1948, the first to report doing so.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian",
+  "q": "What did Earl Shaffer say he wanted to walk out of his system in 1948?",
+  "right": "The war",
+  "wrong": [
+   "City noise",
+   "A bad fever",
+   "His office job"
+  ],
+  "fact": "Earl Shaffer, a World War II veteran, said he hiked the Appalachian Trail in 1948 to walk the war out of his system.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "appalachian",
+  "q": "What is the title of Earl Shaffer's book about his 1948 hike?",
+  "right": "Walking With Spring",
+  "wrong": [
+   "The Long Green Road",
+   "Boots to Katahdin",
+   "North With the Geese"
+  ],
+  "fact": "Earl Shaffer told the story of his 1948 Appalachian Trail hike in the book Walking With Spring.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian",
+  "q": "How many days did Earl Shaffer's 1948 A.T. hike take?",
+  "right": "124 days",
+  "wrong": [
+   "61 days",
+   "187 days",
+   "240 days"
+  ],
+  "fact": "Earl Shaffer walked from Georgia to Katahdin in 124 days in 1948.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian-me",
+  "q": "In 1965 Earl Shaffer became the first known person to do what on the A.T.?",
+  "right": "Hike it in both directions",
+  "wrong": [
+   "Hike it entirely in winter",
+   "Run it without a pack",
+   "Hike it barefoot"
+  ],
+  "fact": "In 1965 Earl Shaffer hiked from Maine to Georgia, making him the first known to do the Appalachian Trail both ways.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian",
+  "q": "In 1998, how old was Earl Shaffer when he hiked the whole A.T. again?",
+  "right": "79",
+  "wrong": [
+   "58",
+   "66",
+   "91"
+  ],
+  "fact": "At age 79, Earl Shaffer hiked the Appalachian Trail again in 1998, 50 years after his first trip.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "appalachian",
+  "q": "Which museum holds Earl Shaffer's 1948 trail journal?",
+  "right": "Smithsonian",
+  "wrong": [
+   "The Louvre",
+   "Mystic Seaport",
+   "Baseball Hall of Fame"
+  ],
+  "fact": "Earl Shaffer's 1948 trail diary is kept at the Smithsonian's National Museum of American History.",
+  "source": "https://en.wikipedia.org/wiki/Earl_Shaffer"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": null,
+  "q": "By what nickname is hiking pioneer Emma Gatewood best known?",
+  "right": "Grandma Gatewood",
+  "wrong": [
+   "Aunt Emma",
+   "Mountain Mary",
+   "Sneaker Sue"
+  ],
+  "fact": "Emma \"Grandma\" Gatewood hiked the whole Appalachian Trail at age 67.",
+  "source": "https://en.wikipedia.org/wiki/Grandma_Gatewood"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": null,
+  "q": "What kind of shoes did Grandma Gatewood wear on her 1955 A.T. hike?",
+  "right": "Canvas sneakers",
+  "wrong": [
+   "Leather ski boots",
+   "Wooden clogs",
+   "Rubber waders"
+  ],
+  "fact": "Grandma Gatewood hiked the Appalachian Trail in 1955 wearing Keds canvas sneakers.",
+  "source": "https://en.wikipedia.org/wiki/Grandma_Gatewood"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": null,
+  "q": "What did Grandma Gatewood use to keep off the rain in 1955?",
+  "right": "A shower curtain",
+  "wrong": [
+   "A canvas tent",
+   "A large umbrella",
+   "A wool cape"
+  ],
+  "fact": "In 1955 Grandma Gatewood carried no tent on the Appalachian Trail and used a shower curtain against the rain.",
+  "source": "https://en.wikipedia.org/wiki/Grandma_Gatewood"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "appalachian-me",
+  "q": "In 1955 Emma Gatewood became the first woman to do what on the A.T.?",
+  "right": "Thru-hike it solo",
+  "wrong": [
+   "Run it in 50 days",
+   "Hike it in winter",
+   "Map it by compass"
+  ],
+  "fact": "In 1955 Emma Gatewood became the first woman credited with a solo thru-hike of the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Grandma_Gatewood",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": null,
+  "q": "Which other historic trail did Grandma Gatewood walk in 1959?",
+  "right": "Oregon Trail",
+  "wrong": [
+   "Santa Fe Trail",
+   "Natchez Trace",
+   "Mormon Trail"
+  ],
+  "fact": "At age 71, Grandma Gatewood walked about 2,000 miles of the Oregon Trail from Missouri to Portland.",
+  "source": "https://en.wikipedia.org/wiki/Grandma_Gatewood"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": null,
+  "q": "Gene Espy, in 1951, is recognized as which thru-hiker of the A.T.?",
+  "right": "The second",
+  "wrong": [
+   "The tenth",
+   "The hundredth",
+   "The thousandth"
+  ],
+  "fact": "Gene Espy of Georgia completed the second recognized thru-hike of the Appalachian Trail in 1951.",
+  "source": "https://en.wikipedia.org/wiki/Gene_Espy"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "appalachian",
+  "q": "At a Pennsylvania shelter in 1951, Gene Espy met which southbound thru-hiker?",
+  "right": "Chester Dziengielewski",
+  "wrong": [
+   "Earl Shaffer",
+   "Warren Doyle",
+   "Dale Sanders"
+  ],
+  "fact": "In 1951 Gene Espy, heading north, met southbound hiker Chester Dziengielewski at Smith Gap Shelter in Pennsylvania.",
+  "source": "https://en.wikipedia.org/wiki/Gene_Espy"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": null,
+  "q": "Under what name did Mildred Norman, a 1952 A.T. hiker, later become known?",
+  "right": "Peace Pilgrim",
+  "wrong": [
+   "Lady Appalachia",
+   "Sister Summit",
+   "The Walking Poet"
+  ],
+  "fact": "Mildred Norman, later known as Peace Pilgrim, is credited as the first woman to hike the A.T. in a single season, in 1952.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": null,
+  "q": "Bill Irwin thru-hiked the A.T. in 1990 despite what challenge?",
+  "right": "He was blind",
+  "wrong": [
+   "He had one leg",
+   "He was 90 years old",
+   "He could not carry a pack"
+  ],
+  "fact": "Bill Irwin, who was blind, thru-hiked the Appalachian Trail in 1990 with his guide dog.",
+  "source": "https://www.bangordailynews.com/2014/03/07/outdoors/bill-irwin-famous-blind-at-thru-hiker-dies-after-battle-with-cancer/",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": null,
+  "q": "What was the name of Bill Irwin's guide dog on his 1990 A.T. hike?",
+  "right": "Orient",
+  "wrong": [
+   "Compass",
+   "Scout",
+   "Blaze"
+  ],
+  "fact": "Bill Irwin hiked the Appalachian Trail in 1990 with his German shepherd guide dog, Orient.",
+  "source": "https://webhost.bridgew.edu/jhuber/readings/an_historic_accomplishment.html"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which travel writer wrote the A.T. bestseller 'A Walk in the Woods'?",
+  "right": "Bill Bryson",
+  "wrong": [
+   "Jon Krakauer",
+   "Paul Theroux",
+   "Cheryl Strayed"
+  ],
+  "fact": "Bill Bryson's A Walk in the Woods, published in 1998, introduced many readers to the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_(book)"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "Who played Bill Bryson in the 2015 film 'A Walk in the Woods'?",
+  "right": "Robert Redford",
+  "wrong": [
+   "Tom Hanks",
+   "Harrison Ford",
+   "Clint Eastwood"
+  ],
+  "fact": "Robert Redford played Bill Bryson in the 2015 film A Walk in the Woods, about the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_(film)"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": null,
+  "q": "What is Bryson's hiking companion called in 'A Walk in the Woods'?",
+  "right": "Stephen Katz",
+  "wrong": [
+   "Sam Gribley",
+   "Larry Darrell",
+   "Chris Gaines"
+  ],
+  "fact": "In A Walk in the Woods, Bill Bryson hikes the Appalachian Trail with a friend he calls Stephen Katz.",
+  "source": "https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_(book)"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": null,
+  "q": "Jennifer Pharr Davis set an A.T. speed record in 2011 of about how long?",
+  "right": "46 days",
+  "wrong": [
+   "19 days",
+   "90 days",
+   "124 days"
+  ],
+  "fact": "In 2011 Jennifer Pharr Davis hiked the Appalachian Trail in about 46 days, then a record.",
+  "source": "https://en.wikipedia.org/wiki/Jennifer_Pharr_Davis"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": null,
+  "q": "Which honor did record-setting hiker Jennifer Pharr Davis receive for 2012?",
+  "right": "Nat Geo Adventurer of the Year",
+  "wrong": [
+   "An Olympic silver medal",
+   "The Pulitzer Prize",
+   "The Boston Marathon crown"
+  ],
+  "fact": "Jennifer Pharr Davis, who set an Appalachian Trail record, was a National Geographic Adventurer of the Year in 2012.",
+  "source": "https://en.wikipedia.org/wiki/Jennifer_Pharr_Davis"
+ },
+ {
+  "level": "easy",
+  "topic": "records",
+  "trail": null,
+  "q": "Which ultrarunner broke the A.T. supported speed record in 2015?",
+  "right": "Scott Jurek",
+  "wrong": [
+   "Kilian Jornet",
+   "Dean Karnazes",
+   "Jim Walmsley"
+  ],
+  "fact": "Ultrarunner Scott Jurek set a supported speed record on the Appalachian Trail in 2015, at about 46 days.",
+  "source": "https://en.wikipedia.org/wiki/Scott_Jurek"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": null,
+  "q": "What is the title of Scott Jurek's book about his Appalachian Trail record?",
+  "right": "North",
+  "wrong": [
+   "Upward",
+   "Ridge Runner",
+   "Summit Bound"
+  ],
+  "fact": "Scott Jurek told the story of his 2015 Appalachian Trail record in the book North.",
+  "source": "https://en.wikipedia.org/wiki/Scott_Jurek"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "Karel Sabbe, who set a 2018 A.T. speed record, worked as what back in Belgium?",
+  "right": "A dentist",
+  "wrong": [
+   "A baker",
+   "A pilot",
+   "A postman"
+  ],
+  "fact": "Belgian dentist Karel Sabbe set an Appalachian Trail supported speed record of about 41 days in 2018.",
+  "source": "https://www.brusselstimes.com/631009/been-there-run-that-it-wasnt-all-bad-in-belgium"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "In 2024, who set an A.T. supported speed record of under 41 days, heading south?",
+  "right": "Tara Dower",
+  "wrong": [
+   "Heather Anderson",
+   "Courtney Dauwalter",
+   "Liz Anjos"
+  ],
+  "fact": "In 2024 Tara Dower hiked the Appalachian Trail southbound in about 40 days and 18 hours, an overall record.",
+  "source": "https://en.wikipedia.org/wiki/Tara_Dower"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "Warren Doyle is known for hiking the whole A.T. about how many times?",
+  "right": "18 times",
+  "wrong": [
+   "5 times",
+   "35 times",
+   "50 times"
+  ],
+  "fact": "Warren Doyle has been credited with hiking the whole Appalachian Trail 18 times, counting thru-hikes and section hikes.",
+  "source": "https://en.wikipedia.org/wiki/Warren_Doyle"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": null,
+  "q": "Which group for long-distance hikers did Warren Doyle found?",
+  "right": "ALDHA",
+  "wrong": [
+   "Sierra Club",
+   "Leave No Trace Center",
+   "American Hiking Society"
+  ],
+  "fact": "Warren Doyle founded the Appalachian Long Distance Hikers Association, known as ALDHA.",
+  "source": "https://en.wikipedia.org/wiki/Warren_Doyle"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": null,
+  "q": "In 2021, which hiker became the oldest to finish the A.T. at age 83?",
+  "right": "Nimblewill Nomad",
+  "wrong": [
+   "Bismarck",
+   "Zero Daze",
+   "Mister Fabulous"
+  ],
+  "fact": "M.J. Eberhart, known as Nimblewill Nomad, finished the Appalachian Trail in 2021 at age 83.",
+  "source": "https://www.npr.org/2021/11/07/1053389943/nimblewill-nomad-oldest-hiker-appalachian-trail"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "appalachian-me",
+  "q": "In 2026, Dale 'Grey Beard' Sanders finished the A.T. at what age?",
+  "right": "91",
+  "wrong": [
+   "74",
+   "80",
+   "100"
+  ],
+  "fact": "Dale \"Grey Beard\" Sanders finished the Appalachian Trail on Katahdin in 2026 at age 91, reclaiming the age record.",
+  "source": "https://www.pbs.org/newshour/nation/at-91-dale-grey-beard-sanders-reclaims-record-as-oldest-hiker-to-complete-the-appalachian-trail",
+  "at": [
+   -68.9213,
+   45.9044
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": null,
+  "q": "Which three trails make up hiking's 'Triple Crown'?",
+  "right": "Appalachian, Pacific Crest, Divide",
+  "wrong": [
+   "Appalachian, Long, Ice Age",
+   "Pacific Crest, Muir, Florida",
+   "Appalachian, Ozark, Arizona"
+  ],
+  "fact": "The Appalachian, Pacific Crest and Continental Divide trails make up hiking's Triple Crown.",
+  "source": "https://en.wikipedia.org/wiki/Appalachian_Trail"
+ }
+]

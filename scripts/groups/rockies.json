@@ -1,0 +1,783 @@
+{
+ "checked": "2027-01-01",
+ "groups": {
+  "colorado-trail-foundation": {
+   "name": "Colorado Trail Foundation",
+   "web": "https://coloradotrail.org/",
+   "source": "https://coloradotrail.org/",
+   "events": "https://coloradotrail.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://coloradotrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "colorado-trail-south",
+    "collegiate-west",
+    "colorado-trail-north"
+   ]
+  },
+  "continental-divide-trail-coalition": {
+   "name": "Continental Divide Trail Coalition",
+   "web": "https://cdtcoalition.org/",
+   "source": "https://cdtcoalition.org/our-work/trails-lands/trail-management/",
+   "events": "https://cdtcoalition.org/news-events/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://cdtcoalition.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "continental-divide-co-south",
+    "continental-divide-co-central",
+    "continental-divide-co-north",
+    "collegiate-west",
+    "continental-divide-mt-state-line",
+    "continental-divide-mt-pintler",
+    "continental-divide-mt-bob-marshall",
+    "continental-divide-mt-glacier",
+    "continental-divide-wy-basin",
+    "continental-divide-wy-winds",
+    "continental-divide-wy-yellowstone",
+    "chinese-wall-mt"
+   ],
+   "listed": [
+    {
+     "title": "Southern Colorado communities check-in (online)",
+     "start": "2027-03-03",
+     "end": "2027-03-03",
+     "where": "Online",
+     "link": "https://cdtcoalition.org/event/southern-colorado-gateway-community-check-in-i-virtual-march-2027/"
+    },
+    {
+     "title": "Northern Colorado communities check-in (online)",
+     "start": "2027-03-08",
+     "end": "2027-03-08",
+     "where": "Online",
+     "link": "https://cdtcoalition.org/event/northern-colorado-gateway-communities-check-in-i-virtual-march-2027/"
+    },
+    {
+     "title": "Central Colorado communities check-in (online)",
+     "start": "2027-03-10",
+     "end": "2027-03-10",
+     "where": "Online",
+     "link": "https://cdtcoalition.org/event/central-colorado-gateway-community-check-in-i-virtual-march-2027/"
+    },
+    {
+     "title": "Grand County communities check-in (online)",
+     "start": "2027-03-18",
+     "end": "2027-03-18",
+     "where": "Online",
+     "link": "https://cdtcoalition.org/event/grand-county-gateway-community-check-in-i-virtual-march-2027/"
+    },
+    {
+     "title": "CDT Trail Days",
+     "start": "2027-04-22",
+     "end": "2027-04-25",
+     "where": "Silver City, NM",
+     "link": "https://cdtcoalition.org/trail-days/"
+    }
+   ]
+  },
+  "pacific-northwest-trail-association": {
+   "name": "Pacific Northwest Trail Association",
+   "web": "https://www.pnt.org/",
+   "source": "https://www.pnt.org/pnta/about-us/trail-work/",
+   "events": "https://www.pnt.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.pnt.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://www.pnt.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "pacific-northwest-id",
+    "pacific-northwest-mt",
+    "long-canyon-parker-ridge"
+   ]
+  },
+  "idaho-trails-association": {
+   "name": "Idaho Trails Association",
+   "web": "https://idahotrailsassociation.org/",
+   "source": "https://idahotrailsassociation.org/ict-resources/",
+   "events": "https://idahotrailsassociation.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://idahotrailsassociation.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "idaho-centennial-salmon",
+    "idaho-centennial-west",
+    "idaho-centennial-selway",
+    "seven-devils-loop"
+   ],
+   "listed": [
+    {
+     "title": "Mountainfilm on Tour, Boise",
+     "start": "2027-03-06",
+     "end": "2027-03-06",
+     "where": "Boise, ID",
+     "link": "https://idahotrailsassociation.org/event/mountainfilm-on-tour-boise/"
+    }
+   ]
+  },
+  "selway-bitterroot-frank-church-foundation": {
+   "name": "Selway Bitterroot Frank Church Foundation",
+   "web": "https://www.selwaybitterroot.org/",
+   "source": "https://www.selwaybitterroot.org/our-work",
+   "events": "https://www.selwaybitterroot.org/events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.selwaybitterroot.org/sbfcblog?format=rss",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "idaho-centennial-salmon",
+    "idaho-centennial-selway",
+    "selway-river",
+    "middle-fork-salmon",
+    "big-creek-frank-church",
+    "bighorn-crags",
+    "blodgett-canyon"
+   ]
+  },
+  "sawtooth-society": {
+   "name": "Sawtooth Society",
+   "web": "https://sawtoothsociety.org/",
+   "source": "https://sawtoothsociety.org/volunteer/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "alice-toxaway",
+    "redfish-baron-creek",
+    "queens-river-loop",
+    "white-clouds-castle-divide"
+   ]
+  },
+  "great-burn-conservation-alliance": {
+   "name": "Great Burn Conservation Alliance",
+   "web": "https://www.greatburn.org/",
+   "source": "https://www.greatburn.org/visit/volunteer-trips",
+   "events": "https://www.greatburn.org/events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.greatburn.org/blog?format=rss",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "state-line-bitterroot",
+    "state-line-mt"
+   ]
+  },
+  "bob-marshall-wilderness-foundation": {
+   "name": "Bob Marshall Wilderness Foundation",
+   "web": "https://www.bmwf.org/",
+   "source": "https://www.bmwf.org/volunteer",
+   "events": "https://www.bmwf.org/events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.bmwf.org/blog?format=rss",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "chinese-wall-mt",
+    "continental-divide-mt-bob-marshall"
+   ],
+   "listed": [
+    {
+     "title": "Wilderness Speaker Series",
+     "start": "2027-02-02",
+     "end": "2027-02-02",
+     "where": "",
+     "link": "https://www.bmwf.org/events"
+    },
+    {
+     "title": "Wilderness Speaker Series",
+     "start": "2027-03-02",
+     "end": "2027-03-02",
+     "where": "",
+     "link": "https://www.bmwf.org/events"
+    },
+    {
+     "title": "Wilderness Speaker Series",
+     "start": "2027-04-06",
+     "end": "2027-04-06",
+     "where": "",
+     "link": "https://www.bmwf.org/events"
+    }
+   ]
+  },
+  "absaroka-beartooth-wilderness-foundation": {
+   "name": "Absaroka Beartooth Wilderness Foundation",
+   "web": "https://www.abwilderness.org/",
+   "source": "https://www.abwilderness.org/trail-projects",
+   "events": "https://www.abwilderness.org/attend-events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.abwilderness.org/blog?format=rss",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "beaten-path",
+    "sundance-pass"
+   ]
+  },
+  "wild-montana": {
+   "name": "Wild Montana",
+   "web": "https://wildmontana.org/",
+   "source": "https://outsidebozeman.com/culture/conservation/cliff-creek-upkeep",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "gallatin-crest"
+   ]
+  },
+  "back-country-horsemen-of-montana": {
+   "name": "Back Country Horsemen of Montana",
+   "web": "https://bchmt.org/wp/",
+   "source": "https://www.kbzk.com/news/local-news/the-ins-and-outs-of-taking-care-of-backcountry-trails-with-the-gallatin-valley-backcountry-horsemen",
+   "events": "https://bchmt.org/wp/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://bchmt.org/wp/events/?ical=1",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "spanish-peaks"
+   ]
+  },
+  "glacier-national-park-conservancy": {
+   "name": "Glacier National Park Conservancy",
+   "web": "https://glacier.org/",
+   "source": "https://dailyinterlake.com/news/2025/nov/19/conservancy-support-now-25-of-glacier-national-par/",
+   "events": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://glacier.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "continental-divide-mt-glacier",
+    "glacier-north-circle",
+    "dawson-pitamakan",
+    "gunsight-pass",
+    "boulder-pass"
+   ]
+  },
+  "friends-of-wilderness": {
+   "name": "Friends of Wilderness",
+   "web": "https://friendsofwilderness.org/",
+   "source": "https://friendsofwilderness.org/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "zirkel-circle",
+    "chinese-wall-loop"
+   ]
+  },
+  "eagle-summit-wilderness-alliance": {
+   "name": "Eagle Summit Wilderness Alliance",
+   "web": "https://www.wild4eswa.org/",
+   "source": "https://www.wild4eswa.org/",
+   "events": "https://www.wild4eswa.org/eswa-events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.wild4eswa.org/blog-feed.xml",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "gore-range",
+    "chinese-wall-loop"
+   ],
+   "listed": [
+    {
+     "title": "Sawyer certification (waitlist, date may change)",
+     "start": "2027-06-04",
+     "end": "2027-06-05",
+     "where": "Silverthorne, CO",
+     "link": "https://www.wild4eswa.org/event-details/waitlist-2027-eswa-sawyer-certification-date-may-change"
+    },
+    {
+     "title": "Volunteer wilderness ranger training (date may change)",
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "where": "Silverthorne, CO",
+     "link": "https://www.wild4eswa.org/event-details/2027-vwr-training-date-may-change"
+    }
+   ]
+  },
+  "indian-peaks-wilderness-alliance": {
+   "name": "Indian Peaks Wilderness Alliance",
+   "web": "https://www.indianpeakswilderness.org/",
+   "source": "https://www.indianpeakswilderness.org/",
+   "events": "https://www.indianpeakswilderness.org/events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.indianpeakswilderness.org/blog-feed.xml",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "pawnee-buchanan-loop"
+   ],
+   "listed": [
+    {
+     "title": "Reading group meetup",
+     "start": "2027-01-21",
+     "end": "2027-01-21",
+     "where": "The Rayback",
+     "link": "https://www.indianpeakswilderness.org/events"
+    },
+    {
+     "title": "New volunteer application window",
+     "start": "2027-03-01",
+     "end": "2027-03-15",
+     "where": "",
+     "link": "https://www.indianpeakswilderness.org/events"
+    }
+   ]
+  },
+  "poudre-wilderness-volunteers": {
+   "name": "Poudre Wilderness Volunteers",
+   "web": "https://pwv.org/",
+   "source": "https://pwv.org/trails",
+   "events": "https://pwv.org/events",
+   "feeds": [],
+   "trails": [
+    "rawah"
+   ]
+  },
+  "roaring-fork-outdoor-volunteers": {
+   "name": "Roaring Fork Outdoor Volunteers",
+   "web": "https://www.rfov.org/",
+   "source": "https://www.postindependent.com/news/roaring-fork-outdoor-volunteers-to-improve-crater-lake-trail",
+   "events": "https://www.rfov.org/events",
+   "feeds": [],
+   "trails": [
+    "four-pass-loop"
+   ]
+  },
+  "forest-conservancy": {
+   "name": "The Forest Conservancy",
+   "web": "https://www.forestconservancy.com/",
+   "source": "https://www.forestconservancy.com/volunteering.htm",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "four-pass-loop"
+   ]
+  },
+  "greater-arkansas-river-nature-association": {
+   "name": "Greater Arkansas River Nature Association",
+   "web": "https://garna.org/",
+   "source": "https://garna.org/upper-arkansas-wilderness-volunteers/",
+   "events": "https://garna.org/calendar/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://garna.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://garna.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "collegiate-west",
+    "continental-divide-co-central"
+   ]
+  },
+  "salida-mountain-trails": {
+   "name": "Salida Mountain Trails",
+   "web": "https://salidamountaintrails.org/",
+   "source": "https://arkvalleyvoice.com/salida-mountain-trails-and-central-colorado-mountain-riders-celebrate-national-trails-day-by-maintaining-salidas-rainbow-trails/",
+   "events": "https://salidamountaintrails.org/calendar/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://salidamountaintrails.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://salidamountaintrails.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "rainbow-trail-co"
+   ]
+  },
+  "central-colorado-mountain-riders": {
+   "name": "Central Colorado Mountain Riders",
+   "web": "https://www.ccmr.org/",
+   "source": "https://arkvalleyvoice.com/salida-mountain-trails-and-central-colorado-mountain-riders-celebrate-national-trails-day-by-maintaining-salidas-rainbow-trails/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "rainbow-trail-co"
+   ]
+  },
+  "friends-of-the-peak": {
+   "name": "Friends of the Peak",
+   "web": "https://friendsofthepeak.org/",
+   "source": "https://friendsofthepeak.org/volunteerwithus/",
+   "events": "https://friendsofthepeak.org/volunteerwithus/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://friendsofthepeak.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "barr-trail"
+   ]
+  },
+  "rocky-mountain-field-institute": {
+   "name": "Rocky Mountain Field Institute",
+   "web": "https://www.rmfi.org/",
+   "source": "https://www.rmfi.org/projects",
+   "events": "https://www.rmfi.org/calendar",
+   "feeds": [],
+   "trails": [
+    "barr-trail"
+   ]
+  },
+  "colorado-canyons-association": {
+   "name": "Colorado Canyons Association",
+   "web": "https://www.coloradocanyonsassociation.org/",
+   "source": "https://www.coloradocanyonsassociation.org/volunteer-with-cca",
+   "events": "https://www.coloradocanyonsassociation.org/events",
+   "feeds": [
+    {
+     "type": "squarespace",
+     "url": "https://www.coloradocanyonsassociation.org/events",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "big-dominguez"
+   ]
+  },
+  "colorado-mountain-club": {
+   "name": "Colorado Mountain Club",
+   "web": "https://www.cmc.org/",
+   "source": "https://www.cmc.org/blog/cmcs-2026-stewardship-trail-crews-start-their-season-strong",
+   "events": "https://www.cmc.org/events/calendar",
+   "feeds": [],
+   "trails": [
+    "encampment-river",
+    "zirkel-circle"
+   ]
+  },
+  "san-juan-mountains-association": {
+   "name": "San Juan Mountains Association",
+   "web": "https://sjma.org/",
+   "source": "https://sjma.org/2020/10/09/wilderness-crew-clears-trails-educates-public/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "elk-park-needleton"
+   ]
+  },
+  "rocky-mountain-conservancy": {
+   "name": "Rocky Mountain Conservancy",
+   "web": "https://rmconservancy.org/",
+   "source": "https://rmconservancy.org/work-with-us/conservation-corps/",
+   "events": "https://rmconservancy.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://rmconservancy.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "continental-divide-loop"
+   ]
+  },
+  "friends-of-the-bridger-teton": {
+   "name": "Friends of the Bridger-Teton",
+   "web": "https://www.btfriends.org/",
+   "source": "https://www.hcn.org/articles/in-wyoming-forestry-work-is-female/",
+   "events": "https://www.btfriends.org/events",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.btfriends.org/feed",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "continental-divide-wy-winds",
+    "highline-wind-river",
+    "titcomb-basin"
+   ],
+   "listed": [
+    {
+     "title": "Forest plan revision online office hour",
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "where": "Online",
+     "link": "https://www.btfriends.org/events/btnf-forest-plan-revision-virtual-office-hour-january"
+    }
+   ]
+  },
+  "grand-teton-national-park-foundation": {
+   "name": "Grand Teton National Park Foundation",
+   "web": "https://www.gtnpf.org/",
+   "source": "https://www.gtnpf.org/initiative/trails-and-access",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "teton-crest",
+    "paintbrush-cascade-loop"
+   ]
+  },
+  "yellowstone-forever": {
+   "name": "Yellowstone Forever",
+   "web": "https://www.yellowstone.org/",
+   "source": "https://www.yellowstone.org/experience/projects-we-fund/",
+   "events": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.yellowstone.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "bechler-river",
+    "thorofare",
+    "heart-lake",
+    "black-canyon-yellowstone"
+   ]
+  },
+  "bears-ears-partnership": {
+   "name": "Bears Ears Partnership",
+   "web": "https://www.bearsearspartnership.org/",
+   "source": "https://www.bearsearspartnership.org/get-involved/volunteer",
+   "events": "https://www.bearsearspartnership.org/events",
+   "feeds": [],
+   "trails": [
+    "grand-gulch"
+   ],
+   "listed": [
+    {
+     "title": "Talk on air quality research",
+     "start": "2027-02-02",
+     "end": "2027-02-02",
+     "where": "Bears Ears Education Center, Bluff, UT",
+     "link": "https://www.bearsearspartnership.org/events/public-events/somethings-in-the-air-and-dr-daniel-mendoza-is-studying-it"
+    },
+    {
+     "title": "Bluff Dark Sky Festival",
+     "start": "2027-03-05",
+     "end": "2027-03-06",
+     "where": "Bluff, UT",
+     "link": "https://www.bearsearspartnership.org/events/public-events/bluff-dark-sky-festival-3"
+    },
+    {
+     "title": "Talk on southeast Utah geology and map making",
+     "start": "2027-03-26",
+     "end": "2027-03-26",
+     "where": "Bears Ears Education Center, Bluff, UT",
+     "link": "https://www.bearsearspartnership.org/events/public-events/matthew-morriss-se-utah-geologic-history-and-the-science-of-map-making"
+    }
+   ]
+  },
+  "zion-forever-project": {
+   "name": "Zion Forever Project",
+   "web": "https://www.zionpark.org/",
+   "source": "https://www.zionpark.org/blogs/field-guide-2025/improving-wilderness-trails-in-the-pine-valley-mountains",
+   "events": null,
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.zionpark.org/blogs/zion-natl-park-forever-project.atom",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "pine-valley-summit"
+   ]
+  }
+ },
+ "none": [
+  [
+   "conundrum-creek",
+   "Nobody's page was found that says they work on this trail"
+  ],
+  [
+   "sand-ramp",
+   "The park's friends group was found, but nothing that says it works on this trail"
+  ],
+  [
+   "lost-creek-loop",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "snake-river-hells-canyon-id",
+   "Idaho Trails Association works in Hells Canyon, but no page named this trail"
+  ],
+  [
+   "lochsa-river-historic",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "meadow-creek-selway",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "palisades-creek",
+   "Only a trail article by Idaho Trails Association, which does not show work on the trail"
+  ],
+  [
+   "rattlesnake-mt",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "bridger-range-mt",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "alpine-seven",
+   "The Swan Rangers clear trails nearby, but no page says they work on this one"
+  ],
+  [
+   "hayduke-ut",
+   "The trail's website is not a group that looks after it"
+  ],
+  [
+   "zion-traverse",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "zion-narrows",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "under-the-rim",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "needles-loop",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "salt-creek-canyon",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "syncline-loop",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "lower-muley-twist",
+   "A national park trail, and no group was found that works on it"
+  ],
+  [
+   "coyote-gulch",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "paria-canyon",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "buckskin-gulch",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "dark-canyon-loop",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "great-western-boulder",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "boulder-mail-trail",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "uinta-highline",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "henrys-fork",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "red-castle",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "mount-naomi",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "cirque-of-the-towers",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "glacier-trail-wy",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "wyoming-range",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "solitude-loop",
+   "No group was found that says it works on this trail"
+  ],
+  [
+   "bucking-mule-falls",
+   "No group was found that says it works on this trail"
+  ]
+ ],
+ "to_check": [
+  "coloradotrail.org refuses the script (403); its pages and feed answered another fetch tool only.",
+  "wildmontana.org answered 503 and sjma.org 403: both are listed from search results and pages about them.",
+  "friendsofwilderness.org answered one fetch tool but drops the script's connection.",
+  "glacier.org answers some requests with 502. Its source is a newspaper article.",
+  "Yellowstone Forever, Grand Teton National Park Foundation, Rocky Mountain Conservancy and Zion Forever Project fund or crew park trail work; their pages do not name these trails.",
+  "Selway Bitterroot Frank Church Foundation, Sawtooth Society, Friends of the Bridger-Teton and others name the wilderness or area, not each trail.",
+  "Rainbow Trail source is from 2023.",
+  "The Continental Divide Trail Coalition's events page showed Colorado and New Mexico only; events in Montana and Wyoming may be missing.",
+  "Colorado Trail Foundation, Idaho Trails Association, Rocky Mountain Field Institute and Absaroka Beartooth publish 2027 work schedules in spring: look again then.",
+  "Colorado Mountain Club's calendar is left out: it is mostly thousands of member trips."
+ ]
+}

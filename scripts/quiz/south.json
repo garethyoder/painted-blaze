@@ -1,0 +1,1760 @@
+[
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "florida-trail-north",
+  "q": "What color are the main blazes on the Florida National Scenic Trail?",
+  "right": "Orange",
+  "wrong": [
+   "Yellow",
+   "Red",
+   "Green"
+  ],
+  "fact": "The Florida Trail is mostly marked with orange blazes. Side trails are blue, and in state parks the main trail can be white.",
+  "source": "https://apalachee.floridatrail.org/?p=3823"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "florida-trail-north",
+  "q": "Who founded the Florida Trail Association in the 1960s?",
+  "right": "Jim Kern",
+  "wrong": [
+   "Benton MacKaye",
+   "Myron Avery",
+   "Tim Ernst"
+  ],
+  "fact": "Jim Kern of Miami founded the Florida Trail Association after hiking on the Appalachian Trail.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "florida-trail-north",
+  "q": "Where was the first blaze of the Florida Trail painted in October 1966?",
+  "right": "Clearwater Lake in Ocala National Forest",
+  "wrong": [
+   "Fort Pickens on Santa Rosa Island",
+   "White Springs on the Suwannee River",
+   "Oasis in Big Cypress"
+  ],
+  "fact": "The first blaze of the Florida Trail was painted on October 29, 1966, at Clearwater Lake in the Ocala National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "florida-trail-north",
+  "q": "In what year did the Florida Trail become a National Scenic Trail?",
+  "right": "1983",
+  "wrong": [
+   "1968",
+   "1975",
+   "1995"
+  ],
+  "fact": "The Florida Trail was officially made a National Scenic Trail in 1983.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "florida-trail-panhandle-west",
+  "q": "Where is the northern end of the Florida Trail?",
+  "right": "Fort Pickens on Santa Rosa Island",
+  "wrong": [
+   "The Okefenokee Swamp edge",
+   "Stephen Foster State Park",
+   "Olustee Battlefield"
+  ],
+  "fact": "The Florida Trail ends in the north at Fort Pickens, in Gulf Islands National Seashore.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail",
+  "at": [
+   -87.2897,
+   30.3286
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "florida-trail-big-cypress",
+  "q": "In which preserve does the Florida Trail have its southern end?",
+  "right": "Big Cypress National Preserve",
+  "wrong": [
+   "Timucuan Preserve",
+   "Tarkiln Bayou Preserve",
+   "Disney Wilderness Preserve"
+  ],
+  "fact": "The Florida Trail starts in the south at the Oasis Visitor Center in Big Cypress National Preserve.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail",
+  "at": [
+   -81.0328,
+   25.8572
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "florida-trail-big-cypress",
+  "q": "Water on the Florida Trail in Big Cypress can be about how deep at times?",
+  "right": "3 to 4 feet",
+  "wrong": [
+   "1 to 2 inches",
+   "10 to 12 feet",
+   "20 to 25 feet"
+  ],
+  "fact": "The National Park Service warns that parts of the Florida Trail in Big Cypress can be under water, as deep as 3 to 4 feet.",
+  "source": "https://www.nps.gov/bicy/planyourvisit/hiking.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "florida-trail-north",
+  "q": "The Florida Trail in Ocala passes near the world's largest forest of what kind?",
+  "right": "Sand pine scrub",
+  "wrong": [
+   "Bald cypress swamp",
+   "Longleaf flatwoods",
+   "Red mangrove"
+  ],
+  "fact": "The Florida Trail in the Ocala National Forest passes near the largest sand pine scrub forest in the world.",
+  "source": "https://floridahikes.com/florida-trail/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "florida-trail-north",
+  "q": "Which river does the Florida Trail follow for much of about 70 miles?",
+  "right": "Suwannee River",
+  "wrong": [
+   "St. Marys River",
+   "Peace River",
+   "Withlacoochee River"
+  ],
+  "fact": "The Suwannee stretch is the only part of the Florida Trail that runs almost all the way beside a major river.",
+  "source": "https://floridatrail.org/the-florida-trail-by-region/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "florida-trail-north",
+  "q": "The Osceola section of the Florida Trail starts at the battlefield of which Civil War fight?",
+  "right": "Olustee",
+  "wrong": [
+   "Natural Bridge",
+   "Marianna",
+   "Gainesville"
+  ],
+  "fact": "The Florida Trail's Osceola National Forest section starts at Olustee Battlefield.",
+  "source": "https://floridatrail.org/the-florida-trail-by-region/"
+ },
+ {
+  "level": "hard",
+  "topic": "safety",
+  "trail": "florida-trail-panhandle-west",
+  "q": "Hiking the Florida Trail at Weaver Creek needs permits from whom?",
+  "right": "Eglin Air Force Base",
+  "wrong": [
+   "Naval Air Station Pensacola",
+   "Tyndall Air Force Base",
+   "The city of DeFuniak Springs"
+  ],
+  "fact": "The Florida Trail's Weaver Creek section crosses Eglin Air Force Base and needs recreation and camping permits.",
+  "source": "https://floridatrail.org/the-florida-trail-by-region/"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "florida-trail-north",
+  "q": "Which tract on the Suwannee holds what is called the world's second largest bald cypress?",
+  "right": "Holton Creek",
+  "wrong": [
+   "Econfina Creek",
+   "Juniper Creek",
+   "Weaver Creek"
+  ],
+  "fact": "The Holton Creek Tract along the Florida Trail's Suwannee section has a giant bald cypress, called the world's second largest.",
+  "source": "https://floridatrail.org/the-florida-trail-by-region/"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "florida-trail-orlando-east",
+  "q": "Which large reptile should Florida Trail hikers watch for near water?",
+  "right": "Alligator",
+  "wrong": [
+   "Gila monster",
+   "Komodo dragon",
+   "Marine iguana"
+  ],
+  "fact": "Alligators, venomous snakes, bears and severe weather are listed hazards on the Florida Trail.",
+  "source": "https://en.wikipedia.org/wiki/Florida_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "natchez-trace-highland-rim",
+  "q": "The old Natchez Trace linked Natchez, Mississippi, with which city?",
+  "right": "Nashville",
+  "wrong": [
+   "Atlanta",
+   "St. Louis",
+   "Louisville"
+  ],
+  "fact": "The Natchez Trace ran about 440 miles between Natchez, Mississippi, and Nashville, Tennessee.",
+  "source": "https://en.wikipedia.org/wiki/Natchez_Trace"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "natchez-trace-rocky-springs",
+  "q": "What were inns along the old Natchez Trace called?",
+  "right": "Stands",
+  "wrong": [
+   "Wayhouses",
+   "Stations",
+   "Roadhouses"
+  ],
+  "fact": "Inns on the old Natchez Trace were called stands. They gave travelers food and a place to sleep.",
+  "source": "https://en.wikipedia.org/wiki/Natchez_Trace"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "natchez-trace-rocky-springs",
+  "q": "What were the boatmen who floated goods downriver, then walked home on the Trace, called?",
+  "right": "Kaintucks",
+  "wrong": [
+   "Voyageurs",
+   "Sooners",
+   "Longhunters"
+  ],
+  "fact": "Boatmen called Kaintucks floated goods down to Natchez and then walked or rode home on the Natchez Trace.",
+  "source": "https://en.wikipedia.org/wiki/Natchez_Trace"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "natchez-trace-yockanookany",
+  "q": "Which kind of boat made the old Natchez Trace far less needed?",
+  "right": "Steamboat",
+  "wrong": [
+   "Birchbark canoe",
+   "Clipper ship",
+   "Submarine"
+  ],
+  "fact": "Once steamboats could carry people up the Mississippi River, the Natchez Trace lost its role as a main road.",
+  "source": "https://en.wikipedia.org/wiki/Natchez_Trace"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "natchez-trace-yockanookany",
+  "q": "Which mounds near Tupelo date back about 2,000 years?",
+  "right": "Pharr Mounds",
+  "wrong": [
+   "Moundville",
+   "Etowah Mounds",
+   "Poverty Point"
+  ],
+  "fact": "Pharr Mounds on the Natchez Trace Parkway has eight dome-shaped mounds built about 1,800 to 2,000 years ago.",
+  "source": "https://www.nps.gov/places/pharr-mounds.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "natchez-trace-yockanookany",
+  "q": "Which people hold Pharr Mounds on the Natchez Trace to be sacred?",
+  "right": "Chickasaw",
+  "wrong": [
+   "Seminole",
+   "Lakota",
+   "Wampanoag"
+  ],
+  "fact": "Pharr Mounds, on the Natchez Trace Parkway, is a sacred place to Chickasaw people today.",
+  "source": "https://www.nps.gov/places/pharr-mounds.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "natchez-trace-rocky-springs",
+  "q": "Emerald Mound on the Natchez Trace is the second largest mound of its period after which mound?",
+  "right": "Monks Mound at Cahokia",
+  "wrong": [
+   "Serpent Mound in Ohio",
+   "Grave Creek Mound",
+   "Miamisburg Mound"
+  ],
+  "fact": "Emerald Mound near Natchez covers about 8 acres. Among Mississippian mounds, only Monks Mound at Cahokia is larger.",
+  "source": "https://en.wikipedia.org/wiki/Emerald_Mound_site"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "natchez-trace-rocky-springs",
+  "q": "Which historic inn at milepost 15.5 is the last of about 50 on the Natchez Trace Parkway?",
+  "right": "Mount Locust",
+  "wrong": [
+   "French Camp",
+   "Buzzard Roost",
+   "Doak's Stand"
+  ],
+  "fact": "Mount Locust is the last of about 50 inns that once lined the road between Natchez and Nashville.",
+  "source": "https://www.nps.gov/articles/natcheztrace.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "natchez-trace-highland-rim",
+  "q": "What color are the blazes on the Natchez Trace National Scenic Trail?",
+  "right": "White",
+  "wrong": [
+   "Purple",
+   "Black",
+   "Pink"
+  ],
+  "fact": "The Natchez Trace National Scenic Trail is marked with white blazes and brown and white signs.",
+  "source": "https://www.nps.gov/natt/planyourvisit/hiking.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "natchez-trace-highland-rim",
+  "q": "How many separate sections make up the Natchez Trace National Scenic Trail?",
+  "right": "Five",
+  "wrong": [
+   "Two",
+   "Nine",
+   "Twelve"
+  ],
+  "fact": "The Natchez Trace National Scenic Trail is not one long path. It is five sections with over 60 miles in all.",
+  "source": "https://www.nps.gov/natt/planyourvisit/hiking.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "ouachita-trail",
+  "q": "The Ouachita Trail crosses which two states?",
+  "right": "Arkansas and Oklahoma",
+  "wrong": [
+   "Missouri and Kansas",
+   "Texas and Louisiana",
+   "Tennessee and Mississippi"
+  ],
+  "fact": "The Ouachita Trail runs from eastern Oklahoma to near Little Rock, Arkansas.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "ouachita-trail",
+  "q": "At which state park does the Ouachita Trail end near Little Rock?",
+  "right": "Pinnacle Mountain",
+  "wrong": [
+   "Petit Jean",
+   "Devil's Den",
+   "Mount Nebo"
+  ],
+  "fact": "The east end of the Ouachita Trail is at Pinnacle Mountain State Park near Little Rock.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "ouachita-trail",
+  "q": "What is the high point of the Ouachita Trail?",
+  "right": "Rich Mountain",
+  "wrong": [
+   "Mount Magazine",
+   "Petit Jean Mountain",
+   "White Rock Mountain"
+  ],
+  "fact": "The Ouachita Trail reaches its highest point, about 2,600 feet, on Rich Mountain near the Arkansas and Oklahoma line.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "ouachita-trail",
+  "q": "Which Forest Service officer is called the father of the Ouachita Trail?",
+  "right": "Arthur Cowley",
+  "wrong": [
+   "Bob Marshall",
+   "Neil Compton",
+   "Jim Rawlins"
+  ],
+  "fact": "Arthur Cowley of the Forest Service helped plan the Ouachita Trail and is known as its father.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "records",
+  "trail": "ouachita-trail",
+  "q": "Who made the first recorded thru-hike of the Ouachita Trail, in 1983?",
+  "right": "Jim Rawlins",
+  "wrong": [
+   "Tim Ernst",
+   "Arthur Cowley",
+   "Jim Kern"
+  ],
+  "fact": "Jim Rawlins made the first recorded thru-hike of the Ouachita Trail in 1983 and wrote its first guidebook.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "ouachita-trail",
+  "q": "What is often scarce on the Ouachita Trail in summer?",
+  "right": "Water",
+  "wrong": [
+   "Shade",
+   "Rocks",
+   "Daylight"
+  ],
+  "fact": "Water sources along the Ouachita Trail often dry up from July to September.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "ouachita-trail",
+  "q": "The Ouachita Trail crosses the Big Maumelle River on what?",
+  "right": "An old 1920s highway truss bridge",
+  "wrong": [
+   "A new steel cable footbridge",
+   "A hand-pulled cable car",
+   "A row of stepping stones"
+  ],
+  "fact": "The Ouachita Trail crosses the Big Maumelle River on a truss bridge from the 1920s that once carried cars.",
+  "source": "https://en.wikipedia.org/wiki/Ouachita_National_Recreation_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "ouachita-trail",
+  "q": "The first hotel on Rich Mountain, in 1898, was named for the queen of which country?",
+  "right": "The Netherlands",
+  "wrong": [
+   "England",
+   "Spain",
+   "Sweden"
+  ],
+  "fact": "Dutch investors backed a railroad that opened an inn on Rich Mountain in 1898, named for Queen Wilhelmina.",
+  "source": "https://encyclopediaofarkansas.net/entries/queen-wilhelmina-state-park-1254/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "ozark-highlands-trail",
+  "q": "Who founded the Ozark Highlands Trail Association in 1981?",
+  "right": "Tim Ernst",
+  "wrong": [
+   "Jim Kern",
+   "Neil Compton",
+   "Earl Shaffer"
+  ],
+  "fact": "Tim Ernst founded the Ozark Highlands Trail Association in 1981, when government money to build the trail ran out.",
+  "source": "https://dosouthmag.com/trailblazing-the-ozarks-ozark-highlands-trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "ozark-highlands-trail",
+  "q": "What is the highest point on the Ozark Highlands Trail?",
+  "right": "Hare Mountain",
+  "wrong": [
+   "Magazine Mountain",
+   "Rich Mountain",
+   "Pinnacle Mountain"
+  ],
+  "fact": "Hare Mountain, about 2,380 feet, is the high point of the Ozark Highlands Trail.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-highlands-national-recreation-trail-4835/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "ozark-highlands-trail",
+  "q": "The western end of the Ozark Highlands Trail is at which state park?",
+  "right": "Lake Fort Smith",
+  "wrong": [
+   "Devil's Den",
+   "Petit Jean",
+   "Bull Shoals"
+  ],
+  "fact": "The Ozark Highlands Trail starts in the west at Lake Fort Smith State Park in Arkansas.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-highlands-national-recreation-trail-4835/"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "ozark-highlands-trail",
+  "q": "What kind of blazes mark the Ozark Highlands Trail?",
+  "right": "White metal rectangles",
+  "wrong": [
+   "Red painted circles",
+   "Yellow turtle tags",
+   "Orange plastic diamonds"
+  ],
+  "fact": "The Ozark Highlands Trail is marked with white rectangular aluminum markers on trees.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-highlands-national-recreation-trail-4835/"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "ozark-highlands-trail",
+  "q": "The Ozark Highlands Trail has no bridges. What must hikers sometimes do?",
+  "right": "Wade across streams",
+  "wrong": [
+   "Ride a ferry",
+   "Use a zip line",
+   "Climb fixed ladders"
+  ],
+  "fact": "The Ozark Highlands Trail has no bridges, so high spring water can make stream crossings dangerous.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-highlands-national-recreation-trail-4835/"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "buffalo-river-trail",
+  "q": "In 1972 the Buffalo in Arkansas became the first of what?",
+  "right": "National River",
+  "wrong": [
+   "National Seashore",
+   "National Monument",
+   "National Forest"
+  ],
+  "fact": "In 1972 the Buffalo became the first national river in the United States.",
+  "source": "https://encyclopediaofarkansas.net/entries/buffalo-national-river-7/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "buffalo-river-trail",
+  "q": "Who was the first president of the Ozark Society, formed to save the Buffalo River from dams?",
+  "right": "Neil Compton",
+  "wrong": [
+   "Orval Faubus",
+   "Tim Ernst",
+   "James Trimble"
+  ],
+  "fact": "Neil Compton was the first president of the Ozark Society, formed in 1962 to keep dams off the Buffalo River.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-society-3769/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "buffalo-river-trail",
+  "q": "Which Supreme Court justice floated the Buffalo River in 1962, drawing attention to it?",
+  "right": "William O. Douglas",
+  "wrong": [
+   "Earl Warren",
+   "Hugo Black",
+   "Felix Frankfurter"
+  ],
+  "fact": "Justice William O. Douglas floated the Buffalo River in 1962, weeks before the Ozark Society was formed.",
+  "source": "https://encyclopediaofarkansas.net/entries/ozark-society-3769/"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "buffalo-river-trail",
+  "q": "About how tall is the waterfall in Hemmed-in Hollow near the Buffalo River?",
+  "right": "About 200 feet",
+  "wrong": [
+   "About 50 feet",
+   "About 500 feet",
+   "About 800 feet"
+  ],
+  "fact": "The waterfall in Hemmed-in Hollow, by the Buffalo River in Arkansas, drops about 200 feet.",
+  "source": "https://en.wikipedia.org/wiki/Buffalo_National_River"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "buffalo-river-trail",
+  "q": "Which large animal can visitors spot in a herd along the Buffalo River?",
+  "right": "Elk",
+  "wrong": [
+   "Moose",
+   "Caribou",
+   "Pronghorn"
+  ],
+  "fact": "The Buffalo National River is home to the only elk herd in Arkansas.",
+  "source": "https://en.wikipedia.org/wiki/Buffalo_National_River"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "butterfield-hiking-trail",
+  "q": "Which 1930s group built much of Devil's Den State Park in Arkansas?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Peace Corps",
+   "Army Rangers",
+   "AmeriCorps"
+  ],
+  "fact": "The Civilian Conservation Corps began building Devil's Den State Park in 1933.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Den_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "butterfield-hiking-trail",
+  "q": "The Butterfield Hiking Trail takes its name from what kind of 1850s route?",
+  "right": "A stagecoach mail line",
+  "wrong": [
+   "A steamboat line",
+   "A cattle drive",
+   "A canal towpath"
+  ],
+  "fact": "The Butterfield stage line carried U.S. mail west to San Francisco, through Arkansas, from 1857 to 1861.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Den_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "butterfield-hiking-trail",
+  "q": "Why have caves at Devil's Den State Park been closed since 2010?",
+  "right": "To protect bats from disease",
+  "wrong": [
+   "Rockfall from an earthquake",
+   "Rising lake water",
+   "Active mining work"
+  ],
+  "fact": "Caves at Devil's Den were closed to slow white-nose syndrome, a fungus that harms bats.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Den_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "cove-lake-mount-magazine",
+  "q": "What is the highest mountain in Arkansas?",
+  "right": "Mount Magazine",
+  "wrong": [
+   "Petit Jean Mountain",
+   "Pinnacle Mountain",
+   "Mount Nebo"
+  ],
+  "fact": "Signal Hill on Mount Magazine, 2,753 feet, is the highest point in Arkansas.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Magazine"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "cove-lake-mount-magazine",
+  "q": "What is the name of the summit that tops Mount Magazine in Arkansas?",
+  "right": "Signal Hill",
+  "wrong": [
+   "Sassafras Knob",
+   "Beacon Bald",
+   "Lookout Rock"
+  ],
+  "fact": "Signal Hill, at 2,753 feet, is the summit of Mount Magazine and the top of Arkansas.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Magazine"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "north-sylamore-creek",
+  "q": "Which cave system lies along North Sylamore Creek near Mountain View?",
+  "right": "Blanchard Springs Caverns",
+  "wrong": [
+   "Mammoth Cave",
+   "Onyx Cave",
+   "Cosmic Cavern"
+  ],
+  "fact": "Blanchard Springs Caverns, run by the Forest Service, is a living cave whose formations are still growing.",
+  "source": "https://en.wikipedia.org/wiki/Blanchard_Springs_Caverns"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "north-sylamore-creek",
+  "q": "The spring at Blanchard Springs Caverns stays at about what temperature?",
+  "right": "58 degrees F",
+  "wrong": [
+   "35 degrees F",
+   "75 degrees F",
+   "90 degrees F"
+  ],
+  "fact": "The spring at Blanchard Springs in Arkansas stays about 58 degrees all year.",
+  "source": "https://en.wikipedia.org/wiki/Blanchard_Springs_Caverns"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "pinhoti-al",
+  "q": "The name Pinhoti comes from a Creek word tied to which animal?",
+  "right": "Turkey",
+  "wrong": [
+   "Bear",
+   "Deer",
+   "Otter"
+  ],
+  "fact": "Pinhoti comes from a Creek word meaning place of the turkey.",
+  "source": "https://theplateaumag.com/the-place-of-the-turkey"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "pinhoti-al",
+  "q": "Which animal's footprint appears on Pinhoti Trail markers?",
+  "right": "Turkey",
+  "wrong": [
+   "Raccoon",
+   "Black bear",
+   "Bobcat"
+  ],
+  "fact": "Pinhoti Trail markers show a turkey foot, a nod to the trail's Creek name.",
+  "source": "https://theplateaumag.com/the-place-of-the-turkey"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "pinhoti-al",
+  "q": "At which mountain is the southern end of the Pinhoti Trail?",
+  "right": "Flagg Mountain",
+  "wrong": [
+   "Cheaha Mountain",
+   "Dugger Mountain",
+   "Lookout Mountain"
+  ],
+  "fact": "The Pinhoti Trail begins at Flagg Mountain in Alabama, the southernmost peak there above 1,000 feet.",
+  "source": "https://en.wikipedia.org/wiki/Pinhoti_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "pinhoti-ga",
+  "q": "The north end of the Pinhoti Trail joins which other trail?",
+  "right": "Benton MacKaye Trail",
+  "wrong": [
+   "Bartram Trail",
+   "Duncan Ridge Trail",
+   "Cumberland Trail"
+  ],
+  "fact": "In north Georgia the Pinhoti Trail ends where it meets the Benton MacKaye Trail.",
+  "source": "https://en.wikipedia.org/wiki/Pinhoti_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "pinhoti-al",
+  "q": "In what year was the first full route of the Pinhoti Trail opened to the public?",
+  "right": "2008",
+  "wrong": [
+   "1977",
+   "1990",
+   "2018"
+  ],
+  "fact": "The Pinhoti Trail was first completed in February 2008 and opened that March.",
+  "source": "https://en.wikipedia.org/wiki/Pinhoti_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "pinhoti-al",
+  "q": "What is the highest point in Alabama, in the hills the Pinhoti Trail crosses?",
+  "right": "Cheaha Mountain",
+  "wrong": [
+   "Flagg Mountain",
+   "Monte Sano",
+   "Red Mountain"
+  ],
+  "fact": "Cheaha Mountain, about 2,400 feet, is the highest natural point in Alabama.",
+  "source": "https://en.wikipedia.org/wiki/Cheaha_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "pinhoti-al",
+  "q": "Who built Bunker Tower, the stone tower on top of Cheaha Mountain?",
+  "right": "Civilian Conservation Corps",
+  "wrong": [
+   "Confederate soldiers",
+   "Creek Nation masons",
+   "Alabama Boy Scouts"
+  ],
+  "fact": "The Civilian Conservation Corps built the stone Bunker Tower on Cheaha Mountain.",
+  "source": "https://en.wikipedia.org/wiki/Cheaha_Mountain"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "sheltowee",
+  "q": "Sheltowee, meaning Big Turtle, was the Shawnee name given to whom?",
+  "right": "Daniel Boone",
+  "wrong": [
+   "Davy Crockett",
+   "Simon Kenton",
+   "George Rogers Clark"
+  ],
+  "fact": "The Sheltowee Trace is named for Daniel Boone, called Sheltowee, or Big Turtle, when the Shawnee adopted him.",
+  "source": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "sheltowee",
+  "q": "Which animal appears on the blazes of the Sheltowee Trace?",
+  "right": "Turtle",
+  "wrong": [
+   "Beaver",
+   "Eagle",
+   "Fox"
+  ],
+  "fact": "Sheltowee Trace blazes show a turtle on a white diamond, after Daniel Boone's Shawnee name.",
+  "source": "https://sheltoweetrace.org/shop/p/trail-blaze"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "sheltowee",
+  "q": "Which Shawnee chief adopted Daniel Boone and is tied to the name Sheltowee?",
+  "right": "Blackfish",
+  "wrong": [
+   "Tecumseh",
+   "Cornstalk",
+   "Blue Jacket"
+  ],
+  "fact": "Shawnee Chief Blackfish adopted Daniel Boone, who received the name Sheltowee.",
+  "source": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "sheltowee",
+  "q": "In which national forest is most of the Sheltowee Trace?",
+  "right": "Daniel Boone",
+  "wrong": [
+   "Cherokee",
+   "Monongahela",
+   "Nantahala"
+  ],
+  "fact": "The Sheltowee Trace runs mostly through Kentucky's Daniel Boone National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Sheltowee_Trace_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "sheltowee",
+  "q": "Cumberland Falls in Kentucky is famous for what night-time sight?",
+  "right": "A moonbow",
+  "wrong": [
+   "Glowing fish",
+   "The northern lights",
+   "Singing sand"
+  ],
+  "fact": "On clear nights near a full moon, Cumberland Falls can show a moonbow, a rainbow made by moonlight.",
+  "source": "https://en.wikipedia.org/wiki/Cumberland_Falls"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "sheltowee",
+  "q": "Cumberland Falls is often called the what of the South?",
+  "right": "Niagara",
+  "wrong": [
+   "Yosemite",
+   "Grand Canyon",
+   "Old Faithful"
+  ],
+  "fact": "Cumberland Falls, about 125 feet wide, is nicknamed the Niagara of the South.",
+  "source": "https://en.wikipedia.org/wiki/Cumberland_Falls"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "sheltowee",
+  "q": "About how long is the sandstone arch at Natural Bridge State Resort Park, Kentucky?",
+  "right": "About 78 feet",
+  "wrong": [
+   "About 20 feet",
+   "About 300 feet",
+   "About 900 feet"
+  ],
+  "fact": "Kentucky's Natural Bridge is a sandstone arch about 78 feet long, and the Sheltowee Trace runs through its park.",
+  "source": "https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "cumberland-gap",
+  "q": "Which frontiersman was paid to blaze the Wilderness Road through Cumberland Gap?",
+  "right": "Daniel Boone",
+  "wrong": [
+   "Kit Carson",
+   "Jim Bridger",
+   "Johnny Appleseed"
+  ],
+  "fact": "In 1775 Daniel Boone was paid to blaze the Wilderness Road through Cumberland Gap.",
+  "source": "https://www.nps.gov/cuga/learn/historyculture/cumberland-gap.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "cumberland-gap",
+  "q": "Which animals wore a path through Cumberland Gap that people later followed?",
+  "right": "Bison",
+  "wrong": [
+   "Camels",
+   "Moose",
+   "Wild horses"
+  ],
+  "fact": "Bison traveled through Cumberland Gap to salt licks, and early people followed their trail.",
+  "source": "https://www.nps.gov/cuga/learn/historyculture/cumberland-gap.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "cumberland-gap",
+  "q": "Who was the first European recorded passing through Cumberland Gap, in 1750?",
+  "right": "Dr. Thomas Walker",
+  "wrong": [
+   "Daniel Boone",
+   "Richard Henderson",
+   "John Finley"
+  ],
+  "fact": "Dr. Thomas Walker passed through Cumberland Gap in 1750, 25 years before Boone blazed the Wilderness Road.",
+  "source": "https://www.nps.gov/cuga/learn/historyculture/cumberland-gap.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "cumberland-trail",
+  "q": "The Cumberland Trail in Tennessee is planned to end near which city?",
+  "right": "Chattanooga",
+  "wrong": [
+   "Memphis",
+   "Knoxville",
+   "Nashville"
+  ],
+  "fact": "Tennessee's Cumberland Trail runs from Cumberland Gap toward Signal Point near Chattanooga.",
+  "source": "https://en.wikipedia.org/wiki/Justin_P._Wilson_Cumberland_Trail_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "cumberland-trail",
+  "q": "In what year did the Cumberland Trail become a Tennessee state park?",
+  "right": "1998",
+  "wrong": [
+   "1972",
+   "1985",
+   "2010"
+  ],
+  "fact": "The Cumberland Trail became Tennessee's 53rd state park in 1998. It is a long, narrow park.",
+  "source": "https://en.wikipedia.org/wiki/Justin_P._Wilson_Cumberland_Trail_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "fiery-gizzard",
+  "q": "A legend says which frontiersman burned his tongue on a turkey gizzard, naming Fiery Gizzard?",
+  "right": "Davy Crockett",
+  "wrong": [
+   "Daniel Boone",
+   "Sam Houston",
+   "Lewis Wetzel"
+  ],
+  "fact": "One legend says Fiery Gizzard got its name when Davy Crockett burned his tongue on a turkey gizzard. It is only a legend.",
+  "source": "https://en.wikipedia.org/wiki/Fiery_Gizzard_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "fiery-gizzard",
+  "q": "In the 1870s, what was tested at a works also called Fiery Gizzard?",
+  "right": "A blast furnace using local coal",
+  "wrong": [
+   "A sawmill run by steam",
+   "A gunpowder mill",
+   "A salt boiling kettle"
+  ],
+  "fact": "A trial blast furnace in the 1870s, built to test local coal for making iron, shares the Fiery Gizzard name.",
+  "source": "https://en.wikipedia.org/wiki/Fiery_Gizzard_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "north-south-lbl",
+  "q": "The North/South Trail runs the length of which recreation area?",
+  "right": "Land Between the Lakes",
+  "wrong": [
+   "Lake Lanier",
+   "Big South Fork",
+   "Lake Cumberland"
+  ],
+  "fact": "The North/South Trail runs through Land Between the Lakes in Kentucky and Tennessee.",
+  "source": "https://en.wikipedia.org/wiki/Land_Between_the_Lakes"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "north-south-lbl",
+  "q": "Which two big animals can you see from your car at a prairie in Land Between the Lakes?",
+  "right": "Elk and bison",
+  "wrong": [
+   "Moose and caribou",
+   "Pronghorn and yak",
+   "Wolves and bears"
+  ],
+  "fact": "Elk and bison vanished from Land Between the Lakes in the early 1800s. Herds live there again today.",
+  "source": "https://landbetweenthelakes.us/stewardship/wildlife-viewing/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "john-muir-bsf",
+  "q": "In 1867 John Muir set out from Kentucky on a walk of about 1,000 miles toward what?",
+  "right": "The Gulf of Mexico",
+  "wrong": [
+   "The Great Lakes",
+   "The Rocky Mountains",
+   "The city of Boston"
+  ],
+  "fact": "In 1867 John Muir walked about 1,000 miles from Kentucky to Cedar Key on Florida's Gulf coast.",
+  "source": "https://en.wikipedia.org/wiki/John_Muir"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "mountains-to-sea-west",
+  "q": "The Mountains-to-Sea Trail crosses which state?",
+  "right": "North Carolina",
+  "wrong": [
+   "Virginia",
+   "Georgia",
+   "South Carolina"
+  ],
+  "fact": "The Mountains-to-Sea Trail crosses North Carolina from the Great Smoky Mountains to the Outer Banks.",
+  "source": "https://en.wikipedia.org/wiki/Mountains-to-Sea_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "mountains-to-sea-west",
+  "q": "Who proposed the Mountains-to-Sea Trail in a 1977 speech?",
+  "right": "Howard Lee",
+  "wrong": [
+   "Terry Sanford",
+   "Allen de Hart",
+   "Arch Nichols"
+  ],
+  "fact": "Howard Lee, a North Carolina state secretary, proposed a trail from the mountains to the coast in 1977.",
+  "source": "https://mountainstoseatrail.org/mst40th"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "mountains-to-sea-west",
+  "q": "What peak on the Mountains-to-Sea Trail is the highest east of the Mississippi?",
+  "right": "Mount Mitchell",
+  "wrong": [
+   "Grandfather Mountain",
+   "Mount Pisgah",
+   "Stone Mountain"
+  ],
+  "fact": "Mount Mitchell, 6,684 feet, is the highest peak east of the Mississippi, and the Mountains-to-Sea Trail crosses it.",
+  "source": "https://en.wikipedia.org/wiki/Mountains-to-Sea_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "mountains-to-sea-west",
+  "q": "Mount Mitchell became North Carolina's first state park in what year?",
+  "right": "1915",
+  "wrong": [
+   "1890",
+   "1935",
+   "1956"
+  ],
+  "fact": "Mount Mitchell became North Carolina's first state park in 1915.",
+  "source": "https://www.nps.gov/places/mount-mitchell.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "mountains-to-sea-west",
+  "q": "Elisha Mitchell, who measured Mount Mitchell in 1835, did what for a living?",
+  "right": "Science professor",
+  "wrong": [
+   "Circuit judge",
+   "Steamboat captain",
+   "Army surgeon"
+  ],
+  "fact": "Elisha Mitchell, a science professor at the University of North Carolina, measured the peak with a barometer in 1835.",
+  "source": "https://www.nps.gov/places/mount-mitchell.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "mountains-to-sea-outer-banks",
+  "q": "The Mountains-to-Sea Trail ends in the east on a giant sand dune. Which state park is it?",
+  "right": "Jockey's Ridge",
+  "wrong": [
+   "Hammocks Beach",
+   "Carolina Beach",
+   "Fort Macon"
+  ],
+  "fact": "The Mountains-to-Sea Trail ends at Jockey's Ridge State Park on the Outer Banks.",
+  "source": "https://en.wikipedia.org/wiki/Mountains-to-Sea_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "mountains-to-sea-outer-banks",
+  "q": "In 1973, who stood in front of a bulldozer to save Jockey's Ridge?",
+  "right": "Carolista Baum",
+  "wrong": [
+   "Rachel Carson",
+   "Marjory Douglas",
+   "Harriette Mabry"
+  ],
+  "fact": "In 1973 Carolista Baum stood in front of a bulldozer at Jockey's Ridge. The dune became a state park.",
+  "source": "https://www.dncr.nc.gov/blog/2016/08/15/jockey-ridges-patron-saint-carolista-baum"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "mountains-to-sea-outer-banks",
+  "q": "Besides walking, how do Mountains-to-Sea hikers cross water to Ocracoke Island?",
+  "right": "By state ferry",
+  "wrong": [
+   "By cable car",
+   "By a long footbridge",
+   "Through a tunnel"
+  ],
+  "fact": "The Mountains-to-Sea Trail uses North Carolina state ferries to reach and leave Ocracoke Island.",
+  "source": "https://en.wikipedia.org/wiki/Mountains-to-Sea_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "neusiok",
+  "q": "What are the shrubby bogs on North Carolina's Neusiok Trail called?",
+  "right": "Pocosins",
+  "wrong": [
+   "Bayous",
+   "Fens",
+   "Sloughs"
+  ],
+  "fact": "The Neusiok Trail crosses pocosins, which are shrubby bogs, in the Croatan National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Neusiok_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "neusiok",
+  "q": "Which club began building the Neusiok Trail in 1971?",
+  "right": "Carteret County Wildlife Club",
+  "wrong": [
+   "Carolina Mountain Club",
+   "Sierra Club of Raleigh",
+   "New Bern Audubon Club"
+  ],
+  "fact": "The Carteret County Wildlife Club began building the Neusiok Trail in 1971 and still helps care for it.",
+  "source": "https://en.wikipedia.org/wiki/Neusiok_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "art-loeb",
+  "q": "What is the highest point on the Art Loeb Trail?",
+  "right": "Black Balsam Knob",
+  "wrong": [
+   "Tennent Mountain",
+   "Pilot Mountain",
+   "Looking Glass Rock"
+  ],
+  "fact": "Black Balsam Knob, 6,214 feet, is the high point of the Art Loeb Trail in North Carolina.",
+  "source": "https://en.wikipedia.org/wiki/Art_Loeb_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "art-loeb",
+  "q": "The Art Loeb Trail honors a man known as what?",
+  "right": "An avid hiker and trail caretaker",
+  "wrong": [
+   "A famous Civil War general",
+   "A governor of North Carolina",
+   "A timber company owner"
+  ],
+  "fact": "The Art Loeb Trail is named for a Brevard hiker and Carolina Mountain Club member who cared for the area.",
+  "source": "https://en.wikipedia.org/wiki/Art_Loeb_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "art-loeb",
+  "q": "Shining Rock, near the Art Loeb Trail, is a cluster of boulders made of what?",
+  "right": "Quartz",
+  "wrong": [
+   "Obsidian",
+   "Limestone",
+   "Red sandstone"
+  ],
+  "fact": "Shining Rock, near North Carolina's Art Loeb Trail, is a cluster of bright quartz boulders.",
+  "source": "https://en.wikipedia.org/wiki/Art_Loeb_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "uwharrie",
+  "q": "Which Asheboro volunteer leader began the Uwharrie Trail in the late 1960s?",
+  "right": "Joe Moffitt, a Scoutmaster",
+  "wrong": [
+   "Allen de Hart, a teacher",
+   "Art Loeb, a businessman",
+   "Howard Lee, a mayor"
+  ],
+  "fact": "Scoutmaster Joe Moffitt began the Uwharrie Trail in the late 1960s so his Scouts could hike a long trail.",
+  "source": "https://en.wikipedia.org/wiki/Uwharrie_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "benton-mackaye",
+  "q": "The Benton MacKaye Trail begins on which mountain, where the Appalachian Trail also begins?",
+  "right": "Springer Mountain",
+  "wrong": [
+   "Blood Mountain",
+   "Stone Mountain",
+   "Brasstown Bald"
+  ],
+  "fact": "The Benton MacKaye Trail and the Appalachian Trail both start on Springer Mountain in Georgia.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "benton-mackaye",
+  "q": "What shape and color is the Benton MacKaye Trail blaze?",
+  "right": "White diamond",
+  "wrong": [
+   "Blue circle",
+   "Yellow square",
+   "Red triangle"
+  ],
+  "fact": "The Benton MacKaye Trail is marked with white diamond blazes.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "benton-mackaye",
+  "q": "What is the highest point on the Benton MacKaye Trail?",
+  "right": "Mount Sterling",
+  "wrong": [
+   "Springer Mountain",
+   "Brasstown Bald",
+   "Clingmans Dome"
+  ],
+  "fact": "The Benton MacKaye Trail reaches 5,843 feet on Mount Sterling in the Great Smoky Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "benton-mackaye",
+  "q": "Benton MacKaye, honored by a southern trail, is best known for proposing what?",
+  "right": "The Appalachian Trail",
+  "wrong": [
+   "The Pacific Crest Trail",
+   "The national parks",
+   "The Blue Ridge Parkway"
+  ],
+  "fact": "Benton MacKaye proposed the Appalachian Trail in 1921. A trail in Georgia, Tennessee and North Carolina bears his name.",
+  "source": "https://en.wikipedia.org/wiki/Benton_MacKaye_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "bartram",
+  "q": "William Bartram, whose travels a southern trail follows, was what?",
+  "right": "A naturalist",
+  "wrong": [
+   "A fur trader",
+   "A railroad builder",
+   "A steamboat pilot"
+  ],
+  "fact": "The Bartram Trail follows the travels of William Bartram, an 18th century naturalist.",
+  "source": "https://en.wikipedia.org/wiki/Bartram_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "bartram",
+  "q": "In which decade did William Bartram make his southern journey?",
+  "right": "The 1770s",
+  "wrong": [
+   "The 1670s",
+   "The 1830s",
+   "The 1870s"
+  ],
+  "fact": "William Bartram explored the South from 1773 to 1777.",
+  "source": "https://en.wikipedia.org/wiki/Bartram_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "bartram",
+  "q": "What is the highest point on the Bartram Trail?",
+  "right": "Wayah Bald",
+  "wrong": [
+   "Rabun Bald",
+   "Cheoah Bald",
+   "Standing Indian"
+  ],
+  "fact": "Wayah Bald, 5,385 feet, is the high point of the Bartram Trail, which meets the Appalachian Trail there.",
+  "source": "https://en.wikipedia.org/wiki/Bartram_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "foothills",
+  "q": "What is the highest mountain in South Carolina, crossed by the Foothills Trail?",
+  "right": "Sassafras Mountain",
+  "wrong": [
+   "Table Rock",
+   "Paris Mountain",
+   "Kings Mountain"
+  ],
+  "fact": "Sassafras Mountain, about 3,553 feet, is the highest point in South Carolina.",
+  "source": "https://en.wikipedia.org/wiki/Palmetto_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "foothills",
+  "q": "Which power company built the middle part of the Foothills Trail?",
+  "right": "Duke Power",
+  "wrong": [
+   "Georgia Power",
+   "Santee Cooper",
+   "Alabama Power"
+  ],
+  "fact": "Duke Power built the middle of the Foothills Trail as part of a hydroelectric project.",
+  "source": "https://en.wikipedia.org/wiki/Foothills_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "foothills",
+  "q": "The Foothills Trail links Oconee State Park with which other state park?",
+  "right": "Table Rock",
+  "wrong": [
+   "Huntington Beach",
+   "Hunting Island",
+   "Poinsett"
+  ],
+  "fact": "The Foothills Trail runs between Table Rock State Park and Oconee State Park in South Carolina.",
+  "source": "https://en.wikipedia.org/wiki/Foothills_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "foothills",
+  "q": "Which lake in the Blue Ridge offers boat access to parts of the Foothills Trail?",
+  "right": "Lake Jocassee",
+  "wrong": [
+   "Lake Marion",
+   "Lake Murray",
+   "Lake Hartwell"
+  ],
+  "fact": "Hikers can reach parts of the Foothills Trail by boat across Lake Jocassee.",
+  "source": "https://en.wikipedia.org/wiki/Foothills_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "palmetto-upstate",
+  "q": "The Palmetto Trail crosses which state?",
+  "right": "South Carolina",
+  "wrong": [
+   "North Carolina",
+   "Florida",
+   "Alabama"
+  ],
+  "fact": "The Palmetto Trail is planned to run about 500 miles across South Carolina, from the mountains to the coast.",
+  "source": "https://en.wikipedia.org/wiki/Palmetto_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "palmetto-upstate",
+  "q": "In what year was South Carolina's Palmetto Trail established?",
+  "right": "1994",
+  "wrong": [
+   "1968",
+   "1980",
+   "2010"
+  ],
+  "fact": "The Palmetto Trail was started in 1994 and is cared for by the Palmetto Conservation Foundation.",
+  "source": "https://en.wikipedia.org/wiki/Palmetto_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "palmetto-upstate",
+  "q": "What food was aged in South Carolina's unfinished Stumphouse Tunnel?",
+  "right": "Blue cheese",
+  "wrong": [
+   "Country ham",
+   "Pickles",
+   "Apple cider"
+  ],
+  "fact": "Clemson University made blue cheese in the cool, damp Stumphouse Tunnel, starting in the 1950s.",
+  "source": "https://en.wikipedia.org/wiki/Stumphouse_Mountain_Tunnel"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "palmetto-upstate",
+  "q": "Stumphouse Tunnel in South Carolina was dug in the 1850s for what?",
+  "right": "A railroad",
+  "wrong": [
+   "A gold mine",
+   "A canal",
+   "A water supply"
+  ],
+  "fact": "Stumphouse Tunnel was meant to carry a railroad through the Blue Ridge. Work stopped in 1859.",
+  "source": "https://en.wikipedia.org/wiki/Stumphouse_Mountain_Tunnel"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "palmetto-swamp-fox",
+  "q": "At the coast, the Palmetto Trail ends beside which waterway?",
+  "right": "Intracoastal Waterway",
+  "wrong": [
+   "Mississippi River",
+   "Tennessee-Tombigbee",
+   "Dismal Swamp Canal"
+  ],
+  "fact": "The coastal end of South Carolina's Palmetto Trail is at Buck Hall on the Intracoastal Waterway.",
+  "source": "https://en.wikipedia.org/wiki/Palmetto_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "torreya",
+  "q": "Torreya State Park in Florida is named for a rare kind of what?",
+  "right": "Tree",
+  "wrong": [
+   "Bird",
+   "Turtle",
+   "Orchid"
+  ],
+  "fact": "Torreya State Park is named for a rare evergreen tree that grows wild on the bluffs of the Apalachicola River.",
+  "source": "https://en.wikipedia.org/wiki/Torreya_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "torreya",
+  "q": "Bluffs at Florida's Torreya State Park rise above which river?",
+  "right": "Apalachicola",
+  "wrong": [
+   "Hillsborough",
+   "Kissimmee",
+   "Caloosahatchee"
+  ],
+  "fact": "Torreya State Park sits on high bluffs over the Apalachicola River, an unusual sight in Florida.",
+  "source": "https://en.wikipedia.org/wiki/Torreya_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "wild-azalea",
+  "q": "The Wild Azalea Trail runs through Louisiana's only national forest. What is it?",
+  "right": "Kisatchie",
+  "wrong": [
+   "Ocala",
+   "Homochitto",
+   "Angelina"
+  ],
+  "fact": "The Wild Azalea National Recreation Trail runs through Louisiana's Kisatchie National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Caroline_Dormon"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "wild-azalea",
+  "q": "When are wild azaleas usually in bloom on Louisiana's Wild Azalea Trail?",
+  "right": "March and April",
+  "wrong": [
+   "July and August",
+   "October",
+   "December"
+  ],
+  "fact": "March and April are the time to see the wild azaleas on Louisiana's Wild Azalea Trail.",
+  "source": "https://en.wikipedia.org/wiki/Wild_Azalea_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "wild-azalea",
+  "q": "What shape and color are the markers on Louisiana's Wild Azalea Trail?",
+  "right": "Yellow diamonds",
+  "wrong": [
+   "White circles",
+   "Blue squares",
+   "Red arrows"
+  ],
+  "fact": "Yellow diamond badges mark the Wild Azalea Trail in Louisiana.",
+  "source": "https://en.wikipedia.org/wiki/Wild_Azalea_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "caroline-dormon",
+  "q": "Caroline Dormon is best known for helping to create what in Louisiana?",
+  "right": "Kisatchie National Forest",
+  "wrong": [
+   "The first state capitol",
+   "A Mississippi River bridge",
+   "The Tammany Trace"
+  ],
+  "fact": "Conservationist Caroline Dormon led the effort that created Louisiana's Kisatchie National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Caroline_Dormon"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "black-creek-ms",
+  "q": "Black Creek in Mississippi holds what federal river title?",
+  "right": "Wild and Scenic River",
+  "wrong": [
+   "National Blueway",
+   "Heritage Waterway",
+   "National Water Trail"
+  ],
+  "fact": "Black Creek, beside a national recreation trail, is Mississippi's only Wild and Scenic River.",
+  "source": "https://www.fws.gov/rivers/river/black-creek"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "tuxachanie",
+  "q": "What old remains can hikers see along Mississippi's Tuxachanie Trail?",
+  "right": "Abandoned railroad tracks",
+  "wrong": [
+   "A stone lighthouse",
+   "Canal lock gates",
+   "A covered bridge"
+  ],
+  "fact": "Mississippi's Tuxachanie Trail passes abandoned railroad tracks in the De Soto National Forest.",
+  "source": "https://msgulfcoastheritage.ms.gov/natural/greenways/tuxachanie-trail/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "lone-star",
+  "q": "The Lone Star Hiking Trail is in which state?",
+  "right": "Texas",
+  "wrong": [
+   "Oklahoma",
+   "Arizona",
+   "Montana"
+  ],
+  "fact": "The Lone Star Hiking Trail runs through Sam Houston National Forest in Texas.",
+  "source": "https://en.wikipedia.org/wiki/Lone_Star_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "lone-star",
+  "q": "Which national forest holds the Lone Star Hiking Trail?",
+  "right": "Sam Houston",
+  "wrong": [
+   "Davy Crockett",
+   "Angelina",
+   "Sabine"
+  ],
+  "fact": "Most of the Lone Star Hiking Trail is in Texas's Sam Houston National Forest.",
+  "source": "https://en.wikipedia.org/wiki/Lone_Star_Hiking_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "lone-star",
+  "q": "Which group came up with the Lone Star Hiking Trail in 1966?",
+  "right": "Sierra Club",
+  "wrong": [
+   "Audubon Society",
+   "Texas Rangers",
+   "Rotary Club"
+  ],
+  "fact": "The Sierra Club's Lone Star Chapter came up with the Lone Star Hiking Trail in 1966.",
+  "source": "https://en.wikipedia.org/wiki/Lone_Star_Hiking_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "lone-star",
+  "q": "What should Lone Star Trail hikers wear during deer hunting season?",
+  "right": "Bright, highly visible clothing",
+  "wrong": [
+   "Camouflage clothing",
+   "All brown clothing",
+   "Dark green clothing"
+  ],
+  "fact": "In November and December, Lone Star Hiking Trail hikers should wear bright clothing because of deer hunting.",
+  "source": "https://en.wikipedia.org/wiki/Lone_Star_Hiking_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "caprock-canyons-trailway",
+  "q": "Which animals roost by the thousands in Clarity Tunnel on the Caprock Canyons Trailway?",
+  "right": "Mexican free-tailed bats",
+  "wrong": [
+   "Barn owls",
+   "Cliff swallows",
+   "Purple martins"
+  ],
+  "fact": "Up to 500,000 Mexican free-tailed bats live in Clarity Tunnel, an old railroad tunnel in the Texas Panhandle.",
+  "source": "https://tpwd.texas.gov/huntwild/wild/species/bats/bat-watching-sites/clarity-tunnel.phtml"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "caprock-canyons-trailway",
+  "q": "The Caprock Canyons Trailway in Texas follows what?",
+  "right": "An old railroad line",
+  "wrong": [
+   "A dry irrigation canal",
+   "A stagecoach road",
+   "A buried oil pipeline"
+  ],
+  "fact": "The Caprock Canyons Trailway follows an old rail line and passes through Clarity Tunnel.",
+  "source": "https://tpwd.texas.gov/huntwild/wild/species/bats/bat-watching-sites/clarity-tunnel.phtml"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "caprock-canyons-trailway",
+  "q": "Which cattleman, with his wife Mary Ann, started the herd now called the Texas State Bison Herd?",
+  "right": "Charles Goodnight",
+  "wrong": [
+   "Richard King",
+   "John Chisum",
+   "Oliver Loving"
+  ],
+  "fact": "Charles and Mary Ann Goodnight started their bison herd in 1878. Its descendants roam Caprock Canyons State Park.",
+  "source": "https://tpwd.texas.gov/state-parks/caprock-canyons/nature"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "lost-maples",
+  "q": "When do the leaves usually turn at Lost Maples State Natural Area in Texas?",
+  "right": "Late October to early November",
+  "wrong": [
+   "Late July to early August",
+   "Late January to February",
+   "Late April to early May"
+  ],
+  "fact": "The bigtooth maples at Lost Maples in Texas usually turn color from late October to early November.",
+  "source": "https://tpwd.texas.gov/state-parks/lost-maples/nature"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "mckittrick-traverse",
+  "q": "What is the highest point in Texas?",
+  "right": "Guadalupe Peak",
+  "wrong": [
+   "Emory Peak",
+   "Mount Livermore",
+   "Enchanted Rock"
+  ],
+  "fact": "Guadalupe Peak, 8,751 feet, is the highest point in Texas.",
+  "source": "https://www.nps.gov/gumo/whatssospecial.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "mckittrick-traverse",
+  "q": "The Guadalupe Mountains are the remains of an ancient what?",
+  "right": "Reef",
+  "wrong": [
+   "Volcano",
+   "Glacier",
+   "Meteor crater"
+  ],
+  "fact": "Much of the Guadalupe Mountains is a fossil reef more than 250 million years old.",
+  "source": "https://www.nps.gov/gumo/whatssospecial.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "mckittrick-traverse",
+  "q": "Which geologist gave his McKittrick Canyon land to the National Park Service?",
+  "right": "Wallace Pratt",
+  "wrong": [
+   "John Wesley Powell",
+   "Robert Hill",
+   "Clarence King"
+  ],
+  "fact": "Petroleum geologist Wallace Pratt donated his McKittrick Canyon land, now part of Guadalupe Mountains National Park.",
+  "source": "https://www.nps.gov/gumo/whatssospecial.htm"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "chisos-south-rim",
+  "q": "Which warbler can be seen in the U.S. essentially only in Big Bend's Chisos Mountains?",
+  "right": "Colima warbler",
+  "wrong": [
+   "Kirtland's warbler",
+   "Swainson's warbler",
+   "Cerulean warbler"
+  ],
+  "fact": "The Colima warbler nests in the high Chisos Mountains of Big Bend National Park in Texas.",
+  "source": "https://www.nps.gov/bibe/learn/nature/bird-stories.htm"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "marufo-vega",
+  "q": "In Big Bend's desert heat, you can lose more than how much fluid an hour going uphill?",
+  "right": "About 2 quarts",
+  "wrong": [
+   "About 2 spoonfuls",
+   "About 2 gallons",
+   "About half a cup"
+  ],
+  "fact": "In Big Bend, hiking uphill in the midday sun can cost more than 2 quarts of fluid an hour.",
+  "source": "https://www.nps.gov/bibe/planyourvisit/hike-smart.htm"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "robbers-cave",
+  "q": "Robbers Cave in Oklahoma is said to have sheltered which woman outlaw?",
+  "right": "Belle Starr",
+  "wrong": [
+   "Annie Oakley",
+   "Calamity Jane",
+   "Bonnie Parker"
+  ],
+  "fact": "Stories say outlaws such as Belle Starr and Jesse James hid out around Oklahoma's Robbers Cave.",
+  "source": "https://en.wikipedia.org/wiki/Robbers_Cave_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "charons-garden",
+  "q": "In 1907, bison sent to Oklahoma's Wichita Mountains came from a zoo in which city?",
+  "right": "New York",
+  "wrong": [
+   "Chicago",
+   "Denver",
+   "St. Louis"
+  ],
+  "fact": "In 1907, 15 bison from the New York Zoological Park were sent to the Wichita Mountains to restart a herd.",
+  "source": "https://www.nps.gov/articles/bison-bellows-4-28-16.htm"
+ }
+]
