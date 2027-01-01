@@ -46,7 +46,11 @@ someone planned at mile 12 can end up beside the trail. So refresh when there is
 - **The map does not start with all of it.** `data/index.js` has a rough line of each trail, its guide, and what the list, the filters and
   the search have to know. The file of a state comes when someone opens a trail there, comes close to one on the map, or has a trip, a
   favorite or a saved map there. What `index.js` says about a trail is counted by `ask.js` itself, so both always agree.
-- `CAMPING` in `neighbors.py` has the camping rules, with their sources. It is written by hand.
+- `CAMPING` in `neighbors.py` has the camping rules, with their sources. It is written by hand. After a change there, `python scripts/rules.py`
+  puts the rules and links into the built files in seconds. A trail in `LATER` was read on December 31, 2026. The Forest Service and some states let no program open their pages, so
+  those rules are from what a search showed of the page: look at the page itself when you check them again.
+- `also` in `neighbors.py` is for a trail that goes into the District of Columbia, which is not one of the map's states. Without it the line ends at the border.
+- **Links can go bad.** The address of the Cross Rivendell Trail belongs to someone else now, and led to a page that has nothing to do with it.
 
 ### Side trails, and trails off the side trails
 
@@ -100,10 +104,15 @@ The list of its 29 trails is in `scripts/build_trails.py`. 335 paths that branch
 - **Alaska and Hawaii.** Nobody has looked at those yet.
 - **Sunapee-Ragged-Kearsarge Greenway (New Hampshire).** Its club does not allow camping anywhere on it.
 - **Walks near cities and rail trails,** such as the Bay Circuit Trail near Boston. They are long, but run from town to town.
-- **Pieces of the long trails that OpenStreetMap does not have.** `python scripts/whole.py` compares each long trail with its whole route there, and
-  says what is missing by state. On December 31, 2026, these were the only ones of more than 5 miles: the old road walk of the Great Eastern Trail in Georgia (40), a part
-  of segment 9A of the Mountains-to-Sea Trail (16), the Baker Trail in Pennsylvania (14), the Potomac Heritage Trail in the District of Columbia (14), and stage 13 of the Hayduke Trail in
-  Utah (11). What OpenStreetMap itself does not have is not in that list. SOURCES.md has those holes, trail by trail.
+- **Pieces of the long trails that are left out.** `python scripts/whole.py` compares each long trail with its whole route on OpenStreetMap, and says what
+  is missing by state. On December 31, 2026, these were the only ones of more than 5 miles, and each is left out on purpose:
+  - the road walk of the Great Eastern Trail in Georgia (40): OpenStreetMap calls it old, and the trail's own page says that the way through there is still being looked for;
+  - segment 9A of the Mountains-to-Sea Trail (16): a second way, mostly on roads, which the trail's friends offer beside the main one. The main one is on the map;
+  - the Baker Trail in Pennsylvania (14): our line follows the club's own map, and OpenStreetMap has older ways there;
+  - the Potomac Heritage Trail from Georgetown through Washington (about 9): sidewalks and bicycle paths in the city, where nobody can camp. The towpath to Georgetown is on the map;
+  - stage 13 of the Hayduke Trail in Zion (11): the East Rim Trail, which a rockfall closed in part.
+  What OpenStreetMap itself does not have is not in that list. SOURCES.md has those holes, trail by trail.
+- **Notices and phone numbers** of the trails outside Pennsylvania. The link on each page leads to whoever knows them.
 - **The Hayduke Trail** is there in part only. Much of it goes over open desert and through washes, where no path is mapped.
 - **Streams on Isle Royale (Michigan).** The stream maps of USGS for Lake Superior have none on the island, only lakes. The Greenstone Ridge Trail and the Feldtmann Loop show those.
 - **Harriman's many trails.** Two are main trails here. The others are side trails.

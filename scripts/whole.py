@@ -15,7 +15,7 @@ import pandas as pd
 import shapely
 
 from common import DATA
-from extracts import HERE
+from extracts import HERE, Extracts
 
 CLOSE = 80  # metres. The lines on the map have fewer corners than the ways
 STEP = 200  # metres between the spots that are looked at
@@ -84,8 +84,7 @@ def main():
     rows, unknown = members()
     found, wanted = [], sorted(set(rows.id))
     for file in sorted(HERE.glob("*.ways.parquet")):
-        some = gpd.read_parquet(file, columns=["id", "geometry"], filters=[("id", "in", wanted)])
-        found.append(some.assign(state=file.name.split(".")[0]))
+        found += [some[["id", "geometry"]].assign(state=file.name.split(".")[0]) for some in Extracts.pick(file, None, None, wanted, None)]
     ways = pd.concat(found).drop_duplicates("id").to_crs(5070)
     main_lines, side_lines = drawn()
     spots = shapely.line_interpolate_point(ways.geometry.values, 0.5, normalized=True)

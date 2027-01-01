@@ -921,12 +921,24 @@
       "note": "No signs or blazes, and partly on dirt roads or without a path: you need the maps of its guide",
       "miles": null,
       "wikipedia": null,
-      "camp": null,
-      "allow": {},
-      "camp_links": [],
+      "camp": "You need two permits. Aravaipa Canyon takes one for each person and day, only from Recreation.gov, up to 13 weeks ahead, and there is no other legal way through the canyon. State Trust Land takes a yearly recreation permit, and lets you camp away from water for at most 14 days a year. Elsewhere on the public land there are few limits: camp well away from water, because animals need it. Nobody has checked each forest for this map yet.",
+      "allow": {
+        "State Trust Land": "limited"
+      },
+      "camp_links": [
+        [
+          "Permits for the Grand Enchantment Trail",
+          "http://www.simblissity.net/get/planner-permits.shtml"
+        ],
+        [
+          "Camping on the Grand Enchantment Trail",
+          "http://www.simblissity.net/get/planner-camping.shtml"
+        ]
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Grand_Enchantment_Trail"
-      ]
+      ],
+      "camp_read": "page"
     }
   },
   "left_out": [

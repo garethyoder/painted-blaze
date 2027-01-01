@@ -13,7 +13,7 @@ from pathlib import Path
 from common import DATA, load
 from extracts import NAMES
 from link_neighbors import ARTICLES, STATES, near
-from neighbors import CAMPING, RESEARCH, TRAILS, WIKIPEDIA
+from neighbors import CAMPING, LATER, RESEARCH, TRAILS, WIKIPEDIA
 
 ROOT = Path(__file__).parent.parent
 DATES = Path(__file__).parent / "fetched.json"  # build_neighbor.py notes there how old the map of each state is
@@ -102,7 +102,7 @@ where. *Holes* are places where no public map has the trail. *Estimate* means th
         told = RESEARCH.get(state, {})
         out.append(f"### {NAMES[state].replace('-', ' ').title()}\n\nThe map of OpenStreetMap is from {dates.get(state, 'December 2026')}. " + (f"What the pages say is in `scripts/states/{state.lower()}.json`.\n" if told else "What the pages say is in `scripts/neighbors.py`.\n"))
         out.append("| Trail | Route | Miles | Who looks after it | Camping rules | Popularity | Pages read |\n| --- | --- | --- | --- | --- | --- | --- |")
-        out += [row(tid, t, built[tid], views, told["checked"] if tid in told.get("trails", {}) else SEEN) for tid, t in some.items()]
+        out += [row(tid, t, built[tid], views, told["checked"] if tid in told.get("trails", {}) else "2026-12-31" if tid in LATER else SEEN) for tid, t in some.items()]
         if told.get("left_out"):
             out.append("\nLeft out: " + " ".join(f"**{name}:** {why.rstrip('.')}." for name, why in told["left_out"]))
         if told.get("to_check"):

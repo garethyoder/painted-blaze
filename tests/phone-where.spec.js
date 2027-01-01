@@ -45,7 +45,7 @@ test("the map opens on the state that someone is in, without a filter", async ({
 });
 
 for (const [who, where, wanted] of [
-  ["in a place without trails of its own, on the closest state that has some", { country: "US", region: "DC", at: [-77.04, 38.91] }, "VA"],
+  ["in a place without trails of its own, on the closest state that has some", { country: "US", region: "DC", at: [-77.04, 38.91] }, "MD"],
   ["far away, on all states", { country: "US", region: "HI", at: [-157.8, 21.3] }, ""],
   ["in another country that has a PA too, on all states", { country: "BR", region: "PA", at: [-48.5, -1.4] }, ""],
   ["if the answer makes no sense, on all states", { country: "", region: "", at: null }, ""],

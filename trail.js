@@ -363,7 +363,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
       g.alerts && h("section", { className: "alert" }, h("h3", {}, "Notices"), g.alerts.map((a) => h("p", {}, h("b", {}, `${a.when}. `), note(a.text), " ", link("Source", a.link))), h("p", { className: "small" }, `Read on ${read}. Check for newer ones before you go.`)),
       t.limited && !now.guide.allow?.["*"] && h("p", { className: "alert" }, "Few legal places to camp. Plan each night before you go."),
       direction(), numbers(), holes(), facts(), ratings(now.trail.id), water(), camping(), beds(), parking(), food(), roads(), connections(), sideTrails(), branches(), sights(), planning(), byMile(),
-      h("p", { className: "small" }, `Miles are measured along the line on this map, so they can differ from guidebooks and trail signs. ${t.states ? "Nobody has read this trail’s own rules and notices for this map yet, so look at its page first." : `Trail notes are from the trails’ own pages, read on ${read}.`} For planning only: carry a current official map.`),
+      h("p", { className: "small" }, `Miles are measured along the line on this map, so they can differ from guidebooks and trail signs. ${t.states ? "Nobody has read this trail’s own notices for this map yet, so look at its page first." : `Trail notes are from the trails’ own pages, read on ${read}.`} For planning only: carry a current official map.`),
     ].flat().filter(Boolean));
   }
 

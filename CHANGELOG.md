@@ -9,6 +9,16 @@ list of trails. Versions are major.minor.patch, as in [Semantic Versioning](http
 
 0 as the first number means that it has not been tried on real phones yet.
 
+## 0.23.0 - 2026-12-31
+
+### Added
+- Camping rules for 56 more trails, such as Dolly Sods, the Batona Trail, the Allegheny Trail and the trails of Harriman State Park, each with a link to
+  where the rule is from. Where they cover only a part of the way, the page says so
+
+### Fixed
+- The C&O Canal Towpath now starts in Georgetown and not at the edge of Washington. The Potomac Heritage Trail goes on along the river there as well
+- The link of the Cross Rivendell Trail led to a strange page, because its old address now belongs to someone else
+
 ## 0.22.0 - 2026-12-31
 
 ### Added

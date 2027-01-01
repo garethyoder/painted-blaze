@@ -28,7 +28,7 @@ test("a state can be chosen, and the page of a trail there says what is known an
   await rows.filter({ hasText: "Catoctin Trail" }).click();
   const body = page.locator("#trail-body");
   await expect(page.locator("#trail-name")).toHaveText("Catoctin Trail");
-  await expect(body).toContainText("Nobody has checked the camping rules of this trail");
+  await expect(body).toContainText("No camping along the trail");
   await expect(body).toContainText("no list of polluted streams");
   await expect(body).not.toContainText("PennDOT");
   await expect(body).toContainText(/Side trails and connectors \(\d+\)/);

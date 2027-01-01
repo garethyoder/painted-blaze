@@ -48,7 +48,12 @@ test("the buttons on the map have the same space around their words", async ({ p
     if (id) await page.evaluate((id) => app.select(id), id);
     await expect(page.locator("#toggle-panel")).toHaveText(id ? "Trail details" : "Trail list");
     await expect(page.locator("#toggle-panel .blazes")).toBeVisible();
-    await page.waitForTimeout(300); // the button grows to its new words
+    // The button grows to its new words, and on a busy computer that takes a while.
+    await expect.poll(() => page.evaluate(async () => {
+      const at = () => document.getElementById("toggle-panel").getBoundingClientRect().right, before = at();
+      await new Promise((done) => setTimeout(done, 150));
+      return at() - before;
+    })).toBe(0);
     const seen = await page.evaluate(() => ["toggle-panel", "mode", "settings-open"].map((id) => {
       const button = document.getElementById(id), words = document.createRange(), b = button.getBoundingClientRect();
       words.selectNodeContents(button);
