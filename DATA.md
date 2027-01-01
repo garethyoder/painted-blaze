@@ -19,6 +19,18 @@ The scripts need Python with a few packages, best in an environment of its own:
 | The short list that the map starts with | `node scripts/build_index.js`, always last | `data/index.js` |
 | The page with the source of every trail | `python scripts/build_sources.py`, after that | [SOURCES.md](SOURCES.md) |
 
+The lines of the whole national scenic trails, for the map seen from far, are made apart too: `python scripts/build_national.py` asks
+OpenStreetMap for the route relation of each and writes `data/national.js`. The relation numbers are in the script. The Natchez Trace
+trail is instead from the National Park Service's map layer `NATT_TRANS_NSTTrail`, which has all five of its pieces. The trail list
+has only three of them (Potkopinu and Blackland Prairie are left out). The Ice Age Trail has
+none for all of it.
+
+The quiz questions are in `scripts/quiz/`, each with the page it is from, and its photos are from Wikimedia Commons with their
+licenses in `media.json`. `python scripts/build_quiz.py` writes `data/quiz.js`. See [scripts/quiz/README.md](scripts/quiz/README.md).
+
+The clubs and associations of the trails, and their events, are refreshed apart from the rest: `python scripts/build_groups.py`, which needs
+only Python. [scripts/groups/README.md](scripts/groups/README.md) has the sources, and `.claude/skills/refresh-events/SKILL.md` the steps.
+
 1. **Delete `replies/`, `extracts/`, `rivers/` and `people.json` in `scripts/cache/` first**, or you get the old data again. The scripts
    keep everything there, so that one that stopped halfway goes on where it was.
 2. Run `python scripts/extracts.py` with one state after another, such as `north-carolina`. It gets OpenStreetMap for the state, up to

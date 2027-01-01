@@ -1,6 +1,6 @@
 "use strict";
 const fs = require("node:fs"), { test, expect } = require("@playwright/test");
-const { open, stand, tile, startWalk } = require("./helpers.js");
+const { open, stand, tile, startWalk, unfold } = require("./helpers.js");
 const goals = (page, ...miles) => page.evaluate((all) => { for (const mile of all) { app.plan.menu(measure.spotAt(app.page.routeOf(app.state.selected), mile)); document.querySelector(".menu .main").click(); } }, miles);
 const tab = (page, name) => page.click(`#tabs [data-tab="${name}"]`);
 
@@ -231,6 +231,7 @@ test("a heart makes a trail or a place a favorite", async ({ page }) => {
   await expect(rows).toHaveText([/Loyalsock Trail/]);
   expect(await page.evaluate(() => [...app.state.shown])).toEqual(["loyalsock"]);
   await page.getByRole("button", { name: "Remove filter: Favorites" }).click();
+  await unfold(page);
   await expect(rows).toHaveCount(await page.evaluate(() => TRAIL_DATA.trails.length));
   expect(await page.evaluate(() => app.state.shown.size)).toBe(await page.evaluate(() => TRAIL_DATA.trails.length));
   await rows.filter({ hasText: "Loyalsock Trail" }).click();

@@ -1,0 +1,1088 @@
+{
+ "checked": "2027-01-01",
+ "groups": {
+  "appalachian-trail-conservancy": {
+   "name": "Appalachian Trail Conservancy",
+   "web": "https://appalachiantrail.org/",
+   "source": "https://appalachiantrail.org/",
+   "events": "https://appalachiantrail.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://appalachiantrail.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://appalachiantrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-ga",
+    "appalachian-nc",
+    "appalachian-smokies",
+    "appalachian-tn",
+    "appalachian-va-north",
+    "appalachian-va-central",
+    "appalachian-va-southwest"
+   ]
+  },
+  "georgia-appalachian-trail-club": {
+   "name": "Georgia Appalachian Trail Club",
+   "web": "https://georgia-atclub.org/",
+   "source": "https://georgia-atclub.org/events/duncan-ridge-trail-work-trip/",
+   "events": "https://georgia-atclub.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://georgia-atclub.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-ga",
+    "duncan-ridge"
+   ],
+   "listed": [
+    {
+     "title": "Third Saturday work trip",
+     "start": "2027-01-16",
+     "link": "https://georgia-atclub.org/events/third-saturday-work-trip-for-january/"
+    },
+    {
+     "title": "Workshop: essential trail maintenance",
+     "start": "2027-01-23",
+     "link": "https://georgia-atclub.org/events/workshop-essential-trail-manitenance/"
+    },
+    {
+     "title": "Mid-week work trip, Jarrard Gap to Neel Gap",
+     "start": "2027-01-25",
+     "link": "https://georgia-atclub.org/events/mid-week-work-trip-district-6-jarrard-gap-to-neel-gap/"
+    }
+   ]
+  },
+  "nantahala-hiking-club": {
+   "name": "Nantahala Hiking Club",
+   "web": "https://www.nantahalahikingclub.org/",
+   "source": "https://www.nantahalahikingclub.org/about/",
+   "events": "https://www.nantahalahikingclub.org/about-our-hikes/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://calendar.google.com/calendar/ical/joklpibvni7mkss9oa5tjqnfao%40group.calendar.google.com/public/basic.ics",
+     "what": "events"
+    },
+    {
+     "type": "ical",
+     "url": "https://calendar.google.com/calendar/ical/pncpriom3mms9baegdcn8fevvo%40group.calendar.google.com/public/basic.ics",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://www.nantahalahikingclub.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-nc"
+   ]
+  },
+  "smoky-mountains-hiking-club": {
+   "name": "Smoky Mountains Hiking Club",
+   "web": "https://www.smhclub.org/",
+   "source": "https://www.smhclub.org/",
+   "events": "https://www.smhclub.org/Upcoming-Events",
+   "feeds": [],
+   "trails": [
+    "appalachian-nc",
+    "appalachian-smokies"
+   ],
+   "listed": [
+    {
+     "title": "Wednesday hike: Rich Mountain Loop",
+     "start": "2027-01-06",
+     "link": "https://www.smhclub.org/Upcoming-Events"
+    },
+    {
+     "title": "A.T. work hike: Stecoah Gap",
+     "start": "2027-01-09",
+     "link": "https://www.smhclub.org/Upcoming-Events"
+    },
+    {
+     "title": "Saturday hike: Crib Gap and Finley Cane Loop",
+     "start": "2027-01-16",
+     "link": "https://www.smhclub.org/Upcoming-Events"
+    },
+    {
+     "title": "Saturday hike: LeConte by Alum Cave",
+     "start": "2027-01-30",
+     "link": "https://www.smhclub.org/Upcoming-Events"
+    }
+   ]
+  },
+  "carolina-mountain-club": {
+   "name": "Carolina Mountain Club",
+   "web": "https://carolinamountainclub.org/",
+   "source": "https://carolinamountainclub.org/trail-work/trail-work-overview/",
+   "events": "https://carolinamountainclub.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://carolinamountainclub.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://carolinamountainclub.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-tn",
+    "art-loeb",
+    "mountains-to-sea-west"
+   ]
+  },
+  "tennessee-eastman-hiking-canoeing-club": {
+   "name": "Tennessee Eastman Hiking & Canoeing Club",
+   "web": "https://tehcc.org/",
+   "source": "https://tehcc.org/volunteer/",
+   "events": "https://tehcc.org/schedule/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://tehcc.org/schedule/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://tehcc.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-tn"
+   ]
+  },
+  "mount-rogers-appalachian-trail-club": {
+   "name": "Mount Rogers Appalachian Trail Club",
+   "web": "https://www.mratc.org/",
+   "source": "https://www.mratc.org/",
+   "events": "https://www.mratc.org/event-list",
+   "feeds": [],
+   "trails": [
+    "appalachian-va-southwest"
+   ],
+   "listed": [
+    {
+     "title": "New Year's Day hike to Molly's Knob",
+     "start": "2027-01-01",
+     "link": "https://www.mratc.org/event-details/new-years-day-hike",
+     "where": "Hungry Mother State Park"
+    }
+   ]
+  },
+  "piedmont-appalachian-trail-hikers": {
+   "name": "Piedmont Appalachian Trail Hikers",
+   "web": "https://www.piedmontathikers.org/",
+   "source": "https://www.piedmontathikers.org/",
+   "events": "https://www.piedmontathikers.org/schedule-1",
+   "feeds": [],
+   "trails": [
+    "appalachian-va-southwest"
+   ]
+  },
+  "roanoke-appalachian-trail-club": {
+   "name": "Roanoke Appalachian Trail Club",
+   "web": "https://www.ratc.org/",
+   "source": "https://www.ratc.org/volunteer/trail-maintenance/",
+   "events": "https://www.ratc.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.ratc.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "appalachian-va-southwest",
+    "appalachian-va-central"
+   ]
+  },
+  "natural-bridge-appalachian-trail-club": {
+   "name": "Natural Bridge Appalachian Trail Club",
+   "web": "https://www.nbatc.org/",
+   "source": "https://www.nbatc.org/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "appalachian-va-central"
+   ]
+  },
+  "old-dominion-appalachian-trail-club": {
+   "name": "Old Dominion Appalachian Trail Club",
+   "web": "https://www.odatc.org/",
+   "source": "https://www.odatc.org/",
+   "events": "https://www.odatc.org/Calendar-of-Events",
+   "feeds": [],
+   "trails": [
+    "appalachian-va-central"
+   ]
+  },
+  "potomac-appalachian-trail-club": {
+   "name": "Potomac Appalachian Trail Club",
+   "web": "https://www.patc.net/",
+   "source": "https://www.patc.net/volunteerroles",
+   "events": "https://www.patc.net/events",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/PATCHikes/events/ical/",
+     "what": "events"
+    },
+    {
+     "type": "ical",
+     "url": "https://calendar.google.com/calendar/ical/3bbc4eb31e5b0c20381d97e947bc309633957f3f8b097297039eb8dfe6e467a6%40group.calendar.google.com/public/basic.ics",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "appalachian-va-north",
+    "massanutten",
+    "tuscarora-va",
+    "shenandoah-mountain"
+   ]
+  },
+  "florida-trail-association": {
+   "name": "Florida Trail Association",
+   "web": "https://floridatrail.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://floridatrail.org/combined-calendars/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://floridatrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "florida-trail-big-cypress",
+    "florida-trail-okeechobee-west",
+    "florida-trail-okeechobee-east",
+    "florida-trail-kissimmee-river",
+    "florida-trail-orlando-east",
+    "florida-trail-orlando-west",
+    "florida-trail-north",
+    "florida-trail-panhandle-east",
+    "florida-trail-panhandle-west",
+    "florida-trail-blackwater"
+   ]
+  },
+  "fta-western-gate-chapter": {
+   "name": "Florida Trail Association, Western Gate Chapter",
+   "web": "https://www.westerngate-fta.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/ftawesterngate/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/ftawesterngate/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-panhandle-west",
+    "florida-trail-blackwater"
+   ]
+  },
+  "fta-choctawhatchee-chapter": {
+   "name": "Florida Trail Association, Choctawhatchee Chapter",
+   "web": "https://www.meetup.com/Florida-Trail-Choctawhatchee-Chapter/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Florida-Trail-Choctawhatchee-Chapter/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Florida-Trail-Choctawhatchee-Chapter/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-panhandle-west"
+   ]
+  },
+  "fta-panhandle-chapter": {
+   "name": "Florida Trail Association, Panhandle Chapter",
+   "web": "https://www.meetup.com/hiking-central-panhandle/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/hiking-central-panhandle/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/hiking-central-panhandle/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-panhandle-west"
+   ]
+  },
+  "fta-apalachee-chapter": {
+   "name": "Florida Trail Association, Apalachee Chapter",
+   "web": "https://apalachee.floridatrail.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Apalachee-Florida-Trail-Hiking/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Apalachee-Florida-Trail-Hiking/events/ical/",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://apalachee.floridatrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "florida-trail-panhandle-east",
+    "torreya"
+   ]
+  },
+  "fta-north-florida-trailblazers-chapter": {
+   "name": "Florida Trail Association, North Florida Trailblazers Chapter",
+   "web": "https://www.meetup.com/NorthFloridaTrailBlazers/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/NorthFloridaTrailBlazers/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/NorthFloridaTrailBlazers/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-north"
+   ]
+  },
+  "fta-sandhill-chapter": {
+   "name": "Florida Trail Association, Sandhill Chapter",
+   "web": "https://www.meetup.com/Sandhill-FTA/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Sandhill-FTA/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Sandhill-FTA/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-north",
+    "florida-trail-orlando-west"
+   ]
+  },
+  "fta-black-bear-chapter": {
+   "name": "Florida Trail Association, Black Bear Chapter",
+   "web": "https://www.meetup.com/Black-Bear-Chapter-Meetup/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Black-Bear-Chapter-Meetup/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Black-Bear-Chapter-Meetup/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-north"
+   ]
+  },
+  "fta-highlanders-chapter": {
+   "name": "Florida Trail Association, Highlanders Chapter",
+   "web": "https://ftahighlanders.com/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "florida-trail-orlando-east",
+    "florida-trail-orlando-west"
+   ]
+  },
+  "fta-central-florida-chapter": {
+   "name": "Florida Trail Association, Central Florida Chapter",
+   "web": "https://sites.google.com/floridatrail.org/cfcfta/home",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Florida-Trail-Association-Central-Florida-Chapter/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Florida-Trail-Association-Central-Florida-Chapter/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-orlando-east",
+    "wekiwa-springs"
+   ]
+  },
+  "fta-indian-river-chapter": {
+   "name": "Florida Trail Association, Indian River Chapter",
+   "web": "https://www.meetup.com/SpaceCoastHiking/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/SpaceCoastHiking/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/SpaceCoastHiking/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-kissimmee-river",
+    "florida-trail-orlando-east"
+   ]
+  },
+  "fta-heartland-chapter": {
+   "name": "Florida Trail Association, Heartland Chapter",
+   "web": "https://www.meetup.com/heartland-fta/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/heartland-fta/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/heartland-fta/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-kissimmee-river",
+    "florida-trail-orlando-west",
+    "arbuckle"
+   ]
+  },
+  "fta-tropical-trekkers-chapter": {
+   "name": "Florida Trail Association, Tropical Trekkers Chapter",
+   "web": "https://trekkers.floridatrail.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/tropical-trekkers-meetup-group/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/tropical-trekkers-meetup-group/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-kissimmee-river"
+   ]
+  },
+  "fta-suncoast-chapter": {
+   "name": "Florida Trail Association, Suncoast Chapter",
+   "web": "https://sites.google.com/floridatrail.org/suncoastfta",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Suncoast-Florida-Trail-Hiking/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Suncoast-Florida-Trail-Hiking/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-orlando-west",
+    "citrus-withlacoochee",
+    "richloam-withlacoochee",
+    "myakka"
+   ]
+  },
+  "fta-loxahatchee-chapter": {
+   "name": "Florida Trail Association, Loxahatchee Chapter",
+   "web": "https://www.loxfltrail.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Florida-Trail-Association-Loxahatchee-Chapter-PBCounty/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Florida-Trail-Association-Loxahatchee-Chapter-PBCounty/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-okeechobee-west",
+    "florida-trail-okeechobee-east",
+    "ocean-to-lake"
+   ]
+  },
+  "fta-alligator-amblers-chapter": {
+   "name": "Florida Trail Association, Alligator Amblers Chapter",
+   "web": "https://sites.google.com/view/alligatoramblers/home",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/Alligator-Amblers/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/Alligator-Amblers/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-big-cypress"
+   ]
+  },
+  "fta-big-cypress-chapter": {
+   "name": "Florida Trail Association, Big Cypress Chapter",
+   "web": "https://www.meetup.com/bigcypress/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": "https://www.meetup.com/bigcypress/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/bigcypress/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "florida-trail-big-cypress"
+   ]
+  },
+  "fta-happy-hoofers-chapter": {
+   "name": "Florida Trail Association, Happy Hoofers Chapter",
+   "web": "https://hoofers.floridatrail.org/",
+   "source": "https://floridatrail.org/our-chapters/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "florida-trail-big-cypress"
+   ]
+  },
+  "alabama-hiking-trail-society": {
+   "name": "Alabama Hiking Trail Society",
+   "web": "https://hikealabama.org/",
+   "source": "https://hikealabama.org/",
+   "events": "https://hikealabama.org/events/",
+   "feeds": [],
+   "trails": [
+    "eastern-continental-al",
+    "pinhoti-al"
+   ]
+  },
+  "friends-of-the-ouachita-trail": {
+   "name": "Friends of the Ouachita Trail",
+   "web": "https://www.friendsoftheouachita.org/",
+   "source": "https://www.friendsoftheouachita.org/",
+   "events": "https://www.friendsoftheouachita.org/events/",
+   "feeds": [],
+   "trails": [
+    "ouachita-trail"
+   ]
+  },
+  "ozark-highlands-trail-association": {
+   "name": "Ozark Highlands Trail Association",
+   "web": "https://ozarkhighlandstrail.com/",
+   "source": "https://ozarkhighlandstrail.com/about-us/",
+   "events": "https://ozarkhighlandstrail.com/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://ozarkhighlandstrail.com/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://ozarkhighlandstrail.com/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "ozark-highlands-trail",
+    "white-rock-shores-lake"
+   ]
+  },
+  "ozark-society": {
+   "name": "The Ozark Society",
+   "web": "https://www.ozarksociety.net/",
+   "source": "https://www.ozarksociety.net/events/highlands-chapter-outing-brt-trail-maintenance-pruitt-to-ozark-campground/",
+   "events": "https://www.ozarksociety.net/calendar/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.ozarksociety.net/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "buffalo-river-trail"
+   ]
+  },
+  "pine-mountain-trail-association": {
+   "name": "Pine Mountain Trail Association",
+   "web": "https://www.pinemountaintrail.org/",
+   "source": "https://www.pinemountaintrail.org/",
+   "events": "https://www.pinemountaintrail.org/hike-and-workday-info.html",
+   "feeds": [],
+   "trails": [
+    "pine-mountain-ga"
+   ]
+  },
+  "benton-mackaye-trail-association": {
+   "name": "Benton MacKaye Trail Association",
+   "web": "https://bmta.org/",
+   "source": "https://bmta.org/",
+   "events": "https://bmta.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://bmta.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "benton-mackaye"
+   ],
+   "listed": [
+    {
+     "title": "Clear Creek Trail",
+     "start": "2027-01-05",
+     "link": "https://bmta.org/events/clear-creek-trail/"
+    },
+    {
+     "title": "Work trip in Georgia, Tennessee and North Carolina",
+     "start": "2027-01-09",
+     "link": "https://bmta.org/events/january-9-2027-ga-tn-nc-work-trip/"
+    },
+    {
+     "title": "Piney Branch in Murphy",
+     "start": "2027-01-11",
+     "link": "https://bmta.org/events/piney-branch-in-murphy/"
+    },
+    {
+     "title": "Annual meeting and hike fest",
+     "start": "2027-01-22",
+     "link": "https://bmta.org/events/bmtas-2026-annual-meeting-hike-fest-tentatively-re-scheduled-for-january-22-24/",
+     "end": "2027-01-24"
+    },
+    {
+     "title": "Smithgall and more",
+     "start": "2027-01-25",
+     "link": "https://bmta.org/events/smithgall-and-more/"
+    },
+    {
+     "title": "BMT at Thunder Rock, Ocoee",
+     "start": "2027-02-01",
+     "link": "https://bmta.org/events/bmt-at-thunder-rock-in-ocoee-tennessee/"
+    },
+    {
+     "title": "Two upper loops of the BMT and A.T. from Three Forks",
+     "start": "2027-02-05",
+     "link": "https://bmta.org/events/two-upper-loops-of-bmt-at-from-three-forks-southbound/"
+    }
+   ]
+  },
+  "great-eastern-trail-association": {
+   "name": "Great Eastern Trail Association",
+   "web": "https://www.greateasterntrail.net/",
+   "source": "https://www.greateasterntrail.net/",
+   "events": "https://www.greateasterntrail.net/events/",
+   "feeds": [],
+   "trails": [
+    "great-eastern-lookout",
+    "great-eastern-ky-wv",
+    "great-eastern-pine-link",
+    "great-eastern-headwaters"
+   ]
+  },
+  "sheltowee-trace-association": {
+   "name": "Sheltowee Trace Association",
+   "web": "https://sheltoweetrace.org/",
+   "source": "https://sheltoweetrace.org/home/category/Volunteer",
+   "events": "https://sheltoweetrace.org/calendar",
+   "feeds": [
+    {
+     "type": "squarespace",
+     "url": "https://sheltoweetrace.org/calendar",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "sheltowee"
+   ]
+  },
+  "pine-mountain-trail-conference": {
+   "name": "Pine Mountain Trail Conference",
+   "web": "https://www.pinemountainstatescenictrail.com/",
+   "source": "https://www.pinemountainstatescenictrail.com/instagram",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "pine-mountain-ky"
+   ]
+  },
+  "cumberland-trail-conservancy": {
+   "name": "Cumberland Trail Conservancy",
+   "web": "https://cumberlandtrail.org/",
+   "source": "https://cumberlandtrail.org/",
+   "events": "https://cumberlandtrail.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://cumberlandtrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "cumberland-trail"
+   ]
+  },
+  "tennessee-trails-association": {
+   "name": "Tennessee Trails Association",
+   "web": "https://tennesseetrails.org/",
+   "source": "https://tennesseetrails.org/about/volunteer-opportunities/",
+   "events": "https://tennesseetrails.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://tennesseetrails.org/events/?ical=1",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "cumberland-trail"
+   ]
+  },
+  "friends-of-south-cumberland-state-parks": {
+   "name": "Friends of South Cumberland State Parks",
+   "web": "https://www.friendsofsouthcumberland.org/",
+   "source": "https://www.friendsofsouthcumberland.org/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "fiery-gizzard"
+   ]
+  },
+  "blue-ridge-bartram-trail-conservancy": {
+   "name": "Blue Ridge Bartram Trail Conservancy",
+   "web": "https://blueridgebartram.org/",
+   "source": "https://blueridgebartram.org/",
+   "events": "https://blueridgebartram.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://blueridgebartram.org/events/?ical=1",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://blueridgebartram.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "bartram"
+   ]
+  },
+  "mountains-to-sea-trail-friends": {
+   "name": "Friends of the Mountains-to-Sea Trail",
+   "web": "https://mountainstoseatrail.org/",
+   "source": "https://mountainstoseatrail.org/",
+   "events": "https://mountainstoseatrail.org/events/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://www.meetup.com/nc-fmst/events/ical/",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "mountains-to-sea-plain",
+    "mountains-to-sea-outer-banks",
+    "mountains-to-sea-west",
+    "mountains-to-sea-piedmont",
+    "falls-lake",
+    "neusiok"
+   ]
+  },
+  "carteret-county-wildlife-club": {
+   "name": "Carteret County Wildlife Club",
+   "web": "https://www.hikingproject.com/club/7000637/carteret-county-wildlife-club",
+   "source": "https://coastalreview.org/2023/08/carteret-county-wildlife-club-celebrates-neusiok-trail/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "neusiok"
+   ]
+  },
+  "uwharrie-trailblazers": {
+   "name": "Uwharrie Trailblazers",
+   "web": "https://www.uwharrietrailblazers.org/",
+   "source": "https://www.uwharrietrailblazers.org/",
+   "events": "https://www.uwharrietrailblazers.org/events",
+   "feeds": [
+    {
+     "type": "squarespace",
+     "url": "https://www.uwharrietrailblazers.org/events",
+     "what": "events"
+    }
+   ],
+   "trails": [
+    "uwharrie"
+   ]
+  },
+  "foothills-trail-conservancy": {
+   "name": "Foothills Trail Conservancy",
+   "web": "https://foothillstrail.org/",
+   "source": "https://foothillstrail.org/",
+   "events": "https://foothillstrail.org/events/",
+   "feeds": [],
+   "trails": [
+    "foothills"
+   ],
+   "listed": [
+    {
+     "title": "Hike: Big Bend Spur Trail to the Chattooga River",
+     "start": "2027-01-16",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Hike: Sassafras Mountain to Table Rock State Park",
+     "start": "2027-02-20",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Beechbottom Falls hike and astronomy outing",
+     "start": "2027-03-06",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "BellFest at Devils Fork State Park",
+     "start": "2027-03-20",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Spring picnic",
+     "start": "2027-04-03",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Foothills Trail geology hike",
+     "start": "2027-05-15",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Coon Branch Natural Area",
+     "start": "2027-06-12",
+     "link": "https://foothillstrail.org/events/"
+    },
+    {
+     "title": "Big Bend Trail hike and swim",
+     "start": "2027-09-18",
+     "link": "https://foothillstrail.org/events/"
+    }
+   ]
+  },
+  "palmetto-trail": {
+   "name": "The Palmetto Trails",
+   "web": "https://www.palmettotrail.org/",
+   "source": "https://www.palmettotrail.org/",
+   "events": "https://www.palmettotrail.org/calendar",
+   "feeds": [],
+   "trails": [
+    "palmetto-swamp-fox",
+    "palmetto-lakes",
+    "palmetto-midlands",
+    "palmetto-upstate",
+    "palmetto-enoree"
+   ],
+   "listed": [
+    {
+     "title": "Midlands Trail Talk",
+     "start": "2027-01-21",
+     "link": "https://www.palmettotrail.org/calendar",
+     "where": "Columbia"
+    }
+   ]
+  },
+  "shenandoah-valley-bicycle-coalition": {
+   "name": "Shenandoah Valley Bicycle Coalition",
+   "web": "https://svbcoalition.org/",
+   "source": "https://svbcoalition.org/volunteer/trail-adoption-program/",
+   "events": "https://svbcoalition.org/event-calendar/",
+   "feeds": [
+    {
+     "type": "ical",
+     "url": "https://calendar.google.com/calendar/ical/c_82e91a0fa4030585afbb731aedca33b360a5576c7cf800a88c40f0f5fb9ced92%40group.calendar.google.com/public/basic.ics",
+     "what": "events"
+    },
+    {
+     "type": "rss",
+     "url": "https://svbcoalition.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "wild-oak"
+   ]
+  },
+  "potomac-heritage-trail-association": {
+   "name": "Potomac Heritage Trail Association",
+   "web": "https://www.potomactrail.org/",
+   "source": "https://www.potomactrail.org/",
+   "events": null,
+   "feeds": [],
+   "trails": [
+    "potomac-heritage-va"
+   ]
+  },
+  "west-virginia-scenic-trails-association": {
+   "name": "West Virginia Scenic Trails Association",
+   "web": "https://hikethealleghenytrail.org/",
+   "source": "https://hikethealleghenytrail.org/about/",
+   "events": "https://hikethealleghenytrail.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://hikethealleghenytrail.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "allegheny-trail"
+   ]
+  },
+  "west-virginia-highlands-conservancy": {
+   "name": "West Virginia Highlands Conservancy",
+   "web": "https://www.wvhighlands.org/",
+   "source": "https://www.wvhighlands.org/article/dolly-sods-wilderness-stewards-head-into-busy-summer-season/",
+   "events": "https://www.wvhighlands.org/events/",
+   "feeds": [
+    {
+     "type": "rss",
+     "url": "https://www.wvhighlands.org/feed/",
+     "what": "news"
+    }
+   ],
+   "trails": [
+    "dolly-sods",
+    "otter-creek"
+   ]
+  }
+ },
+ "none": [
+  [
+   "eagle-rock-loop",
+   "In a national forest. No volunteer group was found for this trail"
+  ],
+  [
+   "north-sylamore-creek",
+   "In a national forest. No volunteer group was found for this trail"
+  ],
+  [
+   "caney-creek-ar",
+   "In a national forest. No volunteer group was found for this trail"
+  ],
+  [
+   "womble-trail",
+   "The Ouachita club has a page about it, but none was found that says the club looks after it"
+  ],
+  [
+   "butterfield-hiking-trail",
+   "State park trail. No volunteer group was found"
+  ],
+  [
+   "cove-lake-mount-magazine",
+   "State park trail. No volunteer group was found"
+  ],
+  [
+   "cossatot-river-corridor",
+   "State park trail. No volunteer group was found"
+  ],
+  [
+   "pigeon-roost",
+   "State park trail. No volunteer group was found"
+  ],
+  [
+   "eastern-continental-trail-keys",
+   "Public land or state park route. No volunteer group was found"
+  ],
+  [
+   "coastal-prairie",
+   "Public land or state park route. No volunteer group was found"
+  ],
+  [
+   "chattooga",
+   "The Chattooga Conservancy works in the watershed, but no page showed it working on this trail"
+  ],
+  [
+   "cumberland-gap",
+   "The National Park Service looks after it, and no group was found"
+  ],
+  [
+   "north-south-lbl",
+   "Friends of Land Between the Lakes was found, but no page showed it working on this trail"
+  ],
+  [
+   "wild-azalea",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "kisatchie-backbone",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "caroline-dormon",
+   "The Forest Service looks after it, and no group was found"
+  ],
+  [
+   "lake-chicot-loop",
+   "State park trail. No volunteer group was found"
+  ],
+  [
+   "black-creek-ms",
+   "The Forest Service looks after it, and no group was found that works on it"
+  ],
+  [
+   "tuxachanie",
+   "The Forest Service looks after it, and no group was found that works on it"
+  ],
+  [
+   "lakeshore-smokies",
+   "The National Park Service looks after it, and no group was found that works on it"
+  ],
+  [
+   "john-muir-bsf",
+   "No group was found that looks after it as a trail of its own"
+  ],
+  [
+   "iron-mountain-va",
+   "No page showed a club looking after it"
+  ],
+  [
+   "north-fork-mountain",
+   "The Forest Service looks after it, and no group with regular care of it was found"
+  ],
+  [
+   "seneca-creek",
+   "The Forest Service looks after it, and no group with regular care of it was found"
+  ],
+  [
+   "cranberry",
+   "The Forest Service looks after it, and no group with regular care of it was found"
+  ]
+ ],
+ "to_check": [
+  "Georgia Pinhoti Trail Association looks after pinhoti-ga, but no working website was found (the names tried lead to a parked page), so it is not listed",
+  "Alabama Pinhoti Trail Association also looks after pinhoti-al; no website of its own was found",
+  "pinhotitrailalliance.org now shows gambling spam: do not link it",
+  "Natchez Trace Parkway Association helps with the three natchez-trace trails (National Park Service pages), but no website of theirs answered",
+  "mountainstoseatrail.org closes the connection to scripts; it opened with another reader. Its calendar is read from Meetup",
+  "Smoky Mountains Hiking Club, Georgia A.T. Club, Benton MacKaye, Foothills, Palmetto and Mount Rogers events are typed from their pages and need refreshing",
+  "Ozark Highlands for white-rock-shores-lake: the loop uses the Ozark Highlands Trail; the club's care of the Shores Lake side was not shown",
+  "Shenandoah Valley Bicycle Coalition: its page lists part of the Wild Oak Trail as open for adoption",
+  "Carteret County Wildlife Club has no website of its own that was found; its Hiking Project page is linked. Newest proof of its care is from 2023",
+  "Ozark Society: newest proof of work on the Buffalo River Trail is a 2024 outing",
+  "Tennessee Trails Association supports the Cumberland Trail; its calendar covers the whole state",
+  "Fisheating Creek and Suwannee chapters of the Florida Trail Association have no website or Meetup listed",
+  "Tidewater Appalachian Trail Club was not listed: no page showed which part of the A.T. it looks after"
+ ]
+}

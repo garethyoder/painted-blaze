@@ -4,8 +4,8 @@
 const VERSION = "dev";
 const OURS = "backpacking-mapper-"; // other sites under the same address have files here too
 const NAME = `${OURS}${VERSION}`;
-const FILES = ["./", "style.css", "vendor/maplibre-gl.css", "vendor/maplibre-gl.js", "data/trails.js", "data/profiles.js", "data/points.js", "data/sides.js", "data/states.js", "data/popularity.js", "data/people.js", "data/near-pa.js", "data/near-links.js", "data/index.js", "join.js", "data/guide.js", "data/towns.js",
-  "cloud.js", "el.js", "blaze.js", "measure.js", "ahead.js", "store.js", "trips.js", "reviews.js", "offline.js", "backup.js", "install.js", "trail.js", "highlights.js", "fly.js", "report.js", "ask.js", "filters.js", "app.js", "settings.js", "record.js", "plan.js", "walk.js", "practice.js", "phone.js", "sync.js", "account.js",
+const FILES = ["./", "style.css", "vendor/maplibre-gl.css", "vendor/maplibre-gl.js", "data/trails.js", "data/profiles.js", "data/points.js", "data/sides.js", "data/states.js", "data/popularity.js", "data/people.js", "data/near-pa.js", "data/near-links.js", "data/index.js", "join.js", "data/guide.js", "data/groups.js", "data/national.js", "data/quiz.js", "quizrules.js", "quizmusic.js", "quiz.js", "data/towns.js",
+  "cloud.js", "el.js", "blaze.js", "measure.js", "ahead.js", "store.js", "trips.js", "reviews.js", "offline.js", "backup.js", "install.js", "sections.js", "trail.js", "highlights.js", "fly.js", "report.js", "ask.js", "filters.js", "app.js", "settings.js", "record.js", "plan.js", "walk.js", "practice.js", "phone.js", "sync.js", "account.js",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "favicon.ico", "icons/favicon.svg", "icons/logo.svg", "icons/logo-dark.svg", "vendor/atkinson-hyperlegible-next.woff2", "vendor/radio-canada-big.woff2"];
 
 self.addEventListener("install", (e) => e.waitUntil((async () => {
@@ -29,7 +29,7 @@ async function keep(files) {
 self.addEventListener("message", (e) => { if (e.data === "update") self.skipWaiting(); else if (Array.isArray(e.data?.keep)) e.waitUntil(keep(e.data.keep).catch(() => { /* no service: it is asked again with the next one */ })); });
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
-  const kept = async () => (await caches.open(NAME)).match(e.request.mode === "navigate" ? "./" : e.request, { ignoreSearch: true });
+  const kept = async () => (await caches.open(NAME)).match(e.request.mode === "navigate" && !new URL(e.request.url).pathname.includes("/trails/") ? "./" : e.request, { ignoreSearch: true });
   e.respondWith((async () => {
     if (VERSION === "dev") return fetch(e.request).catch(async () => (await kept()) ?? Response.error());
     return (await kept()) ?? fetch(e.request);

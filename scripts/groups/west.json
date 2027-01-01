@@ -1,0 +1,813 @@
+{
+  "checked": "2027-01-01",
+  "groups": {
+    "arizona-trail-association": {
+      "name": "Arizona Trail Association",
+      "web": "https://aztrail.org/",
+      "source": "https://aztrail.org/explore/passages/",
+      "events": "https://aztrail.org/events/calendar/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/qi1ev8teassd8ablqnkau506u4%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://aztrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "arizona-trail-south",
+        "arizona-trail-central",
+        "arizona-trail-north",
+        "arizona-trail-grand-canyon",
+        "mazatzal-divide",
+        "highline-az",
+        "reavis-ranch"
+      ]
+    },
+    "pacific-crest-trail-association": {
+      "name": "Pacific Crest Trail Association",
+      "web": "https://www.pcta.org/volunteer/",
+      "source": "https://www.pcta.org/volunteer/",
+      "events": "https://www.pcta.org/community/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.pcta.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "pacific-crest-ca-campo",
+        "pacific-crest-ca-san-gorgonio",
+        "pacific-crest-ca-agua-dulce",
+        "pacific-crest-ca-walker-pass",
+        "pacific-crest-ca-tuolumne",
+        "pacific-crest-ca-donner",
+        "pacific-crest-ca-burney",
+        "pacific-crest-or-south",
+        "pacific-crest-or-north",
+        "pacific-crest-wa-south",
+        "pacific-crest-wa-north"
+      ]
+    },
+    "continental-divide-trail-coalition": {
+      "name": "Continental Divide Trail Coalition",
+      "web": "https://cdtcoalition.org/",
+      "source": "https://cdtcoalition.org/?s=Gila+River+alternate",
+      "events": "https://cdtcoalition.org/news-events/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://cdtcoalition.org/events/list/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://cdtcoalition.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "continental-divide-nm-bootheel",
+        "continental-divide-nm-gila",
+        "continental-divide-nm-malpais",
+        "continental-divide-nm-chama",
+        "gila-river-route"
+      ]
+    },
+    "pacific-northwest-trail-association": {
+      "name": "Pacific Northwest Trail Association",
+      "web": "https://www.pnt.org/",
+      "source": "https://www.pnt.org/pnta/about-us/trail-work/",
+      "events": "https://www.pnt.org/volunteer-events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.pnt.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_71b5ff6f8b12c77dbaf956f31b6a7b7b2e9e476dbaeecc618f3177b07db0edb8%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.pnt.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "pacific-northwest-wa-olympic",
+        "pacific-northwest-wa-cascades",
+        "pacific-northwest-wa-northeast",
+        "pacific-northwest-wa-pasayten",
+        "kettle-crest",
+        "boundary-pasayten"
+      ]
+    },
+    "washington-trails-association": {
+      "name": "Washington Trails Association",
+      "web": "https://www.wta.org/",
+      "source": "https://www.wta.org/go-hiking/hikes/chelan-lakeshore",
+      "events": "https://www.wta.org/get-involved/volunteer",
+      "feeds": [],
+      "trails": [
+        "chelan-lakeshore",
+        "kettle-crest",
+        "boundary-pasayten",
+        "goat-rocks-loop",
+        "enchantments",
+        "loowit",
+        "devils-dome",
+        "copper-ridge",
+        "wonderland"
+      ]
+    },
+    "washingtons-national-park-fund": {
+      "name": "Washington's National Park Fund",
+      "web": "https://wnpf.org/",
+      "source": "https://wnpf.org/2025/06/07/building-trails-building-legacy-partnering-for-trails-at-mount-rainier/",
+      "events": "https://wnpf.org/get-involved/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://wnpf.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "wonderland"
+      ]
+    },
+    "mount-st-helens-institute": {
+      "name": "Mount St. Helens Institute",
+      "web": "https://www.mshinstitute.org/",
+      "source": "https://www.mshinstitute.org/conservation-corps",
+      "events": "https://www.mshinstitute.org/all-events",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_b4b6f6cf6b5c8e8bd8623337a49e5310db305942b7f3c21e9c24d0baede18238%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "loowit"
+      ]
+    },
+    "trailkeepers-of-oregon": {
+      "name": "Trailkeepers of Oregon",
+      "web": "https://trailkeepersoforegon.org/",
+      "source": "https://trailkeepersoforegon.org/oregonlive-hikers-return-to-eagle-creek-trail-as-one-of-oregons-best-hikes-reopens-after-fire/",
+      "events": "https://trailkeepersoforegon.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://trailkeepersoforegon.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://trailkeepersoforegon.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "oregon-coast-north",
+        "oregon-coast-south",
+        "eagle-creek-or",
+        "timberline"
+      ]
+    },
+    "corvallis-to-sea-trail-partnership": {
+      "name": "Corvallis to the Sea Trail Partnership",
+      "web": "https://c2ctrail.org/",
+      "source": "https://c2ctrail.org/get-involved/trail-work-parties/",
+      "events": "https://c2ctrail.org/get-involved/events-and-outings/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_ecb75853eeb39979da8cd2db507c49bac592c16d72b5470f84a48e5b2fee663c%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "corvallis-to-the-sea"
+      ]
+    },
+    "siskiyou-mountain-club": {
+      "name": "Siskiyou Mountain Club",
+      "web": "https://siskiyoumountainclub.org/",
+      "source": "https://siskiyoumountainclub.org/blogs/siskiyou-hiker-news/trails-worked-since-01-01-2023",
+      "events": "https://siskiyoumountainclub.org/pages/calendar",
+      "feeds": [],
+      "trails": [
+        "illinois-river-or",
+        "upper-rogue-river",
+        "rogue-umpqua-divide",
+        "rogue-river-or"
+      ]
+    },
+    "oregon-timber-trail-alliance": {
+      "name": "Oregon Timber Trail Alliance",
+      "web": "https://oregontimbertrail.org/",
+      "source": "https://oregontimbertrail.org/about",
+      "events": "https://oregontimbertrail.org/ottevents",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://oregontimbertrail.org/ottevents",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "fremont-or"
+      ]
+    },
+    "wallowa-mountains-hells-canyon-trails-association": {
+      "name": "Wallowa Mountains Hells Canyon Trails Association",
+      "web": "https://www.wmhcta.org/",
+      "source": "https://www.wmhcta.org/project-calendar",
+      "events": "https://www.wmhcta.org/project-calendar",
+      "feeds": [],
+      "trails": [
+        "wallowa-river-loop",
+        "snake-river-or"
+      ]
+    },
+    "wild-arizona": {
+      "name": "Wild Arizona",
+      "web": "https://www.wildarizona.org/",
+      "source": "https://www.wildarizona.org/wild-stew-field-crew-retreading-the-chiricahuas-crest-trail/",
+      "events": "https://calendar.wildarizona.org/calendar/1",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.wildarizona.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "chiricahua-crest",
+        "highline-az"
+      ]
+    },
+    "black-canyon-trail-coalition": {
+      "name": "Black Canyon Trail Coalition",
+      "web": "https://www.bctaz.org/",
+      "source": "https://www.americantrails.org/organizations/black-canyon-trail-coalition",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "black-canyon-az"
+      ]
+    },
+    "grand-canyon-conservancy": {
+      "name": "Grand Canyon Conservancy",
+      "web": "https://www.grandcanyon.org/",
+      "source": "https://www.grandcanyon.org/protect-grand-canyon/projects/trails-forever",
+      "events": "https://www.grandcanyon.org/experience-grand-canyon/calendar",
+      "feeds": [],
+      "trails": [
+        "grand-canyon-rim-to-rim"
+      ]
+    },
+    "santa-monica-mountains-trails-council": {
+      "name": "Santa Monica Mountains Trails Council",
+      "web": "https://smmtc.org/",
+      "source": "https://smmtc.org/trailwork/newsched.php",
+      "events": "https://smmtc.org/trailwork/newsched.php",
+      "feeds": [],
+      "trails": [
+        "backbone"
+      ]
+    },
+    "mount-wilson-bicycling-association": {
+      "name": "Mount Wilson Bicycling Association",
+      "web": "https://www.mwba.org/",
+      "source": "https://www.mwba.org/updates",
+      "events": "https://www.mwba.org/events",
+      "feeds": [],
+      "trails": [
+        "gabrielino",
+        "silver-moccasin"
+      ]
+    },
+    "catalina-island-conservancy": {
+      "name": "Catalina Island Conservancy",
+      "web": "https://catalinaconservancy.org/",
+      "source": "https://americanhiking.org/volunteer-vacation-catalina-island-2025/",
+      "events": "https://catalinaconservancy.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://catalinaconservancy.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "trans-catalina"
+      ]
+    },
+    "friends-of-the-inyo": {
+      "name": "Friends of the Inyo",
+      "web": "https://friendsoftheinyo.org/",
+      "source": "https://friendsoftheinyo.org/whitneyvolunteer/",
+      "events": null,
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://friendsoftheinyo.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://friendsoftheinyo.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "mount-whitney"
+      ]
+    },
+    "yosemite-conservancy": {
+      "name": "Yosemite Conservancy",
+      "web": "https://yosemite.org/",
+      "source": "https://yosemite.org/projects/the-campaign-for-yosemite-trails",
+      "events": "https://yosemite.org/experience/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://yosemite.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "john-muir",
+        "high-sierra-camp-loop"
+      ]
+    },
+    "ventana-wilderness-alliance": {
+      "name": "Ventana Wilderness Alliance",
+      "web": "https://www.meetup.com/ventana-wilderness-alliance-meetup/",
+      "source": "https://www.montereycountynow.com/blogs/opinion_blog/volunteers-keep-the-big-sur-backcountry-wild-but-maintained/article_298d08f9-2964-478a-83d4-5ba66719e819.html",
+      "events": "https://www.meetup.com/ventana-wilderness-alliance-meetup/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/ventana-wilderness-alliance-meetup/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "pine-ridge"
+      ]
+    },
+    "condor-trail-association": {
+      "name": "Condor Trail Association",
+      "web": "https://www.condortrail.com/",
+      "source": "https://www.condortrail.com/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "condor-monterey"
+      ]
+    },
+    "sempervirens-fund": {
+      "name": "Sempervirens Fund",
+      "web": "https://sempervirens.org/",
+      "source": "https://sempervirens.org/?s=Skyline-to-the-Sea",
+      "events": "https://sempervirens.org/visit/events-and-experiences/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://sempervirens.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "skyline-to-the-sea"
+      ],
+      "listed": [
+        {
+          "title": "Volunteer fuel reduction at Henry Cowell",
+          "start": "2027-01-08",
+          "where": "Henry Cowell Redwoods State Park",
+          "link": "https://sempervirens.org/visit/events-and-experiences/"
+        },
+        {
+          "title": "French broom removal, Olympia Watershed",
+          "start": "2027-01-09",
+          "where": "Zayante Fire Department lot",
+          "link": "https://sempervirens.org/visit/events-and-experiences/"
+        },
+        {
+          "title": "Guided hike at El Corte de Madera Creek",
+          "start": "2027-01-14",
+          "where": "El Corte de Madera Creek Open Space Preserve",
+          "link": "https://sempervirens.org/visit/events-and-experiences/"
+        },
+        {
+          "title": "Volunteer fuel reduction at Big Basin",
+          "start": "2027-01-15",
+          "where": "Big Basin Redwoods State Park",
+          "link": "https://sempervirens.org/visit/events-and-experiences/"
+        },
+        {
+          "title": "Viewpoints hike at Castle Rock",
+          "start": "2027-01-24",
+          "where": "Castle Rock State Park",
+          "link": "https://sempervirens.org/visit/events-and-experiences/"
+        }
+      ]
+    },
+    "bigfoot-trail-alliance": {
+      "name": "Bigfoot Trail Alliance",
+      "web": "https://www.bigfoottrail.org/",
+      "source": "https://bigfoottrail.org/category/forest-service/shasta-trinity-national-forest",
+      "events": "https://www.bigfoottrail.org/bfta-events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.bigfoottrail.org/bfta-events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.bigfoottrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "bigfoot",
+        "stuart-fork"
+      ]
+    },
+    "friends-of-the-lost-coast": {
+      "name": "Friends of the Lost Coast",
+      "web": "https://lostcoast.org/",
+      "source": "https://lostcoast.org/",
+      "events": "https://lostcoast.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://lostcoast.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://lostcoast.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "lost-coast"
+      ]
+    },
+    "tahoe-rim-trail-association": {
+      "name": "Tahoe Rim Trail Association",
+      "web": "https://tahoerimtrail.org/",
+      "source": "https://tahoerimtrail.org/trail-work/",
+      "events": "https://tahoerimtrail.org/events-calendar/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://tahoerimtrail.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://tahoerimtrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "tahoe-rim"
+      ]
+    },
+    "friends-of-nevada-wilderness": {
+      "name": "Friends of Nevada Wilderness",
+      "web": "https://www.nevadawilderness.org/",
+      "source": "https://nevadawilderness.nationbuilder.com/jarbidge_volunteer_trail_work",
+      "events": "https://www.nevadawilderness.org/calendar_of_events",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/friends-of-nevada-wilderness/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "east-fork-jarbidge",
+        "jarbidge-river",
+        "ruby-crest",
+        "mount-charleston-loops"
+      ]
+    },
+    "gila-back-country-horsemen": {
+      "name": "Gila Back Country Horsemen",
+      "web": "https://gilatrailsinfo.org/",
+      "source": "https://www.bcha.org/wp-content/uploads/2026/06/Gila_BCH_Double_Diamond_Application_final.pdf",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "continental-divide-nm-gila"
+      ]
+    },
+    "new-mexico-volunteers-for-the-outdoors": {
+      "name": "New Mexico Volunteers for the Outdoors",
+      "web": "https://nmvfo.org/",
+      "source": "https://nmvfo.org/wp-content/uploads/latest_schedule.pdf",
+      "events": "https://nmvfo.org/projects-and-events-list/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/New-Mexico-Volunteers-for-the-Outdoors-Meetup/events/ical/",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://nmvfo.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "sandia-crest",
+        "manzano-crest"
+      ]
+    },
+    "friends-of-the-sandia-mountains": {
+      "name": "Friends of the Sandia Mountains",
+      "web": "https://friendsofthesandias.org/",
+      "source": "https://friendsofthesandias.org/",
+      "events": "https://friendsofthesandias.org/current-events/",
+      "feeds": [],
+      "trails": [
+        "sandia-crest"
+      ]
+    },
+    "enchanted-circle-trails-association": {
+      "name": "Enchanted Circle Trails Association",
+      "web": "https://enchantedcircletrails.org/",
+      "source": "https://enchantedcircletrails.org/2026/12/28/thank-you-to-our-2026-adopt-a-trail-partners-and-trail-ambassadors/",
+      "events": "https://enchantedcircletrails.org/calendar/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_46cc65896cbc77c9eebd080aa834b53ac7e83afbd96027150a4133a766f90442%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://enchantedcircletrails.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "wheeler-peak-nm",
+        "columbine-twining"
+      ]
+    }
+  },
+  "none": [
+    [
+      "peralta-dutchman",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "aravaipa-canyon",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "grand-enchantment-az",
+      "A route with no organization found"
+    ],
+    [
+      "escalante-route",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "mount-baldy-az",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "tonto-trail",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "hermit-tonto",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "thunder-river",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "nankoweap",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "havasu-falls",
+      "On the Havasupai reservation, run by the Tribe"
+    ],
+    [
+      "california-riding-hiking-joshua-tree",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "high-sierra",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "rae-lakes",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "theodore-solomons",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "grand-canyon-tuolumne",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "north-south-lake",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "ohlone-wilderness",
+      "Regional park district trail; no group found"
+    ],
+    [
+      "point-reyes-coast",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "snag-lake",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "gila-middle-fork",
+      "No group shown to work on it"
+    ],
+    [
+      "gila-west-fork",
+      "No group shown to work on it"
+    ],
+    [
+      "gila-mogollon-crest",
+      "No group shown to work on it"
+    ],
+    [
+      "white-mountain-crest",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "sacramento-rim",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "guadalupe-ridge-nm",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "grand-enchantment-nm-west",
+      "A route with no organization found"
+    ],
+    [
+      "grand-enchantment-nm-east",
+      "A route with no organization found"
+    ],
+    [
+      "pecos-skyline",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "bandelier-yapashi",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "pecos-santa-barbara",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "mount-jefferson-nv",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "bonanza",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "hidden-forest",
+      "Fish and Wildlife Service refuge; no group found"
+    ],
+    [
+      "toiyabe-crest",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "baker-johnson-lakes",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "twin-rivers-loop",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "hendrys-creek",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "santa-rosa-summit",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "north-umpqua",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "middle-fork-willamette",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "waldo-lake",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "three-sisters-loop",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "metolius-windigo",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "mckenzie-river",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "elkhorn-crest",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "lower-deschutes",
+      "Only the Forest Service or BLM found; no group shown to work on it"
+    ],
+    [
+      "hayduke-az",
+      "A route with no organization found"
+    ],
+    [
+      "olympic-coast-south",
+      "No group found with work here since 2016"
+    ],
+    [
+      "hoh-river",
+      "No group found with work here since 2016"
+    ],
+    [
+      "high-divide",
+      "No group found with work here since 2016"
+    ],
+    [
+      "enchanted-valley",
+      "No group found with work here since 2016"
+    ],
+    [
+      "northern-loop-rainier",
+      "National Park Service trail; no group shown to work on it"
+    ],
+    [
+      "olympic-coast-north",
+      "No group found with work here since 2016"
+    ],
+    [
+      "ozette-loop",
+      "No group found with work here since 2016"
+    ],
+    [
+      "spider-gap",
+      "No group found with work here since 2016"
+    ],
+    [
+      "ross-lake-east-bank",
+      "National Park Service trail; no group shown to work on it"
+    ]
+  ],
+  "to_check": [
+    "Black Canyon Trail Coalition: bctaz.org refuses automated fetches (403); listed from American Trails and search results",
+    "Pacific Crest Trail Association: its site refuses some automated fetches; check web, events and news in a browser",
+    "Ventana Wilderness Alliance: ventanawild.org refuses fetches, so its Meetup page is given; for the Pine Ridge Trail the source shows its volunteers greeting hikers at the trailhead and running trail crews in the Ventana",
+    "Older evidence: Wallowa calendar shows 2026 work only; Rogue work log is mostly 2023; Devil's Dome was last worked by WTA in 2017; Ruby Crest work is from a 2016 blog and Jarbidge from a 2024 listing",
+    "Grand Canyon Conservancy funds trails park-wide but names none; only rim-to-rim is given",
+    "Empty calendars (valid, no events now): Pacific Northwest Trail Association, Friends of Nevada Wilderness, Ventana, New Mexico Volunteers, Mount St. Helens Institute",
+    "Mazamas, SALT, Friends of the Tonto, Central Oregon Trail Alliance and Santa Cruz Mountains Trail Stewardship may also work on some of these trails; nothing seen named one",
+    "Santa Monica Mountains Trails Council: its calendar is named by an email address and is not on the pages that the script reads, so it is not read."
+  ]
+}

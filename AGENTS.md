@@ -47,6 +47,10 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `ask.js` | Understands questions in the search box, with rules and no AI service. No page code, so that `npm test` can check it |
 | `filters.js` | The filters: what they are, which trails pass, and their page. What a trail is like comes from `ask.js`, so that a filter and a question mean the same |
 | `highlights.js` | What the flyover calls out |
+| `sections.js` | Which trails are sections of one long trail, and their order, for the list. No page code |
+| `scripts/groups/`, `scripts/build_groups.py` | The trail groups and where their events are from. The script reads their calendars and writes `data/groups.js`. The skill `refresh-events` has the steps |
+| `quiz.js`, `quizrules.js`, `quizmusic.js` | Trail Trivia, the quiz: its panel, its rules (no page code), and its music, which is made in the browser |
+| `scripts/quiz/`, `scripts/build_quiz.py` | The quiz questions and photo credits. The script checks them and writes `data/quiz.js`, which loads when the quiz is first opened |
 | `fly.js`, `report.js`, `settings.js` | Flyover, problem reports and feature requests, and the settings menu with the QR code |
 | `phone.js` | The tabs and what they show, on phones and computers, and updates |
 | `walk.js`, `ahead.js` | Walking mode, and its math |
@@ -58,6 +62,7 @@ are ordinary scripts that share `window`, so their order in `index.html` matters
 | `cloud.js`, `account.js` | Where the accounts are, and signing in. With `null` in `cloud.js` the map has no accounts |
 | `sync.js` | Keeps trips, favorites and markers the same on the device and in the account. No page code |
 | `install.js` | The offer to put the map on the home screen |
+| `server/pages.js` | A page for each trail, the list by state, `sitemap.xml` and `robots.txt`, made while publishing |
 | `server/` | Everything in AWS: `template.yaml` and its two environments in `samconfig.toml`. `publish.js` puts the map there |
 | `server/api/` | The accounts in AWS Lambda: `things.js` (tested by `npm test`), `limit.js` for new accounts, and `guard.js`, which switches it off in a flood |
 | `join.js` | Adds the trails of the other states to Pennsylvania's: a short list of them when the map opens, from `data/index.js`, and the rest of a state from `data/near-*.js` when someone needs it |
@@ -166,6 +171,9 @@ phone there before the merge.
 - **An address of our own** is the parameter `Domain`. Give it once, with `--parameter-overrides "Environment=test Domain=..."`. AWS
   remembers it. The deploy then waits for two CNAME records at Cloudflare, both *DNS only*: one that proves whose address it is
   (`aws acm describe-certificate` shows it), and one that leads to the output `Target`. Both have to stay there for good.
+- **`www.` leads to the address** through a redirect rule at Cloudflare, with a *Proxied* `www` record. It is not in SAM.
+- **Google Search Console** knows the address by a TXT record `google-site-verification=…` at Cloudflare. Leave it there. The sitemap is
+  `sitemap.xml`, which publishing makes.
 - **What people saved stays with the address where they saved it.** So a new address does not take over trips or offline maps.
 
 What to run in `server/`:

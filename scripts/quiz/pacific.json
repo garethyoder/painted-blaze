@@ -1,0 +1,1780 @@
+[
+{
+"level": "easy",
+"topic": "route",
+"trail": "pacific-crest-ca-campo",
+"q": "The Pacific Crest Trail runs from Canada to which other country?",
+"right": "Mexico",
+"wrong": [
+"Guatemala",
+"Panama",
+"Costa Rica"
+],
+"fact": "The Pacific Crest Trail runs from the Mexican border near Campo, California, to the border of Canada.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": null,
+"q": "Which three states does the Pacific Crest Trail cross?",
+"right": "California, Oregon, Washington",
+"wrong": [
+"California, Nevada, Oregon",
+"Arizona, California, Oregon",
+"Oregon, Washington, Idaho"
+],
+"fact": "The Pacific Crest Trail crosses California, Oregon and Washington on its way from Mexico to Canada.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": null,
+"q": "About how long is the Pacific Crest Trail?",
+"right": "About 2,650 miles",
+"wrong": [
+"About 1,200 miles",
+"About 1,800 miles",
+"About 3,900 miles"
+],
+"fact": "The Pacific Crest Trail is about 2,650 miles long, from the border of Mexico to the border of Canada.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": null,
+"q": "Which memoir about hiking the Pacific Crest Trail did Cheryl Strayed write?",
+"right": "Wild",
+"wrong": [
+"Into the Wild",
+"A Walk in the Woods",
+"Tracks"
+],
+"fact": "Cheryl Strayed's 2012 memoir Wild tells of her solo hike on the Pacific Crest Trail in 1995.",
+"source": "https://en.wikipedia.org/wiki/Wild:_From_Lost_to_Found_on_the_Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": null,
+"q": "Who played Cheryl Strayed in the 2014 film Wild?",
+"right": "Reese Witherspoon",
+"wrong": [
+"Sandra Bullock",
+"Julia Roberts",
+"Jennifer Lawrence"
+],
+"fact": "Reese Witherspoon played Cheryl Strayed in Wild, the 2014 film about a hike on the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Wild:_From_Lost_to_Found_on_the_Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": null,
+"q": "Where does Cheryl Strayed's hike in the book Wild come to its end?",
+"right": "The Bridge of the Gods",
+"wrong": [
+"The Canadian border",
+"Crater Lake",
+"Tuolumne Meadows"
+],
+"fact": "In the book Wild, Cheryl Strayed's hike on the Pacific Crest Trail ends at the Bridge of the Gods on the Columbia River.",
+"source": "https://en.wikipedia.org/wiki/Wild:_From_Lost_to_Found_on_the_Pacific_Crest_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": null,
+"q": "In what year did President Johnson sign the law that made the Pacific Crest Trail a scenic trail?",
+"right": "1968",
+"wrong": [
+"1948",
+"1958",
+"1978"
+],
+"fact": "The National Trails System Act of 1968 made the Pacific Crest Trail a National Scenic Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": null,
+"q": "Who is called the Mother of the Pacific Crest Trail?",
+"right": "Catherine Montgomery",
+"wrong": [
+"Mary Carstens",
+"Teddi Boston",
+"Minerva Hoyt"
+],
+"fact": "Catherine Montgomery of Bellingham, Washington, proposed a Canada to Mexico trail in 1926. She is called the Mother of the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "medium",
+"topic": "people",
+"trail": null,
+"q": "Who is known as the Father of the Pacific Crest Trail?",
+"right": "Clinton C. Clarke",
+"wrong": [
+"John Muir",
+"Benton MacKaye",
+"Ron Strickland"
+],
+"fact": "Clinton C. Clarke organized the Pacific Crest Trail System Conference in 1932 and is called the Father of the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": null,
+"q": "Which famous photographer sat on the committee of the early Pacific Crest Trail conference?",
+"right": "Ansel Adams",
+"wrong": [
+"Edward Weston",
+"Dorothea Lange",
+"Carleton Watkins"
+],
+"fact": "The photographer Ansel Adams sat on the executive committee of the 1932 Pacific Crest Trail System Conference.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": null,
+"q": "Whose youth groups scouted the Pacific Crest Trail route from 1935 to 1938?",
+"right": "The YMCA",
+"wrong": [
+"The Boy Scouts",
+"The 4-H Clubs",
+"The Sierra Club"
+],
+"fact": "From 1935 to 1938, YMCA teams led by Warren Rogers explored about 2,000 miles of the future Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": null,
+"q": "In what year was the Pacific Crest Trail declared finished?",
+"right": "1993",
+"wrong": [
+"1968",
+"1976",
+"2004"
+],
+"fact": "The Pacific Crest Trail was declared complete in 1993, about 25 years after it became a National Scenic Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": null,
+"q": "Who is recognized as the first Pacific Crest Trail thru-hiker, finishing in 1970?",
+"right": "Eric Ryback",
+"wrong": [
+"Richard Watson",
+"Martin Papendick",
+"Scott Williamson"
+],
+"fact": "Eric Ryback, 18, finished a Pacific Crest Trail thru-hike in 1970. The Pacific Crest Trail Association counts him as the first, though some dispute it.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "medium",
+"topic": "records",
+"trail": null,
+"q": "In 2013, who set a self-supported PCT speed record of about 60 days?",
+"right": "Heather Anderson",
+"wrong": [
+"Cheryl Strayed",
+"Olive McGloin",
+"Mary Carstens"
+],
+"fact": "Heather Anderson, trail name Anish, set a self-supported Pacific Crest Trail record of about 60 days in 2013.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": null,
+"q": "How did Don and June Mulford first travel the Pacific Crest route end to end in 1959?",
+"right": "On horseback",
+"wrong": [
+"By mountain bike",
+"On skis",
+"On foot"
+],
+"fact": "In 1959 Don and June Mulford made the first verified horseback trip along the whole Pacific Crest route.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": null,
+"q": "What do hikers call walking a long trail from end to end in one trip?",
+"right": "A thru-hike",
+"wrong": [
+"A slackpack",
+"A zero day",
+"A yo-yo"
+],
+"fact": "Hiking the whole Pacific Crest Trail in one trip is called a thru-hike. It usually takes four to six months.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": null,
+"q": "Which direction do most Pacific Crest Trail thru-hikers walk?",
+"right": "North",
+"wrong": [
+"South",
+"East",
+"West"
+],
+"fact": "Most Pacific Crest Trail thru-hikers walk north, because of the snow and temperatures in a normal year.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "records",
+"trail": "pacific-crest-ca-walker-pass",
+"q": "What is the highest point on the Pacific Crest Trail?",
+"right": "Forester Pass",
+"wrong": [
+"Muir Pass",
+"Sonora Pass",
+"Donner Pass"
+],
+"fact": "Forester Pass in the Sierra Nevada, at about 13,100 feet, is the highest point on the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
+"at": [
+-118.372,
+36.6941
+]
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "pacific-crest-or-north",
+"q": "Where is the lowest point of the Pacific Crest Trail?",
+"right": "By the Columbia River",
+"wrong": [
+"In the Mojave Desert",
+"At the Mexican border",
+"At Burney Falls"
+],
+"fact": "The Pacific Crest Trail reaches its lowest point near Cascade Locks, by the Columbia River.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
+"at": [
+-121.9179,
+45.6543
+]
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "pacific-crest-ca-donner",
+"q": "The midpoint of the Pacific Crest Trail is near which California town?",
+"right": "Chester",
+"wrong": [
+"Bishop",
+"Truckee",
+"Idyllwild"
+],
+"fact": "The midpoint of the Pacific Crest Trail is near Chester, California, not far from Lassen Peak.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
+"at": [
+-121.3546,
+40.2132
+]
+},
+{
+"level": "hard",
+"topic": "route",
+"trail": "pacific-crest-wa-north",
+"q": "What marks the Canadian border at the north end of the Pacific Crest Trail?",
+"right": "Boundary Monument 78",
+"wrong": [
+"Boundary Monument 1",
+"Boundary Monument 49",
+"Boundary Monument 200"
+],
+"fact": "Boundary Monument 78 marks the border of Canada at the north end of the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail",
+"at": [
+-120.7987,
+49.0
+]
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "pacific-crest-wa-north",
+"q": "Which Washington village on Lake Chelan is a well-known PCT stop, reached by bus from the trail?",
+"right": "Stehekin",
+"wrong": [
+"Leavenworth",
+"Packwood",
+"Roslyn"
+],
+"fact": "Stehekin, at the head of Lake Chelan, is the last town stop for many northbound Pacific Crest Trail hikers.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "easy",
+"topic": "geography",
+"trail": null,
+"q": "Lassen Peak is near where the Sierra Nevada meets which mountain range?",
+"right": "The Cascade Range",
+"wrong": [
+"The Rocky Mountains",
+"The Olympic Mountains",
+"The Wasatch Range"
+],
+"fact": "The Sierra Nevada and the Cascade Range meet near Lassen Peak, close to the middle of the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Crest_Trail"
+},
+{
+"level": "medium",
+"topic": "culture",
+"trail": "pacific-crest-ca-agua-dulce",
+"q": "Which park on the PCT has rocks named for a bandit who hid there from police?",
+"right": "Vasquez Rocks",
+"wrong": [
+"Castle Crags",
+"Alabama Hills",
+"Devils Postpile"
+],
+"fact": "Vasquez Rocks, on the Pacific Crest Trail, is named for Tiburcio Vasquez, a bandit who hid there in 1874.",
+"source": "https://en.wikipedia.org/wiki/Vasquez_Rocks"
+},
+{
+"level": "medium",
+"topic": "culture",
+"trail": "pacific-crest-ca-agua-dulce",
+"q": "The rocks of which park on the PCT served as an alien world in the first Star Trek series?",
+"right": "Vasquez Rocks",
+"wrong": [
+"Joshua Tree",
+"Red Rock Canyon",
+"Pinnacles"
+],
+"fact": "Vasquez Rocks, which the Pacific Crest Trail passes through, stood in for alien worlds in Star Trek.",
+"source": "https://en.wikipedia.org/wiki/Vasquez_Rocks"
+},
+{
+"level": "easy",
+"topic": "people",
+"trail": "pacific-crest-ca-san-gorgonio",
+"q": "Mount Baden-Powell on the PCT is named for the founder of which movement?",
+"right": "Scouting",
+"wrong": [
+"The YMCA",
+"The Red Cross",
+"The Sierra Club"
+],
+"fact": "Mount Baden-Powell in the San Gabriel Mountains is named for Robert Baden-Powell, the founder of Scouting.",
+"source": "https://en.wikipedia.org/wiki/Mount_Baden-Powell"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "pacific-crest-ca-burney",
+"q": "About how tall is Burney Falls, which the Pacific Crest Trail passes?",
+"right": "About 130 feet",
+"wrong": [
+"About 40 feet",
+"About 320 feet",
+"About 600 feet"
+],
+"fact": "Burney Falls, in a state park on the Pacific Crest Trail, drops about 129 feet.",
+"source": "https://en.wikipedia.org/wiki/McArthur%E2%80%93Burney_Falls_Memorial_State_Park"
+},
+{
+"level": "hard",
+"topic": "nature",
+"trail": "pacific-crest-ca-burney",
+"q": "Which birds nest behind Burney Falls, one of their few known nesting sites?",
+"right": "Black swifts",
+"wrong": [
+"Puffins",
+"Purple martins",
+"Belted kingfishers"
+],
+"fact": "The cliffs behind Burney Falls are one of the few known nesting sites of black swifts.",
+"source": "https://en.wikipedia.org/wiki/McArthur%E2%80%93Burney_Falls_Memorial_State_Park"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "pacific-crest-ca-burney",
+"q": "Which president is said to have called Burney Falls the Eighth Wonder of the World?",
+"right": "Theodore Roosevelt",
+"wrong": [
+"Herbert Hoover",
+"Woodrow Wilson",
+"Calvin Coolidge"
+],
+"fact": "Theodore Roosevelt is said to have called Burney Falls, on the Pacific Crest Trail, the Eighth Wonder of the World.",
+"source": "https://en.wikipedia.org/wiki/McArthur%E2%80%93Burney_Falls_Memorial_State_Park"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "pacific-crest-or-north",
+"q": "In what year did the Bridge of the Gods open over the Columbia River?",
+"right": "1926",
+"wrong": [
+"1896",
+"1948",
+"1964"
+],
+"fact": "The Bridge of the Gods, which carries the Pacific Crest Trail over the Columbia River, opened in 1926.",
+"source": "https://en.wikipedia.org/wiki/Bridge_of_the_Gods_(modern_structure)",
+"at": [
+-121.9012,
+45.6623
+]
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "pacific-crest-or-north",
+"q": "Which pilot flew a plane under the Bridge of the Gods in 1927?",
+"right": "Charles Lindbergh",
+"wrong": [
+"Amelia Earhart",
+"Howard Hughes",
+"Wiley Post"
+],
+"fact": "In 1927 Charles Lindbergh flew the Spirit of St. Louis under the Bridge of the Gods, now part of the Pacific Crest Trail.",
+"source": "https://en.wikipedia.org/wiki/Bridge_of_the_Gods_(modern_structure)",
+"at": [
+-121.9012,
+45.6623
+]
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "pacific-crest-or-north",
+"q": "Why was the Bridge of the Gods raised by 44 feet?",
+"right": "Water from Bonneville Dam rose",
+"wrong": [
+"A flood wrecked the deck",
+"Taller trains needed room",
+"Mount Hood erupted"
+],
+"fact": "The Bridge of the Gods was raised 44 feet because Bonneville Dam lifted the level of the Columbia River.",
+"source": "https://en.wikipedia.org/wiki/Bridge_of_the_Gods_(modern_structure)"
+},
+{
+"level": "easy",
+"topic": "people",
+"trail": "john-muir",
+"q": "The John Muir Trail honors a naturalist born in which country?",
+"right": "Scotland",
+"wrong": [
+"Ireland",
+"Norway",
+"Canada"
+],
+"fact": "John Muir, whom the John Muir Trail honors, was born in Dunbar, Scotland, in 1838.",
+"source": "https://en.wikipedia.org/wiki/John_Muir"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "john-muir",
+"q": "At which famous summit does the John Muir Trail end in the south?",
+"right": "Mount Whitney",
+"wrong": [
+"Half Dome",
+"Mount Shasta",
+"Mount Lyell"
+],
+"fact": "The John Muir Trail ends on top of Mount Whitney, the highest peak in the 48 connected states.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "john-muir",
+"q": "In which national park valley does the John Muir Trail begin in the north?",
+"right": "Yosemite",
+"wrong": [
+"Zion",
+"Kings Canyon",
+"Death Valley"
+],
+"fact": "The John Muir Trail starts at Happy Isles in Yosemite Valley and runs to the top of Mount Whitney.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "john-muir",
+"q": "About how many miles of the John Muir Trail are shared with the Pacific Crest Trail?",
+"right": "About 160",
+"wrong": [
+"About 40",
+"About 90",
+"About 205"
+],
+"fact": "The John Muir Trail and the Pacific Crest Trail share about 160 miles in the Sierra Nevada.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "easy",
+"topic": "people",
+"trail": "john-muir",
+"q": "Which club did John Muir co-found and lead as its first president?",
+"right": "The Sierra Club",
+"wrong": [
+"The Audubon Society",
+"The Mazamas",
+"The Wilderness Society"
+],
+"fact": "John Muir co-founded the Sierra Club in 1892 and led it until his death in 1914.",
+"source": "https://en.wikipedia.org/wiki/John_Muir"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "john-muir",
+"q": "Who first dreamed up the John Muir Trail as a 14-year-old herding cattle?",
+"right": "Theodore Solomons",
+"wrong": [
+"Joseph LeConte",
+"William Colby",
+"James Hutchinson"
+],
+"fact": "Theodore Solomons thought of a trail along the High Sierra in 1884, at age 14. It became the John Muir Trail.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "john-muir",
+"q": "In what year was the last section of the John Muir Trail completed?",
+"right": "1938",
+"wrong": [
+"1915",
+"1924",
+"1952"
+],
+"fact": "The John Muir Trail was finished in 1938, when the section at Palisade Creek over Mather Pass was done.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "hard",
+"topic": "route",
+"trail": "john-muir",
+"q": "What nickname has the steep John Muir Trail climb along Palisade Creek?",
+"right": "The Golden Staircase",
+"wrong": [
+"Heartbreak Hill",
+"Jacob's Ladder",
+"The Ninety-Nine Switchbacks"
+],
+"fact": "The Golden Staircase, on the way to Mather Pass, was the last part of the John Muir Trail to be built.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "john-muir",
+"q": "Which stone shelter stands on a high pass of the John Muir Trail?",
+"right": "The Muir Hut on Muir Pass",
+"wrong": [
+"The Colby Hut on Glen Pass",
+"The LeConte Hut on Mather Pass",
+"The Solomons Hut on Selden Pass"
+],
+"fact": "The John Muir Hut on Muir Pass is the only shelter on the John Muir Trail.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "medium",
+"topic": "safety",
+"trail": "john-muir",
+"q": "What must backpackers use to store food on multi-day trips in the High Sierra?",
+"right": "A bear canister",
+"wrong": [
+"A mesh bag on the ground",
+"A cooler with ice",
+"A paper sack in the tent"
+],
+"fact": "Backpackers in the High Sierra must carry bear canisters to keep their food from black bears.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "john-muir",
+"q": "What is the Paiute-rooted name some use for the John Muir Trail?",
+"right": "Nüümü Poyo",
+"wrong": [
+"Tumanguya",
+"Wy'east",
+"Giiwas"
+],
+"fact": "Some people call the John Muir Trail the Nüümü Poyo, meaning roughly the people's trail.",
+"source": "https://en.wikipedia.org/wiki/John_Muir_Trail"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "john-muir",
+"q": "The Devils Postpile, by the John Muir Trail, is made of what?",
+"right": "Columns of basalt",
+"wrong": [
+"Petrified tree trunks",
+"Stacks of sandstone",
+"Pillars of ice"
+],
+"fact": "The Devils Postpile, on the John Muir Trail, is a cliff of basalt columns formed from an old lava flow.",
+"source": "https://en.wikipedia.org/wiki/Devils_Postpile_National_Monument"
+},
+{
+"level": "medium",
+"topic": "records",
+"trail": "mount-whitney",
+"q": "About how high is the summit of Mount Whitney?",
+"right": "14,505 feet",
+"wrong": [
+"13,150 feet",
+"15,770 feet",
+"12,635 feet"
+],
+"fact": "Mount Whitney stands about 14,505 feet high, the highest summit in the contiguous United States.",
+"source": "https://en.wikipedia.org/wiki/Mount_Whitney"
+},
+{
+"level": "medium",
+"topic": "people",
+"trail": "mount-whitney",
+"q": "Mount Whitney is named for Josiah Whitney, who held which job?",
+"right": "State geologist",
+"wrong": [
+"State governor",
+"Army general",
+"Park ranger"
+],
+"fact": "Mount Whitney was named in 1864 for Josiah Whitney, California's state geologist.",
+"source": "https://en.wikipedia.org/wiki/Mount_Whitney"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "mount-whitney",
+"q": "The first people on Mount Whitney's summit, in 1873, came from which town?",
+"right": "Lone Pine",
+"wrong": [
+"Bishop",
+"Visalia",
+"Fresno"
+],
+"fact": "Three men from Lone Pine made the first recorded climb of Mount Whitney in 1873.",
+"source": "https://en.wikipedia.org/wiki/Mount_Whitney"
+},
+{
+"level": "easy",
+"topic": "safety",
+"trail": "mount-whitney",
+"q": "What do you need before a day hike up Mount Whitney?",
+"right": "A permit",
+"wrong": [
+"A climbing guide",
+"A hunting license",
+"Bottled oxygen"
+],
+"fact": "Hiking the Mount Whitney Trail takes a permit, even for a single day.",
+"source": "https://en.wikipedia.org/wiki/Mount_Whitney"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "high-sierra",
+"q": "In what year did work on the High Sierra Trail begin?",
+"right": "1928",
+"wrong": [
+"1898",
+"1951",
+"1968"
+],
+"fact": "Work on the High Sierra Trail began in 1928. It was the first Sierra trail built just for recreation.",
+"source": "https://en.wikipedia.org/wiki/High_Sierra_Trail"
+},
+{
+"level": "hard",
+"topic": "route",
+"trail": "high-sierra",
+"q": "Which pass takes the High Sierra Trail over the Great Western Divide?",
+"right": "Kaweah Gap",
+"wrong": [
+"Glen Pass",
+"Kearsarge Pass",
+"Bishop Pass"
+],
+"fact": "The High Sierra Trail crosses the Great Western Divide at Kaweah Gap, about 10,700 feet high.",
+"source": "https://en.wikipedia.org/wiki/High_Sierra_Trail"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "high-sierra",
+"q": "The largest tree on Earth by volume, in Sequoia National Park, is named for whom?",
+"right": "General Sherman",
+"wrong": [
+"General Grant",
+"John Muir",
+"Abraham Lincoln"
+],
+"fact": "The General Sherman Tree in Sequoia National Park is the largest tree on Earth by volume.",
+"source": "https://en.wikipedia.org/wiki/Sequoia_National_Park"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": null,
+"q": "Which fish, native to the southern Sierra Nevada, is California's state freshwater fish?",
+"right": "Golden trout",
+"wrong": [
+"Brook trout",
+"Chinook salmon",
+"Largemouth bass"
+],
+"fact": "The golden trout, native to streams of the southern Sierra Nevada, is California's state freshwater fish.",
+"source": "https://en.wikipedia.org/wiki/Golden_trout"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "high-sierra-camp-loop",
+"q": "Which president camped out in Yosemite with John Muir in 1903?",
+"right": "Theodore Roosevelt",
+"wrong": [
+"William McKinley",
+"Woodrow Wilson",
+"William Howard Taft"
+],
+"fact": "In 1903 President Theodore Roosevelt camped in the Yosemite backcountry with John Muir.",
+"source": "https://en.wikipedia.org/wiki/John_Muir"
+},
+{
+"level": "easy",
+"topic": "safety",
+"trail": "john-muir",
+"q": "What do hikers hold onto on the last steep climb up Half Dome?",
+"right": "Steel cables",
+"wrong": [
+"Wooden ladders",
+"Rope bridges",
+"An iron staircase"
+],
+"fact": "The last climb up Half Dome in Yosemite goes between two steel cables. Hikers need a permit to use them.",
+"source": "https://en.wikipedia.org/wiki/Half_Dome"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "john-muir",
+"q": "Who first reached the top of Half Dome in 1875, by drilling in iron bolts?",
+"right": "George Anderson",
+"wrong": [
+"John Muir",
+"Josiah Whitney",
+"Clarence King"
+],
+"fact": "George Anderson made the first climb of Half Dome in 1875 by drilling iron eyebolts into the rock.",
+"source": "https://en.wikipedia.org/wiki/Half_Dome"
+},
+{
+"level": "easy",
+"topic": "geography",
+"trail": "tahoe-rim",
+"q": "The Tahoe Rim Trail loops around a lake that spans California and which state?",
+"right": "Nevada",
+"wrong": [
+"Oregon",
+"Arizona",
+"Utah"
+],
+"fact": "The Tahoe Rim Trail circles Lake Tahoe, on the ridges of California and Nevada.",
+"source": "https://en.wikipedia.org/wiki/Tahoe_Rim_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "tahoe-rim",
+"q": "In what year was the Tahoe Rim Trail completed?",
+"right": "2001",
+"wrong": [
+"1968",
+"1984",
+"2012"
+],
+"fact": "The Tahoe Rim Trail was finished in 2001, almost entirely through volunteer work.",
+"source": "https://en.wikipedia.org/wiki/Tahoe_Rim_Trail"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": "tahoe-rim",
+"q": "What is the highest point of the Tahoe Rim Trail?",
+"right": "Relay Peak",
+"wrong": [
+"Freel Peak",
+"Mount Tallac",
+"Dicks Pass"
+],
+"fact": "Relay Peak in Nevada, about 10,300 feet high, is the highest point of the Tahoe Rim Trail.",
+"source": "https://en.wikipedia.org/wiki/Tahoe_Rim_Trail"
+},
+{
+"level": "hard",
+"topic": "culture",
+"trail": "tahoe-rim",
+"q": "The name Tahoe comes from a word in which people's language?",
+"right": "Washoe",
+"wrong": [
+"Paiute",
+"Miwok",
+"Shoshone"
+],
+"fact": "The name Tahoe comes from a Washoe word meaning the lake.",
+"source": "https://en.wikipedia.org/wiki/Lake_Tahoe"
+},
+{
+"level": "easy",
+"topic": "geography",
+"trail": "trans-catalina",
+"q": "The Trans-Catalina Trail is on an island off which state?",
+"right": "California",
+"wrong": [
+"Oregon",
+"Washington",
+"Hawaii"
+],
+"fact": "The Trans-Catalina Trail crosses Santa Catalina Island off Southern California.",
+"source": "https://en.wikipedia.org/wiki/Trans-Catalina_Trail"
+},
+{
+"level": "easy",
+"topic": "geography",
+"trail": "backbone",
+"q": "The Backbone Trail runs along which mountains near Los Angeles?",
+"right": "Santa Monica Mountains",
+"wrong": [
+"San Gabriel Mountains",
+"San Bernardino Mountains",
+"Santa Ana Mountains"
+],
+"fact": "The Backbone Trail runs about 68 miles along the Santa Monica Mountains near Los Angeles.",
+"source": "https://en.wikipedia.org/wiki/Backbone_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "backbone",
+"q": "In what year did the finished Backbone Trail officially open?",
+"right": "2016",
+"wrong": [
+"1976",
+"1991",
+"2004"
+],
+"fact": "The Backbone Trail in the Santa Monica Mountains officially opened in June 2016.",
+"source": "https://en.wikipedia.org/wiki/Backbone_Trail"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": "backbone",
+"q": "What is the highest peak of the Santa Monica Mountains, near the Backbone Trail?",
+"right": "Sandstone Peak",
+"wrong": [
+"Boney Mountain",
+"Saddle Peak",
+"Mount Lee"
+],
+"fact": "Sandstone Peak, about 3,111 feet high near the Backbone Trail, is the highest peak of the Santa Monica Mountains.",
+"source": "https://en.wikipedia.org/wiki/Backbone_Trail"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "skyline-to-the-sea",
+"q": "Which giant trees is Big Basin, on the Skyline-to-the-Sea Trail, named for?",
+"right": "Redwoods",
+"wrong": [
+"Bristlecone pines",
+"Bald cypresses",
+"Joshua trees"
+],
+"fact": "The Skyline-to-the-Sea Trail runs through Big Basin Redwoods State Park, California's oldest state park.",
+"source": "https://en.wikipedia.org/wiki/Skyline-to-the-Sea_Trail"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "skyline-to-the-sea",
+"q": "Which waterfall is a favorite side trip from the Skyline-to-the-Sea Trail?",
+"right": "Berry Creek Falls",
+"wrong": [
+"Alamere Falls",
+"McWay Falls",
+"Burney Falls"
+],
+"fact": "Berry Creek Falls, about 70 feet high, is a side trip from the Skyline-to-the-Sea Trail.",
+"source": "https://en.wikipedia.org/wiki/Skyline-to-the-Sea_Trail"
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "skyline-to-the-sea",
+"q": "At which beach does the Skyline-to-the-Sea Trail reach the Pacific?",
+"right": "Waddell Beach",
+"wrong": [
+"Stinson Beach",
+"Pfeiffer Beach",
+"Baker Beach"
+],
+"fact": "The Skyline-to-the-Sea Trail drops from the Santa Cruz Mountains to the ocean at Waddell Beach.",
+"source": "https://en.wikipedia.org/wiki/Skyline-to-the-Sea_Trail"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "point-reyes-coast",
+"q": "Which large deer relative was brought back to Point Reyes in 1978?",
+"right": "Tule elk",
+"wrong": [
+"Moose",
+"Caribou",
+"Pronghorn"
+],
+"fact": "Tule elk were brought back to Point Reyes National Seashore in 1978.",
+"source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "point-reyes-coast",
+"q": "Which waterfall at Point Reyes drops right onto the coast?",
+"right": "Alamere Falls",
+"wrong": [
+"Berry Creek Falls",
+"McWay Falls",
+"Bridalveil Fall"
+],
+"fact": "Alamere Falls at Point Reyes is one of only two coastside waterfalls in California.",
+"source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "point-reyes-coast",
+"q": "Which English sea captain likely camped near Point Reyes in 1579?",
+"right": "Francis Drake",
+"wrong": [
+"James Cook",
+"George Vancouver",
+"Henry Hudson"
+],
+"fact": "Francis Drake and his crew likely camped near Point Reyes in 1579.",
+"source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+},
+{
+"level": "medium",
+"topic": "geography",
+"trail": "point-reyes-coast",
+"q": "Which fault separates the Point Reyes peninsula from the rest of Marin County?",
+"right": "San Andreas Fault",
+"wrong": [
+"Hayward Fault",
+"Garlock Fault",
+"Cascadia Fault"
+],
+"fact": "The San Andreas Fault zone separates the Point Reyes peninsula from the mainland of Marin County.",
+"source": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore"
+},
+{
+"level": "easy",
+"topic": "geography",
+"trail": "lost-coast",
+"q": "The Lost Coast stays wild largely because the land was too steep for what?",
+"right": "Building a highway",
+"wrong": [
+"Growing grapes",
+"Raising cattle",
+"Catching fish"
+],
+"fact": "California's Lost Coast has no major highway, because its steep mountains made road building too costly.",
+"source": "https://en.wikipedia.org/wiki/Lost_Coast"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "lost-coast",
+"q": "What color are the well-known sand beaches of the Lost Coast?",
+"right": "Black",
+"wrong": [
+"Pink",
+"Green",
+"Red"
+],
+"fact": "California's Lost Coast is known for its black sand beaches.",
+"source": "https://en.wikipedia.org/wiki/Lost_Coast"
+},
+{
+"level": "hard",
+"topic": "nature",
+"trail": "bigfoot",
+"q": "The Bigfoot Trail shows off the great variety of which kind of tree?",
+"right": "Conifers",
+"wrong": [
+"Oaks",
+"Maples",
+"Palms"
+],
+"fact": "The Bigfoot Trail in the Klamath Mountains passes 32 kinds of conifers.",
+"source": "https://en.wikipedia.org/wiki/Bigfoot_Trail"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "california-riding-hiking-joshua-tree",
+"q": "Who led the push that made Joshua Tree a national monument in 1936?",
+"right": "Minerva Hoyt",
+"wrong": [
+"Marjory Stoneman Douglas",
+"Rachel Carson",
+"Catherine Montgomery"
+],
+"fact": "Minerva Hoyt's campaign led to the protection of Joshua Tree in 1936. It became a national park in 1994.",
+"source": "https://en.wikipedia.org/wiki/Joshua_Tree_National_Park"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": "snag-lake",
+"q": "Lassen Peak is the world's largest volcano of which kind?",
+"right": "Plug dome",
+"wrong": [
+"Shield",
+"Cinder cone",
+"Caldera"
+],
+"fact": "Lassen Peak is the largest plug dome volcano in the world.",
+"source": "https://en.wikipedia.org/wiki/Lassen_Volcanic_National_Park"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "snag-lake",
+"q": "In which decade did Lassen Peak have its famous series of eruptions?",
+"right": "The 1910s",
+"wrong": [
+"The 1850s",
+"The 1940s",
+"The 1980s"
+],
+"fact": "Lassen Peak erupted in a series that began in 1914. Lassen Volcanic became a national park in 1916.",
+"source": "https://en.wikipedia.org/wiki/Lassen_Volcanic_National_Park"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "pacific-crest-or-south",
+"q": "Crater Lake, by the Pacific Crest Trail, is famous as the U.S.'s what?",
+"right": "Deepest lake",
+"wrong": [
+"Largest lake",
+"Warmest lake",
+"Saltiest lake"
+],
+"fact": "Crater Lake in Oregon, about 1,949 feet deep, is the deepest lake in the United States.",
+"source": "https://en.wikipedia.org/wiki/Crater_Lake"
+},
+{
+"level": "medium",
+"topic": "geography",
+"trail": "pacific-crest-or-south",
+"q": "Crater Lake fills the collapsed top of which volcano?",
+"right": "Mount Mazama",
+"wrong": [
+"Mount Bachelor",
+"Mount Thielsen",
+"Newberry"
+],
+"fact": "Crater Lake fills the caldera left when Mount Mazama collapsed about 7,700 years ago.",
+"source": "https://en.wikipedia.org/wiki/Crater_Lake"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "pacific-crest-or-south",
+"q": "What is the Old Man of the Lake in Crater Lake?",
+"right": "A floating upright tree",
+"wrong": [
+"A very old sturgeon",
+"A face on a cliff",
+"A small cinder cone"
+],
+"fact": "The Old Man of the Lake is a tree trunk that has floated upright in Crater Lake for more than a century.",
+"source": "https://en.wikipedia.org/wiki/Crater_Lake"
+},
+{
+"level": "hard",
+"topic": "geography",
+"trail": "pacific-crest-or-south",
+"q": "What is the name of the cinder cone island in Crater Lake?",
+"right": "Wizard Island",
+"wrong": [
+"Spirit Island",
+"Witches Cauldron",
+"Anderson Island"
+],
+"fact": "Wizard Island is a cinder cone that rises from the water of Crater Lake.",
+"source": "https://en.wikipedia.org/wiki/Crater_Lake"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "timberline",
+"q": "The Timberline Trail circles which Oregon mountain?",
+"right": "Mount Hood",
+"wrong": [
+"Mount Jefferson",
+"Mount Bachelor",
+"South Sister"
+],
+"fact": "The Timberline Trail makes a loop of about 40 miles around Mount Hood.",
+"source": "https://en.wikipedia.org/wiki/Timberline_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "timberline",
+"q": "Which Depression-era group built the Timberline Trail in the 1930s?",
+"right": "Civilian Conservation Corps",
+"wrong": [
+"Peace Corps",
+"AmeriCorps",
+"Army Air Corps"
+],
+"fact": "The Civilian Conservation Corps built the Timberline Trail around Mount Hood in the 1930s.",
+"source": "https://en.wikipedia.org/wiki/Timberline_Trail"
+},
+{
+"level": "hard",
+"topic": "route",
+"trail": "timberline",
+"q": "About how many miles does the Timberline Trail share with the Pacific Crest Trail?",
+"right": "About 11",
+"wrong": [
+"About 2",
+"About 22",
+"About 31"
+],
+"fact": "The Timberline Trail shares about 11 miles with the Pacific Crest Trail on Mount Hood.",
+"source": "https://en.wikipedia.org/wiki/Timberline_Trail"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": "timberline",
+"q": "Which horror film used Mount Hood's Timberline Lodge for its hotel exterior?",
+"right": "The Shining",
+"wrong": [
+"Psycho",
+"The Conjuring",
+"Misery"
+],
+"fact": "Timberline Lodge on Mount Hood appears as the Overlook Hotel in the 1980 film The Shining.",
+"source": "https://en.wikipedia.org/wiki/Timberline_Lodge"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "timberline",
+"q": "Which president dedicated Timberline Lodge in 1937?",
+"right": "Franklin D. Roosevelt",
+"wrong": [
+"Herbert Hoover",
+"Harry Truman",
+"Calvin Coolidge"
+],
+"fact": "President Franklin D. Roosevelt dedicated Timberline Lodge on Mount Hood in 1937.",
+"source": "https://en.wikipedia.org/wiki/Timberline_Lodge"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "timberline",
+"q": "Mount Hood was named in 1792 for a man who was what?",
+"right": "A British admiral",
+"wrong": [
+"An American senator",
+"A fur trapper",
+"A Spanish priest"
+],
+"fact": "Mount Hood was named in 1792 for Samuel Hood, a British admiral, by an officer of Vancouver's expedition.",
+"source": "https://en.wikipedia.org/wiki/Mount_Hood"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "oregon-coast-north",
+"q": "The Oregon Coast Trail starts in the north at the mouth of which river?",
+"right": "Columbia River",
+"wrong": [
+"Rogue River",
+"Umpqua River",
+"Willamette River"
+],
+"fact": "The Oregon Coast Trail runs from the mouth of the Columbia River to the California border.",
+"source": "https://en.wikipedia.org/wiki/Oregon_Coast_Trail"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "oregon-coast-north",
+"q": "Who proposed the Oregon Coast Trail in 1959?",
+"right": "Professor Samuel Dicken",
+"wrong": [
+"Governor Tom McCall",
+"Ron Strickland",
+"Fred Cleator"
+],
+"fact": "Samuel Dicken, a geography professor at the University of Oregon, proposed the Oregon Coast Trail in 1959.",
+"source": "https://en.wikipedia.org/wiki/Oregon_Coast_Trail"
+},
+{
+"level": "easy",
+"topic": "safety",
+"trail": "oregon-coast-south",
+"q": "What should you check before walking beach stretches of the Oregon Coast Trail?",
+"right": "A tide table",
+"wrong": [
+"An avalanche forecast",
+"A ski report",
+"Dam release hours"
+],
+"fact": "Parts of the Oregon Coast Trail can be passed only at low tide, so hikers carry a tide table.",
+"source": "https://en.wikipedia.org/wiki/Oregon_Coast_Trail"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "oregon-coast-south",
+"q": "Why do some Oregon Coast Trail beaches ban dogs and camping from spring to late summer?",
+"right": "Shorebirds are nesting",
+"wrong": [
+"Sea turtles are hatching",
+"Bears are feeding",
+"Crabs are molting"
+],
+"fact": "From March 15 to September 15, parts of the Oregon coast have rules that protect nesting shorebirds.",
+"source": "https://en.wikipedia.org/wiki/Oregon_Coast_Trail"
+},
+{
+"level": "medium",
+"topic": "geography",
+"trail": "wallowa-river-loop",
+"q": "Which Oregon mountains are nicknamed the Alps of Oregon?",
+"right": "The Wallowas",
+"wrong": [
+"The Ochocos",
+"The Blue Mountains",
+"The Siskiyous"
+],
+"fact": "The Wallowa Mountains in northeast Oregon are nicknamed the Alps of Oregon.",
+"source": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": "wallowa-river-loop",
+"q": "What is the highest peak of Oregon's Wallowa Mountains?",
+"right": "Sacajawea Peak",
+"wrong": [
+"Eagle Cap",
+"Matterhorn",
+"Chief Joseph Mountain"
+],
+"fact": "Sacajawea Peak, about 9,838 feet, is the highest point of the Wallowa Mountains.",
+"source": "https://en.wikipedia.org/wiki/Wallowa_Mountains"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "three-sisters-loop",
+"q": "What did early settlers call Oregon's Three Sisters?",
+"right": "Faith, Hope, and Charity",
+"wrong": [
+"Grace, Joy, and Peace",
+"Mary, Martha, and Ruth",
+"Dawn, Noon, and Dusk"
+],
+"fact": "Early settlers called Oregon's Three Sisters Faith, Hope and Charity.",
+"source": "https://en.wikipedia.org/wiki/Three_Sisters_(Oregon)"
+},
+{
+"level": "medium",
+"topic": "records",
+"trail": "three-sisters-loop",
+"q": "Which of the Three Sisters is the highest?",
+"right": "South Sister",
+"wrong": [
+"North Sister",
+"Middle Sister",
+"All three are equal"
+],
+"fact": "South Sister, about 10,363 feet, is the highest of Oregon's Three Sisters.",
+"source": "https://en.wikipedia.org/wiki/Three_Sisters_(Oregon)"
+},
+{
+"level": "hard",
+"topic": "nature",
+"trail": "rogue-river-or",
+"q": "The Rogue was among the first rivers protected by which 1968 law?",
+"right": "Wild and Scenic Rivers Act",
+"wrong": [
+"Wilderness Act",
+"National Trails System Act",
+"Endangered Species Act"
+],
+"fact": "The Rogue River was one of the first eight rivers named in the Wild and Scenic Rivers Act of 1968.",
+"source": "https://en.wikipedia.org/wiki/Rogue_River_(Oregon)"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "rogue-river-or",
+"q": "Which writer of Westerns had a cabin at Winkle Bar on the Rogue River?",
+"right": "Zane Grey",
+"wrong": [
+"Louis L'Amour",
+"Jack London",
+"Max Brand"
+],
+"fact": "The Western writer Zane Grey bought a cabin at Winkle Bar on Oregon's Rogue River in 1926.",
+"source": "https://en.wikipedia.org/wiki/Rogue_River_(Oregon)"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "eagle-creek-or",
+"q": "The Eagle Creek Fire that closed a popular Gorge trail burned in which year?",
+"right": "2017",
+"wrong": [
+"2003",
+"2009",
+"2022"
+],
+"fact": "The 2017 Eagle Creek Fire closed the popular Eagle Creek area of the Columbia River Gorge for years.",
+"source": "https://en.wikipedia.org/wiki/Eagle_Creek_(Multnomah_County,_Oregon)"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "wonderland",
+"q": "The Wonderland Trail makes a loop around which mountain?",
+"right": "Mount Rainier",
+"wrong": [
+"Mount Baker",
+"Mount Adams",
+"Mount Olympus"
+],
+"fact": "The Wonderland Trail circles Mount Rainier, a trip of about 93 miles.",
+"source": "https://en.wikipedia.org/wiki/Wonderland_Trail",
+"at": [
+-121.6592,
+46.8689
+]
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "wonderland",
+"q": "In what year was the Wonderland Trail built?",
+"right": "1915",
+"wrong": [
+"1875",
+"1938",
+"1964"
+],
+"fact": "The Wonderland Trail around Mount Rainier was built in 1915.",
+"source": "https://en.wikipedia.org/wiki/Wonderland_Trail"
+},
+{
+"level": "hard",
+"topic": "records",
+"trail": "wonderland",
+"q": "What is the highest point of the Wonderland Trail?",
+"right": "Panhandle Gap",
+"wrong": [
+"Ipsut Pass",
+"Spray Park",
+"Summerland"
+],
+"fact": "Panhandle Gap, about 6,750 feet, is the highest point of the Wonderland Trail.",
+"source": "https://en.wikipedia.org/wiki/Wonderland_Trail"
+},
+{
+"level": "easy",
+"topic": "records",
+"trail": "wonderland",
+"q": "What is the highest peak in Washington?",
+"right": "Mount Rainier",
+"wrong": [
+"Mount Adams",
+"Mount Baker",
+"Mount Olympus"
+],
+"fact": "Mount Rainier, about 14,400 feet, is the highest peak in Washington.",
+"source": "https://en.wikipedia.org/wiki/Mount_Rainier"
+},
+{
+"level": "medium",
+"topic": "culture",
+"trail": "wonderland",
+"q": "Which Native-derived name is also used for Mount Rainier?",
+"right": "Tahoma",
+"wrong": [
+"Loowit",
+"Wy'east",
+"Shuksan"
+],
+"fact": "Mount Rainier is also called Tahoma, from Native names for the mountain.",
+"source": "https://en.wikipedia.org/wiki/Mount_Rainier"
+},
+{
+"level": "easy",
+"topic": "history",
+"trail": "loowit",
+"q": "In what year did Mount St. Helens famously erupt?",
+"right": "1980",
+"wrong": [
+"1964",
+"1991",
+"2004"
+],
+"fact": "Mount St. Helens erupted on May 18, 1980, and lost about 1,300 feet of its height.",
+"source": "https://en.wikipedia.org/wiki/Mount_St._Helens"
+},
+{
+"level": "easy",
+"topic": "culture",
+"trail": "loowit",
+"q": "The Loowit Trail takes its name from a Native name for which mountain?",
+"right": "Mount St. Helens",
+"wrong": [
+"Mount Adams",
+"Mount Baker",
+"Mount Hood"
+],
+"fact": "Loowit is a Native name for Mount St. Helens, and the name of the trail that circles it.",
+"source": "https://en.wikipedia.org/wiki/Mount_St._Helens"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "goat-rocks-loop",
+"q": "Goat Rocks Wilderness is named for which animal that lives there?",
+"right": "Mountain goat",
+"wrong": [
+"Bighorn sheep",
+"Pronghorn",
+"Ibex"
+],
+"fact": "Washington's Goat Rocks take their name from the mountain goats that live there.",
+"source": "https://en.wikipedia.org/wiki/Goat_Rocks"
+},
+{
+"level": "hard",
+"topic": "geography",
+"trail": "goat-rocks-loop",
+"q": "What are the Goat Rocks?",
+"right": "What is left of an old volcano",
+"wrong": [
+"A coral reef pushed upward",
+"Rubble from a meteor strike",
+"Sand dunes turned to stone"
+],
+"fact": "The Goat Rocks are the worn remains of an extinct volcano between Mount Rainier and Mount Adams.",
+"source": "https://en.wikipedia.org/wiki/Goat_Rocks"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "hoh-river",
+"q": "What kind of forest grows along the Hoh River Trail?",
+"right": "Temperate rainforest",
+"wrong": [
+"Desert scrub",
+"Tropical jungle",
+"Tallgrass prairie"
+],
+"fact": "The Hoh River Trail starts in a temperate rainforest on the Olympic Peninsula, among huge mossy trees.",
+"source": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "hoh-river",
+"q": "Which slow yellow forest creature is a familiar sight in the Hoh Rain Forest?",
+"right": "Banana slug",
+"wrong": [
+"Gila monster",
+"Box turtle",
+"Horned toad"
+],
+"fact": "Banana slugs live in the Hoh Rain Forest, where an invasive black slug now threatens them.",
+"source": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+},
+{
+"level": "hard",
+"topic": "culture",
+"trail": "hoh-river",
+"q": "What is marked by a tiny spot in the Hoh Rain Forest set up in 2005?",
+"right": "One square inch of silence",
+"wrong": [
+"The tallest fern",
+"The wettest rain gauge",
+"The center of the park"
+],
+"fact": "A marker called One Square Inch of Silence was set in the Hoh Rain Forest in 2005 as a stand against noise.",
+"source": "https://en.wikipedia.org/wiki/Hoh_Rainforest"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "high-divide",
+"q": "Which animal is found in the wild only on the Olympic Peninsula?",
+"right": "Olympic marmot",
+"wrong": [
+"Hoary marmot",
+"American pika",
+"Yellow-bellied marmot"
+],
+"fact": "The Olympic marmot lives nowhere else on Earth but the mountains of the Olympic Peninsula.",
+"source": "https://en.wikipedia.org/wiki/Olympic_National_Park"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "high-divide",
+"q": "Olympic was first protected in 1909 as a monument largely for which animal?",
+"right": "Roosevelt elk",
+"wrong": [
+"Gray wolf",
+"Mountain goat",
+"Sea otter"
+],
+"fact": "Mount Olympus National Monument was created in 1909 mainly to protect the range of Roosevelt elk.",
+"source": "https://en.wikipedia.org/wiki/Olympic_National_Park"
+},
+{
+"level": "hard",
+"topic": "history",
+"trail": "enchanted-valley",
+"q": "How did crews move the Enchanted Valley Chalet away from the river in 2014?",
+"right": "Dragged by mules and horses",
+"wrong": [
+"Lifted by helicopter",
+"Pulled by a bulldozer",
+"Floated on a barge"
+],
+"fact": "In 2014 mules and horses dragged the Enchanted Valley Chalet back from the shifting Quinault River.",
+"source": "https://en.wikipedia.org/wiki/Enchanted_Valley_Chalet"
+},
+{
+"level": "medium",
+"topic": "geography",
+"trail": "enchantments",
+"q": "Which Bavarian-themed town is near the Enchantments?",
+"right": "Leavenworth",
+"wrong": [
+"Winthrop",
+"Poulsbo",
+"Lynden"
+],
+"fact": "The Enchantments lie southwest of Leavenworth, Washington, a town with a Bavarian theme.",
+"source": "https://en.wikipedia.org/wiki/The_Enchantments"
+},
+{
+"level": "hard",
+"topic": "people",
+"trail": "enchantments",
+"q": "Which couple gave many Enchantments features fairy-tale and Norse names?",
+"right": "Bill and Peg Stark",
+"wrong": [
+"Harvey and Betty Manning",
+"Ira and Pat Spring",
+"Fred and Mary Beckey"
+],
+"fact": "Bill and Peg Stark of Leavenworth gave many places in the Enchantments fairy-tale and Norse names.",
+"source": "https://en.wikipedia.org/wiki/The_Enchantments"
+},
+{
+"level": "medium",
+"topic": "safety",
+"trail": "enchantments",
+"q": "Which pass is the steep climb from Colchuck Lake into the Enchantments?",
+"right": "Aasgard Pass",
+"wrong": [
+"Cascade Pass",
+"Harts Pass",
+"Rainy Pass"
+],
+"fact": "Aasgard Pass climbs about 2,200 feet in under a mile into the Enchantments.",
+"source": "https://en.wikipedia.org/wiki/The_Enchantments"
+},
+{
+"level": "medium",
+"topic": "nature",
+"trail": "chelan-lakeshore",
+"q": "Lake Chelan's name comes from a Salish word meaning what?",
+"right": "Deep water",
+"wrong": [
+"Cold river",
+"Long valley",
+"Blue sky"
+],
+"fact": "The name Chelan comes from a Salish word meaning deep water. The lake is about 1,486 feet deep.",
+"source": "https://en.wikipedia.org/wiki/Lake_Chelan"
+},
+{
+"level": "easy",
+"topic": "nature",
+"trail": "copper-ridge",
+"q": "North Cascades National Park has more of what than any other park outside Alaska?",
+"right": "Glaciers",
+"wrong": [
+"Geysers",
+"Caves",
+"Natural arches"
+],
+"fact": "North Cascades National Park has about 300 glaciers, the most of any U.S. park outside Alaska.",
+"source": "https://en.wikipedia.org/wiki/North_Cascades_National_Park"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": "olympic-coast-north",
+"q": "Which tribe's buried village near Lake Ozette was excavated in the 1970s?",
+"right": "Makah",
+"wrong": [
+"Tlingit",
+"Nez Perce",
+"Yakama"
+],
+"fact": "A mudslide buried part of the Makah village of Ozette. Digging in the 1970s recovered thousands of objects.",
+"source": "https://en.wikipedia.org/wiki/Ozette_Indian_Village_Archeological_Site"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "pacific-northwest-wa-olympic",
+"q": "At which ocean does the Pacific Northwest Trail end in the west?",
+"right": "The Pacific",
+"wrong": [
+"The Atlantic",
+"The Arctic",
+"The Indian"
+],
+"fact": "The Pacific Northwest Trail runs from the Rocky Mountains of Montana to the Pacific Ocean.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "medium",
+"topic": "route",
+"trail": "pacific-northwest-wa-olympic",
+"q": "Where is the western end of the Pacific Northwest Trail?",
+"right": "Cape Alava",
+"wrong": [
+"Cape Flattery",
+"Cape Disappointment",
+"La Push"
+],
+"fact": "The western end of the Pacific Northwest Trail is Cape Alava on Washington's Olympic coast.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "medium",
+"topic": "people",
+"trail": null,
+"q": "Who dreamed up the Pacific Northwest Trail in 1970?",
+"right": "Ron Strickland",
+"wrong": [
+"Clinton Clarke",
+"Benton MacKaye",
+"Jim Kern"
+],
+"fact": "Ron Strickland thought of the Pacific Northwest Trail in 1970 and later founded its association.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "pacific-northwest-mt",
+"q": "In which national park is the eastern end of the Pacific Northwest Trail?",
+"right": "Glacier",
+"wrong": [
+"Yellowstone",
+"Grand Teton",
+"North Cascades"
+],
+"fact": "The Pacific Northwest Trail starts at Chief Mountain on the Canadian border in Glacier National Park.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "medium",
+"topic": "history",
+"trail": null,
+"q": "In what year did the Pacific Northwest Trail become a National Scenic Trail?",
+"right": "2009",
+"wrong": [
+"1968",
+"1983",
+"1995"
+],
+"fact": "The Pacific Northwest Trail became a National Scenic Trail in 2009.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "easy",
+"topic": "route",
+"trail": "pacific-northwest-wa-cascades",
+"q": "How do Pacific Northwest Trail hikers get from Whidbey Island to Port Townsend?",
+"right": "By ferry",
+"wrong": [
+"By suspension bridge",
+"Through a tunnel",
+"By cable car"
+],
+"fact": "The Pacific Northwest Trail includes a ferry ride from Coupeville on Whidbey Island to Port Townsend.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+},
+{
+"level": "hard",
+"topic": "route",
+"trail": "pacific-northwest-wa-cascades",
+"q": "Which state park bridge takes the Pacific Northwest Trail on to Whidbey Island?",
+"right": "Deception Pass",
+"wrong": [
+"Fort Casey",
+"Larrabee",
+"Moran"
+],
+"fact": "The Pacific Northwest Trail reaches Whidbey Island over the bridge at Deception Pass State Park.",
+"source": "https://en.wikipedia.org/wiki/Pacific_Northwest_Trail"
+}
+]

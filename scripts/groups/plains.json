@@ -1,0 +1,431 @@
+{
+  "checked": "2027-01-01",
+  "groups": {
+    "kansas-trails-council": {
+      "name": "Kansas Trails Council",
+      "web": "https://www.kansastrailscouncil.org/",
+      "source": "https://www.kansastrailscouncil.org/trails/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "elk-river-ks",
+        "perry-lake-ks",
+        "george-latham"
+      ],
+      "listed": []
+    },
+    "ozark-trail-association": {
+      "name": "Ozark Trail Association",
+      "web": "https://ozarktrail.com/",
+      "source": "https://ozarktrail.com/trail-directory/",
+      "events": "https://ozarktrail.com/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://ozarktrail.com/events/?ical=1",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "ozark-trail-north",
+        "ozark-trail-south",
+        "ozark-trail-taum-sauk",
+        "ozark-trail-wappapello",
+        "ozark-trail-upper-current",
+        "ozark-trail-north-fork",
+        "ozark-trail-victory",
+        "ozark-trail-marble-creek"
+      ],
+      "listed": []
+    },
+    "como-trail-association": {
+      "name": "COMO Trail Association",
+      "web": "https://comotrails.org/",
+      "source": "https://comotrails.org/projects/",
+      "events": "https://comotrails.org/upcoming-events/",
+      "feeds": [],
+      "trails": [
+        "cedar-creek-mo"
+      ],
+      "listed": []
+    },
+    "north-country-trail-association": {
+      "name": "North Country Trail Association",
+      "web": "https://northcountrytrail.org/",
+      "source": "https://northcountrytrail.org/the-trail/north-dakota/",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://northcountrytrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "north-country-nd-west",
+        "north-country-nd-east"
+      ],
+      "listed": []
+    },
+    "north-country-trail-hikers-in-north-dakota": {
+      "name": "Hike the NCT in North Dakota",
+      "web": "https://www.meetup.com/ncthikersinnd/",
+      "source": "https://northcountrytrail.org/the-trail/north-dakota/",
+      "events": "https://www.meetup.com/ncthikersinnd/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/ncthikersinnd/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-nd-west",
+        "north-country-nd-east"
+      ],
+      "listed": []
+    },
+    "maah-daah-hey-trail-association": {
+      "name": "Maah Daah Hey Trail Association",
+      "web": "https://mdhta.com/",
+      "source": "https://mdhta.com/category/news/",
+      "events": null,
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://mdhta.com/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "maah-daah-hey",
+        "buffalo-gap-nd",
+        "cottonwood-bennett"
+      ],
+      "listed": []
+    },
+    "save-the-maah-daah-hey": {
+      "name": "Save the Maah Daah Hey",
+      "web": "https://savethemdh.com/",
+      "source": "https://savethemdh.com/",
+      "events": "https://savethemdh.com/volunteer/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://savethemdh.com/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "maah-daah-hey"
+      ],
+      "listed": []
+    },
+    "black-hills-back-country-horsemen-of-south-dakota": {
+      "name": "Black Hills Back Country Horsemen of South Dakota",
+      "web": "https://sites.google.com/site/bchofsouthdakota",
+      "source": "https://sites.google.com/site/bchofsouthdakota/projectsevents",
+      "events": "https://sites.google.com/site/bchofsouthdakota/projectsevents",
+      "feeds": [],
+      "trails": [
+        "horsethief-grizzly-centennial"
+      ],
+      "listed": []
+    },
+    "friends-of-the-wichitas": {
+      "name": "Friends of the Wichitas",
+      "web": "https://friendsofthewichitas.org/",
+      "source": "https://friendsofthewichitas.org/volunteer/",
+      "events": "https://friendsofthewichitas.org/tours/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://friendsofthewichitas.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "charons-garden"
+      ],
+      "listed": []
+    },
+    "lone-star-hiking-trail-club": {
+      "name": "Lone Star Hiking Trail Club",
+      "web": "https://lonestartrail.org/",
+      "source": "https://lonestartrail.org/",
+      "events": "https://lonestartrail.org/calendar",
+      "feeds": [],
+      "trails": [
+        "lone-star"
+      ],
+      "listed": [
+        {
+          "title": "Group hike: Richards Loop",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "where": "Richards, trailhead 1",
+          "link": "https://lonestartrail.org/calendar"
+        },
+        {
+          "title": "Women's hike: Big Woods",
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "where": "Big Woods, trailhead 9",
+          "link": "https://lonestartrail.org/calendar"
+        },
+        {
+          "title": "Group hike: Stubblefield North",
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "where": "Stubblefield overflow parking",
+          "link": "https://lonestartrail.org/calendar"
+        },
+        {
+          "title": "Trail workday: Four Notch",
+          "start": "2027-01-12",
+          "end": "2027-01-12",
+          "where": "Four Notch, trailhead 8",
+          "link": "https://lonestartrail.org/calendar"
+        },
+        {
+          "title": "Group hike: Stubblefield South",
+          "start": "2027-01-23",
+          "end": "2027-01-23",
+          "where": "Stubblefield South, trailhead 6",
+          "link": "https://lonestartrail.org/calendar"
+        }
+      ]
+    },
+    "sam-houston-trails-coalition": {
+      "name": "Sam Houston Trails Coalition",
+      "web": "https://www.samhoustontrails.com/",
+      "source": "https://www.samhoustontrails.com/get-involved",
+      "events": "https://samhoustontrailscoalition.wildapricot.org/events",
+      "feeds": [],
+      "trails": [
+        "lone-star"
+      ],
+      "listed": [
+        {
+          "title": "Lone Star Hiking Trail workday: bridge handrail",
+          "start": "2027-01-14",
+          "end": "2027-01-14",
+          "where": "USFS district office",
+          "link": "https://samhoustontrailscoalition.wildapricot.org/events"
+        },
+        {
+          "title": "Annual volunteer recognition event",
+          "start": "2027-02-13",
+          "end": "2027-02-13",
+          "where": "New Waverly Public Library",
+          "link": "https://samhoustontrailscoalition.wildapricot.org/events"
+        }
+      ]
+    },
+    "big-bend-conservancy": {
+      "name": "Big Bend Conservancy",
+      "web": "https://www.bigbendconservancy.org/",
+      "source": "https://www.bigbendconservancy.org/projects",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "outer-mountain-loop",
+        "chisos-south-rim",
+        "marufo-vega"
+      ],
+      "listed": []
+    },
+    "texas-trail-tamers": {
+      "name": "Texas Trail Tamers",
+      "web": "https://texastrailtamers.wildapricot.org/",
+      "source": "https://www.nps.gov/gumo/getinvolved/volunteer.htm",
+      "events": "https://texastrailtamers.wildapricot.org/events",
+      "feeds": [],
+      "trails": [
+        "tejas",
+        "mckittrick-traverse",
+        "bush-mountain-loop"
+      ],
+      "listed": []
+    },
+    "austin-ridge-riders": {
+      "name": "Austin Ridge Riders",
+      "web": "https://www.austinridgeriders.com/",
+      "source": "https://www.swf-wc.usace.army.mil/georgetown/Recreation/Trails/",
+      "events": "https://www.austinridgeriders.com/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.austinridgeriders.com/events",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.austinridgeriders.com/news?format=rss",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "goodwater-loop"
+      ],
+      "listed": []
+    },
+    "sierra-club-golden-triangle-group": {
+      "name": "Sierra Club Golden Triangle Group",
+      "web": "https://www.sierraclub.org/texas/golden-triangle",
+      "source": "https://tpwd.texas.gov/huntwild/wildlife/wildlife-trails/ppwe/angelina-sabine-loop",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "trail-between-the-lakes"
+      ],
+      "listed": []
+    },
+    "friends-of-lost-maples": {
+      "name": "Friends of Lost Maples",
+      "web": "https://friendsoflostmaples.org/",
+      "source": "https://friendsoflostmaples.org/projects",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "lost-maples"
+      ],
+      "listed": []
+    },
+    "texas-equestrian-trail-riders-association": {
+      "name": "Texas Equestrian Trail Riders Association",
+      "web": "https://tetra.wildapricot.org/",
+      "source": "https://tetra.wildapricot.org/event-4621966",
+      "events": "https://tetra.wildapricot.org/",
+      "feeds": [],
+      "trails": [
+        "caprock-canyons-trailway"
+      ],
+      "listed": []
+    }
+  },
+  "none": [
+    [
+      "berryman",
+      "National forest trail; no volunteer group shown to care for it was found"
+    ],
+    [
+      "hercules-glades",
+      "No group found that looks after this trail"
+    ],
+    [
+      "whites-creek",
+      "No group found that looks after this trail"
+    ],
+    [
+      "big-piney",
+      "No group found that looks after this trail"
+    ],
+    [
+      "bell-mountain-mo",
+      "No group found that looks after this trail"
+    ],
+    [
+      "whispering-pine",
+      "No group found that looks after this trail"
+    ],
+    [
+      "mudlick",
+      "No group found that looks after this trail"
+    ],
+    [
+      "lake-wappapello",
+      "No group found that looks after this trail"
+    ],
+    [
+      "meramec-wilderness",
+      "No group found that looks after this trail"
+    ],
+    [
+      "achenbach",
+      "No group found; the National Park Service looks after it"
+    ],
+    [
+      "paddock-talkington",
+      "No group found; the National Park Service looks after it"
+    ],
+    [
+      "pine-ridge-ne",
+      "A Northwest Nebraska Trails Association was found, but no website of its own and nothing that names this trail"
+    ],
+    [
+      "soldier-creek-ne",
+      "No group found"
+    ],
+    [
+      "indian-cave-ne",
+      "No group found"
+    ],
+    [
+      "greenleaf",
+      "No group found"
+    ],
+    [
+      "boardstand-old-military-road",
+      "No group found; Friends of the Ouachita Trail look after a different trail"
+    ],
+    [
+      "horsethief-springs",
+      "No group found; Friends of the Ouachita Trail look after a different trail"
+    ],
+    [
+      "mcgee-creek",
+      "No group found"
+    ],
+    [
+      "david-boren",
+      "No group found"
+    ],
+    [
+      "robbers-cave",
+      "No group found"
+    ],
+    [
+      "centennial-black-hills",
+      "Black Hills Trails describes the trail, but no page showing who volunteers on it was found"
+    ],
+    [
+      "deerfield-trail",
+      "Black Hills Trails describes the trail, but no page showing who volunteers on it was found"
+    ],
+    [
+      "flume-trail-black-hills",
+      "No group found that looks after this trail"
+    ],
+    [
+      "highland-creek-wind-cave",
+      "No group found that looks after this trail"
+    ],
+    [
+      "castle-trail-badlands",
+      "No group found that looks after this trail"
+    ],
+    [
+      "four-c",
+      "No group found that looks after this trail"
+    ],
+    [
+      "rancherias-loop",
+      "The state park takes volunteers itself; no separate group found"
+    ],
+    [
+      "turkey-creek",
+      "The Big Thicket Association supports the preserve, but no current page shows that it works on this trail"
+    ]
+  ],
+  "to_check": [
+    "The North Country Trail Association calendar feed (events/?ical=1) answered only with events of 2021 and 2022, so it is left out; see its events page.",
+    "The Meetup calendar of the North Dakota chapters answered but had no events.",
+    "Sierra Club Golden Triangle Group: sierraclub.org redirected in a loop, so its page was only seen in search results. Check web and look for work days.",
+    "Texas Equestrian Trail Riders Association: the work on the Caprock Canyons Trailway that was seen is from 2022. Its upcoming rides and annual meeting are elsewhere and are not listed.",
+    "Lone Star Hiking Trail Club: events are typed from the calendar page, which showed January 2027 only. Refresh monthly.",
+    "Black Hills Back Country Horsemen: their page still lists 2026 work days; look for 2027 ones (usually May at Iron Creek).",
+    "fs.usda.gov refused requests, so national forest pages were not read for volunteer groups.",
+    "Northwest Nebraska Trails Association (Chadron) may work on the Pine Ridge Trail."
+  ]
+}

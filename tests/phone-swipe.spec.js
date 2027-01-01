@@ -60,7 +60,7 @@ test("the swipe works with a real finger too, and scrolling and tapping go on as
   await swipe(box.y + 20, box.y + 200);
   expect(await closed(page)).toBe(true);
   await lists(page);
-  await page.locator("#list li button").first().tap();
+  await page.locator("#list li .open").first().tap();
   await expect(page.locator("#trail")).toBeVisible();
   expect(errors).toEqual([]);
 });

@@ -317,6 +317,30 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
     return found.length > 0 && group("sights", `Vistas and landmarks (${found.length})`, list(found.map((s) => place(s)), "places"));
   }
 
+  // The clubs and associations of a trail, and what they have coming up: data/groups.js. An event that is over is never shown,
+  // however old the data on this device is.
+  function groupsOf() {
+    const { read, groups = [] } = window.GROUPS ?? {}, found = groups.filter((g) => g.trails.includes(now.trail.id));
+    if (!found.length) return null;
+    const clock = new Date(), today = [clock.getFullYear(), clock.getMonth() + 1, clock.getDate()].map((v) => String(v).padStart(2, "0")).join("-");
+    const date = (day, year) => new Date(`${day}T12:00`).toLocaleDateString("en-US", { month: "short", day: "numeric", ...(year && { year: "numeric" }) });
+    const span = ({ start, end }) => (end ? `${date(start)} to ${date(end, true)}` : date(start, true));
+    let coming = 0;
+    const rows = found.map((g) => {
+      const soon = (g.soon ?? []).filter((e) => (e.end ?? e.start) >= today);
+      coming += soon.length;
+      const row = (e) => h("li", {}, h("b", {}, span(e)), " ", link(e.title, e.link), e.where && h("small", {}, ` ${e.where}`));
+      const calendars = (g.feeds ?? []).filter((f) => f.type === "ical");
+      const ways = [g.events && ["Events page", g.events], ...(g.feeds ?? []).map((f) => (f.type === "ical" ? [`Add their calendar to yours${calendars.length > 1 ? ` (${calendars.indexOf(f) + 1})` : ""}`, f.url.replace(/^https?:/, "webcal:")] : [f.what === "news" ? "News feed (RSS)" : "Events feed (RSS)", f.url]))].filter(Boolean);
+      return h("div", { className: "org" }, h("h4", {}, link(g.name, g.web)),
+        ways.length > 0 && h("p", {}, ways.map(([name, url], i) => [i > 0 && " · ", link(name, url)])),
+        soon.length > 0 ? [list(soon.slice(0, 4).map(row), "events"), soon.length > 4 && h("details", {}, h("summary", {}, `${soon.length - 4} more`), list(soon.slice(4).map(row), "events"))]
+          : h("p", { className: "small" }, "No coming events are listed here."));
+    });
+    return group("orgs", `Trail groups and events (${coming ? count(coming, "event") : found.length})`, rows,
+      h("p", { className: "small" }, `Read from the groups’ own pages on ${date(read, true)}. Plans change, so check with the group before you go.`));
+  }
+
   function planning() {
     const { guide: g, trail: t, route } = now, here = clip(now.land), long = new Map();
     for (const l of here) { const office = l.name.split(", ").pop(); if (phones[office]) long.set(office, (long.get(office) ?? 0) + l.to - l.from); }
@@ -335,6 +359,7 @@ window.trailPage = function ({ points, sides, kinds, levels, levelOf, icon, onPi
         g.maps && h("p", {}, "Official maps (PDF): ", g.maps.map(([name, url], i) => [i > 0 && ", ", link(name, url)])),
         list([t.link && [t.link.includes("kta-hike") ? "Keystone Trails Association’s page" : "Trail information", t.link], ...(g.links ?? [])].filter(Boolean).filter(([, url], i, all) => all.findIndex((o) => o[1] === url) === i).map(([name, url]) => h("li", {}, link(name, url)))),
         long.size > 0 && [h("p", {}, "Forest and park offices:"), list([...long].sort((a, b) => b[1] - a[1]).map(([office]) => h("li", {}, `${office}: `, h("a", { href: `tel:+1-${phones[office]}` }, phones[office]))))]),
+      groupsOf(),
     ];
   }
 

@@ -1,0 +1,1764 @@
+[
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "long-trail",
+  "q": "Vermont's Long Trail follows the main ridge of which mountains?",
+  "right": "Green Mountains",
+  "wrong": [
+   "White Mountains",
+   "Adirondack Mountains",
+   "Catskill Mountains"
+  ],
+  "fact": "The Long Trail follows the main ridge of the Green Mountains from one end of Vermont to the other.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "long-trail",
+  "q": "The Long Trail runs from the Massachusetts line north to where?",
+  "right": "The Canadian border",
+  "wrong": [
+   "Lake Champlain's shore",
+   "The Maine border",
+   "The New York Thruway"
+  ],
+  "fact": "Vermont's Long Trail runs from the Massachusetts line all the way north to the Canadian border.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "Which club was founded to build Vermont's Long Trail?",
+  "right": "Green Mountain Club",
+  "wrong": [
+   "Sierra Club",
+   "Adirondack Mountain Club",
+   "Mazamas"
+  ],
+  "fact": "The Green Mountain Club was founded in Burlington in 1910 and built Vermont's Long Trail.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "medium",
+  "topic": "records",
+  "trail": "long-trail",
+  "q": "Which title does the Long Trail hold in the United States?",
+  "right": "Oldest long-distance hiking trail",
+  "wrong": [
+   "Longest state-run rail trail",
+   "First paved mountain path",
+   "First National Scenic Trail"
+  ],
+  "fact": "Vermont's Long Trail is known as the oldest long-distance hiking trail in the United States.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "long-trail",
+  "q": "Who came up with the idea for the Long Trail in 1909?",
+  "right": "James P. Taylor",
+  "wrong": [
+   "Benton MacKaye",
+   "Joseph Battell",
+   "Myron Avery"
+  ],
+  "fact": "School headmaster James P. Taylor thought up Vermont's Long Trail in 1909.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "In which year was the Long Trail's last link to Canada cut?",
+  "right": "1930",
+  "wrong": [
+   "1918",
+   "1945",
+   "1968"
+  ],
+  "fact": "The last link of Vermont's Long Trail to the Canadian border was cut in 1930.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "Where was the Green Mountain Club founded in 1910?",
+  "right": "Burlington",
+  "wrong": [
+   "Montpelier",
+   "Rutland",
+   "Bennington"
+  ],
+  "fact": "The Green Mountain Club, maker of the Long Trail, was founded at a meeting in Burlington in March 1910.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "What is the name of the Green Mountain Club's trail crew, formed in 1930?",
+  "right": "Long Trail Patrol",
+  "wrong": [
+   "Ridge Runners",
+   "Summit Rangers",
+   "Green Mountain Corps"
+  ],
+  "fact": "The Long Trail Patrol, the Green Mountain Club's professional trail crew, dates back to 1930.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "The Long Trail was first built near which two peaks?",
+  "right": "Camel's Hump and Mount Mansfield",
+  "wrong": [
+   "Jay Peak and Belvidere Mountain",
+   "Stratton and Glastenbury",
+   "Killington and Pico"
+  ],
+  "fact": "Building of Vermont's Long Trail began near Camel's Hump and Mount Mansfield.",
+  "source": "https://greenmountainclub.org/about/who-we-are/mission-history/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "long-trail",
+  "q": "What is the highest point on Vermont's Long Trail?",
+  "right": "Mount Mansfield",
+  "wrong": [
+   "Killington Peak",
+   "Camel's Hump",
+   "Jay Peak"
+  ],
+  "fact": "Mount Mansfield is the highest point on the Long Trail and the highest mountain in Vermont.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "long-trail",
+  "q": "The lowest point of the Long Trail is where it crosses which river?",
+  "right": "Winooski River",
+  "wrong": [
+   "Lamoille River",
+   "White River",
+   "Missisquoi River"
+  ],
+  "fact": "The Long Trail drops to its lowest point at the Winooski River in Jonesville, Vermont.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "long-trail",
+  "q": "For about 100 miles, the Long Trail shares its path with which trail?",
+  "right": "Appalachian Trail",
+  "wrong": [
+   "New England Trail",
+   "Cohos Trail",
+   "Northville-Placid Trail"
+  ],
+  "fact": "In southern Vermont, the Long Trail and the Appalachian Trail share about 100 miles.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "long-trail",
+  "q": "Why do parts of the Long Trail close in late spring?",
+  "right": "Mud season erosion",
+  "wrong": [
+   "Rattlesnake nesting",
+   "Maple sap harvest",
+   "Avalanche blasting"
+  ],
+  "fact": "Some of the Long Trail closes in mud season to prevent erosion and protect fragile alpine plants.",
+  "source": "https://en.wikipedia.org/wiki/Long_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "long-trail",
+  "q": "Which Long Trail mountain appears on Vermont's state quarter?",
+  "right": "Camel's Hump",
+  "wrong": [
+   "Mount Mansfield",
+   "Jay Peak",
+   "Stratton Mountain"
+  ],
+  "fact": "Camel's Hump, crossed by the Long Trail, was chosen for Vermont's state quarter in 1999.",
+  "source": "https://en.wikipedia.org/wiki/Camel%27s_Hump"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "long-trail",
+  "q": "What did Samuel de Champlain call the mountain now known as Camel's Hump?",
+  "right": "Le Lion Couchant",
+  "wrong": [
+   "Le Chameau Vert",
+   "La Tête d'Ours",
+   "Le Grand Dos"
+  ],
+  "fact": "In 1609 Samuel de Champlain called Vermont's Camel's Hump 'Le Lion Couchant,' the resting lion.",
+  "source": "https://en.wikipedia.org/wiki/Camel%27s_Hump"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "long-trail",
+  "q": "Who gave Camel's Hump summit to the state of Vermont in 1905?",
+  "right": "Joseph Battell",
+  "wrong": [
+   "James P. Taylor",
+   "Ethan Allen",
+   "Will Monroe"
+  ],
+  "fact": "Joseph Battell gave 1,200 acres, including the summit of Camel's Hump, to Vermont in 1905.",
+  "source": "https://en.wikipedia.org/wiki/Camel%27s_Hump"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "long-trail",
+  "q": "What kind of rare plant community grows on top of Camel's Hump?",
+  "right": "Alpine tundra",
+  "wrong": [
+   "Salt marsh",
+   "Cactus barrens",
+   "Cypress swamp"
+  ],
+  "fact": "About 10 acres of rare alpine tundra grow on the summit of Camel's Hump on Vermont's Long Trail.",
+  "source": "https://en.wikipedia.org/wiki/Camel%27s_Hump"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "long-trail",
+  "q": "The highest point of Mount Mansfield is named after which part of a face?",
+  "right": "The Chin",
+  "wrong": [
+   "The Nose",
+   "The Forehead",
+   "The Brow"
+  ],
+  "fact": "Mount Mansfield's ridge looks like a face in profile, and its highest point is the Chin.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Mansfield"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "long-trail",
+  "q": "The Abenaki saw which animal in the shape of Mount Mansfield?",
+  "right": "A moose",
+  "wrong": [
+   "A bear",
+   "A turtle",
+   "An eagle"
+  ],
+  "fact": "Where many people see a human face in Mount Mansfield, the Abenaki saw a moose.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Mansfield"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "northville-placid",
+  "q": "The Northville-Placid Trail crosses which New York park?",
+  "right": "Adirondack Park",
+  "wrong": [
+   "Catskill Park",
+   "Letchworth State Park",
+   "Harriman State Park"
+  ],
+  "fact": "The Northville-Placid Trail is a long footpath through New York's Adirondack Park.",
+  "source": "https://en.wikipedia.org/wiki/Northville%E2%80%93Placid_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "northville-placid",
+  "q": "Which group laid out the Northville-Placid Trail as its first project?",
+  "right": "Adirondack Mountain Club",
+  "wrong": [
+   "Appalachian Mountain Club",
+   "Finger Lakes Trail Conference",
+   "Green Mountain Club"
+  ],
+  "fact": "The Northville-Placid Trail was the first project of the newly formed Adirondack Mountain Club in 1922.",
+  "source": "https://nptrail.org/npt-history-2/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "northville-placid",
+  "q": "In what year was the Northville-Placid Trail completed?",
+  "right": "1924",
+  "wrong": [
+   "1910",
+   "1937",
+   "1951"
+  ],
+  "fact": "The Northville-Placid Trail in the Adirondacks was begun in 1922 and completed in 1924.",
+  "source": "https://nptrail.org/npt-history-2/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "northville-placid",
+  "q": "Who was the main funder of the Northville-Placid Trail?",
+  "right": "George D. Pratt",
+  "wrong": [
+   "John D. Rockefeller",
+   "Verplanck Colvin",
+   "Gifford Pinchot"
+  ],
+  "fact": "George D. Pratt, the Adirondack Mountain Club's first president, paid for much of the Northville-Placid Trail.",
+  "source": "https://nptrail.org/npt-history-2/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "northville-placid",
+  "q": "Why did the Northville-Placid Trail link those two towns?",
+  "right": "Both had train service",
+  "wrong": [
+   "Both had steamboat docks",
+   "Both were county seats",
+   "Both had large mills"
+  ],
+  "fact": "Northville and Lake Placid both had train service when the trail was planned, before cars were common.",
+  "source": "https://nptrail.org/npt-history-2/"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "northville-placid",
+  "q": "The Northville-Placid Trail's high point is on a ridge near which mountain?",
+  "right": "Blue Mountain",
+  "wrong": [
+   "Whiteface Mountain",
+   "Snowy Mountain",
+   "Mount Marcy"
+  ],
+  "fact": "The highest point of the Northville-Placid Trail, about 3,000 feet, is on a ridge east of Blue Mountain.",
+  "source": "https://nptrail.org/npt-history-2/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "northville-placid",
+  "q": "The Northville-Placid Trail ends in the north near which Olympic village?",
+  "right": "Lake Placid",
+  "wrong": [
+   "Saranac Lake",
+   "Tupper Lake",
+   "Lake George"
+  ],
+  "fact": "The Northville-Placid Trail runs north through the Adirondacks to Lake Placid.",
+  "source": "https://en.wikipedia.org/wiki/Northville%E2%80%93Placid_Trail",
+  "at": [
+   -74.0136,
+   44.2628
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "northville-placid",
+  "q": "Which famous hermit lived at Cold River, along the Northville-Placid Trail?",
+  "right": "Noah John Rondeau",
+  "wrong": [
+   "Adirondack French Louie",
+   "Nick Stoner",
+   "Orson Phelps"
+  ],
+  "fact": "Noah John Rondeau lived as a hermit at Cold River, in the Adirondack country the Northville-Placid Trail crosses.",
+  "source": "https://en.wikipedia.org/wiki/Noah_John_Rondeau"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "northville-placid",
+  "q": "Hermit Noah John Rondeau called himself mayor of what?",
+  "right": "Cold River City",
+  "wrong": [
+   "Beaver Pond Village",
+   "West Canada Town",
+   "Duck Hole Junction"
+  ],
+  "fact": "Adirondack hermit Noah John Rondeau styled himself 'Mayor of Cold River City (Population 1).'",
+  "source": "https://en.wikipedia.org/wiki/Noah_John_Rondeau"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "northville-placid",
+  "q": "Where can you see hermit Noah John Rondeau's last cabin today?",
+  "right": "Adirondack museum, Blue Mountain Lake",
+  "wrong": [
+   "State Capitol, Albany",
+   "Olympic Center, Lake Placid",
+   "Railroad depot, Northville"
+  ],
+  "fact": "The last cabin of Adirondack hermit Noah John Rondeau is displayed at the Adirondack Experience museum.",
+  "source": "https://en.wikipedia.org/wiki/Noah_John_Rondeau"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "new-england-ct",
+  "q": "The southern end of the New England Trail meets which body of water?",
+  "right": "Long Island Sound",
+  "wrong": [
+   "Cape Cod Bay",
+   "Lake Champlain",
+   "Boston Harbor"
+  ],
+  "fact": "The New England Trail starts at Long Island Sound in Guilford, Connecticut, and heads north into Massachusetts.",
+  "source": "https://en.wikipedia.org/wiki/New_England_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "new-england-ct",
+  "q": "In which year did Congress make the New England Trail a National Scenic Trail?",
+  "right": "2009",
+  "wrong": [
+   "1968",
+   "1983",
+   "2019"
+  ],
+  "fact": "The New England Trail became a National Scenic Trail in 2009.",
+  "source": "https://en.wikipedia.org/wiki/New_England_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "new-england-ct",
+  "q": "The New England Trail was first studied under which nickname?",
+  "right": "The Triple-M Trail",
+  "wrong": [
+   "The Triple Crown",
+   "The Three Rivers Route",
+   "The Tri-State Path"
+  ],
+  "fact": "The New England Trail is built largely from the Mattabesett, Metacomet and Metacomet-Monadnock trails, the 'Triple-M.'",
+  "source": "https://en.wikipedia.org/wiki/New_England_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "new-england-ct",
+  "q": "The Metacomet Trail's name honors a leader of which people?",
+  "right": "Wampanoag",
+  "wrong": [
+   "Mohawk",
+   "Abenaki",
+   "Lenape"
+  ],
+  "fact": "Connecticut's Metacomet Trail borrows its name from a 17th-century Wampanoag leader.",
+  "source": "https://en.wikipedia.org/wiki/Metacomet_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "new-england-ct",
+  "q": "Which tower stands on Talcott Mountain along the New England Trail?",
+  "right": "Heublein Tower",
+  "wrong": [
+   "Castle Craig",
+   "Bunker Hill Monument",
+   "Pilgrim Monument"
+  ],
+  "fact": "The 165-foot Heublein Tower on Talcott Mountain in Connecticut is a landmark along the New England Trail.",
+  "source": "https://en.wikipedia.org/wiki/Heublein_Tower"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "new-england-ct",
+  "q": "In which year was the Heublein Tower on Talcott Mountain built?",
+  "right": "1914",
+  "wrong": [
+   "1876",
+   "1936",
+   "1955"
+  ],
+  "fact": "Connecticut's Heublein Tower was built in 1914 as a retreat for businessman Gilbert Heublein.",
+  "source": "https://en.wikipedia.org/wiki/Heublein_Tower"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "new-england-ct",
+  "q": "Castle Craig, a small stone tower, stands in which Connecticut hills?",
+  "right": "Hanging Hills",
+  "wrong": [
+   "Litchfield Hills",
+   "Berkshire Hills",
+   "Tolland Hills"
+  ],
+  "fact": "Castle Craig, a stone lookout tower, stands on East Peak in the Hanging Hills of Meriden, Connecticut.",
+  "source": "https://en.wikipedia.org/wiki/Metacomet_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "new-england-ma",
+  "q": "The cliffs of the Holyoke Range are made of which rock?",
+  "right": "Basalt",
+  "wrong": [
+   "Granite",
+   "Marble",
+   "Limestone"
+  ],
+  "fact": "The Holyoke Range on the New England Trail is basalt, also called trap rock.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Holyoke"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "new-england-ma",
+  "q": "Which painter made 'The Oxbow' from sketches on Mount Holyoke?",
+  "right": "Thomas Cole",
+  "wrong": [
+   "Winslow Homer",
+   "Edward Hopper",
+   "Grandma Moses"
+  ],
+  "fact": "Thomas Cole's 1836 painting 'The Oxbow' came from sketches made on Mount Holyoke in Massachusetts.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Holyoke"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "new-england-ma",
+  "q": "'The Oxbow,' painted from Mount Holyoke, shows a bend in which river?",
+  "right": "Connecticut River",
+  "wrong": [
+   "Hudson River",
+   "Merrimack River",
+   "Housatonic River"
+  ],
+  "fact": "The famous Oxbow seen from Mount Holyoke was a looping bend of the Connecticut River.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Holyoke"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "new-england-ma",
+  "q": "What is the highest point on the New England National Scenic Trail?",
+  "right": "Mount Grace",
+  "wrong": [
+   "Mount Holyoke",
+   "Mount Tom",
+   "Talcott Mountain"
+  ],
+  "fact": "Mount Grace in Massachusetts, about 1,617 feet, is the highest point of the New England Trail.",
+  "source": "https://en.wikipedia.org/wiki/New_England_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "new-england-ct",
+  "q": "Which was the first of Connecticut's Blue-Blazed Hiking Trails?",
+  "right": "Quinnipiac Trail",
+  "wrong": [
+   "Tunxis Trail",
+   "Mattatuck Trail",
+   "Nipmuck Trail"
+  ],
+  "fact": "The Quinnipiac Trail was the first of Connecticut's Blue-Blazed Hiking Trails.",
+  "source": "https://en.wikipedia.org/wiki/Blue-Blazed_Trails"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "quinnipiac",
+  "q": "Which Connecticut ridge looks like a huge person lying down?",
+  "right": "Sleeping Giant",
+  "wrong": [
+   "Bear Mountain",
+   "Lantern Hill",
+   "Rattlesnake Mountain"
+  ],
+  "fact": "Sleeping Giant, crossed by the Quinnipiac Trail, looks like a huge figure lying on its back.",
+  "source": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "quinnipiac",
+  "q": "What once cut into the Sleeping Giant's head?",
+  "right": "A traprock quarry",
+  "wrong": [
+   "A ski jump",
+   "A railroad tunnel",
+   "A reservoir dam"
+  ],
+  "fact": "A quarry blasted the head of Connecticut's Sleeping Giant until park supporters bought the land in 1933.",
+  "source": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "quinnipiac",
+  "q": "In Quinnipiac tradition, which spirit became the Sleeping Giant?",
+  "right": "Hobbomock",
+  "wrong": [
+   "Glooskap",
+   "Manabozho",
+   "Pukwudgie"
+  ],
+  "fact": "Quinnipiac tradition says the angry spirit Hobbomock was put to sleep forever as the Sleeping Giant.",
+  "source": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "quinnipiac",
+  "q": "Who built the stone lookout tower on Sleeping Giant in 1936?",
+  "right": "Works Progress Administration",
+  "wrong": [
+   "Army Corps of Engineers",
+   "Boy Scouts of America",
+   "Yale forestry students"
+  ],
+  "fact": "The stone observation tower on Sleeping Giant was built in 1936 by the Works Progress Administration.",
+  "source": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Connecticut)"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "finger-lakes-west",
+  "q": "The Finger Lakes Trail runs from Allegany State Park east to which mountains?",
+  "right": "Catskills",
+  "wrong": [
+   "Berkshires",
+   "Poconos",
+   "Adirondacks"
+  ],
+  "fact": "The Finger Lakes Trail crosses New York from the Pennsylvania line to the Catskills.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "finger-lakes-west",
+  "q": "What color are the blazes on the main Finger Lakes Trail?",
+  "right": "White",
+  "wrong": [
+   "Red",
+   "Pink",
+   "Purple"
+  ],
+  "fact": "The main Finger Lakes Trail in New York is marked with white blazes.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "finger-lakes-west",
+  "q": "Who thought up the Finger Lakes Trail after hiking in Vermont in 1961?",
+  "right": "Wallace D. Wood",
+  "wrong": [
+   "Raymond Torrey",
+   "Vincent Schaefer",
+   "Benton MacKaye"
+  ],
+  "fact": "Wallace Wood of Rochester came up with the Finger Lakes Trail after hiking in Vermont in 1961.",
+  "source": "https://cayugatrailsclub.org/about/history/"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "finger-lakes-west",
+  "q": "Where did about 100 people meet in 1962 to organize the Finger Lakes Trail?",
+  "right": "Keuka College",
+  "wrong": [
+   "Cornell University",
+   "Alfred University",
+   "Hobart College"
+  ],
+  "fact": "About 100 people met at Keuka College in March 1962 for the first meeting of the Finger Lakes Trail Conference.",
+  "source": "https://cayugatrailsclub.org/about/history/"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "finger-lakes-allegany",
+  "q": "In which state park does the main Finger Lakes Trail begin in the west?",
+  "right": "Allegany",
+  "wrong": [
+   "Letchworth",
+   "Watkins Glen",
+   "Taughannock Falls"
+  ],
+  "fact": "The main Finger Lakes Trail starts at the Pennsylvania line in Allegany State Park.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "finger-lakes-east",
+  "q": "Which National Scenic Trail shares hundreds of miles of the Finger Lakes Trail?",
+  "right": "North Country Trail",
+  "wrong": [
+   "Pacific Northwest Trail",
+   "Ice Age Trail",
+   "Natchez Trace Trail"
+  ],
+  "fact": "The North Country National Scenic Trail follows hundreds of miles of New York's Finger Lakes Trail.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "geography",
+  "trail": "interloken",
+  "q": "The Interloken Trail crosses New York's only national forest. Which is it?",
+  "right": "Finger Lakes National Forest",
+  "wrong": [
+   "Allegany National Forest",
+   "Adirondack National Forest",
+   "Catskill National Forest"
+  ],
+  "fact": "The Finger Lakes National Forest, crossed by the Interloken Trail, is the only national forest in New York.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "finger-lakes-catskills",
+  "q": "The highest point of the Finger Lakes Trail is on which mountain?",
+  "right": "Slide Mountain",
+  "wrong": [
+   "Hunter Mountain",
+   "Whiteface Mountain",
+   "Sugar Hill"
+  ],
+  "fact": "The Finger Lakes Trail reaches its highest point, about 4,200 feet, on Slide Mountain in the Catskills.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "finger-lakes-east",
+  "q": "The lowest point of the Finger Lakes Trail is near which city?",
+  "right": "Ithaca",
+  "wrong": [
+   "Rochester",
+   "Syracuse",
+   "Elmira"
+  ],
+  "fact": "The Finger Lakes Trail reaches its lowest point, about 430 feet, crossing the Cayuga Inlet near Ithaca.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "safety",
+  "trail": "finger-lakes-west",
+  "q": "When do private-land parts of the Finger Lakes Trail close?",
+  "right": "Big game and turkey hunting seasons",
+  "wrong": [
+   "Maple syrup season",
+   "Every July and August",
+   "Whenever snow covers the ground"
+  ],
+  "fact": "Private-land sections of the Finger Lakes Trail close during fall big game and turkey hunting seasons.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "finger-lakes-west",
+  "q": "The Finger Lakes Trail's Conservation Trail branch ends at which famous spot?",
+  "right": "Niagara Falls",
+  "wrong": [
+   "Lake Placid",
+   "Montauk Point",
+   "Bear Mountain"
+  ],
+  "fact": "The Conservation Trail, a branch of the Finger Lakes Trail, runs from Allegany State Park to Niagara Falls.",
+  "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "finger-lakes-east",
+  "q": "What did the Cayuga Trails Club use in 1962 to scout the Finger Lakes Trail route?",
+  "right": "An airplane",
+  "wrong": [
+   "A hot air balloon",
+   "A canoe fleet",
+   "Sled dogs"
+  ],
+  "fact": "In 1962, hikers scouted part of the route of the Finger Lakes Trail from an airplane.",
+  "source": "https://cayugatrailsclub.org/about/history/"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "letchworth",
+  "q": "Letchworth's gorge is often called the Grand Canyon of the what?",
+  "right": "East",
+  "wrong": [
+   "North",
+   "Lakes",
+   "Empire"
+  ],
+  "fact": "The deep Genesee River gorge at Letchworth State Park is nicknamed the Grand Canyon of the East.",
+  "source": "https://en.wikipedia.org/wiki/Letchworth_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "letchworth",
+  "q": "Which river carved the gorge along the Letchworth Trail?",
+  "right": "Genesee River",
+  "wrong": [
+   "Mohawk River",
+   "Susquehanna River",
+   "Oswego River"
+  ],
+  "fact": "The Genesee River carved the gorge of Letchworth State Park, with walls up to 550 feet high.",
+  "source": "https://en.wikipedia.org/wiki/Letchworth_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "letchworth",
+  "q": "Which woman, adopted by the Seneca, is buried at Letchworth State Park?",
+  "right": "Mary Jemison",
+  "wrong": [
+   "Molly Brant",
+   "Sybil Ludington",
+   "Mary Rowlandson"
+  ],
+  "fact": "Mary Jemison, who was adopted by a Seneca family and lived her life among them, is buried at Letchworth.",
+  "source": "https://en.wikipedia.org/wiki/Letchworth_State_Park"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "letchworth",
+  "q": "What gift created Letchworth State Park in 1906?",
+  "right": "Land given by William Letchworth",
+  "wrong": [
+   "A federal dam payment",
+   "A railroad's closing",
+   "A statewide penny drive"
+  ],
+  "fact": "Buffalo businessman William Pryor Letchworth gave New York the land that became Letchworth State Park in 1906.",
+  "source": "https://en.wikipedia.org/wiki/Letchworth_State_Park"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "letchworth",
+  "q": "What was the Mount Morris Dam at Letchworth built to do?",
+  "right": "Control floods",
+  "wrong": [
+   "Make canal locks work",
+   "Store drinking water",
+   "Float logs to mills"
+  ],
+  "fact": "The Mount Morris Dam, finished in 1954, holds back Genesee River floods below Letchworth State Park.",
+  "source": "https://en.wikipedia.org/wiki/Letchworth_State_Park"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "cohos",
+  "q": "New Hampshire's Cohos Trail runs from Crawford Notch to which border?",
+  "right": "Canada",
+  "wrong": [
+   "New York",
+   "Massachusetts",
+   "Rhode Island"
+  ],
+  "fact": "The Cohos Trail runs from Crawford Notch through New Hampshire's Great North Woods to Canada.",
+  "source": "https://www.cohostrail.org/about/"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "cohos",
+  "q": "The Cohos Trail takes its name from what?",
+  "right": "Coos County",
+  "wrong": [
+   "A logging company",
+   "A kind of salmon",
+   "An early surveyor"
+  ],
+  "fact": "The Cohos Trail is named for Coos County; the extra 'h' nods to an older spelling.",
+  "source": "https://www.outdoors.org/resources/amc-outdoors/history/hiking-on-new-hampshires-cohos-trail-with-its-founder/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "cohos",
+  "q": "Who first pictured the Cohos Trail, in 1978?",
+  "right": "Kim Nilsen",
+  "wrong": [
+   "Guy Waterman",
+   "Brad Washburn",
+   "Wallace Wood"
+  ],
+  "fact": "Newspaper reporter Kim Nilsen proposed New Hampshire's Cohos Trail in a 1978 editorial.",
+  "source": "https://www.cohostrail.org/about/"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "cohos",
+  "q": "In which year was the first full version of the Cohos Trail declared finished?",
+  "right": "2011",
+  "wrong": [
+   "1978",
+   "1990",
+   "2022"
+  ],
+  "fact": "After years of volunteer work, the first full version of the Cohos Trail was declared finished in 2011.",
+  "source": "https://www.outdoors.org/resources/amc-outdoors/history/hiking-on-new-hampshires-cohos-trail-with-its-founder/"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "cohos",
+  "q": "On remote stretches of the Cohos Trail, which big animal might you meet?",
+  "right": "Moose",
+  "wrong": [
+   "Bison",
+   "Elk",
+   "Pronghorn"
+  ],
+  "fact": "The Cohos Trail crosses such wild country in northern New Hampshire that hikers may see moose.",
+  "source": "https://www.cohostrail.org/about/"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "cohos",
+  "q": "Which Cohos Trail notch is found north of Nash Stream Forest?",
+  "right": "Dixville Notch",
+  "wrong": [
+   "Franconia Notch",
+   "Pinkham Notch",
+   "Kinsman Notch"
+  ],
+  "fact": "Heading north, the Cohos Trail leaves Nash Stream Forest for dramatic Dixville Notch.",
+  "source": "https://en.wikipedia.org/wiki/Cohos_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "long-path",
+  "q": "The Long Path takes its name from a poem by whom?",
+  "right": "Walt Whitman",
+  "wrong": [
+   "Robert Frost",
+   "Emily Dickinson",
+   "Henry Longfellow"
+  ],
+  "fact": "The Long Path's name comes from Walt Whitman's 'Song of the Open Road,' which speaks of a long brown path.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "long-path",
+  "q": "Where does the Long Path begin?",
+  "right": "A New York City subway station",
+  "wrong": [
+   "The Lake Placid train depot",
+   "A Montauk lighthouse",
+   "A Buffalo canal lock"
+  ],
+  "fact": "The Long Path starts at a subway station at West 175th Street in New York City, by the George Washington Bridge.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "long-path",
+  "q": "Which scientist pushed the early idea of an unmarked Long Path?",
+  "right": "Vincent Schaefer",
+  "wrong": [
+   "Arnold Guyot",
+   "Charles Steinmetz",
+   "Verplanck Colvin"
+  ],
+  "fact": "General Electric scientist Vincent Schaefer first imagined the Long Path as an unmarked route for map and compass.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "long-path",
+  "q": "Which newspaper hiking columnist promoted the Long Path in the 1930s?",
+  "right": "Raymond Torrey",
+  "wrong": [
+   "William Welch",
+   "Joseph Bartha",
+   "Allen Chamberlain"
+  ],
+  "fact": "New York Post hiking columnist Raymond Torrey helped launch the idea of the Long Path in the 1930s.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "long-path",
+  "q": "What color are the usual paint blazes of the Long Path?",
+  "right": "Aqua",
+  "wrong": [
+   "Orange",
+   "Yellow",
+   "Red"
+  ],
+  "fact": "Most of the Long Path in New York and New Jersey is marked with aqua paint blazes.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "long-path",
+  "q": "The Long Path follows which famous cliffs along the Hudson near New York City?",
+  "right": "The Palisades",
+  "wrong": [
+   "The Flatirons",
+   "The Dalles",
+   "The Pictured Rocks"
+  ],
+  "fact": "Near New York City, the Long Path follows the Palisades cliffs above the Hudson River.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "long-path",
+  "q": "What is the highest Palisades peak climbed by the Long Path?",
+  "right": "High Tor",
+  "wrong": [
+   "Hook Mountain",
+   "Bear Mountain",
+   "Vroman's Nose"
+  ],
+  "fact": "High Tor, about 832 feet, is the highest peak of the Palisades and sits on the Long Path.",
+  "source": "https://en.wikipedia.org/wiki/Long_Path"
+ },
+ {
+  "level": "medium",
+  "topic": "nature",
+  "trail": "long-path",
+  "q": "Which bird was first identified from near the top of Slide Mountain?",
+  "right": "Bicknell's thrush",
+  "wrong": [
+   "Kirtland's warbler",
+   "Henslow's sparrow",
+   "Wilson's plover"
+  ],
+  "fact": "Bicknell's thrush, once called the Slide Mountain thrush, was first caught near the Catskills' highest summit.",
+  "source": "https://en.wikipedia.org/wiki/Slide_Mountain_(Ulster_County,_New_York)"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "long-path",
+  "q": "A plaque near Slide Mountain's summit honors which nature writer?",
+  "right": "John Burroughs",
+  "wrong": [
+   "John Muir",
+   "Henry Thoreau",
+   "Aldo Leopold"
+  ],
+  "fact": "A plaque near the top of Slide Mountain honors John Burroughs, who wrote about climbing it.",
+  "source": "https://en.wikipedia.org/wiki/Slide_Mountain_(Ulster_County,_New_York)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "long-path",
+  "q": "What is the highest peak in the Catskills?",
+  "right": "Slide Mountain",
+  "wrong": [
+   "Kaaterskill High Peak",
+   "Hunter Mountain",
+   "Windham High Peak"
+  ],
+  "fact": "Slide Mountain, about 4,180 feet, is the highest peak in New York's Catskills.",
+  "source": "https://en.wikipedia.org/wiki/Slide_Mountain_(Ulster_County,_New_York)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "devils-path",
+  "q": "The Devil's Path is in which New York mountains?",
+  "right": "Catskills",
+  "wrong": [
+   "Adirondacks",
+   "Taconics",
+   "Hudson Highlands"
+  ],
+  "fact": "The Devil's Path is a rugged trail across a range of peaks in New York's Catskill Mountains.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Path_(Catskills)",
+  "at": [
+   -74.1044,
+   42.1339
+  ]
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "devils-path",
+  "q": "How did the Devil's Path range get its name?",
+  "right": "Settlers said its cliffs suited the devil",
+  "wrong": [
+   "A mine blast that darkened the sky",
+   "A red rock shaped like horns",
+   "A wildfire that burned all summer"
+  ],
+  "fact": "Early settlers believed the Devil's Path's craggy cliffs were built so only the devil could climb them.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Path_(Catskills)"
+ },
+ {
+  "level": "hard",
+  "topic": "geography",
+  "trail": "devils-path",
+  "q": "Which of these peaks is on the Devil's Path range?",
+  "right": "Indian Head",
+  "wrong": [
+   "Slide Mountain",
+   "Wittenberg",
+   "Balsam Lake Mountain"
+  ],
+  "fact": "West Kill, Hunter, Plateau, Sugarloaf, Twin and Indian Head make up the Devil's Path range.",
+  "source": "https://en.wikipedia.org/wiki/Devil%27s_Path_(Catskills)"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "escarpment",
+  "q": "Which famous 1800s hotel site can be reached on the Escarpment Trail?",
+  "right": "Catskill Mountain House",
+  "wrong": [
+   "Mohonk Mountain House",
+   "Glen House",
+   "Profile House"
+  ],
+  "fact": "The Escarpment Trail reaches the site of the Catskill Mountain House, a famous 1800s resort hotel.",
+  "source": "https://en.wikipedia.org/wiki/Catskill_Mountain_House"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "escarpment",
+  "q": "What happened to the old Catskill Mountain House in 1963?",
+  "right": "The state burned it",
+  "wrong": [
+   "A flood swept it away",
+   "It was moved to Albany",
+   "It became a ski lodge"
+  ],
+  "fact": "The Catskill Mountain House, once a grand resort, was burned by New York State in 1963.",
+  "source": "https://en.wikipedia.org/wiki/Catskill_Mountain_House"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "escarpment",
+  "q": "The 1880s rivalry between two Catskill hotels was nicknamed the what?",
+  "right": "Fried Chicken War",
+  "wrong": [
+   "Apple Pie Feud",
+   "Maple Syrup War",
+   "Oyster Supper Fight"
+  ],
+  "fact": "A dispute over fried chicken at the Catskill Mountain House led a guest to build a rival hotel.",
+  "source": "https://en.wikipedia.org/wiki/Catskill_Mountain_House"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "escarpment",
+  "q": "Which story helped make Kaaterskill Falls famous?",
+  "right": "Rip Van Winkle",
+  "wrong": [
+   "Moby-Dick",
+   "The Scarlet Letter",
+   "Walden"
+  ],
+  "fact": "Washington Irving's 'Rip Van Winkle' helped bring fame to Kaaterskill Falls in the Catskills.",
+  "source": "https://en.wikipedia.org/wiki/Kaaterskill_Falls"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "escarpment",
+  "q": "Which painter's 1825 visit linked Kaaterskill Falls to the Hudson River School?",
+  "right": "Thomas Cole",
+  "wrong": [
+   "John Singer Sargent",
+   "John James Audubon",
+   "Gilbert Stuart"
+  ],
+  "fact": "Painter Thomas Cole first visited Kaaterskill Falls in 1825, and Hudson River School artists followed.",
+  "source": "https://en.wikipedia.org/wiki/Kaaterskill_Falls"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "ramapo-dunderberg",
+  "q": "In Harriman's 1930s 'trail war,' what did rival trail builders fight over?",
+  "right": "Who could blaze new trails",
+  "wrong": [
+   "Where to sell maps",
+   "Who could hunt deer",
+   "Which peak to mine"
+  ],
+  "fact": "In Harriman State Park's 'trail war,' hikers argued over who could blaze trails, some even painting over others'.",
+  "source": "https://www.scenichudson.org/viewfinder/what-the-blazes-remembering-the-great-ramapo-trail-war/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "suffern-bear-mountain",
+  "q": "Who was nicknamed the Demon Trail Painter of the Ramapos?",
+  "right": "Joseph Bartha",
+  "wrong": [
+   "William Welch",
+   "Raymond Torrey",
+   "Bill Hoeferlin"
+  ],
+  "fact": "Joseph Bartha, nicknamed the Demon Trail Painter of the Ramapos, later led the Trail Conference's trail committee.",
+  "source": "https://www.scenichudson.org/viewfinder/what-the-blazes-remembering-the-great-ramapo-trail-war/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "highlands-nj",
+  "q": "What shape are the Highlands Trail's teal blazes?",
+  "right": "Diamond",
+  "wrong": [
+   "Circle",
+   "Star",
+   "Arrow"
+  ],
+  "fact": "The Highlands Trail in New Jersey and New York is marked with teal diamonds.",
+  "source": "http://www.nynjtc.org/navigating-the-highlands-trail/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "highlands-ny",
+  "q": "The Highlands Trail runs from the Delaware River to which other river?",
+  "right": "Hudson",
+  "wrong": [
+   "Passaic",
+   "Raritan",
+   "Genesee"
+  ],
+  "fact": "The Highlands Trail links the Delaware River in New Jersey with the Hudson River in New York.",
+  "source": "http://www.nynjtc.org/navigating-the-highlands-trail/"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "shawangunk-ridge",
+  "q": "The Shawangunk Ridge Trail starts at High Point, the highest spot in which state?",
+  "right": "New Jersey",
+  "wrong": [
+   "New York",
+   "Connecticut",
+   "Delaware"
+  ],
+  "fact": "High Point, where the Shawangunk Ridge Trail begins, is the highest point in New Jersey.",
+  "source": "https://en.wikipedia.org/wiki/High_Point_(New_Jersey)"
+ },
+ {
+  "level": "easy",
+  "topic": "culture",
+  "trail": "shawangunk-ridge",
+  "q": "What stands on top of High Point in New Jersey?",
+  "right": "A tall stone obelisk",
+  "wrong": [
+   "A wooden windmill",
+   "A giant statue of a bear",
+   "A lighthouse"
+  ],
+  "fact": "A 220-foot war memorial obelisk, finished in 1930, stands at High Point by the Shawangunk Ridge Trail.",
+  "source": "https://en.wikipedia.org/wiki/High_Point_(New_Jersey)"
+ },
+ {
+  "level": "easy",
+  "topic": "nature",
+  "trail": "taconic-crest",
+  "q": "What can often be found deep in the Taconic Crest Trail's Snow Hole in summer?",
+  "right": "Snow",
+  "wrong": [
+   "Hot spring water",
+   "Quartz crystals",
+   "Cave paintings"
+  ],
+  "fact": "The Snow Hole, a crevice beside the Taconic Crest Trail, can hold snow well into summer.",
+  "source": "https://en.wikipedia.org/wiki/The_Snow_Hole",
+  "at": [
+   -73.2807,
+   42.759
+  ]
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "cranberry-lake",
+  "q": "The Cranberry Lake 50 circles a lake in which mountains?",
+  "right": "Adirondacks",
+  "wrong": [
+   "Catskills",
+   "Green Mountains",
+   "White Mountains"
+  ],
+  "fact": "The Cranberry Lake 50 is a loop of about 50 miles around Cranberry Lake in the Adirondacks.",
+  "source": "https://en.wikipedia.org/wiki/Cranberry_Lake_50"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "paumanok",
+  "q": "'Paumanok' is a Native American name for what place?",
+  "right": "Long Island",
+  "wrong": [
+   "Cape Cod",
+   "Manhattan",
+   "Staten Island"
+  ],
+  "fact": "The Paumanok Path takes its name from a Native American name for Long Island.",
+  "source": "https://en.wikipedia.org/wiki/Paumanok_Path"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "paumanok",
+  "q": "The Paumanok Path ends at the eastern tip of Long Island. Where is that?",
+  "right": "Montauk Point",
+  "wrong": [
+   "Sandy Hook",
+   "Orient Beach",
+   "Fire Island"
+  ],
+  "fact": "The Paumanok Path runs from Rocky Point to Montauk Point at the eastern tip of Long Island.",
+  "source": "https://en.wikipedia.org/wiki/Paumanok_Path"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "paumanok",
+  "q": "Which Montaukett long-distance walker helped inspire the Paumanok Path?",
+  "right": "Stephen Talkhouse",
+  "wrong": [
+   "Samson Occom",
+   "Wyandanch",
+   "Chief Massasoit"
+  ],
+  "fact": "The Paumanok Path was inspired by Stephen Talkhouse, a Montaukett man known for very long walks.",
+  "source": "https://en.wikipedia.org/wiki/Paumanok_Path"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "batona",
+  "q": "The Batona Trail crosses which New Jersey region?",
+  "right": "Pine Barrens",
+  "wrong": [
+   "Meadowlands",
+   "Highlands",
+   "Palisades"
+  ],
+  "fact": "The Batona Trail winds through New Jersey's Pine Barrens.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "batona",
+  "q": "What unusual color are the Batona Trail's blazes?",
+  "right": "Pink",
+  "wrong": [
+   "Black",
+   "Gold",
+   "Silver"
+  ],
+  "fact": "The Batona Trail in New Jersey's Pine Barrens is famous for its pink blazes.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "batona",
+  "q": "The name 'Batona' comes from which phrase?",
+  "right": "Back to Nature",
+  "wrong": [
+   "Batsto to Ong's Hat",
+   "Barrens Trail of New Jersey",
+   "Backpackers of North America"
+  ],
+  "fact": "'Batona' is short for 'Back to Nature,' the name of the hiking club behind New Jersey's Batona Trail.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "batona",
+  "q": "The Batona Trail's Carranza Memorial honors a pilot from which country?",
+  "right": "Mexico",
+  "wrong": [
+   "Spain",
+   "Chile",
+   "Italy"
+  ],
+  "fact": "The Carranza Memorial on the Batona Trail honors Emilio Carranza, a Mexican aviator who crashed there in 1928.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "batona",
+  "q": "Which Batona Trail hill with a fire tower has a dessert in its name?",
+  "right": "Apple Pie Hill",
+  "wrong": [
+   "Sugarloaf Hill",
+   "Pudding Hill",
+   "Cherry Tart Hill"
+  ],
+  "fact": "Apple Pie Hill, with its fire tower, is the high point of New Jersey's Batona Trail.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "batona",
+  "q": "Which ghost town with an odd name is at one end of the Batona Trail?",
+  "right": "Ong's Hat",
+  "wrong": [
+   "Double Trouble",
+   "Mary Ann Forge",
+   "Calico"
+  ],
+  "fact": "The Batona Trail begins at Ong's Hat, a ghost town in New Jersey's Pine Barrens.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "hard",
+  "topic": "nature",
+  "trail": "batona",
+  "q": "What is the only venomous snake in New Jersey's Pine Barrens?",
+  "right": "Timber rattlesnake",
+  "wrong": [
+   "Copperhead",
+   "Cottonmouth",
+   "Coral snake"
+  ],
+  "fact": "The timber rattlesnake, endangered in New Jersey, is the only venomous snake in the Pine Barrens.",
+  "source": "https://en.wikipedia.org/wiki/Batona_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "monadnock-sunapee",
+  "q": "The Monadnock-Sunapee Greenway links two mountains in which state?",
+  "right": "New Hampshire",
+  "wrong": [
+   "Maine",
+   "Vermont",
+   "New York"
+  ],
+  "fact": "The Monadnock-Sunapee Greenway runs about 50 miles between two mountains in southern New Hampshire.",
+  "source": "https://en.wikipedia.org/wiki/Monadnock-Sunapee_Greenway"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "monadnock-sunapee",
+  "q": "Which 1938 event helped wipe out the first Monadnock-Sunapee trail?",
+  "right": "A great hurricane",
+  "wrong": [
+   "A huge earthquake",
+   "A volcanic ash fall",
+   "A railroad strike"
+  ],
+  "fact": "The 1938 hurricane and World War II ended the first Monadnock-Sunapee trail, which was later rebuilt.",
+  "source": "https://en.wikipedia.org/wiki/Monadnock-Sunapee_Greenway"
+ },
+ {
+  "level": "medium",
+  "topic": "culture",
+  "trail": "monadnock-sunapee",
+  "q": "A 'monadnock' is a geology term for what?",
+  "right": "An isolated mountain left by erosion",
+  "wrong": [
+   "A bowl carved by a glacier",
+   "A narrow pass between cliffs",
+   "A lake in a river bend"
+  ],
+  "fact": "Geologists use 'monadnock,' after the New Hampshire mountain, for a lone peak left after softer rock wears away.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Monadnock"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "monadnock-sunapee",
+  "q": "Why is the summit of Mount Monadnock mostly bare rock?",
+  "right": "Old fires burned off the soil",
+  "wrong": [
+   "A ski area scraped it",
+   "Goats ate every tree",
+   "Miners blasted the top"
+  ],
+  "fact": "Fires set in the early 1800s destroyed the soil on Mount Monadnock and left its summit bare.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Monadnock"
+ },
+ {
+  "level": "medium",
+  "topic": "people",
+  "trail": "metacomet-monadnock-nh",
+  "q": "Which writer of 'Walden' made visits to study Mount Monadnock?",
+  "right": "Henry David Thoreau",
+  "wrong": [
+   "Nathaniel Hawthorne",
+   "Herman Melville",
+   "Mark Twain"
+  ],
+  "fact": "Henry David Thoreau visited New Hampshire's Mount Monadnock four times and recorded its nature.",
+  "source": "https://en.wikipedia.org/wiki/Mount_Monadnock"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "wapack",
+  "q": "The name 'Wapack' blends Mount Watatic with which other name?",
+  "right": "Pack Monadnock",
+  "wrong": [
+   "Pack Forest",
+   "Packsaddle Gap",
+   "Packard Hill"
+  ],
+  "fact": "The Wapack Trail's name joins 'Wa' from Mount Watatic and 'Pack' from Pack Monadnock.",
+  "source": "https://en.wikipedia.org/wiki/Wapack_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "wapack",
+  "q": "In which decade did the Wapack Trail open?",
+  "right": "1920s",
+  "wrong": [
+   "1890s",
+   "1950s",
+   "1970s"
+  ],
+  "fact": "The Wapack Trail, running between Massachusetts and New Hampshire, opened in 1923.",
+  "source": "https://en.wikipedia.org/wiki/Wapack_Trail"
+ },
+ {
+  "level": "medium",
+  "topic": "route",
+  "trail": "midstate-ma",
+  "q": "What marks the Midstate Trail in Massachusetts?",
+  "right": "Yellow triangles",
+  "wrong": [
+   "Red squares",
+   "Blue circles",
+   "Green stars"
+  ],
+  "fact": "The Midstate Trail across central Massachusetts is blazed with yellow triangles.",
+  "source": "https://en.wikipedia.org/wiki/Midstate_Trail_(Massachusetts)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "midstate-ma",
+  "q": "What is the highest point on the Midstate Trail?",
+  "right": "Mount Wachusett",
+  "wrong": [
+   "Mount Greylock",
+   "Mount Tom",
+   "Blue Hill"
+  ],
+  "fact": "Mount Wachusett, about 2,006 feet, is the highest point of the Midstate Trail in Massachusetts.",
+  "source": "https://en.wikipedia.org/wiki/Midstate_Trail_(Massachusetts)"
+ },
+ {
+  "level": "hard",
+  "topic": "culture",
+  "trail": "midstate-ma",
+  "q": "The Midstate Trail in Charlton passes under Route 20 through a tunnel built for what?",
+  "right": "Cows",
+  "wrong": [
+   "Trolleys",
+   "Canal boats",
+   "Maple sap lines"
+  ],
+  "fact": "A small tunnel built around 1926 so cows could cross under Route 20 now carries Midstate Trail hikers.",
+  "source": "https://en.wikipedia.org/wiki/Midstate_Trail_(Massachusetts)"
+ },
+ {
+  "level": "easy",
+  "topic": "people",
+  "trail": "robert-frost",
+  "q": "The Robert Frost Trail honors a man known for what?",
+  "right": "Writing poetry",
+  "wrong": [
+   "Surveying mountains",
+   "Painting landscapes",
+   "Studying glaciers"
+  ],
+  "fact": "The Robert Frost Trail in Massachusetts is named for the poet who lived and taught in the area.",
+  "source": "https://en.wikipedia.org/wiki/Robert_Frost_Trail_(Massachusetts)"
+ },
+ {
+  "level": "hard",
+  "topic": "history",
+  "trail": "robert-frost",
+  "q": "The Horse Caves on the Robert Frost Trail are tied to tales of which uprising?",
+  "right": "Shays' Rebellion",
+  "wrong": [
+   "Whiskey Rebellion",
+   "Dorr's Rebellion",
+   "Bacon's Rebellion"
+  ],
+  "fact": "The Horse Caves, a rock overhang on the Robert Frost Trail, are said to have sheltered rebels in Shays' Rebellion.",
+  "source": "https://en.wikipedia.org/wiki/Robert_Frost_Trail_(Massachusetts)"
+ },
+ {
+  "level": "hard",
+  "topic": "route",
+  "trail": "warner",
+  "q": "The Warner Trail runs from Canton, Massachusetts, to which hill in Rhode Island?",
+  "right": "Diamond Hill",
+  "wrong": [
+   "Jerimoth Hill",
+   "Neutaconkanut Hill",
+   "Mount Hope"
+  ],
+  "fact": "The Warner Trail runs about 30 miles from Canton, Massachusetts, to Diamond Hill in Rhode Island.",
+  "source": "https://en.wikipedia.org/wiki/Warner_Trail"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-south-ri",
+  "q": "Rhode Island's North South Trail starts beside which water in the south?",
+  "right": "Atlantic Ocean",
+  "wrong": [
+   "Lake Champlain",
+   "Hudson River",
+   "Great Salt Lake"
+  ],
+  "fact": "The North South Trail crosses all of Rhode Island, starting at the Atlantic Ocean in Charlestown.",
+  "source": "https://en.wikipedia.org/wiki/North%E2%80%93South_Trail_(RI)"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "north-south-ri",
+  "q": "Rhode Island's North South Trail ends at the border of which state?",
+  "right": "Massachusetts",
+  "wrong": [
+   "Connecticut",
+   "New Hampshire",
+   "New York"
+  ],
+  "fact": "The North South Trail runs from the Rhode Island shore north to the Massachusetts line.",
+  "source": "https://en.wikipedia.org/wiki/North%E2%80%93South_Trail_(RI)"
+ },
+ {
+  "level": "easy",
+  "topic": "geography",
+  "trail": "pemi-loop",
+  "q": "Which peak is the highest in the Franconia Range on the Pemi Loop?",
+  "right": "Mount Lafayette",
+  "wrong": [
+   "Mount Liberty",
+   "Mount Flume",
+   "Little Haystack"
+  ],
+  "fact": "Mount Lafayette, about 5,249 feet, is the highest peak of New Hampshire's Franconia Range.",
+  "source": "https://en.wikipedia.org/wiki/Franconia_Range"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "pemi-loop",
+  "q": "Much of the Franconia Ridge crest lies above what line, fully exposed to weather?",
+  "right": "Treeline",
+  "wrong": [
+   "Fall line",
+   "Fault line",
+   "Tide line"
+  ],
+  "fact": "About 2.5 miles of New Hampshire's Franconia Ridge lies in the open alpine zone above the trees.",
+  "source": "https://en.wikipedia.org/wiki/Franconia_Range"
+ },
+ {
+  "level": "medium",
+  "topic": "history",
+  "trail": "international-appalachian-me",
+  "q": "Which trail idea was announced in Portland, Maine, on Earth Day 1994?",
+  "right": "International Appalachian Trail",
+  "wrong": [
+   "East Coast Greenway",
+   "Cohos Trail",
+   "Great Circle Trail"
+  ],
+  "fact": "The International Appalachian Trail was announced on Earth Day 1994 in Portland, Maine.",
+  "source": "https://www.maineiat.org/about/"
+ },
+ {
+  "level": "hard",
+  "topic": "people",
+  "trail": "international-appalachian-me",
+  "q": "Who conceived the International Appalachian Trail in 1993?",
+  "right": "Dick Anderson",
+  "wrong": [
+   "Myron Avery",
+   "Percival Baxter",
+   "Kim Nilsen"
+  ],
+  "fact": "Maine's Dick Anderson thought up the International Appalachian Trail in 1993.",
+  "source": "https://www.maineiat.org/about/"
+ },
+ {
+  "level": "easy",
+  "topic": "route",
+  "trail": "international-appalachian-me",
+  "q": "The International Appalachian Trail leads from Maine into which country first?",
+  "right": "Canada",
+  "wrong": [
+   "Iceland",
+   "Greenland",
+   "Morocco"
+  ],
+  "fact": "The International Appalachian Trail leads from Maine into Canada and has chapters as far off as Morocco.",
+  "source": "https://www.maineiat.org/about/"
+ },
+ {
+  "level": "easy",
+  "topic": "safety",
+  "trail": "monadnock-sunapee",
+  "q": "On Mount Monadnock's bare summit, what is a danger in a thunderstorm?",
+  "right": "Lightning",
+  "wrong": [
+   "Avalanche",
+   "Quicksand",
+   "Rising tide"
+  ],
+  "fact": "The open summit of Mount Monadnock is exposed, so lightning is a real risk in thunderstorms.",
+  "source": "https://en.wikipedia.org/wiki/Monadnock-Sunapee_Greenway"
+ }
+]

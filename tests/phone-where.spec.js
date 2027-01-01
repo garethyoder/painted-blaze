@@ -1,9 +1,8 @@
 "use strict";
 const { test, expect } = require("@playwright/test");
-const { open } = require("./helpers.js");
+const { open, unfold, listed } = require("./helpers.js");
 
 const from = (page, whereFrom) => page.addInitScript((one) => { window.whereFrom = one; }, whereFrom);
-const names = (page) => page.locator("#list .open b span").allTextContents();
 const inState = (page, id) => page.evaluate((one) => TRAIL_DATA.trails.filter((t) => (t.states ?? ["PA"]).includes(one)).map((t) => t.name).sort(), id);
 
 const OF = { PA: [[-80.6, 39.7], [-74.7, 42.3]], MD: [[-79.5, 37.9], [-75, 39.8]], VA: [[-83.7, 36.5], [-75.2, 39.5]] }; // around the state
@@ -18,6 +17,7 @@ test("the map opens on the state that someone is in, without a filter", async ({
   const errors = await open(page, { id: null }), all = await page.evaluate(() => TRAIL_DATA.trails.length), plain = async () => {
     await expect(page.locator("#filters-on .chip")).toHaveCount(0);
     await expect(page.locator("#filters-count")).toBeHidden();
+    await unfold(page);
     await expect(page.locator("#list li .open")).toHaveCount(all);
     expect(await page.evaluate(() => app.state.shown.size)).toBe(all);
   };
@@ -30,7 +30,7 @@ test("the map opens on the state that someone is in, without a filter", async ({
   await expect(page.locator("#reset")).toBeDisabled();
   await page.locator("#state").selectOption("OH");
   await page.locator("#filters-done").click();
-  expect((await names(page)).sort()).toEqual(await inState(page, "OH"));
+  expect((await listed(page)).sort()).toEqual(await inState(page, "OH"));
   await expect.poll(() => page.evaluate(() => app.map.getCenter().lng)).toBeLessThan(-80.6);
   await page.locator("#filters-on").getByRole("button", { name: "Reset all" }).click();
   await plain();

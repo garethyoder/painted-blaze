@@ -120,3 +120,23 @@ test("the page says where a part of the trail is not on the map, in both directi
   await expect(holes).toHaveCount(0);
   expect(errors).toEqual([]);
 });
+
+test("a trail lists its groups, and only events that are not over", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2027-03-10T12:00:00"));
+  const errors = await open(page, { id: null });
+  await page.evaluate(() => {
+    const event = (title, start, end) => ({ title, start, end, link: "https://example.com/" });
+    window.GROUPS = { read: "2027-01-01", groups: [{ name: "Path Club <b>", web: "https://example.com/", trails: ["old-loggers"],
+      feeds: [{ type: "ical", what: "events", url: "https://example.com/events/?ical=1" }],
+      soon: [event("Over", "2027-03-09"), event("Today", "2027-03-10"), event("Still going", "2027-03-08", "2027-03-11"), event("Later", "2027-04-02")] }] };
+    app.select("old-loggers");
+  });
+  const groups = page.locator("#trail-body details", { hasText: "Trail groups and events" });
+  await expect(groups.locator("summary").first()).toHaveText("Trail groups and events (3 events)");
+  await groups.locator("summary").first().click();
+  await expect(groups.locator("h4")).toHaveText("Path Club <b>");
+  await expect(groups.locator(".events li")).toContainText(["Today", "Still going", "Later"]);
+  await expect(groups).not.toContainText("Over");
+  await expect(groups.getByRole("link", { name: "Add their calendar to yours" })).toHaveAttribute("href", "webcal://example.com/events/?ical=1");
+  expect(errors).toEqual([]);
+});

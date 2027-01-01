@@ -1,0 +1,1052 @@
+{
+  "checked": "2027-01-01",
+  "groups": {
+    "appalachian-trail-conservancy": {
+      "name": "Appalachian Trail Conservancy",
+      "web": "https://appalachiantrail.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/pennsylvania/",
+      "events": "https://appalachiantrail.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://appalachiantrail.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://appalachiantrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian",
+        "appalachian-ct",
+        "appalachian-ma",
+        "appalachian-md",
+        "appalachian-me",
+        "appalachian-nh",
+        "appalachian-nj",
+        "appalachian-ny",
+        "appalachian-vt"
+      ]
+    },
+    "keystone-trails-association": {
+      "name": "Keystone Trails Association",
+      "web": "https://www.kta-hike.org/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": "https://www.kta-hike.org/events.html",
+      "feeds": [],
+      "trails": [
+        "appalachian",
+        "mid-state",
+        "bucktail",
+        "chuck-keiper",
+        "donut-hole",
+        "old-loggers",
+        "thunder-swamp",
+        "black-forest",
+        "quehanna"
+      ],
+      "listed": [
+        {
+          "title": "Snow Moon Hike at Kings Gap",
+          "start": "2027-02-20",
+          "link": "https://www.kta-hike.org/events.html",
+          "where": "Kings Gap, near Carlisle"
+        }
+      ]
+    },
+    "mid-state-trail-association": {
+      "name": "Mid State Trail Association",
+      "web": "https://hike-mst.org/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": "https://hike-mst.org/index.php/events/calendar",
+      "feeds": [],
+      "trails": [
+        "mid-state"
+      ]
+    },
+    "susquehannock-trail-club": {
+      "name": "Susquehannock Trail Club",
+      "web": "https://stc-hike.org/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": "https://stc-hike.org/",
+      "feeds": [],
+      "trails": [
+        "susquehannock"
+      ]
+    },
+    "standing-stone-trail-club": {
+      "name": "Standing Stone Trail Club",
+      "web": "https://www.standingstonetrail.org/",
+      "source": "https://www.standingstonetrail.org/",
+      "events": "https://www.standingstonetrail.org/events",
+      "feeds": [],
+      "trails": [
+        "standing-stone"
+      ]
+    },
+    "alpine-club-of-williamsport": {
+      "name": "Alpine Club of Williamsport",
+      "web": "https://alpineclubofwilliamsport.com/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "loyalsock"
+      ]
+    },
+    "rachel-carson-trails-conservancy": {
+      "name": "Rachel Carson Trails Conservancy",
+      "web": "https://www.rachelcarsontrails.org/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": "https://www.rachelcarsontrails.org/events",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.rachelcarsontrails.org/events/@@event_listing_ical?mode=future",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "baker",
+        "rachel-carson"
+      ]
+    },
+    "lancaster-hiking-club": {
+      "name": "Lancaster Hiking Club",
+      "web": "https://www.lancasterhikingclub.com/",
+      "source": "https://www.lancasterhikingclub.com/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "conestoga"
+      ]
+    },
+    "york-hiking-club": {
+      "name": "York Hiking Club",
+      "web": "https://www.yorkhikingclub.com/",
+      "source": "https://www.yorkhikingclub.com/",
+      "events": "https://www.yorkhikingclub.com/activities/hikes",
+      "feeds": [],
+      "trails": [
+        "appalachian",
+        "mason-dixon"
+      ]
+    },
+    "mason-dixon-trail-system": {
+      "name": "Mason-Dixon Trail System",
+      "web": "https://masondixontrail.wixsite.com/mdts",
+      "source": "https://masondixontrail.wixsite.com/mdts",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "mason-dixon",
+        "mason-dixon-south"
+      ]
+    },
+    "horse-shoe-trail-conservancy": {
+      "name": "Horse-Shoe Trail Conservancy",
+      "web": "https://hstrail.org/",
+      "source": "https://www.americantrails.org/organizations/horse-shoe-trail-conservancy",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "horse-shoe"
+      ]
+    },
+    "friends-of-raccoon-creek-state-park": {
+      "name": "Friends of Raccoon Creek State Park",
+      "web": "https://www.friendsofraccooncreek.org/",
+      "source": "https://www.friendsofraccooncreek.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "raccoon"
+      ]
+    },
+    "potomac-appalachian-trail-club": {
+      "name": "Potomac Appalachian Trail Club",
+      "web": "https://www.patc.net/",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/hiking/state-forest-hiking-trails",
+      "events": "https://www.patc.net/events",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/3bbc4eb31e5b0c20381d97e947bc309633957f3f8b097297039eb8dfe6e467a6%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/PATCHikes/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "tuscarora",
+        "tuscarora-south",
+        "appalachian",
+        "appalachian-md"
+      ]
+    },
+    "susquehanna-appalachian-trail-club": {
+      "name": "Susquehanna Appalachian Trail Club",
+      "web": "https://www.satc-hike.org/",
+      "source": "https://www.satc-hike.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "appalachian"
+      ]
+    },
+    "blue-mountain-eagle-climbing-club": {
+      "name": "Blue Mountain Eagle Climbing Club",
+      "web": "https://www.bmecc.org/",
+      "source": "https://www.bmecc.org/",
+      "events": "https://www.bmecc.org/activities/local-hikes",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_pt8mklqfp73d4d7o8otcd0a348%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "appalachian"
+      ]
+    },
+    "cumberland-valley-appalachian-trail-club": {
+      "name": "Cumberland Valley Appalachian Trail Club",
+      "web": "https://www.cvatclub.org/",
+      "source": "https://www.cvatclub.org/",
+      "events": "https://www.cvatclub.org/calendar.html",
+      "feeds": [
+        {
+          "type": "google",
+          "url": "https://www.cvatclub.org/calendar.html",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "appalachian"
+      ]
+    },
+    "allentown-hiking-club": {
+      "name": "Allentown Hiking Club",
+      "web": "https://www.allentownhikingclub.org/",
+      "source": "https://www.allentownhikingclub.org/",
+      "events": "https://www.allentownhikingclub.org/?job=ahcevent_list",
+      "feeds": [],
+      "trails": [
+        "appalachian"
+      ]
+    },
+    "mountain-club-of-maryland": {
+      "name": "Mountain Club of Maryland",
+      "web": "https://www.mcomd.org/",
+      "source": "https://www.mcomd.org/",
+      "events": "https://www.mcomd.org/schedule/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.mcomd.org/schedule/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://www.mcomd.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian"
+      ]
+    },
+    "amc-delaware-valley-chapter": {
+      "name": "AMC Delaware Valley Chapter",
+      "web": "https://amcdv.org/",
+      "source": "https://amcdv.org/volunteer/trail-work/",
+      "events": "https://amcdv.org/activities-calendar-2/activities-calendar/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://amcdv.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian",
+        "highlands-nj"
+      ]
+    },
+    "north-country-trail-association": {
+      "name": "North Country Trail Association",
+      "web": "https://northcountrytrail.org/",
+      "source": "https://northcountrytrail.org/contact/chapters-affiliates/",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://northcountrytrail.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://northcountrytrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "north-country",
+        "north-country-ny",
+        "north-country-vt",
+        "link"
+      ]
+    },
+    "ncta-allegheny-national-forest-chapter": {
+      "name": "NCTA Allegheny National Forest Chapter",
+      "web": "https://northcountrytrail.org/trail/pennsylvania/anf/",
+      "source": "https://northcountrytrail.org/trail/pennsylvania/anf/",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [],
+      "trails": [
+        "north-country"
+      ],
+      "listed": [
+        {
+          "title": "First Day Hike",
+          "start": "2027-01-01",
+          "link": "https://northcountrytrail.org/events/anf-010127/",
+          "where": "Route 66 trailhead, Vowinckel"
+        }
+      ]
+    },
+    "ncta-clarion-county-chapter": {
+      "name": "NCTA Clarion County Chapter",
+      "web": "https://northcountrytrail.org/trail/pennsylvania/cla/",
+      "source": "https://northcountrytrail.org/trail/pennsylvania/cla/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country"
+      ]
+    },
+    "ncta-butler-county-chapter": {
+      "name": "NCTA Butler County Chapter",
+      "web": "https://northcountrytrail.org/trail/pennsylvania/but/",
+      "source": "https://northcountrytrail.org/trail/pennsylvania/but/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "north-country"
+      ]
+    },
+    "ncta-wampum-chapter": {
+      "name": "NCTA Wampum Chapter",
+      "web": "https://northcountrytrail.org/trail/pennsylvania/wam/",
+      "source": "https://northcountrytrail.org/trail/pennsylvania/wam/",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [],
+      "trails": [
+        "north-country"
+      ],
+      "listed": [
+        {
+          "title": "New Year's Day hike",
+          "start": "2027-01-01",
+          "link": "https://northcountrytrail.org/events/wam-010127/",
+          "where": "Watts Mill trailhead, Darlington"
+        }
+      ]
+    },
+    "ncta-central-new-york-chapter": {
+      "name": "NCTA Central New York Chapter",
+      "web": "https://northcountrytrail.org/trail/new-york/cny/",
+      "source": "https://www.cnyhiking.com/LinkTrail.htm",
+      "events": "https://northcountrytrail.org/events/",
+      "feeds": [],
+      "trails": [
+        "link",
+        "north-country-ny"
+      ],
+      "listed": [
+        {
+          "title": "Snowshoe hike to Stone Quarry Art Park",
+          "start": "2027-01-16",
+          "link": "https://northcountrytrail.org/events/cny-011627/",
+          "where": "Madison County Distillery, Cazenovia"
+        },
+        {
+          "title": "Nelson Swamp full moon snowshoe hike",
+          "start": "2027-01-21",
+          "link": "https://northcountrytrail.org/events/cny-012127/",
+          "where": "Nelson Swamp trailhead, Cazenovia"
+        },
+        {
+          "title": "Snowshoe hike to Stone Quarry Art Park",
+          "start": "2027-02-13",
+          "link": "https://northcountrytrail.org/events/cny-021327/",
+          "where": "Madison County Distillery, Cazenovia"
+        },
+        {
+          "title": "Stone Quarry Art Park full moon snowshoe hike",
+          "start": "2027-02-18",
+          "link": "https://northcountrytrail.org/events/cny-021827/",
+          "where": "Stone Quarry Hill Art Park, Cazenovia"
+        },
+        {
+          "title": "Nelson Swamp full moon snowshoe hike",
+          "start": "2027-03-21",
+          "link": "https://northcountrytrail.org/events/cny-032127/",
+          "where": "Nelson Swamp trailhead, Cazenovia"
+        }
+      ]
+    },
+    "middlebury-area-land-trust": {
+      "name": "Middlebury Area Land Trust",
+      "web": "https://www.maltvt.org/",
+      "source": "https://northcountrytrail.org/contact/chapters-affiliates/",
+      "events": "https://www.maltvt.org/events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.maltvt.org/events",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "north-country-vt"
+      ]
+    },
+    "connecticut-forest-and-park-association": {
+      "name": "Connecticut Forest & Park Association",
+      "web": "https://ctwoodlands.org/",
+      "source": "https://ctwoodlands.org/trails/",
+      "events": "https://ctwoodlands.org/events-calendar/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://ctwoodlands.org/events/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://ctwoodlands.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "new-england-ct",
+        "tunxis",
+        "mattatuck",
+        "mohawk",
+        "shenipsit",
+        "nipmuck",
+        "natchaug",
+        "pachaug",
+        "quinnipiac"
+      ]
+    },
+    "new-england-trail": {
+      "name": "New England Trail",
+      "web": "https://newenglandtrail.org/",
+      "source": "https://newenglandtrail.org/about-the-net/",
+      "events": "https://newenglandtrail.org/events/",
+      "feeds": [],
+      "trails": [
+        "new-england-ct",
+        "new-england-ma"
+      ]
+    },
+    "amc-connecticut-chapter": {
+      "name": "AMC Connecticut Chapter",
+      "web": "https://ct-amc.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/connecticut/",
+      "events": "https://ct-amc.org/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/AMC-CT-Chapter/events/ical/",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/c_73e9ac0babca05fbda534481138ffebd7f4c0cb7aae1a1f218c2065c31f627bc%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "appalachian-ct"
+      ]
+    },
+    "amc-western-massachusetts-chapter": {
+      "name": "AMC Western Massachusetts (Berkshire) Chapter",
+      "web": "https://www.amcberkshire.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/massachusetts/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "appalachian-ma",
+        "new-england-ma",
+        "south-taconic",
+        "metacomet-monadnock-nh"
+      ]
+    },
+    "midstate-trail-committee": {
+      "name": "Midstate Trail Committee (AMC Worcester Chapter)",
+      "web": "https://www.midstatetrail.org/",
+      "source": "https://www.midstatetrail.org/midstate-trail-volunteers/",
+      "events": null,
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.midstatetrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "midstate-ma"
+      ]
+    },
+    "the-trustees-of-reservations": {
+      "name": "The Trustees of Reservations",
+      "web": "https://thetrustees.org/",
+      "source": "https://thetrustees.org/content/tully-trail/",
+      "events": "https://thetrustees.org/events/",
+      "feeds": [],
+      "trails": [
+        "tully"
+      ]
+    },
+    "friends-of-the-warner-trail": {
+      "name": "Friends of the Warner Trail",
+      "web": "https://warnertrail.org/",
+      "source": "https://warnertrail.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "warner"
+      ]
+    },
+    "friends-of-the-wapack": {
+      "name": "Friends of the Wapack",
+      "web": "https://wapack.org/",
+      "source": "https://wapack.org/",
+      "events": "https://wapack.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://wapack.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "wapack"
+      ]
+    },
+    "appalachian-mountain-club": {
+      "name": "Appalachian Mountain Club",
+      "web": "https://www.outdoors.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/new-hampshire/",
+      "events": "https://activities.outdoors.org/s/",
+      "feeds": [],
+      "trails": [
+        "appalachian-nh",
+        "appalachian-me",
+        "pemi-loop",
+        "grafton-loop"
+      ]
+    },
+    "dartmouth-outing-club": {
+      "name": "Dartmouth Outing Club",
+      "web": "https://outdoors.dartmouth.edu/dartmouth-outing-club/about-doc",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/new-hampshire/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "appalachian-nh"
+      ]
+    },
+    "randolph-mountain-club": {
+      "name": "Randolph Mountain Club",
+      "web": "https://randolphmountainclub.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/new-hampshire/",
+      "events": "https://randolphmountainclub.org/rmc-events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://randolphmountainclub.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian-nh"
+      ]
+    },
+    "maine-appalachian-trail-club": {
+      "name": "Maine Appalachian Trail Club",
+      "web": "https://www.matc.org/",
+      "source": "https://www.matc.org/grafton-loop-trail/",
+      "events": "https://www.matc.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.matc.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian-me",
+        "grafton-loop"
+      ]
+    },
+    "maine-chapter-international-appalachian-trail": {
+      "name": "Maine Chapter, International Appalachian Trail",
+      "web": "https://www.maineiat.org/",
+      "source": "https://www.maineiat.org/the-trail/",
+      "events": "https://www.maineiat.org/category/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.maineiat.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "international-appalachian-me"
+      ]
+    },
+    "cohos-trail-association": {
+      "name": "Cohos Trail Association",
+      "web": "https://www.cohostrail.org/",
+      "source": "https://www.cohostrail.org/volunteer/",
+      "events": "https://www.cohostrail.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.cohostrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "cohos"
+      ]
+    },
+    "monadnock-sunapee-greenway-trail-club": {
+      "name": "Monadnock-Sunapee Greenway Trail Club",
+      "web": "https://www.msgtc.org/",
+      "source": "https://www.msgtc.org/",
+      "events": "https://www.msgtc.org/events/",
+      "feeds": [],
+      "trails": [
+        "monadnock-sunapee"
+      ]
+    },
+    "rivendell-trails-association": {
+      "name": "Rivendell Trails Association",
+      "web": "https://rivendelltrail.squarespace.com/",
+      "source": "https://rivendelltrail.squarespace.com/upcoming-events",
+      "events": "https://rivendelltrail.squarespace.com/upcoming-events",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://rivendelltrail.squarespace.com/upcoming-events",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "cross-rivendell"
+      ]
+    },
+    "green-mountain-club": {
+      "name": "Green Mountain Club",
+      "web": "https://greenmountainclub.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/vermont/",
+      "events": "https://greenmountainclub.org/get-involved/learn-and-engage/calendar-of-events/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/h481uclc2ggp7of7r16ai66lvc%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "google",
+          "url": "https://greenmountainclub.org/get-involved/learn-and-engage/calendar-of-events/",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/d75r6jhqqq4kufj7d92guh42ok%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://calendar.google.com/calendar/ical/s2k7o07cqni2k20b4t5or4973g%40group.calendar.google.com/public/basic.ics",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://greenmountainclub.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "long-trail",
+        "appalachian-vt",
+        "north-country-vt"
+      ]
+    },
+    "new-york-new-jersey-trail-conference": {
+      "name": "New York-New Jersey Trail Conference",
+      "web": "https://www.nynjtc.org/",
+      "source": "https://appalachiantrail.org/experience/hike-the-trail/explore-by-state/new-york/",
+      "events": "https://events.nynjtc.org/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.nynjtc.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "appalachian-nj",
+        "appalachian-ny",
+        "long-path",
+        "shawangunk-ridge",
+        "highlands-nj",
+        "highlands-ny",
+        "ramapo-dunderberg",
+        "suffern-bear-mountain",
+        "south-taconic",
+        "devils-path",
+        "escarpment"
+      ]
+    },
+    "batona-hiking-club": {
+      "name": "Batona Hiking Club",
+      "web": "https://batona.wildapricot.org/",
+      "source": "https://en.wikipedia.org/wiki/Batona_Trail",
+      "events": "https://batona.wildapricot.org/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/batona-hiking-club/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "batona"
+      ]
+    },
+    "outdoor-club-of-south-jersey": {
+      "name": "Outdoor Club of South Jersey",
+      "web": "https://www.ocsj.org/",
+      "source": "https://en.wikipedia.org/wiki/Batona_Trail",
+      "events": "https://www.ocsj.org/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/Outdoor-Club-of-South-Jersey-Hiking/events/ical/",
+          "what": "events"
+        },
+        {
+          "type": "ical",
+          "url": "https://www.meetup.com/Outdoor-Club-of-South-Jersey/events/ical/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "batona"
+      ]
+    },
+    "finger-lakes-trail-conference": {
+      "name": "Finger Lakes Trail Conference",
+      "web": "https://fingerlakestrail.org/",
+      "source": "https://fingerlakestrail.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "finger-lakes-allegany",
+        "finger-lakes-west",
+        "finger-lakes-east",
+        "finger-lakes-catskills",
+        "crystal-hills",
+        "bristol-hills",
+        "letchworth",
+        "interloken",
+        "onondaga"
+      ]
+    },
+    "foothills-trail-club": {
+      "name": "Foothills Trail Club",
+      "web": "https://foothillstrailclub.org/",
+      "source": "https://foothillstrailclub.org/",
+      "events": "https://foothillstrailclub.org/schedule/",
+      "feeds": [
+        {
+          "type": "ical",
+          "url": "https://foothillstrailclub.org/schedule/?ical=1",
+          "what": "events"
+        },
+        {
+          "type": "rss",
+          "url": "https://foothillstrailclub.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "finger-lakes-allegany",
+        "finger-lakes-west"
+      ]
+    },
+    "triple-cities-hiking-club": {
+      "name": "Triple Cities Hiking Club",
+      "web": "https://sites.google.com/site/tchcny/",
+      "source": "https://sites.google.com/site/tchcny/",
+      "events": "https://sites.google.com/site/tchcny/",
+      "feeds": [
+        {
+          "type": "google",
+          "url": "https://sites.google.com/site/tchcny/",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "finger-lakes-east"
+      ]
+    },
+    "cayuga-trails-club": {
+      "name": "Cayuga Trails Club",
+      "web": "https://cayugatrailsclub.org/",
+      "source": "https://cayugatrailsclub.org/trails/",
+      "events": "https://cayugatrailsclub.org/events/",
+      "feeds": [],
+      "trails": [
+        "finger-lakes-east"
+      ],
+      "listed": [
+        {
+          "title": "Annual meeting and talks",
+          "start": "2027-01-24",
+          "link": "https://cayugatrailsclub.org/event/annual-meeting-2027/"
+        }
+      ]
+    },
+    "adk-onondaga-chapter": {
+      "name": "Adirondack Mountain Club, Onondaga Chapter",
+      "web": "https://adk-on.org/",
+      "source": "https://adk-on.org/",
+      "events": "https://adk-on.org/outings/",
+      "feeds": [],
+      "trails": [
+        "north-country-ny",
+        "finger-lakes-east"
+      ]
+    },
+    "springwater-trails": {
+      "name": "Springwater Trails",
+      "web": "https://springwatertrails.org/",
+      "source": "https://springwatertrails.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "bristol-hills"
+      ]
+    },
+    "taconic-hiking-club": {
+      "name": "Taconic Hiking Club",
+      "web": "https://taconichikingclub.org/",
+      "source": "https://taconichikingclub.org/",
+      "events": "https://taconichikingclub.org/outings-schedule",
+      "feeds": [],
+      "trails": [
+        "taconic-crest"
+      ]
+    },
+    "npt-chapter-adirondack-mountain-club": {
+      "name": "Northville-Lake Placid Trail Chapter, Adirondack Mountain Club",
+      "web": "https://nptrail.org/",
+      "source": "https://nptrail.org/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "northville-placid"
+      ]
+    },
+    "five-ponds-partners": {
+      "name": "Five Ponds Partners",
+      "web": "https://cranberrylake50.org/",
+      "source": "https://cranberrylake50.org/faq/",
+      "events": null,
+      "feeds": [],
+      "trails": [
+        "cranberry-lake"
+      ]
+    },
+    "long-island-greenbelt-trail-conference": {
+      "name": "Long Island Greenbelt Trail Conference",
+      "web": "https://www.ligreenbelt.org/",
+      "source": "https://paumanokpath.blogspot.com/2015/04",
+      "events": "https://www.ligreenbelt.org/hikes",
+      "feeds": [
+        {
+          "type": "squarespace",
+          "url": "https://www.ligreenbelt.org/hikes",
+          "what": "events"
+        }
+      ],
+      "trails": [
+        "paumanok"
+      ]
+    },
+    "great-allegheny-passage-conservancy": {
+      "name": "Great Allegheny Passage Conservancy",
+      "web": "https://gaptrail.org/",
+      "source": "https://gaptrail.org/",
+      "events": "https://gaptrail.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://gaptrail.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "potomac-heritage-gap"
+      ]
+    },
+    "c-and-o-canal-association": {
+      "name": "C&O Canal Association",
+      "web": "https://candocanal.org/",
+      "source": "https://candocanal.org/",
+      "events": "https://candocanal.org/events-calendar/",
+      "feeds": [],
+      "trails": [
+        "co-canal"
+      ],
+      "listed": [
+        {
+          "title": "Continuing Hike (details to come)",
+          "start": "2027-02-12",
+          "link": "https://candocanal.org/events/continuing-hike-details-tbd/"
+        },
+        {
+          "title": "Annual meeting",
+          "start": "2027-04-03",
+          "link": "https://candocanal.org/events/annual-meeting-2027/"
+        }
+      ]
+    },
+    "c-and-o-canal-trust": {
+      "name": "C&O Canal Trust",
+      "web": "https://www.canaltrust.org/",
+      "source": "https://www.canaltrust.org/philanthropic/volunteer-programs/",
+      "events": "https://www.canaltrust.org/events/",
+      "feeds": [
+        {
+          "type": "rss",
+          "url": "https://www.canaltrust.org/feed/",
+          "what": "news"
+        }
+      ],
+      "trails": [
+        "co-canal"
+      ]
+    }
+  },
+  "none": [
+    [
+      "gerard",
+      "DCNR's park; a Friends of Oil Creek State Park group exists, but no page showed that it cares for this trail and no website was found"
+    ],
+    [
+      "laurel-highlands",
+      "State park staff care for it with volunteers; no volunteer group with its own website was found"
+    ],
+    [
+      "tracy-ridge",
+      "Allegheny National Forest; no volunteer group found"
+    ],
+    [
+      "lost-turkey",
+      "State forest trail; no group found"
+    ],
+    [
+      "saylor",
+      "State forest trail; no group found"
+    ],
+    [
+      "pinchot",
+      "State forest trail; no group found"
+    ],
+    [
+      "west-rim",
+      "State forest trail; no group found"
+    ],
+    [
+      "allegheny-front",
+      "State forest trail; no group found"
+    ],
+    [
+      "warrior",
+      "A Warrior Trail Association maintains it (news and county pages), but no website of its own was found; warriortrail.org is a different organization"
+    ],
+    [
+      "robert-frost",
+      "Towns, the state and conservation groups care for it together; no single group found"
+    ],
+    [
+      "mahican-mohawk",
+      "No group found"
+    ],
+    [
+      "catoctin",
+      "Built with help of the Potomac Appalachian Trail Club long ago; no page showing who cares for it now"
+    ],
+    [
+      "big-savage",
+      "State forest trail; no group found"
+    ],
+    [
+      "meadow-mountain",
+      "Garrett Trails may have worked on it, but no page that shows it could be opened"
+    ],
+    [
+      "great-circle",
+      "Maine public land; no group found"
+    ],
+    [
+      "bold-coast",
+      "Maine public land; no group found"
+    ],
+    [
+      "wantastiquet-monadnock",
+      "No group found"
+    ],
+    [
+      "green-ridge",
+      "State forest trail; the Great Eastern Trail site only shows its logo posted there, not that the association cares for it"
+    ],
+    [
+      "westside-overland",
+      "The county's parks staff look after it; no group found that does"
+    ],
+    [
+      "north-south-ri",
+      "No group found that looks after it now"
+    ]
+  ],
+  "to_check": [
+    "finger-lakes-trail-conference: fingerlakestrail.org refuses automated reading (403); web and source are from search results. Which FLT branches each club sponsors could not be confirmed",
+    "springwater-trails: springwatertrails.org answers 403; seen only in search results (maintains Bristol Hills Branch between Clement Rd and NY 245)",
+    "amc-western-massachusetts-chapter: amcberkshire.org did not answer (522). New England Trail and South Taconic care is from Wikipedia, New Hampshire Metacomet-Monadnock from a search result of mmtrailnh.org, which did not answer",
+    "horse-shoe-trail-conservancy: hstrail.org has a certificate that does not verify, so it was not read",
+    "thunder-swamp: the Pocono Outdoor Club also maintains it (DCNR), but no website was found. quehanna: DCNR names a Quehanna Area Trails Club with no website; KTA says there is no formal club",
+    "batona: sources are Wikipedia. paumanok: source is a 2015 blog. tully: the Trustees page says only 'sporadically by volunteers' (2017).",
+    "finger-lakes region of Triple Cities, Cayuga and Onondaga sections should be checked; the clubs' sections were not matched to the map's regions",
+    "black-forest: KTA care is from search results of kta-hike.org pages, not the DCNR source page",
+    "Feed event titles were not checked for personal names; several calendar addresses are the clubs' own Gmail accounts, as published on their sites",
+    "ncta-central-new-york-chapter, ncta chapters: events are typed from NCTA event pages because the NCTA calendar feed holds only old events",
+    "Calendars of Standing Stone, Mid State Trail (an address tied to a person, left out), Taconic (dates without a year), AMC Western Massachusetts, Lancaster and Alpine Club have no feed that could be used"
+  ]
+}

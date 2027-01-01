@@ -30,11 +30,14 @@ test("everything the page loads is kept for when there is no service, and exists
 
 // A phone writes into a photo where it was taken, and the project is public.
 test("no photo says where it was taken", () => {
-  const photos = fs.readdirSync(path.join(root, "photos"));
+  const photos = fs.readdirSync(path.join(root, "photos"), { recursive: true }).filter((name) => fs.statSync(path.join(root, "photos", name)).isFile());
   assert.ok(photos.length > 0);
   for (const name of photos) {
     const bytes = fs.readFileSync(path.join(root, "photos", name));
-    assert.ok(!/Exif|ns\.adobe\.com|GPS/.test(bytes.toString("latin1")), `${name} has more in it than the picture`);
+    // What a phone writes is before the picture itself. In the packed picture, any three letters turn up by chance.
+    const picture = bytes.indexOf(Buffer.from([0xff, 0xda]));
+    assert.ok(picture > 0, `${name} is not a JPEG`);
+    assert.ok(!/Exif|ns\.adobe\.com|GPS/.test(bytes.subarray(0, picture).toString("latin1")), `${name} has more in it than the picture`);
     assert.ok(bytes.length < 300e3, `${name} is too big for a phone`);
   }
 });
