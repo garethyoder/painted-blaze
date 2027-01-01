@@ -173,7 +173,7 @@ Trail System, for example.
 ### The other states
 
 Their trails are newer on this map, and less is known about them. Nobody has read their notices, phone numbers or best direction
-yet, and their pages say where the camping rules have not been checked, and at which mile the line of a trail has a hole. The map has
+yet, and their pages say where the camping rules are checked only in part, and at which mile the line of a trail has a hole. The map has
 no list of polluted streams for these states. [DATA.md](DATA.md) lists what is missing.
 
 ### Everything else

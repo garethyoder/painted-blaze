@@ -11,12 +11,13 @@ import json
 import re
 import sys
 import urllib.request
+import zlib
 from concurrent.futures import ProcessPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 
 import geopandas as gpd
 import numpy as np
-import osmium
 import pandas as pd
 import pyarrow as pa
 import pyarrow.compute as pc
@@ -73,8 +74,33 @@ def fetch(state):
 
 
 def age(state):
-    """The day that a state's map is from."""
-    return osmium.io.Reader(str(fetch(state)), osmium.osm.NOTHING).header().get("osmosis_replication_timestamp")[:10]
+    """The day that a state's map is from. It is in the first block of the file, as field 32, which counts seconds since 1970."""
+    with open(fetch(state), "rb") as f:
+        head = dict(fields(f.read(int.from_bytes(f.read(4), "big"))))
+        blob = dict(fields(f.read(head[3])))
+    return str(datetime.fromtimestamp(dict(fields(zlib.decompress(blob[3])))[32], timezone.utc).date())
+
+
+def fields(data):
+    """The numbered fields of a protocol buffer: numbers, and pieces of bytes."""
+    at = 0
+
+    def number():
+        nonlocal at
+        out = shift = 0
+        while True:
+            byte, at = data[at], at + 1
+            out |= (byte & 127) << shift
+            shift += 7
+            if byte < 128:
+                return out
+
+    while at < len(data):
+        field, kind = divmod(number(), 8)
+        value = number()
+        if kind == 2:
+            value, at = data[at:at + value], at + value
+        yield field, value
 
 
 def read(state):
@@ -82,6 +108,7 @@ def read(state):
     done = HERE / f"{state}.places.parquet"
     if done.exists():
         return state
+    import osmium  # only to read a new map: what is read already does not need it
     source = str(fetch(state))
     # A few of the trails are marked as routes for horses or bicycles.
     from neighbors import TRAILS

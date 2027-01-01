@@ -88,6 +88,7 @@ The wording follows the original requests. M1 is the first version of the map, f
 | T6 | The backpacking trails of New England and the rest of the East are on the map too, with their side trails and connectors | Built | 2026-12-29 |
 | T7 | The long trails, such as the Appalachian and the North Country Trail, are complete, from one end to the other | Built, but for pieces that the public maps do not have | 2026-12-29 |
 | T8 | The backpacking trails of all 48 connected states are on the map, each with its popularity | Built | 2026-12-29 |
+| T9 | The pages of the trails outside Pennsylvania have the camping rules, notices and phone numbers too | Built in part: the camping rules are there, notices and phone numbers are not | 2026-12-31 |
 
 ### Phone app
 
@@ -405,8 +406,8 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 
 ## Limits
 
-- The new trails have no notices, phone numbers or preferred direction yet, and the camping rules of 57 of them are not checked.
-  Their pages say so. DATA.md lists what is missing (T3).
+- The new trails have no notices, phone numbers or preferred direction yet, and nobody found the camping rules of one, the Mount Naomi Trail in Utah. For others, only
+  a part of the way is checked. Their pages say so. DATA.md lists what is missing (T3).
 - Only Pennsylvania's list of polluted streams is on the map (T3).
 - The map shows the shorter routes, but it cannot add up a loop over several trails for you (T4).
 - The water ratings are estimates, and in a drought even a reliable stream can stop. Most springs, taps and wells have no
@@ -507,3 +508,4 @@ Nobody asked for these in so many words. Say so if one is wrong, and it changes.
 | 2026-12-30 | T6 and D14 built. T7 and T8 are built in part: 14 states in the West and Midwest are still to come |
 | 2026-12-30 | D15 added: the logo gets painted when the map opens |
 | 2026-12-31 | T7 and T8 built: the last 14 states. T7 has holes where the public maps have none of the trail |
+| 2026-12-31 | T9 added: closing the gaps in what the pages of the new trails say |

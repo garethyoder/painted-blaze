@@ -19,6 +19,9 @@ from concurrent.futures import ProcessPoolExecutor
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+import pyarrow as pa
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
 import pyogrio
 import shapely
 
@@ -127,6 +130,20 @@ def condense(where, home):
     at.to_parquet(home / "gauges")
 
 
+def inside(file, box):
+    """The rows of a file that touch a box, read a few thousand at a time, so that a whole basin does not have to fit into the memory."""
+    west, south, east, north = box
+    whole, some = pq.ParquetFile(file), []
+    names = [n for n in whole.schema_arrow.names if n not in ("bbox", "__index_level_0__")]
+    for k in range(whole.num_row_groups):
+        at = whole.read_row_group(k, columns=["bbox"])["bbox"].combine_chunks()
+        near = pc.and_(pc.and_(pc.less_equal(at.field("xmin"), east), pc.greater_equal(at.field("xmax"), west)), pc.and_(pc.less_equal(at.field("ymin"), north), pc.greater_equal(at.field("ymax"), south)))
+        if pc.any(near).as_py():
+            some.append(whole.read_row_group(k, columns=names).filter(near))
+    table = (pa.concat_tables(some) if some else whole.schema_arrow.empty_table().select(names)).to_pandas(ignore_metadata=True)
+    return gpd.GeoDataFrame(table.drop(columns="geometry"), geometry=shapely.from_wkb(table.geometry.values), crs=4269)
+
+
 class Rivers:
     """The streams, wide rivers and lakes in some squares of 0.1 degree, in the same words as the server."""
 
@@ -145,7 +162,7 @@ class Rivers:
         if number not in self.known:
             parts = []
             for home in self.maps:
-                some = gpd.read_parquet(home / f"{number}.parquet", bbox=tuple(self.area.bounds))
+                some = inside(home / f"{number}.parquet", self.area.bounds)
                 parts.append(some[some.intersects(self.area)].assign(basin=home.name))
             self.known[number] = pd.concat([p for p in parts if len(p)] or parts, ignore_index=True)
         return self.known[number]

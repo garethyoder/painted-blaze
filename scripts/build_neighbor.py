@@ -183,7 +183,7 @@ def routes(state, only, osm):
 def route(state, tid, t, osm, out, roads, told, shapes):
     """The line of one trail with its roads, added to the lists."""
     ways, told[tid] = ways_of(t, osm)
-    real = border(t.get("states", [state]))
+    real = border(t.get("states", [state]) + t.get("also", []))
     area = real.buffer(150)
     shapely.prepare(area)
     geoms = ways.geometry.to_crs(METRIC)
@@ -525,7 +525,7 @@ def main():
         print("river basins:", *basins(shapely.union_all([shapely.LineString(line).simplify(0.01) for t in trails for line in t["lines"]])))
         return
     others = load("trails.js")["trails"]
-    states = sorted({s for t in TRAILS[state].values() for s in t.get("states", [state])})
+    states = sorted({s for t in TRAILS[state].values() for s in t.get("states", [state]) + t.get("also", [])})
     area = wgs([border(states).simplify(100)]).iloc[0]
     inside = contains([(state, [list(map(list, g.exterior.coords)) for g in shapely.get_parts(area)])])
     drawn, written = [], []

@@ -56,8 +56,8 @@ test.describe("on the way", () => {
     await page.evaluate(() => { app.map.jumpTo({ center: [-77.47, 39.65], zoom: 11 }); });
     await expect.poll(() => has(page, "catoctin")).toBe(true);
     expect(await has(page, "devils-path")).toBe(false);
-    // Its places and side trails are on the map as well.
-    await expect.poll(() => page.evaluate(() => app.map.querySourceFeatures("points").some((f) => app.points[f.properties.i].near.some(([id]) => id === "catoctin")))).toBe(true);
+    // Its places and side trails are on the map as well. A simulated iPhone takes about 5 seconds for that.
+    await expect.poll(() => page.evaluate(() => app.map.querySourceFeatures("points").some((f) => app.points[f.properties.i].near.some(([id]) => id === "catoctin"))), { timeout: 15_000 }).toBe(true);
     await expect.poll(() => page.evaluate(() => app.map.querySourceFeatures("sides").some((f) => f.properties.of.includes("|catoctin|")))).toBe(true);
     expect(errors).toEqual([]);
   });
